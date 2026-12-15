@@ -65,6 +65,22 @@ def limpiar(texto: str, maximo: int) -> str:
     return texto if len(texto) <= maximo else texto[: maximo - 1].rstrip() + "…"
 
 
+def descargar(url: str) -> bytes:
+    """Descarga un RSS y arregla los fallos de formato más comunes."""
+    if not url.startswith("http"):
+        datos = Path(url).read_bytes()
+    else:
+        import urllib.request
+        peticion = urllib.request.Request(url, headers={
+            "User-Agent": AGENTE,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+        })
+        with urllib.request.urlopen(peticion, timeout=20) as r:
+            datos = r.read()
+    datos = datos.lstrip(b"\xef\xbb\xbf").lstrip()          # BOM o espacios antes de <?xml
+    return re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", datos)  # caracteres no válidos en XML
+
+
 def leer_rss(medios: list[dict]) -> tuple[list[dict], dict]:
     """Devuelve (noticias, fallos) con las noticias recientes de todos los medios."""
     import feedparser
@@ -75,7 +91,7 @@ def leer_rss(medios: list[dict]) -> tuple[list[dict], dict]:
         propias = []
         for url in medio.get("rss", []):
             try:
-                feed = feedparser.parse(url, agent=AGENTE)
+                feed = feedparser.parse(descargar(url))
             except Exception as error:  # red caída, XML roto...
                 fallos[url] = str(error)[:200]
                 continue
