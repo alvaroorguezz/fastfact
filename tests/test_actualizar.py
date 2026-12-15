@@ -42,6 +42,7 @@ def test_todo():
                  "noticias": [noticias[0]["id"]]},
             ], "_uso": {"entrada": 1, "salida": 1}}
         A.pedir_a_la_ia = ia_falsa
+        import os; os.environ.setdefault("ANTHROPIC_API_KEY", "prueba")
 
         assert A.main() == 0
         out = json.loads(A.SALIDA.read_text())

@@ -244,6 +244,11 @@ def main() -> int:
         guardar_json(ESTADO, estado)
         return 0
 
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        print("Falta el secreto ANTHROPIC_API_KEY: se leen los RSS pero no se llama a la IA")
+        guardar_json(ESTADO, estado)
+        return 0
+
     try:
         resultado = pedir_a_la_ia(noticias, medios)
     except Exception as error:  # se mantiene la versión anterior de las noticias
