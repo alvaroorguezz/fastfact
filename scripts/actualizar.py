@@ -1,0 +1,270 @@
+"""Actualiza data/noticias.json para FastFact.
+
+1. Lee los RSS de todos los medios de config/medios.json.
+2. Si hay suficientes noticias nuevas, pide a Claude que agrupe los titulares
+   que hablan del mismo hecho, elija los más relevantes y escriba un resumen
+   neutral de cada uno.
+3. Guarda el resultado para que la app lo lea.
+
+Variables de entorno:
+  ANTHROPIC_API_KEY   clave de la API de Claude (secreto de GitHub).
+  FASTFACT_MODELO     modelo de Claude (por defecto claude-opus-5-5).
+  FASTFACT_ESFUERZO   low | medium | high (por defecto medium).
+  FASTFACT_MIN_NUEVAS noticias nuevas necesarias para volver a llamar a la IA (por defecto 5).
+  FASTFACT_FORZAR     "1" para llamar a la IA aunque no haya novedades.
+"""
+
+from __future__ import annotations
+
+import calendar
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+CONFIG = RAIZ / "config" / "medios.json"
+SALIDA = RAIZ / "data" / "noticias.json"
+ESTADO = RAIZ / "data" / "estado.json"
+
+MODELO = os.environ.get("FASTFACT_MODELO") or "claude-opus-5-5"
+ESFUERZO = os.environ.get("FASTFACT_ESFUERZO") or "medium"
+MIN_NUEVAS = int(os.environ.get("FASTFACT_MIN_NUEVAS") or 5)
+FORZAR = os.environ.get("FASTFACT_FORZAR") == "1"
+
+VENTANA_HORAS = 18          # solo noticias de las últimas 18 horas
+MAX_POR_MEDIO = 25          # para acotar el tamaño de la petición a la IA
+MAX_ESPERA_S = 2 * 3600     # aunque haya pocas novedades, refrescar cada 2 h
+MAX_HISTORIAS = 12
+AGENTE = "FastFactBot/1.0 (+lector de RSS)"
+
+CATEGORIAS = ["Política", "Economía", "Internacional", "Sociedad", "Mundo online",
+              "Ciencia", "Deportes", "Cultura"]
+
+
+def cargar_json(ruta: Path, defecto):
+    try:
+        return json.loads(ruta.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return defecto
+
+
+def guardar_json(ruta: Path, datos) -> None:
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    ruta.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def limpiar(texto: str, maximo: int) -> str:
+    texto = html.unescape(re.sub(r"<[^>]+>", " ", texto or ""))
+    texto = re.sub(r"\s+", " ", texto).strip()
+    return texto if len(texto) <= maximo else texto[: maximo - 1].rstrip() + "…"
+
+
+def leer_rss(medios: list[dict]) -> tuple[list[dict], dict]:
+    """Devuelve (noticias, fallos) con las noticias recientes de todos los medios."""
+    import feedparser
+
+    limite = time.time() - VENTANA_HORAS * 3600
+    noticias, fallos, vistos = [], {}, set()
+    for medio in medios:
+        propias = []
+        for url in medio.get("rss", []):
+            try:
+                feed = feedparser.parse(url, agent=AGENTE)
+            except Exception as error:  # red caída, XML roto...
+                fallos[url] = str(error)[:200]
+                continue
+            if feed.get("bozo") and not feed.entries:
+                fallos[url] = str(feed.get("bozo_exception", "RSS no válido"))[:200]
+                continue
+            for e in feed.entries:
+                enlace = e.get("link") or ""
+                titulo = limpiar(e.get("title", ""), 200)
+                if not enlace or not titulo:
+                    continue
+                fecha = e.get("published_parsed") or e.get("updated_parsed")
+                ts = calendar.timegm(fecha) if fecha else time.time()
+                if ts < limite:
+                    continue
+                nid = hashlib.sha1(enlace.encode()).hexdigest()[:10]
+                if nid in vistos:
+                    continue
+                vistos.add(nid)
+                propias.append({
+                    "id": nid, "medio": medio["id"], "titulo": titulo,
+                    "resumen": limpiar(e.get("summary", ""), 280),
+                    "enlace": enlace, "ts": int(ts),
+                })
+        propias.sort(key=lambda n: n["ts"], reverse=True)
+        noticias.extend(propias[:MAX_POR_MEDIO])
+    return noticias, fallos
+
+
+ESQUEMA = {
+    "type": "object",
+    "properties": {
+        "historias": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "titulo": {"type": "string"},
+                    "categoria": {"type": "string", "enum": CATEGORIAS},
+                    "entradilla": {"type": "string"},
+                    "esencial": {"type": "array", "items": {"type": "string"}},
+                    "enfoque_izquierda": {"type": "string"},
+                    "enfoque_derecha": {"type": "string"},
+                    "coincidencias": {"type": "string"},
+                    "minutos": {"type": "integer"},
+                    "noticias": {"type": "array", "items": {"type": "string"}},
+                },
+                "required": ["titulo", "categoria", "entradilla", "esencial", "enfoque_izquierda",
+                             "enfoque_derecha", "coincidencias", "minutos", "noticias"],
+                "additionalProperties": False,
+            },
+        }
+    },
+    "required": ["historias"],
+    "additionalProperties": False,
+}
+
+INSTRUCCIONES = f"""Eres el editor de FastFact, una app que resume la actualidad española para gente con poco tiempo y muestra cómo la cuenta cada periódico.
+
+Recibirás titulares y entradillas de varios medios. Cada línea lleva un identificador, el medio y su posición aproximada (izquierda, centro, derecha o agencia).
+
+Tu trabajo:
+1. Agrupa las noticias que hablan del mismo hecho.
+2. Elige como máximo {MAX_HISTORIAS} hechos, los más relevantes de hoy para un lector en España. Da prioridad a los que cubren más medios distintos y a los de mayor impacto. Cada hecho debe venir de al menos dos medios distintos.
+3. Para cada hecho escribe, en español neutro y sin adjetivos valorativos:
+   - titulo: titular propio, informativo y neutral, de 90 caracteres como máximo.
+   - categoria: una de las categorías permitidas. "Mundo online" es lo que pasa en internet y redes (plataformas, creadores, virales, bulos).
+   - entradilla: dos frases con lo que ha pasado.
+   - esencial: exactamente tres puntos breves con los datos clave.
+   - enfoque_izquierda y enfoque_derecha: en una frase, qué destacan los medios de cada lado según sus titulares. Si no hay medios de un lado o no se aprecia diferencia, deja la cadena vacía.
+   - coincidencias: una frase con lo que cuentan todos igual.
+   - minutos: 1 si se entiende en un minuto, 2 si necesita más.
+   - noticias: los identificadores de todas las noticias del grupo.
+Usa solo la información de los textos recibidos: no añadas datos que no aparezcan. Ordena los hechos de más a menos relevante."""
+
+
+def pedir_a_la_ia(noticias: list[dict], medios: dict) -> dict:
+    import anthropic
+
+    def lado(m: dict) -> str:
+        if m.get("pos") is None:
+            return "agencia"
+        return "izquierda" if m["pos"] < 4.5 else "derecha" if m["pos"] > 5.5 else "centro"
+
+    lineas = [
+        f"{n['id']} | {medios[n['medio']]['n']} ({lado(medios[n['medio']])}) | {n['titulo']} | {n['resumen']}"
+        for n in noticias
+    ]
+    cliente = anthropic.Anthropic()
+    respuesta = cliente.beta.messages.create(
+        model=MODELO,
+        max_tokens=16000,
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
+        system=INSTRUCCIONES,
+        output_config={"effort": ESFUERZO, "format": {"type": "json_schema", "schema": ESQUEMA}},
+        messages=[{"role": "user", "content": "Noticias de las últimas horas:\n" + "\n".join(lineas)}],
+    )
+    if respuesta.stop_reason == "refusal":
+        raise RuntimeError(f"La IA rechazó la petición: {respuesta.stop_details}")
+    if respuesta.stop_reason == "max_tokens":
+        raise RuntimeError("La respuesta de la IA se cortó por longitud")
+    texto = "".join(b.text for b in respuesta.content if b.type == "text")
+    datos = json.loads(texto)
+    datos["_uso"] = {"entrada": respuesta.usage.input_tokens, "salida": respuesta.usage.output_tokens}
+    return datos
+
+
+def construir(historias_ia: list[dict], noticias: list[dict], medios: dict) -> list[dict]:
+    por_id = {n["id"]: n for n in noticias}
+    orden = {mid: (m["pos"] if m.get("pos") is not None else 99) for mid, m in medios.items()}
+    salida = []
+    for h in historias_ia:
+        grupo = [por_id[i] for i in h.get("noticias", []) if i in por_id]
+        enlaces = {}
+        for n in sorted(grupo, key=lambda n: n["ts"]):
+            enlaces.setdefault(n["medio"], n["enlace"])
+        if len(enlaces) < 2:
+            continue
+        clave = min(n["id"] for n in grupo)
+        salida.append({
+            "id": "h" + clave,
+            "c": h["categoria"] if h["categoria"] in CATEGORIAS else "Sociedad",
+            "min": 2 if h.get("minutos", 1) >= 2 else 1,
+            "t": h["titulo"].strip(),
+            "l": h["entradilla"].strip(),
+            "e": [p.strip() for p in h.get("esencial", [])][:3],
+            "izq": h.get("enfoque_izquierda", "").strip(),
+            "der": h.get("enfoque_derecha", "").strip(),
+            "co": h.get("coincidencias", "").strip(),
+            "o": sorted(enlaces, key=lambda m: orden.get(m, 99)),
+            "links": enlaces,
+            "ts": max(n["ts"] for n in grupo),
+        })
+    return salida[:MAX_HISTORIAS]
+
+
+def main() -> int:
+    config = cargar_json(CONFIG, {"medios": []})
+    medios = {m["id"]: m for m in config["medios"]}
+    estado = cargar_json(ESTADO, {})
+
+    noticias, fallos = leer_rss(config["medios"])
+    ids = [n["id"] for n in noticias]
+    nuevas = len(set(ids) - set(estado.get("ids", [])))
+    ahora = int(time.time())
+    estado.update({
+        "ultima_lectura": ahora,
+        "noticias_leidas": len(noticias),
+        "medios_con_noticias": sorted({n["medio"] for n in noticias}),
+        "feeds_fallidos": fallos,
+    })
+    print(f"{len(noticias)} noticias leídas, {nuevas} nuevas, {len(fallos)} RSS con fallos")
+
+    hace = ahora - estado.get("ultima_ia", 0)
+    if not FORZAR and nuevas < MIN_NUEVAS and hace < MAX_ESPERA_S:
+        print("Pocas novedades: no se llama a la IA esta vez")
+        guardar_json(ESTADO, estado)
+        return 0
+    if len({n["medio"] for n in noticias}) < 2:
+        print("Menos de dos medios con noticias: se mantiene la versión anterior")
+        guardar_json(ESTADO, estado)
+        return 0
+
+    try:
+        resultado = pedir_a_la_ia(noticias, medios)
+    except Exception as error:  # se mantiene la versión anterior de las noticias
+        print(f"Error al llamar a la IA: {error}", file=sys.stderr)
+        estado["ultimo_error"] = str(error)[:300]
+        guardar_json(ESTADO, estado)
+        return 1
+
+    historias = construir(resultado.get("historias", []), noticias, medios)
+    if not historias:
+        print("La IA no devolvió historias válidas: se mantiene la versión anterior")
+        guardar_json(ESTADO, estado)
+        return 0
+
+    guardar_json(SALIDA, {
+        "actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "modelo": MODELO,
+        "historias": historias,
+    })
+    estado.update({"ultima_ia": ahora, "ids": ids, "uso_ultima_ia": resultado.get("_uso"),
+                   "ultimo_error": None})
+    guardar_json(ESTADO, estado)
+    print(f"{len(historias)} historias guardadas")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

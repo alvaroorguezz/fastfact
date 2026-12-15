@@ -1,0 +1,279 @@
+{
+ "nota": "Posicion aproximada 0 (izquierda) a 10 (derecha) segun percepcion de audiencia (Reuters Institute DNR). Las URL de RSS se verifican en cada ejecucion; si alguna falla, aparece en data/estado.json.",
+ "medios": [
+  {
+   "id": "publico",
+   "web": "https://www.publico.es",
+   "n": "Público",
+   "pos": 2.3,
+   "lab": "Izquierda",
+   "y": 2007,
+   "own": "Display Connectors",
+   "hq": "Madrid",
+   "fmt": "Solo digital (en papel 2007–2012)",
+   "d": "Diario digital de izquierdas. Sus editoriales defienden políticas sociales, laicidad y posiciones republicanas, y dedica mucho espacio a temas laborales, feministas y de memoria histórica.",
+   "w": "https://es.wikipedia.org/wiki/P%C3%BAblico_(Espa%C3%B1a)",
+   "rss": [
+    "https://www.publico.es/rss/"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "infolibre",
+   "web": "https://www.infolibre.es",
+   "n": "infoLibre",
+   "pos": 2.5,
+   "lab": "Izquierda progresista",
+   "y": 2013,
+   "own": "Ediciones Prensa Libre (periodistas y socios)",
+   "hq": "Madrid",
+   "fmt": "Solo digital, financiado por socios",
+   "d": "Diario digital progresista fundado por periodistas. Se financia sobre todo con suscripciones y pone el foco en política, corrupción, derechos sociales y transparencia.",
+   "w": "https://es.wikipedia.org/wiki/InfoLibre",
+   "rss": [
+    "https://www.infolibre.es/rss"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "eldiario",
+   "web": "https://www.eldiario.es",
+   "n": "elDiario.es",
+   "pos": 2.6,
+   "lab": "Izquierda progresista",
+   "y": 2012,
+   "own": "Diario de Prensa Digital (mayoría en manos de sus periodistas)",
+   "hq": "Madrid",
+   "fmt": "Digital, financiado en buena parte por socios",
+   "d": "Medio progresista fundado por periodistas. Se define como independiente de grandes grupos; pone el foco en desigualdad, servicios públicos, corrupción y derechos sociales.",
+   "w": "https://es.wikipedia.org/wiki/ElDiario.es",
+   "rss": [
+    "https://www.eldiario.es/rss/"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "elpais",
+   "web": "https://elpais.com",
+   "n": "El País",
+   "pos": 3.8,
+   "lab": "Centroizquierda",
+   "y": 1976,
+   "own": "Grupo PRISA",
+   "hq": "Madrid",
+   "fmt": "Papel y digital",
+   "d": "Nacido en la Transición, de línea socioliberal y europeísta. Sus lectores lo sitúan en el centroizquierda; suele ser más favorable que la prensa de derechas a los gobiernos socialistas.",
+   "w": "https://es.wikipedia.org/wiki/El_Pa%C3%ADs",
+   "rss": [
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "elperiodico",
+   "web": "https://www.elperiodico.com",
+   "n": "El Periódico",
+   "pos": 4,
+   "lab": "Centroizquierda",
+   "y": 1978,
+   "own": "Prensa Ibérica",
+   "hq": "Barcelona",
+   "fmt": "Papel y digital, en castellano y catalán",
+   "d": "Diario barcelonés de línea progresista moderada. Atiende mucho la actualidad catalana y metropolitana, con posiciones federalistas y contrarias a la independencia.",
+   "w": "https://es.wikipedia.org/wiki/El_Peri%C3%B3dico_de_Catalunya",
+   "rss": [
+    "https://www.elperiodico.com/es/rss/rss_portada.xml"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "20minutos",
+   "web": "https://www.20minutos.es",
+   "n": "20minutos",
+   "pos": 4.6,
+   "lab": "Centro",
+   "y": 2000,
+   "own": "Grupo Henneo",
+   "hq": "Madrid",
+   "fmt": "Digital (nació como diario gratuito en papel)",
+   "d": "Diario generalista de mucha audiencia, con un estilo directo y pensado para leer rápido. Tono informativo y poca opinión editorial.",
+   "w": "https://es.wikipedia.org/wiki/20_minutos_(Espa%C3%B1a)",
+   "rss": [
+    "https://www.20minutos.es/rss/"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "lavanguardia",
+   "web": "https://www.lavanguardia.com",
+   "n": "La Vanguardia",
+   "pos": 5,
+   "lab": "Centro",
+   "y": 1881,
+   "own": "Grupo Godó",
+   "hq": "Barcelona",
+   "fmt": "Papel y digital, en castellano y catalán",
+   "d": "El diario de referencia en Cataluña. Tono moderado y posibilista, defensa del autogobierno catalán sin apoyar la independencia, y mucha atención a la economía y la empresa catalanas.",
+   "w": "https://es.wikipedia.org/wiki/La_Vanguardia",
+   "rss": [
+    "https://www.lavanguardia.com/rss/home.xml"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "elconfidencial",
+   "web": "https://www.elconfidencial.com",
+   "n": "El Confidencial",
+   "pos": 5.9,
+   "lab": "Liberal, centroderecha",
+   "y": 2001,
+   "own": "Titania Compañía Editorial",
+   "hq": "Madrid",
+   "fmt": "Solo digital",
+   "d": "Nativo digital centrado en economía, empresa y periodismo de investigación. Línea liberal en lo económico y crítica con los gobiernos de distinto signo.",
+   "w": "https://es.wikipedia.org/wiki/El_Confidencial",
+   "rss": [
+    "https://rss.elconfidencial.com/espana/",
+    "https://rss.elconfidencial.com/mundo/",
+    "https://rss.elconfidencial.com/economia/"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "elespanol",
+   "web": "https://www.elespanol.com",
+   "n": "El Español",
+   "pos": 6.3,
+   "lab": "Centroderecha liberal",
+   "y": 2015,
+   "own": "El León de El Español Publicaciones",
+   "hq": "Madrid",
+   "fmt": "Solo digital",
+   "d": "Diario digital de línea liberal, fundado por el periodista que antes creó El Mundo. Crítico con los nacionalismos y con los gobiernos socialistas.",
+   "w": "https://es.wikipedia.org/wiki/El_Espa%C3%B1ol",
+   "rss": [
+    "https://www.elespanol.com/rss/"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "elmundo",
+   "web": "https://www.elmundo.es",
+   "n": "El Mundo",
+   "pos": 6.6,
+   "lab": "Centroderecha",
+   "y": 1989,
+   "own": "Unidad Editorial (grupo italiano RCS)",
+   "hq": "Madrid",
+   "fmt": "Papel y digital",
+   "d": "Liberal-conservador, conocido por sus investigaciones sobre casos de corrupción. Sus lectores lo sitúan en el centroderecha; suele ser crítico con los gobiernos socialistas.",
+   "w": "https://es.wikipedia.org/wiki/El_Mundo_(Espa%C3%B1a)",
+   "rss": [
+    "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "theobjective",
+   "web": "https://theobjective.com",
+   "n": "The Objective",
+   "pos": 7,
+   "lab": "Derecha liberal",
+   "y": 2014,
+   "own": "The Objective (accionistas privados)",
+   "hq": "Madrid",
+   "fmt": "Solo digital",
+   "d": "Medio digital de línea liberal-conservadora, con mucha opinión y exclusivas políticas. Muy crítico con el Gobierno de coalición de izquierdas.",
+   "w": "https://es.wikipedia.org/wiki/The_Objective",
+   "rss": [
+    "https://theobjective.com/feed/"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "abc",
+   "web": "https://www.abc.es",
+   "n": "ABC",
+   "pos": 7.4,
+   "lab": "Derecha conservadora",
+   "y": 1903,
+   "own": "Grupo Vocento",
+   "hq": "Madrid",
+   "fmt": "Papel y digital",
+   "d": "Uno de los diarios más antiguos de España. Conservador, monárquico y de tradición católica; defiende la unidad de España y la Corona en sus editoriales.",
+   "w": "https://es.wikipedia.org/wiki/ABC_(peri%C3%B3dico)",
+   "rss": [
+    "https://www.abc.es/rss/2.0/portada/"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "larazon",
+   "web": "https://www.larazon.es",
+   "n": "La Razón",
+   "pos": 7.6,
+   "lab": "Derecha conservadora",
+   "y": 1998,
+   "own": "Grupo Planeta",
+   "hq": "Madrid",
+   "fmt": "Papel y digital",
+   "d": "Diario conservador, cercano en sus editoriales a las posiciones del centroderecha y la derecha, con atención a la Corona, la Iglesia y la seguridad.",
+   "w": "https://es.wikipedia.org/wiki/La_Raz%C3%B3n_(Espa%C3%B1a)",
+   "rss": [
+    "https://www.larazon.es/rss/portada.xml"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "libertaddigital",
+   "web": "https://www.libertaddigital.com",
+   "n": "Libertad Digital",
+   "pos": 8,
+   "lab": "Derecha liberal-conservadora",
+   "y": 2000,
+   "own": "Libertad Digital S.A.",
+   "hq": "Madrid",
+   "fmt": "Solo digital, con radio y televisión asociadas",
+   "d": "Uno de los primeros diarios solo digitales de España. Línea liberal en economía y conservadora en lo nacional; muy crítico con la izquierda y con los nacionalismos.",
+   "w": "https://es.wikipedia.org/wiki/Libertad_Digital",
+   "rss": [
+    "https://www.libertaddigital.com/rss/portada.xml"
+   ],
+   "tipo": "periodico"
+  },
+  {
+   "id": "efe",
+   "web": "https://efe.com",
+   "n": "Agencia EFE",
+   "pos": null,
+   "lab": "Agencia",
+   "tipo": "agencia",
+   "y": 1939,
+   "own": "Sociedad pública (SEPI)",
+   "hq": "Madrid",
+   "fmt": "Agencia de noticias",
+   "d": "La mayor agencia de noticias en español. Da la información de forma breve y descriptiva, sin editoriales; la usan como fuente casi todos los medios.",
+   "w": "https://es.wikipedia.org/wiki/Agencia_EFE",
+   "rss": [
+    "https://efe.com/feed/"
+   ]
+  },
+  {
+   "id": "europapress",
+   "web": "https://www.europapress.es",
+   "n": "Europa Press",
+   "pos": null,
+   "lab": "Agencia",
+   "tipo": "agencia",
+   "y": 1957,
+   "own": "Privada",
+   "hq": "Madrid",
+   "fmt": "Agencia de noticias",
+   "d": "Agencia privada de noticias con mucha información política y autonómica. Teletipos breves y descriptivos que publican muchos periódicos.",
+   "w": "https://es.wikipedia.org/wiki/Europa_Press",
+   "rss": [
+    "https://www.europapress.es/rss/rss.aspx"
+   ]
+  }
+ ]
+}

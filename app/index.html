@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FastFact</title>
+<meta name="claude:search" content="FastFact: app móvil de noticias en español. Agrupa las noticias más relevantes del día por categorías, muestra qué periódicos las cubren y cómo cambia el enfoque según su línea editorial, y explica la ideología de cada periódico. Incluye una sección sobre lo que pasa en internet y redes, y logros por estar al día y contrastar fuentes. Tiene aspecto de app de teléfono, con modo claro y oscuro, color personalizable, barra de pestañas, feed finito y fichas de medios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9e9e4,#08090a);--app:light-dark(#ffffff,#121316);--ink:light-dark(#111214,#f2f2ee);--mut:light-dark(#5d6067,#a3a6ad);--line:light-dark(#e3e3de,#2a2c31);--soft:light-dark(#f4f4f0,#1b1d21);--hi:#ffd400;--onhi:#111;--tint:color-mix(in srgb,var(--hi) 20%,var(--app));--tint2:color-mix(in srgb,var(--hi) 45%,var(--app));--top:light-dark(#ffffff,#111214);--topink:light-dark(#111214,#ffffff);--topmut:light-dark(#5d6067,#c9cbd0);--chip:light-dark(#efefea,#24262b);--chipink:light-dark(#2a2c31,#e8e9ec);--trk:light-dark(#e3e3de,#2d2f35)}
+.phone[data-mode=light]{color-scheme:light}.phone[data-mode=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.12;margin:0}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;text-align:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px;border-radius:6px}
+a{color:inherit}
+.stage{min-height:100%;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;gap:40px;padding:24px 16px}
+@media(min-width:900px){.stage{grid-template-columns:minmax(0,380px) 420px;justify-content:center;gap:64px}}
+.pitch{max-width:380px}
+.pitch h1{font-size:clamp(34px,4vw,46px);line-height:1.05;margin-bottom:16px}
+.pitch p{margin:0 0 14px;color:var(--mut)}
+.pitch .mark{background:var(--hi);color:var(--onhi);padding:0 4px}
+.pitch ul{margin:0 0 16px;padding-left:18px;color:var(--mut)}
+.pitch li{margin-bottom:6px}
+.note{font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:899px){.pitch{order:2}}
+.phone{color:var(--ink);width:100%;max-width:420px;height:min(860px,calc(100dvh - 48px));min-height:640px;background:var(--app);border-radius:44px;border:10px solid #050506;box-shadow:0 30px 60px -20px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.05);overflow:hidden;display:flex;flex-direction:column;position:relative}
+@media(max-width:520px){.stage{padding:0;gap:24px}.phone{border:0;border-radius:0;height:100dvh;min-height:0;max-width:none;box-shadow:none}.pitch{padding:0 16px 32px}}
+.bar{background:var(--top);color:var(--topink);border-bottom:1px solid var(--line);padding:14px 20px 0;flex:none}
+.status{display:flex;justify-content:space-between;font-size:13px;font-weight:600;opacity:.9;padding:0 6px 10px}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.brand h2{font-size:26px}
+.brand h2 b{background:var(--hi);color:var(--onhi);padding:0 5px;border-radius:3px}
+.date{font-size:13px;color:var(--topmut)}
+.prog{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--topmut);padding:12px 0 12px}
+.track{flex:1;height:6px;background:var(--trk);border-radius:9px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--hi);border-radius:9px;transition:width .3s}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;padding:7px 14px;border-radius:99px;background:var(--chip);color:var(--chipink);font-size:14px;font-weight:500}
+.chip[aria-pressed=true]{background:var(--hi);color:var(--onhi);font-weight:700}
+.view{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.demo{margin:12px 16px 0;font-size:13px;color:var(--ink);background:var(--tint);border-radius:10px;padding:8px 12px}
+.card{display:block;width:100%;padding:18px 20px;border-bottom:1px solid var(--line)}
+.card:hover{background:var(--soft)}
+.meta{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut);margin-bottom:6px;flex-wrap:wrap}
+.cat{font-weight:700;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+.cat::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--hi);box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 25%,transparent)}
+.card h3{font-size:21px;margin-bottom:6px}
+.card p{margin:0 0 12px;color:var(--mut);font-size:15px}
+.card.done h3{color:var(--mut)}
+.done-tag{font-size:12px;font-weight:700;background:var(--tint2);color:var(--ink);padding:2px 8px;border-radius:99px}
+.cov{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut)}
+.spec{position:relative;height:18px;flex:1;max-width:160px}
+.cov .lr{font-size:12px;font-weight:600}
+.spec::before{content:"";position:absolute;left:0;right:0;top:8px;height:2px;background:var(--line)}
+.spec span{position:absolute;top:4px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--ink);border:2px solid var(--app)}
+.end{padding:36px 24px 48px;text-align:center}
+.end .big{width:64px;height:64px;border-radius:50%;background:var(--hi);color:var(--onhi);display:grid;place-items:center;margin:0 auto 14px;font-size:30px;font-weight:700}
+.end h3{font-size:24px;margin-bottom:8px}
+.end p{color:var(--mut);margin:0 auto;max-width:300px;font-size:15px}
+.tabs{flex:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);background:var(--app);padding-bottom:max(6px,env(safe-area-inset-bottom,0px))}
+.tabs button{min-height:58px;display:grid;place-items:center;gap:2px;font-size:12px;font-weight:600;color:var(--mut);padding-top:6px}
+.tabs button[aria-current=page]{color:var(--ink)}
+.tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tabs button[aria-current=page] svg{stroke:var(--ink)}
+.tabs button[aria-current=page] em{display:block;width:18px;height:3px;background:var(--hi);border-radius:3px}
+.tabs em{height:3px}
+.sheet{position:absolute;inset:0;background:var(--app);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .28s ease;z-index:5}
+.sheet.open{transform:none}
+@media(prefers-reduced-motion:reduce){.sheet,.track i{transition:none}}
+.shead{display:flex;align-items:center;gap:8px;padding:14px 12px;border-bottom:1px solid var(--line);flex:none;background:var(--tint)}
+.back{min-width:44px;min-height:44px;display:grid;place-items:center;border-radius:12px;font-size:22px}
+.back:hover{background:var(--soft)}
+.shead span{font-size:14px;font-weight:600;color:var(--mut)}
+.sbody{flex:1;overflow-y:auto;padding:20px 20px 40px}
+.sbody h2{font-size:28px;margin:4px 0 12px}
+.lead{font-size:17px;margin:0 0 20px}
+.sec{margin:24px 0 10px;font-size:13px;font-weight:700;color:var(--mut)}
+.ess{margin:0;padding:0;list-style:none}
+.ess li{padding:10px 0 10px 22px;position:relative;border-bottom:1px solid var(--line);font-size:15px}
+.ess li::before{content:"";position:absolute;left:2px;top:18px;width:8px;height:8px;background:var(--hi);border-radius:2px}
+.ang{display:grid;gap:10px}
+.ang div{background:var(--soft);border-radius:14px;padding:12px 14px;font-size:15px}
+.ang b{display:block;font-size:13px;margin-bottom:4px}
+.outl{display:grid;gap:8px}
+.orow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;width:100%}
+.orow:hover{background:var(--soft)}
+.orow strong{display:block;font-size:16px}
+.orow small{color:var(--mut);font-size:13px}
+.pill{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--tint);white-space:nowrap}
+.big-spec{margin:8px 0 4px;position:relative;height:84px}
+.big-spec .ln{position:absolute;left:0;right:0;top:40px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--line),var(--mut),var(--line))}
+.big-spec .d{position:absolute;top:34px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--ink);border:3px solid var(--app)}
+.big-spec .d.me{background:var(--hi);width:22px;height:22px;margin-left:-11px;top:31px;border-color:var(--ink)}
+.big-spec .t{position:absolute;font-size:12px;font-weight:600;white-space:nowrap;transform:translateX(-50%)}
+.ends{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
+.mlist .orow{margin-bottom:8px}
+.mrow .spec{grid-column:1/-1;max-width:none}
+.mrow .spec span{width:14px;height:14px;margin-left:-7px;top:2px;background:var(--hi);border-color:var(--ink)}
+.mrow .spec::before{background:linear-gradient(90deg,var(--line),var(--mut),var(--line))}
+.intro{padding:20px 20px 8px}
+.intro h2{font-size:26px;margin-bottom:8px}
+.intro p{margin:0;color:var(--mut);font-size:15px}
+.mwrap{padding:8px 16px 32px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0}
+.facts div{background:var(--soft);border-radius:12px;padding:10px 12px}
+.facts small{display:block;color:var(--mut);font-size:12px}
+.facts b{font-size:15px}
+.src{font-size:13px;color:var(--mut)}
+.src a{display:block;padding:4px 0;text-decoration-color:var(--hi);text-decoration-thickness:2px;text-underline-offset:3px}
+.cta{display:block;width:100%;text-align:center;min-height:48px;border-radius:14px;background:var(--hi);color:var(--onhi);font-weight:700;padding:13px;margin-top:20px}
+.sw{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.sw small{display:block;color:var(--mut);font-size:13px}
+.tg{width:52px;height:32px;border-radius:99px;background:var(--line);position:relative;flex:none}
+.tg::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:left .2s}
+.tg[aria-checked=true]{background:var(--hi)}
+.pick{display:flex;align-items:center;gap:12px;margin-top:12px;font-size:14px}
+.pick input{width:52px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--app);padding:3px;cursor:pointer}
+.sw-c{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.sw-c button{width:44px;height:44px;border-radius:50%;background:var(--c);border:3px solid transparent;box-shadow:inset 0 0 0 2px rgba(0,0,0,.08)}
+.sw-c button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 3px var(--app)}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--soft);border-radius:12px;padding:4px;margin-top:10px}
+.seg button{min-height:40px;border-radius:9px;text-align:center;font-size:14px;font-weight:600;color:var(--mut)}
+.seg button[aria-pressed=true]{background:var(--app);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.tg[aria-checked=true]::after{left:23px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:14px 0 6px;text-align:center;font-size:12px;color:var(--mut)}
+.week i{display:grid;place-items:center;height:36px;border-radius:10px;background:var(--soft);font-style:normal;font-weight:700;color:var(--ink);margin-bottom:4px}
+.week i.on{background:var(--hi);color:var(--onhi)}
+.week i.today{outline:2px dashed var(--mut);outline-offset:-2px}
+.streak{display:flex;align-items:baseline;gap:10px}
+.streak b{font-family:"Source Serif 4",Georgia,serif;font-size:52px;line-height:1}
+.badge{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.medal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--soft);border:2px dashed var(--line)}
+.medal svg{width:26px;height:26px;fill:none;stroke:var(--mut);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.badge.got .medal{background:var(--hi);border:2px solid var(--ink)}
+.badge.got .medal svg{stroke:var(--onhi)}
+.badge small{display:block;color:var(--mut);font-size:13px}
+.mini{height:6px;border-radius:6px;background:var(--line);margin-top:6px;overflow:hidden}
+.mini i{display:block;height:100%;background:var(--hi)}
+.mini{box-shadow:inset 0 0 0 1px var(--line)}
+.hint{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--tint);border-radius:14px;padding:12px 14px;font-size:14px;margin-bottom:10px}
+.hint .dot{flex:none;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink)}
+.hint .dot.on{background:var(--hi)}
+.toast{position:absolute;left:16px;right:16px;bottom:78px;background:var(--ink);color:var(--app);border-radius:14px;padding:12px 14px;font-size:14px;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="stage">
+  <section class="pitch">
+    <h1>Lo importante del día, contado por todos</h1>
+    <p><span class="mark">FastFact</span>: las noticias más relevantes de varios periódicos, agrupadas por categorías, con la línea editorial de cada medio explicada.</p>
+    <ul>
+      <li>Una categoría Mundo online con lo que se mueve en redes y los bulos desmentidos.</li>
+      <li>Logros que premian estar al día y contrastar fuentes, nunca el tiempo de pantalla.</li>
+      <li>Un feed que se acaba: cuando lo has leído todo, estás al día.</li>
+      <li>Cada noticia indica qué medios la cubren y dónde se sitúan.</li>
+      <li>En la pestaña Medios, una ficha neutral de cada periódico con sus fuentes.</li>
+    </ul>
+    <p class="note">Las noticias se actualizan solas cada 15 minutos a partir de los RSS públicos de cada medio. Los resúmenes los escribe una IA a partir de titulares y entradillas, y cada noticia enlaza a los artículos originales.</p>
+  </section>
+
+  <div class="phone" id="phone">
+    <header class="bar" id="bar">
+      <div class="status"><span id="clock">9:41</span><span>5G ▮▮▮</span></div>
+      <div class="brand"><h2>Fast<b>Fact</b></h2><span class="date" id="today"></span></div>
+      <div id="barx"></div>
+    </header>
+    <main class="view" id="view"></main>
+    <nav class="tabs" aria-label="Secciones">
+      <button id="t-hoy" data-tab="hoy"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg>Hoy<em></em></button>
+      <button id="t-medios" data-tab="medios"><svg viewBox="0 0 24 24"><path d="M3 12h18"/><circle cx="6" cy="12" r="2.5"/><circle cx="13" cy="12" r="2.5"/><circle cx="19" cy="12" r="2"/></svg>Medios<em></em></button>
+      <button id="t-logros" data-tab="logros"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>Logros<em></em></button>
+      <button id="t-ajustes" data-tab="ajustes"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>Ajustes<em></em></button>
+    </nav>
+    <section class="sheet" id="sheet" aria-hidden="true">
+      <div class="shead"><button class="back" id="back" aria-label="Volver">←</button><span id="stitle"></span></div>
+      <div class="sbody" id="sbody"></div>
+    </section>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+</div>
+
+<script>
+{
+let M=[],MI={},N=[],ACT=null,FAIL=false;
+const CATS=['Todas','Política','Economía','Internacional','Sociedad','Mundo online','Ciencia','Deportes','Cultura'];
+const $=s=>document.querySelector(s);
+const vis=()=>{if(!st.cinco)return N;let t=0;return N.filter(n=>(t+=n.min)<=5)};
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//i.test(u||'')?esc(u):'#';
+const side=m=>m&&typeof m.pos==='number'?(m.pos<5?'l':m.pos>5?'r':'c'):'a';
+const hoyStr=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const st={accent:'#ffd400',mode:'dark',tab:'hoy',cat:'Todas',read:new Set(),cinco:true,ext:false,cur:null,sides:{},fichas:new Set()};
+try{const r=JSON.parse(localStorage.getItem('nec-read')||'[]');r.forEach(x=>st.read.add(x));
+ const g=JSON.parse(localStorage.getItem('nec-logros')||'{}');st.sides=g.sides||{};(g.fichas||[]).forEach(x=>st.fichas.add(x))}catch(e){}
+try{st.mode=localStorage.getItem('nec-mode')||'dark';st.accent=localStorage.getItem('nec-accent')||st.accent}catch(e){}
+const ACC=[['#ffd400','Amarillo'],['#e8b100','Mostaza'],['#ff9f1c','Naranja'],['#ffb38a','Melocotón'],['#ff7a66','Coral'],['#ff6fb0','Rosa'],['#ff4fd8','Fucsia'],['#b9a4ff','Lila'],['#6cc4ff','Azul cielo'],['#1fd1c1','Turquesa'],['#7cf2c5','Menta'],['#8ee05a','Verde manzana'],['#c6f432','Lima'],['#e9d3a3','Arena'],['#f3c278','Arena viva'],['#c9ced6','Plata']];
+const swatches=()=>ACC.map(([c,n])=>`<button style="--c:${c}" data-accent="${c}" aria-label="${n}" title="${n}" aria-pressed="${st.accent===c}"></button>`).join('');
+const lum=h=>{const v=[1,3,5].map(i=>{const x=parseInt(h.substr(i,2),16)/255;return x<=.03928?x/12.92:((x+.055)/1.055)**2.4});return .2126*v[0]+.7152*v[1]+.0722*v[2]};
+const setAccent=c=>{if(!/^#[0-9a-f]{6}$/i.test(c))c='#ffd400';st.accent=c;const r=document.documentElement.style;r.setProperty('--hi',c);r.setProperty('--onhi',lum(c)>.18?'#111':'#fff');try{localStorage.setItem('nec-accent',c)}catch(e){}};
+const setMode=m=>{st.mode=m;const ph=$('#phone');if(m==='auto')ph.removeAttribute('data-mode');else ph.dataset.mode=m;try{localStorage.setItem('nec-mode',m)}catch(e){}};
+const save=()=>{try{localStorage.setItem('nec-read',JSON.stringify([...st.read]));localStorage.setItem('nec-logros',JSON.stringify({sides:st.sides,fichas:[...st.fichas]}))}catch(e){}};
+let DIAS=new Set();try{JSON.parse(localStorage.getItem('nec-dias')||'[]').forEach(d=>DIAS.add(d))}catch(e){}
+const marcaDia=()=>{if(N.length&&alDia()&&!DIAS.has(hoyStr())){DIAS.add(hoyStr());try{localStorage.setItem('nec-dias',JSON.stringify([...DIAS].slice(-60)))}catch(e){}}};
+function racha(){let n=0,perd=0,d=new Date();if(!DIAS.has(hoyStr(d)))d.setDate(d.getDate()-1);
+ for(let i=0;i<400;i++){if(DIAS.has(hoyStr(d))){n++;if(n%7===0)perd=0}else{if(perd>=1||n===0)break;perd++}d.setDate(d.getDate()-1)}return n}
+const contr=()=>Object.values(st.sides).filter(x=>x.l&&x.r).length;
+const alDia=()=>vis().every(n=>st.read.has(n.id));
+const ICO={sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',scale:'<path d="M12 3v18M5 7h14M5 7l-3 7h6zM19 7l-3 7h6zM8 21h8"/>',book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/>',flame:'<path d="M12 22c4 0 7-3 7-7 0-5-5-7-5-12-3 2-6 6-6 9-1-1-2-2-2-4-2 2-3 5-1 9 1 3 4 5 7 5z"/>'};
+function badges(){const V=vis();return[
+ {k:'dia',i:'sun',t:'Al día',s:'Termina el resumen de hoy.',v:V.filter(n=>st.read.has(n.id)).length,m:V.length},
+ {k:'contraste',i:'scale',t:'Mirada amplia',s:'En 3 noticias, abre un periódico de izquierda y otro de derecha.',v:Math.min(contr(),3),m:3},
+ {k:'medios',i:'book',t:'Conoce los medios',s:'Lee la ficha de todos los medios.',v:st.fichas.size,m:M.length},
+ {k:'racha',i:'flame',t:'Una semana informado',s:'Ponte al día 7 días seguidos.',v:racha(),m:7}]}
+const got=()=>new Set(badges().filter(b=>b.v>=b.m).map(b=>b.k));
+function check(before){const now=got();const nb=badges().find(b=>now.has(b.k)&&!before.has(b.k));if(nb)setTimeout(()=>toast('Logro conseguido: '+nb.t),350)}
+const posOf=p=>p*10+'%';
+const dots=ids=>ids.filter(i=>MI[i]&&typeof MI[i].pos==='number').map(i=>`<span style="left:${posOf(MI[i].pos)}" title="${esc(MI[i].n)}"></span>`).join('');
+const now=new Date();
+$('#today').textContent=now.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+$('#clock').textContent=now.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),2200)}
+function bar(){
+  if(st.tab!=='hoy'){$('#barx').innerHTML='<div style="height:14px"></div>';return}
+  const V=vis(),r=V.filter(n=>st.read.has(n.id)).length,mins=V.filter(n=>!st.read.has(n.id)).reduce((a,n)=>a+n.min,0);
+  $('#barx').innerHTML=`<div class="prog"><div class="track"><i style="width:${V.length?r/V.length*100:0}%"></i></div><span>${r} de ${V.length} · ${mins ? mins+' min para estar al día':'al día'}</span></div>
+  <div class="chips" role="toolbar" aria-label="Categorías">${CATS.map(c=>`<button class="chip" id="c-${c}" data-cat="${c}" aria-pressed="${c===st.cat}">${c}</button>`).join('')}</div>`;
+}
+function hoy(){
+  if(FAIL)return `<div class="end"><h3>No se han podido cargar las noticias</h3><p>Comprueba tu conexión y vuelve a intentarlo.</p><button class="cta" id="recargar">Reintentar</button></div>`;
+  if(!ACT)return `<div class="end"><p>Cargando las noticias de hoy…</p></div>`;
+  if(!N.length)return `<div class="end"><h3>Todavía no hay noticias</h3><p>La primera actualización llegará en unos minutos.</p></div>`;
+  const list=vis().filter(n=>st.cat==='Todas'||n.c===st.cat);
+  const left=list.filter(n=>!st.read.has(n.id)).length;
+  return `<div class="demo">Actualizado a las ${ACT.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}. Cada punto es un periódico que cubre la noticia, colocado de izquierda a derecha según su línea. Ordenadas por relevancia${st.cinco?'. Resumen de 5 minutos: solo las más cubiertas, hasta sumar 5 minutos de lectura':''}.</div>`+
+  list.map(n=>`<button class="card ${st.read.has(n.id)?'done':''}" data-story="${n.id}">
+    <div class="meta"><span class="cat">${esc(n.c)}</span><span>${n.min} min</span>${st.read.has(n.id)?'<span class="done-tag">Leída</span>':''}</div>
+    <h3>${esc(n.t)}</h3><p>${esc(n.l)}</p>
+    <div class="cov" title="Cada punto es un periódico que la cubre, colocado según su línea editorial"><span>${n.o.length} medios</span><span class="lr">Izq.</span><span class="spec" aria-hidden="true">${dots(n.o)}</span><span class="lr">Der.</span></div></button>`).join('')+
+  (list.length===0?`<div class="end"><h3>Nada de ${st.cat} en el resumen de hoy</h3><p>${st.cinco?'El resumen de 5 minutos solo incluye las noticias más cubiertas.':'Hoy no hay noticias de esta categoría.'}</p>${st.cinco?'<button class="cta" id="ver-todo">Ver todas las noticias del día</button>':''}</div>`:left===0?`<div class="end"><div class="big">✓</div><h3>Ya estás al día</h3><p>${st.cat==='Todas'?'Has leído lo importante de hoy. Cierra la app con tranquilidad: si pasa algo importante, aparecerá aquí.':'No te queda nada en '+st.cat+'. Prueba otra categoría.'}</p></div>`:
+  `<div class="end"><p>${left} noticias pendientes. Aquí no hay scroll infinito: el resumen se termina.</p></div>`);
+}
+function medios(){
+  return `<div class="intro"><h2>¿Quién es quién?</h2><p>Dónde se sitúa cada periódico. Las agencias dan la noticia en bruto, sin línea editorial. Toca uno para ver su ficha.</p></div>
+  <div class="mwrap"><div class="ends" style="padding:0 14px 8px"><span>Izquierda</span><span>Centro</span><span>Derecha</span></div><div class="mlist">${M.map(m=>`<button class="orow mrow" data-medio="${esc(m.id)}"><span><strong>${esc(m.n)}</strong><small>${esc(m.own)}</small></span><span class="pill">${esc(m.lab)}</span>${typeof m.pos==='number'?`<span class="spec" aria-hidden="true"><span style="left:${posOf(m.pos)}"></span></span>`:''}</button>`).join('')}</div>
+  <p class="src">Posición aproximada en una escala de 0 (izquierda) a 10 (derecha), según cómo perciben a cada medio los encuestados en España. Fuente de referencia: <a href="https://reutersinstitute.politics.ox.ac.uk/es/digital-news-report/2025/espana">Reuters Institute, Digital News Report 2025 – España</a>.</p></div>`;
+}
+function spectrum(me){
+  const m=MI[me];if(typeof m.pos!=='number')return '';
+  return `<div class="big-spec"><div class="ln"></div>${M.filter(x=>typeof x.pos==='number').map(x=>`<span class="d ${x.id===me?'me':''}" style="left:${posOf(x.pos)}"></span>`).join('')}
+  <span class="t" style="left:clamp(40px,${posOf(m.pos)},calc(100% - 40px));top:6px">${esc(m.n)}</span></div>
+  <div class="ends"><span>Izquierda</span><span>Centro</span><span>Derecha</span></div>`;
+}
+function logros(){
+  marcaDia();const r=racha(),d=['D','L','M','X','J','V','S'],t0=new Date();
+  const days=[6,5,4,3,2,1,0].map(k=>{const on=DIAS.has(hoyStr(new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()-k))),x=k?d[new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()-k).getDay()]:'Hoy';return `<span><i class="${on?'on':''} ${k?'':'today'}">${on?'✓':''}</i>${x}</span>`}).join('');
+  return `<div class="intro"><h2>Tus logros</h2><p>Aquí no se premia el tiempo que pasas en la app, sino estar al día y contrastar.</p></div><div class="mwrap">
+  <div class="streak"><b>${r}</b><span>${r===1?'día seguido al día':'días seguidos al día'}${DIAS.has(hoyStr())?'':'<br><small style="color:var(--mut)">Termina el resumen de hoy para sumar uno más</small>'}</span></div>
+  <div class="week">${days}</div><p class="src">La racha perdona un día por semana: si fallas uno, no se pierde.</p>
+  ${badges().map(b=>`<div class="badge ${b.v>=b.m?'got':''}"><span class="medal"><svg viewBox="0 0 24 24">${ICO[b.i]}</svg></span><span><b>${b.t}</b><small>${b.s}</small><div class="mini"><i style="width:${Math.min(1,b.v/b.m)*100}%"></i></div><small>${Math.min(b.v,b.m)} de ${b.m}</small></span></div>`).join('')}
+  <p class="src" style="margin-top:16px">Sin puntos por minutos ni por abrir la app muchas veces: cada logro se gana una vez al día como máximo.</p></div>`;
+}
+function ajustes(){
+  const sw=(id,t,s,v)=>`<div class="sw"><span><b>${t}</b><small>${s}</small></span><button class="tg" role="switch" id="${id}" aria-checked="${v}" aria-label="${t}"></button></div>`;
+  return `<div class="intro"><h2>Ajustes</h2><p>Pensado para informarte y salir.</p></div><div class="mwrap">
+  ${sw('s-cinco','Resumen de 5 minutos','Solo las noticias más cubiertas, hasta sumar 5 minutos de lectura.',st.cinco)}
+  <div class="sw" style="display:block"><b>Color de la app</b><small style="display:block;color:var(--mut);font-size:13px">Elige uno de la paleta o el que quieras.</small><div class="sw-c">${swatches()}</div>
+  <label class="pick" for="c-custom"><input type="color" id="c-custom" value="${st.accent}"><span>Elegir mi propio color${ACC.some(a=>a[0]===st.accent)?'':' · <b>personalizado</b>'}</span></label></div>
+  <div class="sw" style="display:block"><b>Apariencia</b><small style="display:block;color:var(--mut);font-size:13px">El modo automático sigue al de tu teléfono.</small><div class="seg" role="group" aria-label="Apariencia">${[['light','Claro'],['dark','Oscuro'],['auto','Automático']].map(([k,l])=>`<button id="m-${k}" data-mode="${k}" aria-pressed="${st.mode===k}">${l}</button>`).join('')}</div></div>
+  ${sw('s-ext','Abrir enlaces fuera','Leer la noticia completa en la web del periódico.',st.ext)}
+  <button class="cta" id="reset">Empezar de cero (noticias y logros)</button></div>`;
+}
+function render(){
+  bar();
+  $('#view').innerHTML=st.tab==='hoy'?hoy():st.tab==='medios'?medios():st.tab==='logros'?logros():ajustes();
+  document.querySelectorAll('.tabs button').forEach(b=>b.dataset.tab===st.tab?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+}
+function open(title,html){$('#stitle').textContent=title;$('#sbody').innerHTML=html;$('#sbody').scrollTop=0;const s=$('#sheet');s.classList.add('open');s.setAttribute('aria-hidden','false');$('#back').focus()}
+function close(){st.cur=null;st.ret=null;const s=$('#sheet');s.classList.remove('open');s.setAttribute('aria-hidden','true');render()}
+function story(id){
+  const n=N.find(x=>x.id===id),b=got();st.read.add(id);st.cur=id;save();check(b);
+  const sd=st.sides[id]||{},hasL=n.o.some(i=>side(MI[i])==='l'),hasR=n.o.some(i=>side(MI[i])==='r');
+  const os=n.o.filter(i=>MI[i]);
+  open(n.c,`<div class="meta"><span>Lectura de ${n.min} min</span><span>· ${n.o.length} medios</span></div><h2>${esc(n.t)}</h2><p class="lead">${esc(n.l)}</p>
+  <div class="sec">Lo esencial</div><ul class="ess">${n.e.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+  <div class="sec">Cómo cambia el enfoque</div><div class="ang">
+   ${n.izq?`<div><b>Medios a la izquierda</b>${esc(n.izq)}</div>`:''}${n.der?`<div><b>Medios a la derecha</b>${esc(n.der)}</div>`:''}${n.co?`<div><b>En lo que coinciden</b>${esc(n.co)}</div>`:''}</div>
+  <div class="sec">Quién la cubre</div>${hasL&&hasR?`<div class="hint"><b style="width:100%">Visita un periódico de cada lado para sumar a Mirada amplia</b><span class="dot ${sd.l?'on':''}"></span>Un medio de izquierda<span class="dot ${sd.r?'on':''}"></span>Uno de derecha</div>`:''}<div class="outl">${os.map(i=>`<a class="orow" style="text-decoration:none" href="${url((n.links||{})[i]||MI[i].web)}" target="_blank" rel="noopener" data-art="${esc(i)}"><span><strong>${esc(MI[i].n)}</strong><small>Leer su artículo ↗</small></span><span class="pill">${esc(MI[i].lab)}</span></a>`).join('')}</div>
+  <p class="src" style="margin-top:16px">Resumen escrito por IA a partir de los titulares y entradillas de estos medios. Puede contener errores: el artículo original manda.</p>`);
+}
+function medio(id){
+  const m=MI[id],b=got();st.fichas.add(id);if(st.cur)st.ret=st.cur;
+  save();check(b);
+  open('Ficha del medio',`<h2>${esc(m.n)}</h2><span class="pill">${esc(m.lab)}</span>
+  <div style="margin-top:16px">${spectrum(id)}</div>
+  <p class="lead" style="margin-top:16px">${esc(m.d)}</p>
+  <div class="facts"><div><small>Fundado</small><b>${esc(m.y)}</b></div><div><small>Sede</small><b>${esc(m.hq)}</b></div><div style="grid-column:1/-1"><small>Propietario</small><b>${esc(m.own)}</b></div><div style="grid-column:1/-1"><small>Formato</small><b>${esc(m.fmt)}</b></div></div>
+  <div class="sec">Fuentes</div><div class="src"><a href="https://reutersinstitute.politics.ox.ac.uk/es/digital-news-report/2025/espana">Reuters Institute – Digital News Report 2025, España</a><a href="${url(m.w)}">Wikipedia – ${esc(m.n)}</a><a href="${url(m.web)}">Web de ${esc(m.n)} ↗</a></div>
+  <p class="src">Descripción resumida. Si ves un error, escríbenos y la revisamos.</p>`);
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[data-art]');
+  if(a&&st.cur){const m=MI[a.dataset.art],b=got(),sd=st.sides[st.cur]=st.sides[st.cur]||{};const sd2=side(m);if(sd2==='l')sd.l=true;if(sd2==='r')sd.r=true;save();check(b);
+   const ds=document.querySelectorAll('.hint .dot');if(ds.length===2){ds[0].classList.toggle('on',!!sd.l);ds[1].classList.toggle('on',!!sd.r)}return}
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.tab){st.tab=t.dataset.tab;if($('#sheet').classList.contains('open'))close();render();$('#view').scrollTop=0}
+  else if(t.dataset.cat){st.cat=t.dataset.cat;render();$('#view').scrollTop=0}
+  else if(t.dataset.story)story(t.dataset.story);
+  else if(t.dataset.medio)medio(t.dataset.medio);
+  else if(t.id==='recargar'){FAIL=false;render();cargar()}
+  else if(t.id==='ver-todo'){st.cinco=false;render();toast('Verás todas las noticias del día')}
+  else if(t.id==='back'){if(st.ret){const r=st.ret;st.ret=null;story(r)}else close()}
+  else if(t.id==='s-cinco'){st.cinco=!st.cinco;t.setAttribute('aria-checked',st.cinco);toast(st.cinco?'Resumen de 5 minutos activado':'Verás todas las noticias del día')}
+  else if(t.dataset.accent){setAccent(t.dataset.accent);render();toast('Color: '+ACC.find(a=>a[0]===t.dataset.accent)[1])}
+  else if(t.dataset.mode){setMode(t.dataset.mode);render();toast(t.dataset.mode==='light'?'Modo claro activado':t.dataset.mode==='dark'?'Modo oscuro activado':'Apariencia automática')}
+  else if(t.id==='s-ext'){st.ext=!st.ext;t.setAttribute('aria-checked',st.ext);toast('Ajuste guardado')}
+  else if(t.id==='reset'){st.read.clear();st.sides={};st.fichas.clear();save();toast('Listo: todas las noticias vuelven a estar pendientes')}
+});
+document.addEventListener('change',e=>{if(e.target.id==='c-custom'){setAccent(e.target.value);render();toast('Color personalizado guardado')}});
+document.addEventListener('input',e=>{if(e.target.id==='c-custom')setAccent(e.target.value)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#sheet').classList.contains('open'))close()});
+async function cargar(){
+  try{
+    const [cm,cn]=await Promise.all(['../config/medios.json','../data/noticias.json'].map(u=>fetch(u+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})));
+    M=(cm.medios||[]);MI=Object.fromEntries(M.map(m=>[m.id,m]));
+    N=(cn.historias||[]).filter(h=>h&&h.id&&Array.isArray(h.o)).map(h=>({...h,c:CATS.includes(h.c)?h.c:'Sociedad',min:h.min>=2?2:1,e:Array.isArray(h.e)?h.e:[],o:h.o.filter(i=>MI[i])}));
+    ACT=new Date(cn.actualizado||Date.now());FAIL=false;
+  }catch(e){FAIL=!N.length}
+  if(!$('#sheet').classList.contains('open'))render();
+}
+setMode(st.mode);setAccent(st.accent);render();cargar();
+setInterval(()=>{if(document.visibilityState==='visible')cargar()},5*60*1000);
+}
+</script>
+</body>
+</html>
