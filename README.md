@@ -25,6 +25,7 @@ En *Settings → Secrets and variables → Actions → Variables*:
 |---|---|---|
 | `FASTFACT_MODELO` | Modelo de Claude que resume | `claude-opus-5-5` |
 | `FASTFACT_ESFUERZO` | `low`, `medium` o `high` | `medium` |
+| `FASTFACT_MIN_NUEVAS` | Noticias nuevas necesarias para volver a llamar a la IA | `5` |
 
 ## Coste aproximado de la IA
 
@@ -36,7 +37,7 @@ Cada llamada envía unos 15.000 tokens de titulares y recibe unos 6.000 de resú
 | `claude-sonnet-5-5` | ~0,10 $ | ~200 $ |
 | `claude-haiku-5-5` | ~0,005 $ | ~10 $ |
 
-Para gastar menos: sube `FASTFACT_MIN_NUEVAS` en el workflow, o cambia el modelo.
+Para gastar menos: sube `FASTFACT_MIN_NUEVAS`, o cambia el modelo.
 
 ## Medios
 
