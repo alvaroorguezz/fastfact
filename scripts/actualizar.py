@@ -81,6 +81,19 @@ def descargar(url: str) -> bytes:
     return re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", datos)  # caracteres no válidos en XML
 
 
+def descubrir_rss(web: str) -> list[str]:
+    """Busca en la portada del medio los enlaces a sus RSS (<link rel="alternate">)."""
+    from urllib.parse import urljoin
+    portada = descargar(web).decode("utf-8", "ignore")
+    urls = []
+    for etiqueta in re.findall(r"<link\b[^>]*>", portada, flags=re.I):
+        if re.search(r"application/(rss|atom)\+xml", etiqueta, flags=re.I):
+            m = re.search(r"href=[\"']([^\"']+)", etiqueta, flags=re.I)
+            if m:
+                urls.append(urljoin(web, html.unescape(m.group(1))))
+    return urls[:3]
+
+
 def leer_rss(medios: list[dict]) -> tuple[list[dict], dict]:
     """Devuelve (noticias, fallos) con las noticias recientes de todos los medios."""
     import feedparser
@@ -89,7 +102,21 @@ def leer_rss(medios: list[dict]) -> tuple[list[dict], dict]:
     noticias, fallos, vistos = [], {}, set()
     for medio in medios:
         propias = []
-        for url in medio.get("rss", []):
+        urls = list(medio.get("rss", []))
+        descubiertas = False
+        while True:
+            if not urls and not propias and not descubiertas and medio.get("web"):
+                # Ninguna dirección ha funcionado: probamos con las que anuncia su portada.
+                descubiertas = True
+                try:
+                    urls = [u for u in descubrir_rss(medio["web"]) if u not in medio.get("rss", [])]
+                    if urls:
+                        print(f"  {medio['id']}: probando RSS de su portada: {', '.join(urls)}")
+                except Exception as error:
+                    fallos[medio["web"]] = str(error)[:200]
+            if not urls:
+                break
+            url = urls.pop(0)
             try:
                 feed = feedparser.parse(descargar(url))
             except Exception as error:  # red caída, XML roto...
