@@ -233,6 +233,11 @@ def main() -> int:
         "feeds_fallidos": fallos,
     })
     print(f"{len(noticias)} noticias leídas, {nuevas} nuevas, {len(fallos)} RSS con fallos")
+    for url, motivo in fallos.items():
+        print(f"  RSS con fallo: {url} ({motivo})")
+    sin = [m["id"] for m in config["medios"] if m["id"] not in estado["medios_con_noticias"]]
+    if sin:
+        print("  Medios sin noticias recientes: " + ", ".join(sin))
 
     hace = ahora - estado.get("ultima_ia", 0)
     if not FORZAR and nuevas < MIN_NUEVAS and hace < MAX_ESPERA_S:
