@@ -8,7 +8,7 @@
 
 Variables de entorno:
   ANTHROPIC_API_KEY   clave de la API de Claude (secreto de GitHub).
-  FASTFACT_MODELO     modelo de Claude (por defecto claude-opus-5-5).
+  FASTFACT_MODELO     modelo de Claude (por defecto claude-haiku-5-5).
   FASTFACT_ESFUERZO   low | medium | high (por defecto medium).
   FASTFACT_MIN_NUEVAS noticias nuevas necesarias para volver a llamar a la IA (por defecto 5).
   FASTFACT_FORZAR     "1" para llamar a la IA aunque no haya novedades.
@@ -32,7 +32,7 @@ CONFIG = RAIZ / "config" / "medios.json"
 SALIDA = RAIZ / "data" / "noticias.json"
 ESTADO = RAIZ / "data" / "estado.json"
 
-MODELO = os.environ.get("FASTFACT_MODELO") or "claude-opus-5-5"
+MODELO = os.environ.get("FASTFACT_MODELO") or "claude-haiku-5-5"
 ESFUERZO = os.environ.get("FASTFACT_ESFUERZO") or "medium"
 MIN_NUEVAS = int(os.environ.get("FASTFACT_MIN_NUEVAS") or 5)
 FORZAR = os.environ.get("FASTFACT_FORZAR") == "1"
@@ -165,15 +165,19 @@ def pedir_a_la_ia(noticias: list[dict], medios: dict) -> dict:
         for n in noticias
     ]
     cliente = anthropic.Anthropic()
-    respuesta = cliente.beta.messages.create(
+    peticion = dict(
         model=MODELO,
         max_tokens=16000,
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
         system=INSTRUCCIONES,
         output_config={"effort": ESFUERZO, "format": {"type": "json_schema", "schema": ESQUEMA}},
         messages=[{"role": "user", "content": "Noticias de las últimas horas:\n" + "\n".join(lineas)}],
     )
+    if MODELO.startswith("claude-haiku"):
+        # Haiku no tiene modelo de respaldo en el servidor: si rechaza, se mantiene la versión anterior.
+        respuesta = cliente.messages.create(**peticion)
+    else:
+        respuesta = cliente.beta.messages.create(
+            **peticion, betas=["server-side-fallback-2026-07-01"], fallbacks="default")
     if respuesta.stop_reason == "refusal":
         raise RuntimeError(f"La IA rechazó la petición: {respuesta.stop_details}")
     if respuesta.stop_reason == "max_tokens":
