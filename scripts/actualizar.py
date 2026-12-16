@@ -10,8 +10,8 @@ Variables de entorno:
   ANTHROPIC_API_KEY   clave de la API de Claude (secreto de GitHub).
   ANTHROPIC_WORKSPACE_ID  solo si la clave no pertenece a un espacio de trabajo.
   FASTFACT_MODELO     modelo de Claude (por defecto claude-haiku-5-5).
-  FASTFACT_ESFUERZO   low | medium | high (por defecto medium).
-  FASTFACT_MIN_NUEVAS noticias nuevas necesarias para volver a llamar a la IA (por defecto 5).
+  FASTFACT_ESFUERZO   low | medium | high (por defecto low).
+  FASTFACT_MIN_NUEVAS noticias nuevas necesarias para volver a llamar a la IA (por defecto 10).
   FASTFACT_FORZAR     "1" para llamar a la IA aunque no haya novedades.
 """
 
@@ -34,12 +34,12 @@ SALIDA = RAIZ / "data" / "noticias.json"
 ESTADO = RAIZ / "data" / "estado.json"
 
 MODELO = os.environ.get("FASTFACT_MODELO") or "claude-haiku-5-5"
-ESFUERZO = os.environ.get("FASTFACT_ESFUERZO") or "medium"
-MIN_NUEVAS = int(os.environ.get("FASTFACT_MIN_NUEVAS") or 5)
+ESFUERZO = os.environ.get("FASTFACT_ESFUERZO") or "low"
+MIN_NUEVAS = int(os.environ.get("FASTFACT_MIN_NUEVAS") or 10)
 FORZAR = os.environ.get("FASTFACT_FORZAR") == "1"
 
 VENTANA_HORAS = 18          # solo noticias de las últimas 18 horas
-MAX_POR_MEDIO = 25          # para acotar el tamaño de la petición a la IA
+MAX_POR_MEDIO = 15          # para acotar el tamaño de la petición a la IA
 MAX_ESPERA_S = 2 * 3600     # aunque haya pocas novedades, refrescar cada 2 h
 MAX_HISTORIAS = 12
 AGENTE = "FastFactBot/1.0 (+lector de RSS)"
@@ -141,7 +141,7 @@ def leer_rss(medios: list[dict]) -> tuple[list[dict], dict]:
                 vistos.add(nid)
                 propias.append({
                     "id": nid, "medio": medio["id"], "titulo": titulo,
-                    "resumen": limpiar(e.get("summary", ""), 280),
+                    "resumen": limpiar(e.get("summary", ""), 180),
                     "enlace": enlace, "ts": int(ts),
                 })
         propias.sort(key=lambda n: n["ts"], reverse=True)
@@ -189,7 +189,7 @@ Tu trabajo:
    - categoria: una de las categorías permitidas. "Mundo online" es lo que pasa en internet y redes (plataformas, creadores, virales, bulos).
    - entradilla: dos frases con lo que ha pasado.
    - esencial: exactamente tres puntos breves con los datos clave.
-   - enfoque_izquierda y enfoque_derecha: en una frase, qué destacan los medios de cada lado según sus titulares. Si no hay medios de un lado o no se aprecia diferencia, deja la cadena vacía.
+   - enfoque_izquierda y enfoque_derecha: en una frase, qué destacan los medios de cada lado según sus titulares. Cuenta solo los medios marcados como izquierda o derecha: las agencias y los de centro no pertenecen a ningún lado. Si no hay medios de un lado o no se aprecia diferencia, deja la cadena vacía.
    - coincidencias: una frase con lo que cuentan todos igual.
    - minutos: 1 si se entiende en un minuto, 2 si necesita más.
    - noticias: los identificadores de todas las noticias del grupo.

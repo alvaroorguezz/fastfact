@@ -6,7 +6,7 @@ Las noticias más relevantes del día, de 14 periódicos españoles y 2 agencias
 
 1. **GitHub Actions** ejecuta `scripts/actualizar.py` cada 15 minutos (`.github/workflows/actualizar.yml`).
 2. El programa lee los **RSS públicos** de los medios de `config/medios.json` (titular, entradilla y enlace de las últimas 18 horas).
-3. Si hay al menos 5 noticias nuevas (o han pasado 2 horas), **Claude** agrupa los titulares que hablan del mismo hecho, elige los 12 más relevantes y escribe un resumen neutral: lo esencial, el enfoque de cada lado y en qué coinciden.
+3. Si hay al menos 10 noticias nuevas (o han pasado 2 horas), **Claude** agrupa los titulares que hablan del mismo hecho, elige los 12 más relevantes y escribe un resumen neutral: lo esencial, el enfoque de cada lado y en qué coinciden.
 4. El resultado se guarda en `data/noticias.json` y la app (`app/index.html`) lo lee. Cada noticia enlaza a los artículos originales.
 
 `data/estado.json` guarda la última ejecución, cuántas noticias se leyeron y qué RSS fallaron.
@@ -24,8 +24,8 @@ En *Settings → Secrets and variables → Actions → Variables*:
 | Variable | Para qué | Por defecto |
 |---|---|---|
 | `FASTFACT_MODELO` | Modelo de Claude que resume (`claude-sonnet-5-5` o `claude-opus-5-5` para más calidad) | `claude-haiku-5-5` |
-| `FASTFACT_ESFUERZO` | `low`, `medium` o `high` | `medium` |
-| `FASTFACT_MIN_NUEVAS` | Noticias nuevas necesarias para volver a llamar a la IA | `5` |
+| `FASTFACT_ESFUERZO` | `low`, `medium` o `high` | `low` |
+| `FASTFACT_MIN_NUEVAS` | Noticias nuevas necesarias para volver a llamar a la IA | `10` |
 
 ## Coste aproximado de la IA
 
