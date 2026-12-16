@@ -275,7 +275,7 @@ function hoy(){
   if(!N.length)return `<div class="end"><h3>Todavía no hay noticias</h3><p>La primera actualización llegará en unos minutos.</p></div>`;
   const list=vis().filter(n=>st.cat==='Todas'||n.c===st.cat);
   const left=list.filter(n=>!st.read.has(n.id)).length;
-  return `<div class="demo">Actualizado a las ${ACT.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}. Cada punto es un periódico que cubre la noticia, colocado de izquierda a derecha según su línea. Ordenadas por relevancia${st.cinco?'. Resumen de 5 minutos: solo las más cubiertas, hasta sumar 5 minutos de lectura':''}.</div>`+
+  return `<div class="demo">Actualizado a las ${ACT.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})} · <button id="comprobar" style="text-decoration:underline;font-weight:600">Comprobar ahora</button>. Cada punto es un periódico que cubre la noticia, colocado de izquierda a derecha según su línea. Ordenadas por relevancia${st.cinco?'. Resumen de 5 minutos: solo las más cubiertas, hasta sumar 5 minutos de lectura':''}.</div>`+
   list.map(n=>`<button class="card ${st.read.has(n.id)?'done':''}" data-story="${n.id}">
     <div class="meta"><span class="cat">${esc(n.c)}</span><span>${n.min} min</span>${st.read.has(n.id)?'<span class="done-tag">Leída</span>':''}</div>
     <h3>${esc(n.t)}</h3><p>${esc(n.l)}</p>
@@ -357,6 +357,7 @@ document.addEventListener('click',e=>{
   else if(t.dataset.cat){st.cat=t.dataset.cat;render();$('#view').scrollTop=0}
   else if(t.dataset.story)story(t.dataset.story);
   else if(t.dataset.medio)medio(t.dataset.medio);
+  else if(t.id==='comprobar'){cargar(true)}
   else if(t.id==='recargar'){FAIL=false;render();cargar()}
   else if(t.id==='ver-todo'){st.cinco=false;render();toast('Verás todas las noticias del día')}
   else if(t.id==='back'){if(st.ret){const r=st.ret;st.ret=null;story(r)}else close()}
@@ -373,19 +374,25 @@ document.addEventListener('click',e=>{if(e.target.closest('#al-g')){AL.puesta=tr
 document.addEventListener('change',e=>{if(e.target.id==='al-h'&&/^\d\d:\d\d$/.test(e.target.value)){AL.h=e.target.value;saveAl();$('#al-g').href=enlaceGoogle();toast('Hora guardada: '+AL.h)}if(e.target.id==='c-custom'){setAccent(e.target.value);render();toast('Color personalizado guardado')}});
 document.addEventListener('input',e=>{if(e.target.id==='c-custom')setAccent(e.target.value)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#sheet').classList.contains('open'))close()});
-async function cargar(){
+let ULT=0;
+async function cargar(aviso){
+  ULT=Date.now();const antes=ACT&&ACT.getTime();
   try{
     const [cm,cn]=await Promise.all(['../config/medios.json','../data/noticias.json'].map(u=>fetch(u+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})));
     M=(cm.medios||[]);MI=Object.fromEntries(M.map(m=>[m.id,m]));
     N=(cn.historias||[]).filter(h=>h&&h.id&&Array.isArray(h.o)).map(h=>({...h,c:CATS.includes(h.c)?h.c:'Sociedad',min:h.min>=2?2:1,e:Array.isArray(h.e)?h.e:[],o:h.o.filter(i=>MI[i])}));
     ACT=new Date(cn.actualizado||Date.now());FAIL=false;
+    if(aviso)toast(antes&&ACT.getTime()===antes?'Ya tienes lo último: el robot revisa los periódicos cada 15 minutos':'Noticias actualizadas');
   }catch(e){FAIL=!N.length}
   if(!$('#sheet').classList.contains('open'))render();
 }
 setMode(st.mode);setAccent(st.accent);render();cargar();
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();INST=e;if(st.tab==='ajustes')render()});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-setInterval(()=>{if(document.visibilityState==='visible')cargar()},5*60*1000);
+setInterval(()=>{if(document.visibilityState==='visible')cargar()},2*60*1000);
+// En iPhone la app instalada se congela al salir y al volver no se recarga sola: se comprueba al volver.
+const alVolver=()=>{if(document.visibilityState==='visible'&&Date.now()-ULT>30000)cargar()};
+document.addEventListener('visibilitychange',alVolver);addEventListener('focus',alVolver);addEventListener('pageshow',e=>{if(e.persisted)cargar()});
 }
 </script>
 </body>
