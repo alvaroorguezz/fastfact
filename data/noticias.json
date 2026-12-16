@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-16T17:23:08+00:00",
+ "actualizado": "2026-12-16T17:38:08+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h123c532135",
    "c": "Política",
    "min": 1,
-   "t": "La Fiscalía Europea pide retirar la inmunidad del eurodiputado Jorge Buxadé para investigarlo",
-   "l": "La Fiscalía Europea contra el Fraude pide al Parlamento Europeo levantar la inmunidad de Jorge Buxadé, jefe de la delegación de Vox en la Eurocámara. Según los medios, la petición se refiere a irregularidades en contratos de colaboradores locales.",
+   "t": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé para investigarlo",
+   "l": "La Fiscalía Europea contra el Fraude ha pedido al Parlamento Europeo retirar la inmunidad del jefe de la delegación de Vox en la Eurocámara. La investigación se refiere a presuntos fraude y malversación.",
    "e": [
-    "La Fiscalía Europea (EPPO) solicita levantar la inmunidad parlamentaria de Buxadé",
-    "La investigación se refiere a presunto fraude y malversación",
-    "Vox defiende la inocencia del eurodiputado"
+    "La petición la hace la EPPO al Parlamento Europeo",
+    "Afecta al eurodiputado español Jorge Buxadé, de Vox",
+    "Se relaciona con contrataciones de colaboradores locales de la formación"
    ],
-   "izq": "infoLibre y El País recogen la petición y la respuesta de Vox que habla de persecución de Sánchez.",
-   "der": "El Confidencial centra la información en las dos contrataciones con irregularidades.",
-   "co": "Todos informan de que la Fiscalía Europea pide retirar la inmunidad a Buxadé.",
+   "izq": "infoLibre y El País subrayan la petición de la fiscalía y la defensa de Vox, que habla de persecución de Sánchez.",
+   "der": "El Confidencial destaca las irregularidades en dos contrataciones y la tramitación en la comisión jurídica.",
+   "co": "Todos coinciden en que la Fiscalía Europea pide retirar la inmunidad a Buxadé para investigarlo.",
    "o": [
     "infolibre",
     "elpais",
@@ -28,26 +28,25 @@
     "infolibre": "https://www.infolibre.es/politica/fiscalia-anti-fraude-ue-pide-retirar-inmunidad-jorge-buxade-investigarlo_1_2242845.html",
     "elpais": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
    },
-   "ts": 1797438964
+   "ts": 1797441847
   },
   {
    "id": "h0e1ab08a2e",
    "c": "Internacional",
    "min": 2,
-   "t": "Un ataque israelí contra una instalación de la ONU en Siria mata a varios cascos azules",
-   "l": "El Ejército israelí reconoce que un proyectil de artillería impactó por error contra una instalación de la ONU en el sur de Siria. Las cifras de fallecidos varían entre dos y tres según los medios.",
+   "t": "Israel mata a tres cascos azules de la ONU en una instalación de Siria",
+   "l": "Un ataque del Ejército israelí ha causado la muerte de tres cascos azules en una instalación de la ONU en el sur de Siria. Israel afirma que el impacto fue un error y anuncia una investigación.",
    "e": [
-    "Israel admite que el impacto fue accidental y anuncia una investigación",
-    "Las víctimas forman parte de la Fuerza de Observación de la ONU en los Altos del Golán",
-    "Hay heridos que han sido trasladados a un hospital"
+    "Mueren tres militares de la fuerza de la ONU en los Altos del Golán",
+    "Dos de las víctimas son de nacionalidad nepalí",
+    "Israel habla de un proyectil que impactó por error"
    ],
-   "izq": "elDiario.es y El País subrayan que Israel mata a cascos azules y que el ataque fue contra una misión de la ONU.",
-   "der": "El Confidencial y El Mundo destacan que el impacto fue involuntario y que Israel ofreció asistencia médica.",
-   "co": "Todos coinciden en que un ataque israelí alcanzó una instalación de la ONU en Siria y que hay cascos azules muertos.",
+   "izq": "elDiario.es y El País titulan con que Israel mata a los cascos azules, con el acento en la acción del ejército.",
+   "der": "El Confidencial, El Español, El Mundo, ABC y The Objective destacan que el impacto fue accidental o por error, y la investigación anunciada.",
+   "co": "Todos cuentan que un ataque israelí alcanzó una instalación de la ONU en Siria y causó muertes entre los cascos azules.",
    "o": [
     "eldiario",
     "elpais",
-    "20minutos",
     "lavanguardia",
     "elconfidencial",
     "elespanol",
@@ -63,7 +62,6 @@
     "lavanguardia": "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html",
     "theobjective": "https://theobjective.com/internacional/2026-12-16/israel-ataca-accidentalmente-onu-siria-dos-cascos-azules-muertos/",
     "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261216/israel-mata-cascos-azules-mision-onu-siria-impactar-accidentalmente-proyectil-base/1003744497428_0.html",
-    "20minutos": "https://www.20minutos.es/internacional/israel-ataca-accidentalmente-una-instalacion-onu-siria-prensa-israeli-apunta-dos-cascos-azules-muertos_7074380_0.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/israel-mata-por-accidente-a-tres-cascos-azules-en-el-sur-de-siria_4485940/",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html",
     "abc": "https://www.abc.es/internacional/dos-muertos-ataque-error-ejercito-israel-instalaciones-20261216163059-nt.html"
@@ -71,61 +69,79 @@
    "ts": 1797440520
   },
   {
-   "id": "h600240ae04",
+   "id": "h82c7c8927b",
    "c": "Sociedad",
    "min": 1,
-   "t": "Detienen al actor porno Nacho Vidal por una presunta agresión sexual en Valencia",
-   "l": "La Guardia Civil ha detenido al actor Nacho Vidal en Enguera (Valencia) por un presunto delito de agresión sexual. Tiene pendiente otro juicio por un supuesto homicidio imprudente.",
+   "t": "Detienen al actor porno Nacho Vidal por una presunta agresión sexual",
+   "l": "La Guardia Civil ha detenido en Enguera (Valencia) al actor Nacho Vidal por una presunta agresión sexual. Tiene pendiente otro juicio por un delito de homicidio imprudente.",
    "e": [
-    "La detención se produce en Enguera, donde reside",
-    "El actor fue condenado en abril por tráfico de drogas",
+    "Detenido en Enguera (Valencia) por la Guardia Civil",
+    "Se le atribuye una presunta agresión sexual",
     "Tiene pendiente un juicio por homicidio imprudente"
    ],
-   "izq": "elDiario.es y El País centran la noticia en la presunta agresión sexual y en la condena por drogas.",
-   "der": "El Mundo y El Español recuerdan la condena por tráfico de drogas y el juicio pendiente.",
-   "co": "Todos informan de la detención de Nacho Vidal por una presunta agresión sexual.",
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan la detención de Nacho Vidal por una presunta agresión sexual en Valencia.",
    "o": [
     "eldiario",
-    "elpais",
-    "20minutos",
     "lavanguardia",
     "elespanol",
     "elmundo",
-    "theobjective",
     "abc",
     "libertaddigital",
-    "marca",
-    "as"
+    "marca"
    ],
    "links": {
-    "20minutos": "https://www.20minutos.es/gente/detenido-actor-cine-para-adultos-nacho-vidal-por-una-supuesta-agresion-sexual_7074354_0.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-16/detenido-nacho-vidal-agresion-sexual/",
     "elespanol": "https://www.elespanol.com/reportajes/20261216/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual-enguera-valencia/1003744497376_0.html",
-    "elpais": "https://elpais.com/sociedad/2026-12-16/detenido-el-actor-porno-nacho-vidal-por-una-agresion-sexual.html",
     "lavanguardia": "https://www.lavanguardia.com/vida/20261216/11710224/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual.html",
     "eldiario": "https://www.eldiario.es/comunitat-valenciana/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual_1_13741613.html",
     "libertaddigital": "https://www.libertaddigital.com/chic/corazon/2026-12-16/nacho-vidal-detenido-por-un-presunto-delito-de-agresion-sexual-7506484/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "marca": "https://www.marca.com/tiramillas/sociedad/2026/12/16/detienen-nacho-vidal-valencia-supuesta-agresion-sexual.html",
     "elmundo": "https://www.elmundo.es/comunidad-valenciana/2026/12/16/6b22ac09fc6c8340638b45a8.html",
-    "as": "https://as.com/tikitakas/famosos/detienen-a-nacho-vidal-por-presunta-agresion-sexual-f202612-n/",
     "abc": "https://www.abc.es/espana/comunidad-valenciana/detienen-nacho-vidal-presunto-delito-agresion-sexual-20261216163208-nt.html"
    },
-   "ts": 1797441278
+   "ts": 1797441936
+  },
+  {
+   "id": "h2e0ed08872",
+   "c": "Economía",
+   "min": 1,
+   "t": "El Plus Ultra cierra el ERE sin acuerdo con los sindicatos",
+   "l": "La negociación del ERE de Plus Ultra concluye sin pacto con los sindicatos. La aerolínea prevé despedir a toda la plantilla y se teme por las indemnizaciones.",
+   "e": [
+    "Se cierra el periodo de consultas sin acuerdo",
+    "La plantilla completa saldrá de la aerolínea",
+    "Los sindicatos temen que no haya dinero para indemnizar"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el ERE de Plus Ultra acaba sin acuerdo y con despidos previstos.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "theobjective"
+   ],
+   "links": {
+    "elpais": "https://cincodias.elpais.com/companias/2026-12-16/la-negociacion-del-ere-de-plus-ultra-concluye-sin-pacto-saldra-toda-la-plantilla-y-se-teme-por-las-indemnizaciones.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/empresas/plus-ultra-cierra-negociacion-ere-sin-acuerdo-con-los-sindicatos-preve-despedir-su-plantilla-sin-indemnizacion_7074381_0.html",
+    "theobjective": "https://theobjective.com/economia/2026-12-16/plus-ultra-cierra-ere-sin-acuerdo-preve-despidos-sin-indemnizacion/"
+   },
+   "ts": 1797439110
   },
   {
    "id": "h3b02ca8954",
    "c": "Internacional",
    "min": 1,
-   "t": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez",
-   "l": "Los Estados miembros de la UE acuerdan prorrogar tres semanas las sanciones contra Delcy Rodríguez. La decisión se toma mientras España espera la formación de un nuevo Gobierno.",
+   "t": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez",
+   "l": "Los Estados miembros de la UE han acordado prorrogar tres semanas las sanciones contra Delcy Rodríguez. La decisión se toma a la espera de que se forme el nuevo Gobierno en España.",
    "e": [
-    "La prórroga se extiende hasta el 31 de enero",
-    "La decisión se toma a la espera del nuevo Gobierno español",
-    "Caracas libera a varios presos políticos"
+    "Prórroga de las sanciones hasta el 31 de enero",
+    "La decisión la adoptan los Veintisiete",
+    "El aplazamiento espera al nuevo Gobierno español"
    ],
    "izq": "",
-   "der": "El Español atribuye a Feijóo el freno del acuerdo impulsado por el Gobierno de Sánchez.",
-   "co": "Todos informan de que la UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez.",
+   "der": "",
+   "co": "Todos cuentan que la UE prorroga las sanciones contra Delcy Rodríguez hasta el 31 de enero.",
    "o": [
     "elconfidencial",
     "elespanol",
@@ -141,19 +157,51 @@
    "ts": 1797440574
   },
   {
+   "id": "h2138a0e2b8",
+   "c": "Política",
+   "min": 2,
+   "t": "Condenado a 12 años de prisión Fernández Díaz en el caso Kitchen",
+   "l": "La Audiencia Nacional ha condenado al exministro del Interior Jorge Fernández Díaz a 12 años de prisión por el caso Kitchen. Rajoy respeta la sentencia y recuerda que la causa no ha terminado porque hay recursos.",
+   "e": [
+    "Fernández Díaz recibe una condena de 12 años de prisión",
+    "La sentencia es recurrible y el proceso sigue abierto",
+    "Rajoy dice respetar el fallo"
+   ],
+   "izq": "elDiario.es informa de que el PSOE estudia pedir la imputación de Rajoy y Cospedal en el caso Villarejo.",
+   "der": "The Objective titula que la Justicia sepulta a Fernández Díaz y El Español recoge las palabras de Rajoy sobre la sentencia.",
+   "co": "Todos cuentan la sentencia del caso Kitchen y la reacción de Rajoy, que respeta el fallo.",
+   "o": [
+    "eldiario",
+    "20minutos",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/rajoy-sentencia-kitchen-responsabilidades-politicas-sustanciado-hace-anos/1003744496821_0.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html",
+    "20minutos": "https://www.20minutos.es/nacional/barcenas-no-pedira-ingreso-prision-fernandez-diaz-su-exnumero-dos-por-caso-kitchen-fiscalia-aun-estudia_7074383_0.html",
+    "eldiario": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html",
+    "theobjective": "https://theobjective.com/espana/2026-12-16/objetivo-directo-kitchen-exministro-fernandez-diaz/"
+   },
+   "ts": 1797441797
+  },
+  {
    "id": "h0b1e866187",
    "c": "Política",
    "min": 1,
-   "t": "Bruselas lleva a España ante la Justicia europea por la temporalidad en el sector público",
-   "l": "La Comisión Europea denuncia a España ante el Tribunal de Justicia de la UE por el abuso de la temporalidad en el sector público. Las normas españolas son contrarias a las europeas, según Bruselas.",
+   "t": "Bruselas lleva a España ante la justicia europea por la temporalidad pública",
+   "l": "La Comisión Europea denunciará a España ante el Tribunal de Justicia de la UE por el abuso de la temporalidad en el sector público. Considera que la normativa española es contraria a la europea.",
    "e": [
-    "La Comisión lleva el caso al Tribunal de Justicia de la UE",
-    "Afecta a la contratación temporal en el sector público",
-    "Bruselas considera que la normativa española es contraria a la europea"
+    "La Comisión denuncia a España ante el TJUE",
+    "El motivo es el abuso de la temporalidad en el sector público",
+    "Bruselas considera contraria a la europea la normativa española"
    ],
    "izq": "",
-   "der": "El Español y El Mundo señalan el fracaso del Gobierno de Sánchez en combatir la temporalidad.",
-   "co": "Todos informan de que Bruselas denuncia a España por el abuso de temporalidad en el sector público.",
+   "der": "El Español y El Mundo destacan el fracaso del Gobierno de Sánchez en combatir la temporalidad y los interinos.",
+   "co": "Todos cuentan que la Comisión Europea denuncia a España por la temporalidad en el sector público.",
    "o": [
     "lavanguardia",
     "elespanol",
@@ -169,179 +217,19 @@
    "ts": 1797436254
   },
   {
-   "id": "h41ace64cbb",
-   "c": "Economía",
-   "min": 1,
-   "t": "Plus Ultra cierra el ERE sin acuerdo y prevé despidos sin indemnización",
-   "l": "El periodo de consultas del ERE de Plus Ultra termina sin acuerdo con los sindicatos. La compañía prevé despedir a la plantilla sin indemnización.",
-   "e": [
-    "El ERE se cierra sin acuerdo con los sindicatos",
-    "La empresa prevé despidos sin indemnización",
-    "USO denuncia impagos de conceptos variables y salarios de diciembre"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en que el ERE de Plus Ultra acaba sin acuerdo y con despidos previstos.",
-   "o": [
-    "20minutos",
-    "theobjective"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/lainformacion/empresas/plus-ultra-cierra-negociacion-ere-sin-acuerdo-con-los-sindicatos-preve-despedir-su-plantilla-sin-indemnizacion_7074381_0.html",
-    "theobjective": "https://theobjective.com/economia/2026-12-16/plus-ultra-cierra-ere-sin-acuerdo-preve-despidos-sin-indemnizacion/"
-   },
-   "ts": 1797439110
-  },
-  {
-   "id": "h2138a0e2b8",
-   "c": "Política",
-   "min": 1,
-   "t": "Rajoy respeta la sentencia del caso Kitchen y dice que el procedimiento no ha terminado",
-   "l": "El expresidente Mariano Rajoy afirma respetar la sentencia del caso Kitchen y asegura que las responsabilidades políticas se sustanciaron hace años. Recuerda que el fallo ha sido recurrido.",
-   "e": [
-    "Rajoy respeta la condena a Jorge Fernández Díaz en el caso Kitchen",
-    "Dice que el procedimiento penal no ha terminado porque hay recursos",
-    "La Audiencia Nacional dictó la sentencia"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recogen las palabras de Rajoy sobre la sentencia del caso Kitchen y que las responsabilidades políticas se sustanciaron hace años.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/rajoy-sentencia-kitchen-responsabilidades-politicas-sustanciado-hace-anos/1003744496821_0.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html"
-   },
-   "ts": 1797421909
-  },
-  {
-   "id": "h0af37a1c87",
-   "c": "Política",
-   "min": 1,
-   "t": "Vox envía a Montserrat Lluis al traspaso de poderes en Moncloa",
-   "l": "Vox confirma que acudirá a la reunión de Moncloa para el traspaso de poderes con Montserrat Lluis como representante. El partido avisa de que no se compromete a entrar en el Gobierno.",
-   "e": [
-    "La reunión se celebra este jueves 17 de diciembre",
-    "Montserrat Lluis representará a Vox",
-    "Vox quiere hablar de un programa común"
-   ],
-   "izq": "",
-   "der": "El Español subraya que aceptar el ofrecimiento de Feijóo no compromete a Vox a entrar en el Gobierno.",
-   "co": "Todos informan de que Vox enviará a Montserrat Lluis a la reunión del traspaso de poderes.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/montse-lluis-representante-vox-reunion-traspaso-de-poderes/",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22adcbfdddffff2a8b4572.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/vox-confirma-acudira-jueves-reunion-moncloa-traspaso-poderes-envia-montse-lluis/1003744497388_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/vox-elige-a-montse-lluis-mujer-de-maxima-confianza-de-abascal-para-el-traspaso-de-poderes-7506511/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "abc": "https://www.abc.es/espana/gobierno-pp-reuniran-jueves-primera-vez-avanzar-20261216135138-nt.html"
-   },
-   "ts": 1797438602
-  },
-  {
-   "id": "h25b1d8cdca",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "Denuncian una granja de cerdos ibéricos en Segovia con lechones golpeados hasta la muerte",
-   "l": "La ONG ARDE denuncia presuntas prácticas de maltrato en una granja de Languilla (Segovia). Pide el cierre cautelar de la explotación y la Junta ha sido informada.",
-   "e": [
-    "ARDE documenta presuntas castraciones por desgarro",
-    "Denuncia lechones muertos a golpes y cerdos en extrema delgadez",
-    "Piden el cierre cautelar de la granja"
-   ],
-   "izq": "elDiario.es informa de la denuncia de la ONG y de la granja premiada.",
-   "der": "El Mundo y ABC hablan de una granja de los horrores con lechones golpeados.",
-   "co": "Todos informan de la denuncia de ARDE contra una granja de Languilla (Segovia) por presuntos maltratos a cerdos.",
-   "o": [
-    "eldiario",
-    "elmundo",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22a88efdddff134f8b457f.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/intervenida-una-granja-de-los-horrores-en-segovia-con-cerdos-esqueleticos-castrados-por-desgarro-y-matados-a-golpes-7506490/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/castilla-y-leon/sociedad/ong-denuncia-muerte-lechones-golpes-granja-cerdos-ibericos-premiada_1_13741624.html",
-    "abc": "https://www.abc.es/espana/castilla-leon/denuncian-granja-horrores-segovia-cerdos-pisoteados-esqueleticos-20261216124801-nt.html"
-   },
-   "ts": 1797439145
-  },
-  {
-   "id": "h80ad970351",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Huijsen se lesiona la rodilla y estará varias semanas de baja",
-   "l": "El central internacional español Huijsen sufre un esguince en el ligamento lateral externo de su rodilla derecha. No estará en los próximos partidos.",
-   "e": [
-    "Sufre un esguince en el ligamento lateral externo de la rodilla derecha",
-    "No jugará en Ávila ni en A Coruña",
-    "Su regreso se espera ante el Getafe en enero"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Huijsen sufre un esguince de rodilla y estará de baja.",
-   "o": [
-    "libertaddigital",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/16/huijsen-lesionado-rodilla.html",
-    "as": "https://as.com/futbol/primera/huijsen-lesion-en-la-rodilla-f202612-n/",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/liga/2026-12-16/huijsen-se-lesiona-la-rodilla-y-estara-varias-semanas-de-baja-7506555/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797441614
-  },
-  {
-   "id": "h0666d532a8",
-   "c": "Deportes",
-   "min": 1,
-   "t": "La FIFA confirma el Mundial 2030 con 48 selecciones y seis clasificadas",
-   "l": "La FIFA hace oficiales los cupos por confederación para el Mundial 2030, que tendrá 48 selecciones. Ya hay seis clasificadas, entre ellas España, Marruecos y Portugal.",
-   "e": [
-    "El Mundial 2030 tendrá 48 selecciones",
-    "Ya hay seis equipos clasificados",
-    "España, Marruecos y Portugal figuran entre ellos"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en que la FIFA confirma 48 selecciones para el Mundial 2030 con seis clasificadas.",
-   "o": [
-    "theobjective",
-    "as"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/deportes/futbol/mundial/2026-12-16/fifa-mundial-2030-48-equipos/",
-    "as": "https://as.com/futbol/internacional/oficial-mundial-con-48-equipos-y-ya-hay-6-clasificadas-f202612-n/"
-   },
-   "ts": 1797438907
-  },
-  {
    "id": "h430f59aaa7",
-   "c": "Política",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Miles de personas despiden a Pasqual Maragall en la capilla ardiente de Barcelona",
-   "l": "Largas colas se forman para despedir a Pasqual Maragall en el Palau de la Generalitat. Pedro Sánchez visita la capilla ardiente y elogia al expresidente.",
+   "t": "Despedida pública a Pasqual Maragall en la capilla ardiente de Barcelona",
+   "l": "Miles de personas hacen cola para despedir al expresidente de la Generalitat y exalcalde de Barcelona Pasqual Maragall. El presidente del Gobierno en funciones, Pedro Sánchez, ha visitado la capilla ardiente.",
    "e": [
-    "Las colas superan los 600 metros según La Vanguardia",
-    "Pedro Sánchez visita la capilla ardiente",
+    "Largas colas en el Palau de la Generalitat",
+    "Sánchez visita la capilla ardiente antes de viajar a Bruselas",
     "Maragall fue presidente de la Generalitat y alcalde de Barcelona"
    ],
    "izq": "",
-   "der": "El Mundo destaca las largas colas y el homenaje de Sánchez al expresidente.",
-   "co": "Todos informan de las colas y del homenaje a Maragall en la capilla ardiente de Barcelona.",
+   "der": "",
+   "co": "Todos cuentan la despedida de Maragall en la capilla ardiente de Barcelona, con largas colas de ciudadanos.",
    "o": [
     "lavanguardia",
     "elmundo",
@@ -352,7 +240,115 @@
     "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710102/ciudadania-da-ultimo-adios-pasqual-maragall-alcalde-excepcional-president-humanista.html",
     "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html"
    },
-   "ts": 1797436682
+   "ts": 1797442102
+  },
+  {
+   "id": "h03eea1de63",
+   "c": "Política",
+   "min": 1,
+   "t": "Vox envía a Montserrat Lluís al traspaso de poderes en Moncloa",
+   "l": "Vox confirma que acudirá a la reunión de Moncloa para el traspaso de poderes con Montserrat Lluís como representante. El partido avisa de que no se compromete a entrar en el Gobierno.",
+   "e": [
+    "Montserrat Lluís representará a Vox en la reunión del jueves",
+    "Vox dice que no se compromete a entrar en el Gobierno",
+    "La reunión se celebra en Moncloa para el cambio de Gobierno"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que Vox acudirá al traspaso de poderes en Moncloa con Montserrat Lluís como interlocutora.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "libertaddigital",
+    "europapress",
+    "as"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22adcbfdddffff2a8b4572.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/vox-confirma-acudira-jueves-reunion-moncloa-traspaso-poderes-envia-montse-lluis/1003744497388_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/vox-elige-a-montse-lluis-mujer-de-maxima-confianza-de-abascal-para-el-traspaso-de-poderes-7506511/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-ultima-hora-de-la-negociacion-pp-vox-posibles-ministros-de-feijoo-f202612-d/"
+   },
+   "ts": 1797442283
+  },
+  {
+   "id": "h80ad970351",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Huijsen se lesiona la rodilla y no jugará hasta enero",
+   "l": "El central del Real Madrid Huijsen ha sufrido un esguince en el ligamento lateral externo de la rodilla derecha. El club informa de que estará de baja varias semanas.",
+   "e": [
+    "Esguince en el ligamento lateral externo de la rodilla derecha",
+    "Baja de varias semanas según el club",
+    "Su regreso se espera ante el Getafe en enero"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que Huijsen sufre un esguince de rodilla y estará de baja varias semanas.",
+   "o": [
+    "20minutos",
+    "libertaddigital",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/16/huijsen-lesionado-rodilla.html",
+    "as": "https://as.com/futbol/primera/huijsen-lesion-en-la-rodilla-f202612-n/",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/huijsen-adios-2026-como-minimo-real-madrid-pierde-defensor-tras-sufrir-una-lesion-rodilla_7074448_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/liga/2026-12-16/huijsen-se-lesiona-la-rodilla-y-estara-varias-semanas-de-baja-7506555/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797441614
+  },
+  {
+   "id": "h3629af726c",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Partidos de dieciseisavos de la Copa del Rey: Reus-Real Sociedad y Girona-Alavés",
+   "l": "Se juegan los dieciseisavos de final de la Copa del Rey con partidos como Reus-Real Sociedad y Girona-Alavés. Castellón-Albacete también forma parte de la ronda.",
+   "e": [
+    "Reus FC Reddis recibe a la Real Sociedad en dieciseisavos",
+    "Girona se enfrenta al Alavés en la misma ronda",
+    "Castellón y Albacete se miden por el pase a octavos"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan los partidos de dieciseisavos de la Copa del Rey de este miércoles.",
+   "o": [
+    "marca",
+    "as"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/copa-rey/2026/12/16/01-0105-20261216-2500-950-directo.html",
+    "as": "https://as.com/futbol/copa_del_rey/reus-fc-reddis-real-sociedad-en-directo-dieciseisavos-de-la-copa-del-rey-hoy-en-vivo-f202612-d/"
+   },
+   "ts": 1797442200
+  },
+  {
+   "id": "h57d7321317",
+   "c": "Internacional",
+   "min": 1,
+   "t": "La Fiscalía de Nueva York investiga a la cúpula de Nvidia por Huang y una espía china",
+   "l": "La fiscal general de Nueva York investiga qué sabía la cúpula de Nvidia sobre las relaciones de Jensen Huang con una supuesta espía china. Es la segunda investigación estatal conocida sobre la empresa.",
+   "e": [
+    "Letitia James envió una citación judicial a la compañía en noviembre",
+    "Es la segunda investigación estatal conocida sobre Nvidia",
+    "Huang ha comparecido tres veces ante el Congreso de EEUU"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que la fiscalía de Nueva York investiga qué sabía Nvidia sobre la relación de Huang con una supuesta espía china.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "libertaddigital"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-16/huang-admitio-ante-el-congreso-de-eeuu-mas-relaciones-extramatrimoniales-con-extranjeras-7506501/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/economia/fiscalia-nueva-york-investiga-sabia-cupula-nvidia-relaciones-huang-espia-china_1_13741822.html",
+    "elpais": "https://elpais.com/us/2026-12-16/la-fiscal-general-de-nueva-york-investiga-que-sabia-nvidia-de-la-relacion-entre-huang-y-la-supuesta-espia-china.html"
+   },
+   "ts": 1797442140
   }
  ]
 }
