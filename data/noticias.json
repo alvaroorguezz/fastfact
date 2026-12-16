@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T23:09:08+00:00",
+ "actualizado": "2026-12-16T23:39:08+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
@@ -7,15 +7,15 @@
    "c": "Economía",
    "min": 1,
    "t": "El Consejo Europeo ratifica a Hernández de Cos como presidente del BCE desde febrero",
-   "l": "Los líderes de la UE han dado luz verde definitiva al nombramiento del economista español Pablo Hernández de Cos como presidente del Banco Central Europeo. Sustituirá a Christine Lagarde a partir del 8 de febrero de 2027.",
+   "l": "Los líderes de la UE han dado luz verde definitiva al nombramiento del economista español como sucesor de Christine Lagarde. Tomará posesión el 8 de febrero de 2027 para un mandato de ocho años no renovables.",
    "e": [
-    "Sustituye a Christine Lagarde al frente del BCE",
+    "Sustituye a Christine Lagarde en el BCE",
     "Toma posesión el 8 de febrero de 2027",
     "Mandato de ocho años no renovables"
    ],
-   "izq": "El País destaca la ratificación formal del nombramiento como sustituto de Lagarde.",
-   "der": "El Confidencial, El Mundo y The Objective destacan el mandato de ocho años y la frase de Costa sobre el euro en buenas manos.",
-   "co": "Todos informan de que la UE ratifica a Hernández de Cos como próximo presidente del BCE en sustitución de Lagarde.",
+   "izq": "Solo El País del lado izquierdo lo recoge, con un enfoque informativo similar al resto.",
+   "der": "El Mundo destaca la frase 'El euro está en buenas manos', que también recoge 20minutos.",
+   "co": "Todos coinciden en que la UE ratifica a Hernández de Cos como próximo presidente del BCE.",
    "o": [
     "elpais",
     "20minutos",
@@ -35,49 +35,75 @@
    "ts": 1797461079
   },
   {
-   "id": "h56bb580366",
-   "c": "Política",
+   "id": "h26b6eae89c",
+   "c": "Economía",
    "min": 1,
-   "t": "Colau será portavoz de Frente Amplio en el Congreso y promete no dar tregua a Feijóo",
-   "l": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso, según lo acordado en la primera reunión del grupo. Ha anunciado una oposición sin tregua al PP.",
+   "t": "Repsol firma un nuevo contrato en Venezuela para elevar la producción de crudo",
+   "l": "Repsol se une a las indias Reliance y ONGC Videsh para operar el bloque Carabobo 1 en la Faja del Orinoco. El acuerdo aspira a alcanzar hasta 210.000 barriles diarios.",
    "e": [
-    "Portavoz del grupo Frente Amplio en el Congreso",
-    "Anuncia que no dará ni un minuto de tregua a Feijóo",
-    "Vincula al PP con la sentencia del caso Kitchen"
+    "Socios: Reliance y ONGC Videsh",
+    "Bloque Carabobo 1 en la Faja del Orinoco",
+    "Objetivo de hasta 210.000 barriles al día"
    ],
-   "izq": "infoLibre y elDiario.es destacan el anuncio de no dar ni un minuto de tregua al PP.",
-   "der": "El Español destaca la crítica de Colau al PSOE, al que describe como descabezado.",
-   "co": "Todos informan de que Colau ha sido designada portavoz de Frente Amplio en el Congreso y de su promesa de oposición firme.",
+   "izq": "",
+   "der": "El Mundo y ABC encuadran el acuerdo en la tensión con Delcy Rodríguez y las sanciones.",
+   "co": "Todos cuentan que Repsol firma con las indias Reliance y ONGC para explotar el yacimiento de Carabobo en Venezuela.",
    "o": [
-    "infolibre",
-    "eldiario",
+    "20minutos",
     "lavanguardia",
     "elespanol",
-    "europapress"
+    "elmundo",
+    "abc"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
-    "eldiario": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html",
-    "infolibre": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/colau-anima-frente-amplio-ponerse-trabajar-psoe-descabezado-no-sabemos-va-rumbo/1003744495695_0.html"
+    "elespanol": "https://www.elespanol.com/invertia/empresas/energia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol/1003744497670_0.html",
+    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dbd1e9cf4a2a778b45aa.html",
+    "lavanguardia": "https://www.lavanguardia.com/dinero/20261216/11710396/repsol-reactiva-operacion-venezuela-incrementa-produccion-210-000-barriles-petroleo-dia.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/repsol-dos-energeticas-indias-firman-un-contrato-venezuela-para-explotar-yacimiento-petrocarabobo_7074522_0.html",
+    "abc": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html"
    },
-   "ts": 1797451343
+   "ts": 1797456807
+  },
+  {
+   "id": "h190ac6b4fe",
+   "c": "Economía",
+   "min": 1,
+   "t": "Telefónica cierra la venta de su filial en México a Melissa por unos 420 millones",
+   "l": "La operadora española cobra 93 millones en efectivo y financia el resto con un crédito al comprador. Es la séptima venta realizada bajo la presidencia de Marc Murtra.",
+   "e": [
+    "Venta de la filial en México al comprador Melissa",
+    "93 millones de euros en efectivo",
+    "Séptima venta de la etapa de Marc Murtra"
+   ],
+   "izq": "Solo El País del lado izquierdo, centrado en la forma del pago.",
+   "der": "",
+   "co": "Todos informan de que Telefónica cierra la venta de su negocio en México por unos 420 millones.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "larazon"
+   ],
+   "links": {
+    "elpais": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/empresas/telefonica-cierra-venta-su-filial-mexico-por-422-millones-euros_7074543_0.html",
+    "larazon": "https://www.larazon.es/economia/telefonica-completa-la-venta-de-su-negocio-en-mexico-por-420-millones_202612166b230ef5e379b114e4dee500.html"
+   },
+   "ts": 1797459722
   },
   {
    "id": "h1bdd283071",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Aena sufre un ciberataque con robo de datos de clientes de salas VIP y parkings",
-   "l": "Aena ha sufrido un acceso no autorizado por un agente externo que ha provocado la filtración de información. La compañía asegura que no afecta a la operativa de los aeropuertos.",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "Aena sufre un ciberataque con filtración de datos de clientes y trabajadores",
+   "l": "Aena informa de un acceso no autorizado por un agente externo que ha provocado una filtración de información. La investigación sigue abierta para determinar el alcance.",
    "e": [
-    "Acceso no autorizado y filtración de datos",
-    "Afecta a datos de clientes de salas VIP y parkings según El Mundo",
-    "No se ha determinado el volumen de datos ni los colectivos afectados"
+    "Acceso no autorizado por un agente externo",
+    "Filtración de datos de clientes de salas VIP y parking",
+    "El alcance y los colectivos afectados aún no se conocen"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de un ciberataque a Aena con filtración de datos, cuyo alcance todavía se investiga.",
+   "izq": "elDiario.es es el único medio de izquierda que lo cubre, con foco en la falta de datos definitivos.",
+   "der": "El Mundo, El Español, ABC y Libertad Digital subrayan el ataque y la filtración de datos.",
+   "co": "Todos coinciden en que Aena ha sufrido un ciberataque con filtración de información.",
    "o": [
     "eldiario",
     "lavanguardia",
@@ -97,49 +123,155 @@
    "ts": 1797458884
   },
   {
+   "id": "ha040bfc5ae",
+   "c": "Internacional",
+   "min": 1,
+   "t": "El Supremo francés rechaza los recursos de Le Pen contra su condena",
+   "l": "El máximo tribunal de Francia mantiene la condena por malversación a la líder ultraderechista. La sentencia definitiva se prevé en abril de 2027, antes de las elecciones.",
+   "e": [
+    "El Tribunal de Casación rechaza los recursos",
+    "Sentencia definitiva prevista para abril de 2027",
+    "Le Pen estudia retirar el recurso"
+   ],
+   "izq": "elDiario.es señala que Le Pen podría aceptar la pena impuesta en apelación.",
+   "der": "El Confidencial destaca que la candidatura presidencial queda en vilo.",
+   "co": "Todos coinciden en que el tribunal francés mantiene la causa contra Le Pen y que la decisión final llegará antes de las elecciones.",
+   "o": [
+    "eldiario",
+    "elconfidencial"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/internacional/le-pen-conocera-sentencia-definitiva-juicio-malversacion-primera-vuelta-elecciones-francia_1_13742448.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/marine-le-pen-condena-inhabilitacion-presidenciales-1tps_4486175/"
+   },
+   "ts": 1797456480
+  },
+  {
+   "id": "h0082f03ec8",
+   "c": "Política",
+   "min": 2,
+   "t": "La Audiencia confirma el reconocimiento de Fernández Díaz en la condena por Kitchen",
+   "l": "El exministro del Interior Jorge Fernández Díaz ha sido condenado a 12 años y recurrirá la sentencia. Rajoy y el PP han reaccionado al fallo.",
+   "e": [
+    "Condena de 12 años para Fernández Díaz",
+    "El exministro recurrirá la sentencia",
+    "Rajoy respeta el fallo"
+   ],
+   "izq": "La Vanguardia recoge que el PSOE pedirá el ingreso en prisión por riesgo de fuga.",
+   "der": "The Objective y El Mundo se centran en el rechazo del PP a un indulto y en el papel de Rajoy.",
+   "co": "Todos informan de la condena de 12 años al exministro Fernández Díaz por el caso Kitchen y de su recurso.",
+   "o": [
+    "lavanguardia",
+    "elmundo",
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22efa2e4d4d8af348b4591.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/gamarra-descarta-feijoo-indulte-fernandez-diaz-kitchen/",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11710413/exministro-interior-jorge-fernandez-diaz-recurrira-condena-12-anos-operacion-kitchen.html"
+   },
+   "ts": 1797462300
+  },
+  {
+   "id": "h56bb580366",
+   "c": "Política",
+   "min": 1,
+   "t": "Ada Colau será la portavoz del Frente Amplio en el Congreso de los Diputados",
+   "l": "El grupo parlamentario del Frente Amplio ha acordado en su primera reunión que Ada Colau ejerza como portavoz. Colau ha prometido no dar tregua al PP.",
+   "e": [
+    "Colau será portavoz del Grupo Plurinacional Frente Amplio",
+    "Acuerdo en la primera reunión del grupo",
+    "Promete no dar ni un minuto de tregua a Feijóo"
+   ],
+   "izq": "infoLibre y elDiario.es destacan la promesa de oposición a Feijóo.",
+   "der": "El Español destaca las críticas de Colau al PSOE.",
+   "co": "Todos coinciden en que Colau será la portavoz del Frente Amplio en el Congreso.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "elespanol",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
+    "eldiario": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
+    "infolibre": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/colau-anima-frente-amplio-ponerse-trabajar-psoe-descabezado-no-sabemos-va-rumbo/1003744495695_0.html"
+   },
+   "ts": 1797451343
+  },
+  {
+   "id": "h57b170a9c5",
+   "c": "Política",
+   "min": 1,
+   "t": "Las colas para despedir a Pasqual Maragall en el Palau de la Generalitat",
+   "l": "Más de 8.000 personas han pasado por la capilla ardiente de Maragall en el Palau de la Generalitat. El Govern amplió el horario por la alta afluencia.",
+   "e": [
+    "Más de 8.000 personas en la capilla ardiente",
+    "El Govern amplió el horario",
+    "Despedida oficial con el fin del luto en Cataluña"
+   ],
+   "izq": "El País y La Vanguardia destacan el gentío y el elogio unánime al protocolo.",
+   "der": "La Razón y El Mundo recogen la asistencia de Sánchez y el fin del luto oficial.",
+   "co": "Todos cuentan que miles de personas han acudido a despedir a Pasqual Maragall en Barcelona.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elmundo",
+    "larazon"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
+    "elpais": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
+    "larazon": "https://www.larazon.es/cataluna/ultimo-acto-despedir-maragall-fin-luto-oficial-cataluna_202612166b2313d6182d56027db31156.html"
+   },
+   "ts": 1797462300
+  },
+  {
    "id": "h0e6bdfed06",
    "c": "Internacional",
    "min": 1,
-   "t": "El Consejo de Seguridad de la ONU no logra elegir sucesor de Guterres",
-   "l": "La votación del Consejo de Seguridad para elegir sustituto de Guterres ha fracasado de nuevo. La ONU se encamina a un liderazgo interino por primera vez en su historia.",
+   "t": "La ONU vuelve a fracasar en la elección del sucesor de Guterres",
+   "l": "El Consejo de Seguridad no logra elegir al sucesor de Guterres, que deja el cargo a finales de diciembre. El bloqueo de dos miembros permanentes impide que prospere la candidatura de Rebeca Grynspan.",
    "e": [
     "Nueva votación fallida en el Consejo de Seguridad",
-    "Veto de Reino Unido a Lana Nusseibeh",
-    "Bloqueo de EEUU y Rusia a Rebeca Grynspan"
+    "Guterres deja el cargo el 31 de diciembre",
+    "Rechazo de dos miembros permanentes"
    ],
    "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el Consejo de Seguridad no ha logrado elegir sucesor a Guterres y que la ONU tendrá un liderazgo interino.",
+   "der": "El Mundo y ABC apuntan a una posible interinidad en la ONU.",
+   "co": "Todos coinciden en que el Consejo de Seguridad no ha elegido sucesor de Guterres y que la ONU puede quedarse sin secretario general.",
    "o": [
-    "elpais",
     "20minutos",
     "elconfidencial",
     "elmundo",
     "abc"
    ],
    "links": {
-    "elpais": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/consejo-de-seguridad-guterres-sucesor-onu-fracasa_4486160/",
     "20minutos": "https://www.20minutos.es/internacional/consejo-seguridad-onu-vuelve-fracasar-eleccion-sucesor-guterres-dos-semanas-su-marcha_7074532_0.html",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b230d54fc6c83f3518b45a1.html",
     "abc": "https://www.abc.es/internacional/consejo-seguridad-onu-vota-desbloquear-nombramiento-nuevo-20261216225450-nt.html"
    },
-   "ts": 1797460463
+   "ts": 1797462761
   },
   {
    "id": "h0e1ab08a2e",
    "c": "Internacional",
    "min": 1,
-   "t": "Un ataque israelí alcanza una base de la ONU en Siria y mata a cuatro cascos azules",
-   "l": "El Ejército israelí reconoce que un proyectil impactó por error en una base de Naciones Unidas en Siria. Cuatro militares de la misión han muerto y el Ejército anuncia una investigación.",
+   "t": "Un bombardeo israelí mata a cuatro cascos azules de la ONU en Siria",
+   "l": "El Ejército de Israel reconoce que un proyectil impactó por accidente en una base de la ONU en Siria. Anuncia una investigación y la UE pide explicaciones.",
    "e": [
-    "Cuatro cascos azules muertos",
-    "El Ejército israelí habla de impacto accidental",
+    "Cuatro cascos azules muertos en Siria",
+    "Israel reconoce el impacto accidental",
     "Se abre una investigación"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la muerte de cuatro cascos azules tras un impacto israelí en Siria y de la investigación anunciada.",
+   "co": "Todos coinciden en que un ataque israelí alcanzó una base de la ONU en Siria y mató a cuatro cascos azules.",
    "o": [
     "elespanol",
     "elmundo",
@@ -155,151 +287,51 @@
    "ts": 1797460417
   },
   {
-   "id": "ha040bfc5ae",
-   "c": "Internacional",
+   "id": "h17221a39ff",
+   "c": "Deportes",
    "min": 1,
-   "t": "El Supremo francés rechaza los recursos de Le Pen contra su condena",
-   "l": "El Tribunal de Casación francés ha rechazado los recursos de Marine Le Pen contra su condena por malversación. La sentencia definitiva llegará antes de las elecciones presidenciales.",
+   "t": "El Atlético golea al Arosa en Copa con cuatro goles de Arnau Ortiz",
+   "l": "El Atlético de Madrid se impone 0-5 al Arosa en la Copa del Rey gracias a los cuatro goles de Arnau Ortiz. Cuti Romero abrió el marcador.",
    "e": [
-    "Rechazo de los recursos de Le Pen",
-    "Sentencia definitiva prevista en abril de 2027",
-    "Le Pen estudia retirar el recurso"
-   ],
-   "izq": "elDiario.es subraya que la sentencia definitiva llegará antes de las elecciones francesas.",
-   "der": "El Confidencial subraya que la candidatura presidencial de Le Pen sigue en vilo.",
-   "co": "Ambos informan del rechazo de los recursos de Le Pen y de que estudia retirarlo.",
-   "o": [
-    "eldiario",
-    "elconfidencial"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/le-pen-conocera-sentencia-definitiva-juicio-malversacion-primera-vuelta-elecciones-francia_1_13742448.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/marine-le-pen-condena-inhabilitacion-presidenciales-1tps_4486175/"
-   },
-   "ts": 1797456480
-  },
-  {
-   "id": "h57b170a9c5",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Largas colas para despedir a Pasqual Maragall en el Palau de la Generalitat",
-   "l": "Más de 8.000 personas han pasado por la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat. El Govern ha ampliado el horario por la alta afluencia.",
-   "e": [
-    "Más de 8.000 personas en la capilla ardiente",
-    "El horario se amplió por la afluencia",
-    "El cortejo fúnebre sale el jueves"
-   ],
-   "izq": "El País destaca la frase de un ciudadano sobre que no todos los políticos son iguales.",
-   "der": "",
-   "co": "Todos informan de las largas colas y la alta asistencia en la capilla ardiente de Maragall.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "elmundo",
-    "larazon"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html",
-    "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
-    "elpais": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
-    "larazon": "https://www.larazon.es/cataluna/ultimo-acto-despedir-maragall-fin-luto-oficial-cataluna_202612166b2313d6182d56027db31156.html"
-   },
-   "ts": 1797460951
-  },
-  {
-   "id": "h190ac6b4fe",
-   "c": "Economía",
-   "min": 1,
-   "t": "Telefónica cierra la venta de su filial en México por unos 420 millones de euros",
-   "l": "Telefónica ha completado la venta de su filial en México al comprador Melissa. Es la séptima venta de la compañía bajo la presidencia de Marc Murtra.",
-   "e": [
-    "Venta por unos 420 millones de euros",
-    "93 millones en efectivo y el resto con crédito al comprador",
-    "Séptima venta bajo la presidencia de Marc Murtra"
+    "Marcador final 0-5 en la Copa del Rey",
+    "Cuatro goles de Arnau Ortiz",
+    "Cuti Romero abrió el marcador"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la venta de la filial mexicana de Telefónica y de que es la séptima operación de Murtra.",
+   "co": "Todos coinciden en la goleada del Atlético al Arosa y en los cuatro goles de Arnau Ortiz.",
    "o": [
     "elpais",
-    "20minutos",
-    "larazon"
+    "abc",
+    "larazon",
+    "libertaddigital",
+    "marca",
+    "as"
    ],
    "links": {
-    "elpais": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/empresas/telefonica-cierra-venta-su-filial-mexico-por-422-millones-euros_7074543_0.html",
-    "larazon": "https://www.larazon.es/economia/telefonica-completa-la-venta-de-su-negocio-en-mexico-por-420-millones_202612166b230ef5e379b114e4dee500.html"
+    "marca": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/16/arnau-bautiza-alto.html",
+    "as": "https://as.com/opinion/arnau-pone-en-un-brete-a-simeone-f202612-n/",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/arnau-le-ensena-a-los-delanteros-del-atletico-como-marcar-goles-0-5-7506670/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/arnau-ortiz-destroza-al-arosa-con-cuatro-goles-y-alivia-la-tension-en-el-atletico.html",
+    "abc": "https://www.abc.es/deportes/atletico-madrid/arnau-deja-boquiabierto-atletico-20261216224554-nt.html",
+    "larazon": "https://www.larazon.es/deportes/futbol/cuatro-goles-arnau-ortiz-dan-victoria-atletico-frente-arosa-05-copa_202612166b2310d0182d56027db30f64.html"
    },
-   "ts": 1797459722
-  },
-  {
-   "id": "h26b6eae89c",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Repsol firma un nuevo contrato para producir crudo en Venezuela con dos socias indias",
-   "l": "Repsol se une a las indias ONGC Videsh y Reliance para operar el bloque Carabobo 1 en Venezuela. El acuerdo aspira a una producción de hasta 210.000 barriles diarios.",
-   "e": [
-    "Acuerdo tripartito con ONGC Videsh y Reliance",
-    "Bloque Carabobo 1 en la Faja del Orinoco",
-    "Producción de hasta 210.000 barriles diarios"
-   ],
-   "izq": "",
-   "der": "El Mundo y ABC destacan el acuerdo en medio de la tensión con Delcy Rodríguez por las sanciones.",
-   "co": "Todos informan del acuerdo de Repsol con las indias para operar el bloque Carabobo y de la meta de 210.000 barriles diarios.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "abc"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/empresas/energia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol/1003744497670_0.html",
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dbd1e9cf4a2a778b45aa.html",
-    "lavanguardia": "https://www.lavanguardia.com/dinero/20261216/11710396/repsol-reactiva-operacion-venezuela-incrementa-produccion-210-000-barriles-petroleo-dia.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/repsol-dos-energeticas-indias-firman-un-contrato-venezuela-para-explotar-yacimiento-petrocarabobo_7074522_0.html",
-    "abc": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html"
-   },
-   "ts": 1797456807
-  },
-  {
-   "id": "hdd2c399b3a",
-   "c": "Política",
-   "min": 1,
-   "t": "La Fiscalía Europea pide retirar la inmunidad de Jorge Buxadé para investigarlo",
-   "l": "La Fiscalía Europea contra el Fraude pide al Parlamento Europeo que levante la inmunidad parlamentaria del jefe de la delegación de Vox en la Eurocámara. Lo hace para poder investigarlo.",
-   "e": [
-    "Petición a la Eurocámara de levantar la inmunidad",
-    "Afecta al jefe de la delegación de Vox",
-    "Objetivo: poder investigar a Buxadé"
-   ],
-   "izq": "infoLibre subraya la petición de retirar la inmunidad de Buxadé.",
-   "der": "",
-   "co": "Ambos informan de que la Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado.",
-   "o": [
-    "infolibre",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
-    "infolibre": "https://www.infolibre.es/politica/fiscalia-anti-fraude-ue-pide-retirar-inmunidad-jorge-buxade-investigarlo_1_2242845.html"
-   },
-   "ts": 1797412449
+   "ts": 1797460176
   },
   {
    "id": "h1a9bbcbb58",
    "c": "Deportes",
    "min": 1,
-   "t": "El Barça cae en Múnich ante el Bayern y termina cuarto la fase liga de Champions",
-   "l": "El Bayern ha goleado al Barça en Múnich en la última jornada de la fase liga. Las azulgranas acaban en cuarta posición tras una de las derrotas más abultadas de su historia europea.",
+   "t": "El Bayern gana al Barça en Múnich y deja al equipo azulgrana sin imbatibilidad",
+   "l": "El Bayern de Múnich vence con tres goles en 18 minutos y acaba con la imbatibilidad europea del Barça. El equipo azulgrana cierra la fase liga en cuarta posición.",
    "e": [
-    "Derrota del Barça en Múnich ante el Bayern",
-    "El Barça acaba cuarto en la fase liga",
-    "Tres goles del Bayern en 18 minutos"
+    "Tres goles del Bayern en 18 minutos",
+    "El Barça termina cuarto la fase liga",
+    "Derrota abultada en Múnich"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la derrota del Barça en Múnich y de su cuarta posición en la fase liga.",
+   "co": "Todos coinciden en la derrota del Barça en Múnich y en el mal partido del equipo azulgrana.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -313,36 +345,6 @@
     "elpais": "https://elpais.com/deportes/futbol/2026-12-16/el-bayern-acaba-con-la-imbatibilidad-europea-del-barca.html"
    },
    "ts": 1797461196
-  },
-  {
-   "id": "h11d348bed1",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Arnau Ortiz marca cuatro goles y el Atlético golea al Arosa en la Copa del Rey",
-   "l": "El Atlético de Madrid ha ganado 0-5 al Arosa en su debut en la Copa del Rey. Arnau Ortiz ha marcado cuatro goles y Cuti Romero abrió el marcador.",
-   "e": [
-    "Victoria del Atlético por 0-5 ante el Arosa",
-    "Cuatro goles de Arnau Ortiz",
-    "Cuti Romero abrió el marcador"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de la goleada del Atlético al Arosa con cuatro goles de Arnau Ortiz.",
-   "o": [
-    "elpais",
-    "elmundo",
-    "theobjective",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/16/6b22f46afdddff7f738b456e.html",
-    "marca": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/16/arnau-bautiza-alto.html",
-    "as": "https://as.com/opinion/arnau-pone-en-un-brete-a-simeone-f202612-n/",
-    "theobjective": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-16/rayo-majadahonda-osasuna-copa-atletico-arosa/",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/arnau-ortiz-destroza-al-arosa-con-cuatro-goles-y-alivia-la-tension-en-el-atletico.html"
-   },
-   "ts": 1797459075
   }
  ]
 }
