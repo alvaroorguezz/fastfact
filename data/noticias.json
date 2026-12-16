@@ -1,24 +1,85 @@
 {
- "actualizado": "2026-12-16T16:38:14+00:00",
+ "actualizado": "2026-12-16T16:53:31+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
+   "id": "h430f59aaa7",
+   "c": "Política",
+   "min": 1,
+   "t": "Miles de personas despiden a Pasqual Maragall en la capilla ardiente de Barcelona",
+   "l": "Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona, recibe el último adiós en la capilla ardiente instalada en el Palau de la Generalitat. Las colas superan los 600 metros y acuden cargos públicos como Pedro Sánchez.",
+   "e": [
+    "Capilla ardiente en el Palau de la Generalitat, en Barcelona",
+    "Las colas superan los 600 metros, según La Vanguardia",
+    "Pedro Sánchez visita la capilla ardiente y reivindica su labor contra el Alzhéimer"
+   ],
+   "izq": "",
+   "der": "El Mundo y ABC destacan la visita de Pedro Sánchez a la capilla ardiente.",
+   "co": "Todos informan del homenaje de la ciudadanía a Maragall en la capilla ardiente de Barcelona.",
+   "o": [
+    "lavanguardia",
+    "elmundo",
+    "abc",
+    "larazon",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/catalunya/noticia-abre-capilla-ardiente-pasqual-maragall-palau-generalitat-20261216091939.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710102/ciudadania-da-ultimo-adios-pasqual-maragall-alcalde-excepcional-president-humanista.html",
+    "abc": "https://www.abc.es/espana/cataluna/sanchez-visita-capilla-ardiente-maragall-reivindica-labor-20261216145250-nt.html",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
+    "larazon": "https://www.larazon.es/cataluna/miles-catalanes-despiden-maragall-largas-colas-nos-has-hecho-orgullosos-ser-barceloneses_202612166b22b97248771250f67c082d.html"
+   },
+   "ts": 1797438435
+  },
+  {
+   "id": "h123c532135",
+   "c": "Política",
+   "min": 1,
+   "t": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé para investigarlo",
+   "l": "La Fiscalía Europea contra el Fraude pide al Parlamento Europeo retirar la inmunidad del jefe de la delegación de Vox en la Eurocámara. La investigación se refiere a presuntas irregularidades en contrataciones.",
+   "e": [
+    "La petición se dirige al Parlamento Europeo",
+    "Afecta al jefe de la delegación de Vox, Jorge Buxadé",
+    "Vox defiende la inocencia del eurodiputado"
+   ],
+   "izq": "infoLibre y El País se centran en la petición de la Fiscalía y en la defensa de Vox, que habla de persecución de Sánchez.",
+   "der": "El Confidencial habla de irregularidades en dos contrataciones y ABC de la investigación al eurodiputado.",
+   "co": "Todos coinciden en que la Fiscalía Europea pide retirar la inmunidad de Buxadé.",
+   "o": [
+    "infolibre",
+    "elpais",
+    "elconfidencial",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
+    "infolibre": "https://www.infolibre.es/politica/fiscalia-anti-fraude-ue-pide-retirar-inmunidad-jorge-buxade-investigarlo_1_2242845.html",
+    "abc": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html",
+    "elpais": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
+   },
+   "ts": 1797438964
+  },
+  {
    "id": "h0e1ab08a2e",
    "c": "Internacional",
-   "min": 2,
-   "t": "Un ataque israelí mata a tres cascos azules de la ONU en el sur de Siria",
-   "l": "El Ejército israelí reconoce que un proyectil de artillería impactó por error en una instalación de la ONU en el sur de Siria. El ataque causó la muerte de cascos azules y dejó heridos, y Tel Aviv anuncia una investigación.",
+   "min": 1,
+   "t": "Un proyectil israelí mata por error a cascos azules de la ONU en el sur de Siria",
+   "l": "El Ejército israelí reconoce que un proyectil de artillería impactó por error en una instalación de la ONU en el sur de Siria. Las cifras de cascos azules fallecidos varían según los medios.",
    "e": [
-    "Un proyectil israelí impactó en una instalación de la ONU en el sur de Siria.",
-    "Los muertos son cascos azules; el número varía entre dos y tres según los medios.",
-    "El Ejército israelí anuncia una investigación sobre lo ocurrido."
+    "Impacto en una instalación de la ONU en el sur de Siria",
+    "El Ejército israelí habla de error y anuncia una investigación",
+    "Las cifras de fallecidos varían entre dos y tres"
    ],
-   "izq": "elDiario.es y El País destacan que el Ejército israelí admite el impacto y se centran en la misión de Naciones Unidas.",
-   "der": "El Confidencial, El Español, El Mundo, ABC y The Objective subrayan que el impacto fue accidental y que Israel ofreció asistencia.",
-   "co": "Todos coinciden en que un ataque israelí alcanzó una instalación de la ONU en Siria y causó muertos entre los cascos azules.",
+   "izq": "elDiario.es y El País ponen el foco en la muerte de los cascos azules durante las operaciones israelíes.",
+   "der": "El Confidencial, El Español y El Mundo destacan el carácter accidental del impacto y la investigación anunciada.",
+   "co": "Todos informan de que un proyectil israelí impactó en una instalación de la ONU y causó muertes.",
    "o": [
     "eldiario",
     "elpais",
+    "lavanguardia",
     "elconfidencial",
     "elespanol",
     "elmundo",
@@ -30,28 +91,61 @@
     "europapress": "https://www.europapress.es/internacional/noticia-ejercito-israeli-confirma-bombardeo-accidente-instalacion-onu-siria-20261216160326.html",
     "eldiario": "https://www.eldiario.es/internacional/israel-mata-cascos-azules-onu-durante-operaciones-zona-ocupa-siria_1_13741554.html",
     "elpais": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html",
     "theobjective": "https://theobjective.com/internacional/2026-12-16/israel-ataca-accidentalmente-onu-siria-dos-cascos-azules-muertos/",
     "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261216/israel-mata-cascos-azules-mision-onu-siria-impactar-accidentalmente-proyectil-base/1003744497428_0.html",
     "abc": "https://www.abc.es/internacional/dos-muertos-ataque-error-ejercito-israel-instalaciones-20261216163059-nt.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/israel-mata-por-accidente-a-tres-cascos-azules-en-el-sur-de-siria_4485940/"
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/israel-mata-por-accidente-a-tres-cascos-azules-en-el-sur-de-siria_4485940/",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html"
    },
-   "ts": 1797438540
+   "ts": 1797439026
+  },
+  {
+   "id": "h0af37a1c87",
+   "c": "Política",
+   "min": 1,
+   "t": "Vox enviará a Montserrat Lluís a la reunión del traspaso de poderes en La Moncloa",
+   "l": "Vox confirma que acudirá el jueves a la reunión para el traspaso de poderes entre el Gobierno en funciones, el PP y Vox. Montserrat Lluís representará al partido en esa cita.",
+   "e": [
+    "Reunión presencial el jueves 17 de diciembre",
+    "Montserrat Lluís representa a Vox",
+    "Vox dice que aceptar la reunión no le compromete a entrar en el Gobierno"
+   ],
+   "izq": "",
+   "der": "El Mundo destaca que es la primera vez que Vox entra en La Moncloa y El Español que no se compromete a entrar en el Gobierno.",
+   "co": "Todos coinciden en que Vox acudirá al traspaso de poderes con Montserrat Lluís como representante.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/montse-lluis-representante-vox-reunion-traspaso-de-poderes/",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22adcbfdddffff2a8b4572.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/vox-confirma-acudira-jueves-reunion-moncloa-traspaso-poderes-envia-montse-lluis/1003744497388_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/vox-elige-a-montse-lluis-mujer-de-maxima-confianza-de-abascal-para-el-traspaso-de-poderes-7506511/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/gobierno-pp-reuniran-jueves-primera-vez-avanzar-20261216135138-nt.html"
+   },
+   "ts": 1797438565
   },
   {
    "id": "h600240ae04",
    "c": "Sociedad",
    "min": 1,
-   "t": "Detienen al actor porno Nacho Vidal por una presunta agresión sexual en Valencia",
-   "l": "La Guardia Civil ha detenido en Enguera (Valencia) al actor Nacho Vidal por una presunta agresión sexual. Vidal tiene pendiente otro juicio por un delito de homicidio imprudente.",
+   "t": "Detenido el actor Nacho Vidal por una presunta agresión sexual en Enguera",
+   "l": "La Guardia Civil ha detenido al actor de cine para adultos Nacho Vidal en Enguera (Valencia) por una presunta agresión sexual. Tiene pendiente otro juicio por homicidio imprudente.",
    "e": [
-    "La detención se produce en Enguera (Valencia), donde reside el actor.",
-    "Se le atribuye una presunta agresión sexual.",
-    "Vidal fue condenado en abril por tráfico de drogas, con pena suspendida."
+    "Detenido en Enguera (Valencia), localidad donde reside",
+    "Presunta agresión sexual denunciada días antes",
+    "Fue condenado en abril por tráfico de drogas"
    ],
-   "izq": "elDiario.es y El País se limitan a informar de la detención y del juicio pendiente.",
-   "der": "El Mundo, ABC y Libertad Digital destacan la detención y los antecedentes judiciales del actor.",
-   "co": "Todos coinciden en que Nacho Vidal fue detenido por una presunta agresión sexual en Enguera.",
+   "izq": "",
+   "der": "El Mundo destaca su condena previa por tráfico de drogas y el juicio pendiente.",
+   "co": "Todos informan de la detención de Nacho Vidal por una presunta agresión sexual.",
    "o": [
     "eldiario",
     "elpais",
@@ -81,77 +175,19 @@
    "ts": 1797437535
   },
   {
-   "id": "h3b02ca8954",
-   "c": "Internacional",
-   "min": 1,
-   "t": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez",
-   "l": "Los Estados miembros de la Unión Europea acuerdan extender tres semanas las sanciones contra Delcy Rodríguez. La decisión deja el asunto en manos del próximo Gobierno español.",
-   "e": [
-    "Las sanciones se prorrogan hasta el 31 de enero.",
-    "El Gobierno en funciones había pedido aplazar el asunto.",
-    "La decisión deja margen al futuro Gobierno de Feijóo."
-   ],
-   "izq": "elDiario.es subraya que el Gobierno en funciones pidió no abordar las sanciones hasta que haya un nuevo Ejecutivo.",
-   "der": "El Español y El Mundo destacan que Feijóo frenó el acuerdo impulsado por el Gobierno.",
-   "co": "Todos coinciden en que la UE prorrogó hasta el 31 de enero las sanciones contra Delcy Rodríguez.",
-   "o": [
-    "eldiario",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/ue-prorroga-sanciones-delcy-rodriguez-1tps_4485670/",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261216/ue-prorroga-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-feijoo/1003744496928_0.html",
-    "eldiario": "https://www.eldiario.es/internacional/ue-prorroga-31-enero-sanciones-delcy-rodriguez-pidio-feijoo_1_13740961.html"
-   },
-   "ts": 1797425418
-  },
-  {
-   "id": "h123c532135",
-   "c": "Política",
-   "min": 1,
-   "t": "La Fiscalía Europea pide levantar la inmunidad del eurodiputado Jorge Buxadé",
-   "l": "La Fiscalía Europea ha pedido al Parlamento Europeo que retire la inmunidad a Jorge Buxadé para poder investigarlo. Se le atribuyen irregularidades en contrataciones y el caso se examinará en la comisión jurídica.",
-   "e": [
-    "La Fiscalía Europea solicita levantar la inmunidad de Buxadé.",
-    "Se investigan presuntos fraude y malversación en dos contrataciones.",
-    "Vox defiende la inocencia del eurodiputado."
-   ],
-   "izq": "El País informa de la petición de la Fiscalía y de la defensa de Vox.",
-   "der": "El Confidencial y ABC recogen la petición sin añadir valoraciones propias.",
-   "co": "Todos coinciden en que la Fiscalía Europea pide retirar la inmunidad a Buxadé para investigarlo.",
-   "o": [
-    "elpais",
-    "elconfidencial",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
-    "abc": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
-   },
-   "ts": 1797438964
-  },
-  {
    "id": "h2138a0e2b8",
    "c": "Política",
    "min": 1,
-   "t": "Rajoy responde a la sentencia de la operación Kitchen y respeta el fallo",
-   "l": "Mariano Rajoy ha dicho que respeta la condena a Jorge Fernández Díaz en el caso Kitchen. Asegura que el procedimiento penal no ha terminado porque el fallo ha sido recurrido.",
+   "t": "Rajoy respeta la sentencia de Kitchen: las responsabilidades políticas ya se sustanciaron",
+   "l": "El expresidente Mariano Rajoy dice respetar la condena a Jorge Fernández Díaz en el caso Kitchen. Afirma que el procedimiento penal no ha terminado porque el fallo ha sido recurrido.",
    "e": [
-    "La Audiencia Nacional condena a Fernández Díaz en el caso Kitchen.",
-    "Rajoy dice respetar las decisiones judiciales.",
-    "La sentencia ha sido recurrida."
+    "Condena a Jorge Fernández Díaz en el caso Kitchen",
+    "La sentencia ha sido recurrida",
+    "El PSOE estudia presentar un recurso, según Europa Press"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Rajoy respeta la sentencia del caso Kitchen y que el procedimiento sigue abierto por los recursos.",
+   "co": "Todos recogen que Rajoy respeta la condena a Fernández Díaz.",
    "o": [
     "elespanol",
     "elmundo",
@@ -167,19 +203,73 @@
    "ts": 1797437383
   },
   {
+   "id": "h2e0ed08872",
+   "c": "Economía",
+   "min": 1,
+   "t": "La negociación del ERE de Plus Ultra acaba sin acuerdo con los sindicatos",
+   "l": "El periodo de consultas del ERE de Plus Ultra termina sin pacto con los sindicatos. La aerolínea prevé despedir a la plantilla y los sindicatos temen por las indemnizaciones.",
+   "e": [
+    "Sin acuerdo con los sindicatos",
+    "La compañía comunicará las medidas a partir del domingo",
+    "USO denuncia salarios de diciembre y variables de noviembre pendientes"
+   ],
+   "izq": "El País se centra en el temor a que no haya dinero para las indemnizaciones.",
+   "der": "The Objective destaca que los despidos serán sin indemnización.",
+   "co": "Todos coinciden en que el ERE termina sin acuerdo y con despidos previstos.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "theobjective"
+   ],
+   "links": {
+    "elpais": "https://cincodias.elpais.com/companias/2026-12-16/la-negociacion-del-ere-de-plus-ultra-concluye-sin-pacto-saldra-toda-la-plantilla-y-se-teme-por-las-indemnizaciones.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/empresas/plus-ultra-cierra-negociacion-ere-sin-acuerdo-con-los-sindicatos-preve-despedir-su-plantilla-sin-indemnizacion_7074381_0.html",
+    "theobjective": "https://theobjective.com/economia/2026-12-16/plus-ultra-cierra-ere-sin-acuerdo-preve-despidos-sin-indemnizacion/"
+   },
+   "ts": 1797439110
+  },
+  {
+   "id": "h3b02ca8954",
+   "c": "Internacional",
+   "min": 1,
+   "t": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez",
+   "l": "Los Estados de la UE acuerdan prorrogar tres semanas las sanciones contra Delcy Rodríguez. La decisión deja margen al nuevo Gobierno de España para pronunciarse.",
+   "e": [
+    "Prórroga hasta el 31 de enero",
+    "Las sanciones vencían el 10 de enero",
+    "Se produce mientras España prepara un cambio de Gobierno"
+   ],
+   "izq": "",
+   "der": "El Español subraya que Feijóo frenó el acuerdo impulsado por el Gobierno de Sánchez para levantar las sanciones.",
+   "co": "Todos informan de la prórroga de las sanciones hasta el 31 de enero.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/ue-prorroga-sanciones-delcy-rodriguez-1tps_4485670/",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261216/ue-prorroga-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-feijoo/1003744496928_0.html"
+   },
+   "ts": 1797424199
+  },
+  {
    "id": "h0b1e866187",
    "c": "Política",
    "min": 1,
-   "t": "Bruselas denuncia a España ante el TJUE por la temporalidad en el sector público",
-   "l": "La Comisión Europea llevará a España ante el Tribunal de Justicia de la UE por el abuso de la temporalidad en el sector público. Bruselas considera contraria a la normativa europea la situación de los empleados públicos interinos.",
+   "t": "Bruselas lleva a España ante el TJUE por la temporalidad en el sector público",
+   "l": "La Comisión Europea denuncia a España ante el Tribunal de Justicia de la UE por el abuso de la temporalidad en el sector público. Mundo indica que eleva dos expedientes abiertos contra España.",
    "e": [
-    "La Comisión Europea denuncia a España ante el TJUE.",
-    "La queja se centra en la temporalidad del sector público.",
-    "Bruselas considera que la normativa española es contraria a la europea."
+    "Denuncia ante el Tribunal de Justicia de la UE",
+    "Abuso de temporalidad en el sector público",
+    "El Español cifra en un millón los empleados públicos interinos"
    ],
    "izq": "",
-   "der": "El Español y El Mundo destacan el abuso de la temporalidad y el reiterado incumplimiento.",
-   "co": "Todos coinciden en que Bruselas denuncia a España por el abuso de la temporalidad en el sector público.",
+   "der": "El Español pone el foco en el fracaso del Gobierno de Sánchez para combatir la temporalidad.",
+   "co": "Todos recogen que Bruselas denuncia a España por la temporalidad en el sector público.",
    "o": [
     "lavanguardia",
     "elespanol",
@@ -195,45 +285,69 @@
    "ts": 1797436254
   },
   {
-   "id": "h2a11fd864f",
-   "c": "Sociedad",
+   "id": "h426599311c",
+   "c": "Deportes",
    "min": 1,
-   "t": "Muere un trabajador de 61 años en las obras de ampliación del Puerto de Valencia",
-   "l": "Un operario de 61 años ha muerto aplastado por rocas del material de relleno en las obras de la ampliación norte del Puerto de Valencia. Es el segundo fallecido en cuatro meses en esas obras.",
+   "t": "Mourinho descansa a varios titulares del Real Madrid para la Copa ante el Ávila",
+   "l": "El Real Madrid visita al Real Ávila el jueves en la Copa del Rey. Mourinho deja fuera a varios titulares, entre ellos Mbappé, Cucurella, Courtois y Bellingham.",
    "e": [
-    "El accidente ocurrió el lunes 14 de diciembre.",
-    "La víctima tenía 61 años.",
-    "Es el segundo muerto en cuatro meses en las obras."
+    "Partido de Copa del Rey en Ávila",
+    "No viajan Mbappé, Cucurella, Konaté, Courtois, Valverde y Bellingham",
+    "Mourinho responde con dureza al agente de Endrick"
    ],
-   "izq": "elDiario.es destaca que es el segundo trabajador fallecido en cuatro meses.",
+   "izq": "",
    "der": "",
-   "co": "Todos coinciden en que un trabajador de 61 años murió aplastado en las obras del Puerto de Valencia.",
+   "co": "Todos coinciden en que Mourinho prepara rotaciones para el partido de Copa ante el Ávila.",
    "o": [
-    "eldiario",
-    "elpais",
-    "20minutos"
+    "lavanguardia",
+    "marca",
+    "as"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/comunitat-valenciana/valencia/muere-trabajador-obras-ampliacion-norte-puerto-valencia-segundo-cuatro-meses_1_13740772.html",
-    "20minutos": "https://www.20minutos.es/comunidad-valenciana/valencia/muere-trabajador-aplastamiento-obras-nueva-terminal-puerto-valencia_7074336_0.html",
-    "elpais": "https://elpais.com/economia/2026-12-16/un-trabajador-de-61-anos-muere-aplastado-en-las-obras-en-la-ampliacion-del-puerto-de-valencia.html"
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/16/mourinho-lanza-agentes-endrick-le-dieran-tranquilidad-psicologica-igual-jugaba.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/real-madrid/20261216/11710179/mourinho-alerta-hay-tropiezo-traicione-grupo-llevara-cruz-pesada.html",
+    "as": "https://as.com/futbol/rotacion-masiva-para-avila-no-viajan-mbappe-cucurella-konate-bellingham-f202612-n/"
    },
-   "ts": 1797437831
+   "ts": 1797434004
+  },
+  {
+   "id": "h0666d532a8",
+   "c": "Deportes",
+   "min": 1,
+   "t": "La FIFA confirma el Mundial 2030 con 48 selecciones y ya tiene seis clasificadas",
+   "l": "La FIFA ha hecho oficial el formato del Mundial 2030 con 48 selecciones. Ya hay seis clasificadas, entre ellas España, Marruecos y Portugal, según AS.",
+   "e": [
+    "Formato de 48 selecciones",
+    "Seis clasificadas hasta ahora",
+    "La sede de la final aún no está definida"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el Mundial 2030 tendrá 48 selecciones y ya hay seis clasificadas.",
+   "o": [
+    "theobjective",
+    "as"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/deportes/futbol/mundial/2026-12-16/fifa-mundial-2030-48-equipos/",
+    "as": "https://as.com/futbol/internacional/oficial-mundial-con-48-equipos-y-ya-hay-6-clasificadas-f202612-n/"
+   },
+   "ts": 1797438907
   },
   {
    "id": "h9631b57a94",
    "c": "Economía",
    "min": 1,
-   "t": "El transporte por carretera suspende la huelga de Navidad y convoca paro desde el 15 de enero",
-   "l": "Los transportistas desconvocan la huelga de Navidad y anuncian un paro indefinido desde el 15 de enero. Reclaman coeficientes reductores para adelantar la jubilación en el sector.",
+   "t": "Transportistas suspenden la huelga de Navidad y convocan paro desde el 15 de enero",
+   "l": "El transporte por carretera suspende la huelga de los días 23 y 24 de diciembre. Convoca un paro indefinido desde el 15 de enero por la jubilación anticipada en el sector.",
    "e": [
-    "La huelga del 23 y 24 de diciembre queda suspendida.",
-    "El paro indefinido empieza el 15 de enero.",
-    "Reclaman coeficientes reductores para la jubilación anticipada."
+    "Huelga del 23 y 24 de diciembre suspendida",
+    "Paro indefinido desde el 15 de enero",
+    "Reclaman coeficientes reductores para adelantar la jubilación"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que la huelga de Navidad queda suspendida y el paro indefinido arranca el 15 de enero.",
+   "co": "Todos recogen la suspensión de la huelga de Navidad y el paro indefinido desde el 15 de enero.",
    "o": [
     "elespanol",
     "elmundo"
@@ -243,124 +357,6 @@
     "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/transporte-carretera-suspende-huelga-diciembre-convoca-paro-indefinido-enero/1003744497143_0.html"
    },
    "ts": 1797427442
-  },
-  {
-   "id": "h0666d532a8",
-   "c": "Deportes",
-   "min": 1,
-   "t": "La FIFA confirma el Mundial 2030 con 48 selecciones y seis ya clasificadas",
-   "l": "La FIFA ha hecho oficial el reparto de las 48 selecciones del Mundial 2030. Ya hay seis países clasificados, de los que 46 llegarán por vía directa y dos por repesca.",
-   "e": [
-    "El Mundial 2030 tendrá 48 selecciones.",
-    "Ya hay seis clasificadas, entre ellas España, Marruecos y Portugal.",
-    "Europa tendrá 16 plazas."
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que la FIFA ha confirmado 48 selecciones para el Mundial 2030 y seis clasificadas.",
-   "o": [
-    "theobjective",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/2026/12/16/fifa-reparto-48-selecciones-mundial-2030.html",
-    "theobjective": "https://theobjective.com/deportes/futbol/mundial/2026-12-16/fifa-mundial-2030-48-equipos/",
-    "as": "https://as.com/futbol/internacional/oficial-mundial-con-48-equipos-y-ya-hay-6-clasificadas-f202612-n/"
-   },
-   "ts": 1797438907
-  },
-  {
-   "id": "h2c36a24dd6",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Mourinho rota a sus titulares para el partido de Copa del Rey ante el Ávila",
-   "l": "Mourinho dejará fuera de viaje a varios titulares del Real Madrid para el partido de Copa del Rey en Ávila. El entrenador también ha lanzado un aviso al agente de Endrick.",
-   "e": [
-    "Mbappé, Cucurella, Konaté, Courtois, Valverde y Bellingham no viajarán a Ávila.",
-    "El partido de Copa es este jueves.",
-    "Mourinho critica al agente de Endrick."
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Mourinho prepara rotaciones para el partido de Copa ante el Ávila y en su aviso sobre Endrick.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/deportes/futbol/toque-atencion-mourinho-endrick-si-su-agente-le-da-tranquilidad-psicologica-mejor-jugaria-mas_7074322_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/real-madrid/20261216/11710179/mourinho-alerta-hay-tropiezo-traicione-grupo-llevara-cruz-pesada.html",
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/16/mourinho-reparte-descansos-dejara-seis-titulares-viajar-avila.html",
-    "as": "https://as.com/futbol/rotacion-masiva-para-avila-no-viajan-mbappe-cucurella-konate-bellingham-f202612-n/"
-   },
-   "ts": 1797434004
-  },
-  {
-   "id": "h430f59aaa7",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Maragall recibe colas de miles de personas en su capilla ardiente de Barcelona",
-   "l": "Miles de personas han acudido a despedir a Pasqual Maragall en la capilla ardiente instalada en el Palau de la Generalitat. Las colas superan los 600 metros.",
-   "e": [
-    "Las colas superan los 600 metros.",
-    "La capilla ardiente está en el Palau de la Generalitat.",
-    "Pedro Sánchez y otros cargos públicos han visitado la capilla."
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que miles de personas despiden a Maragall en Barcelona con largas colas.",
-   "o": [
-    "lavanguardia",
-    "elmundo",
-    "abc",
-    "larazon",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/catalunya/noticia-abre-capilla-ardiente-pasqual-maragall-palau-generalitat-20261216091939.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710102/ciudadania-da-ultimo-adios-pasqual-maragall-alcalde-excepcional-president-humanista.html",
-    "abc": "https://www.abc.es/espana/cataluna/sanchez-visita-capilla-ardiente-maragall-reivindica-labor-20261216145250-nt.html",
-    "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
-    "larazon": "https://www.larazon.es/cataluna/miles-catalanes-despiden-maragall-largas-colas-nos-has-hecho-orgullosos-ser-barceloneses_202612166b22b97248771250f67c082d.html"
-   },
-   "ts": 1797438435
-  },
-  {
-   "id": "h03eea1de63",
-   "c": "Política",
-   "min": 1,
-   "t": "Vox envía a Montse Lluís al traspaso de poderes con el Gobierno y el PP",
-   "l": "Vox confirma que acudirá a la reunión para el traspaso de poderes con Montserrat Lluís como representante. El partido aclara que no se compromete a entrar en el Gobierno.",
-   "e": [
-    "La reunión es este jueves en la Moncloa.",
-    "Montserrat Lluís representará a Vox.",
-    "Vox quiere hablar de un programa común."
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Vox enviará a Montserrat Lluís a la reunión del traspaso de poderes.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "europapress",
-    "as"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/montse-lluis-representante-vox-reunion-traspaso-de-poderes/",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22adcbfdddffff2a8b4572.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/vox-confirma-acudira-jueves-reunion-moncloa-traspaso-poderes-envia-montse-lluis/1003744497388_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/vox-elige-a-montse-lluis-mujer-de-maxima-confianza-de-abascal-para-el-traspaso-de-poderes-7506511/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "abc": "https://www.abc.es/espana/gobierno-pp-reuniran-jueves-primera-vez-avanzar-20261216135138-nt.html",
-    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-ultima-hora-de-la-negociacion-pp-vox-posibles-ministros-de-feijoo-f202612-d/"
-   },
-   "ts": 1797438662
   }
  ]
 }
