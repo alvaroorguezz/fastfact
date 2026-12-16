@@ -1,83 +1,55 @@
 {
- "actualizado": "2026-12-16T19:53:16+00:00",
+ "actualizado": "2026-12-16T20:09:09+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h153d92d5e0",
    "c": "Política",
-   "min": 1,
-   "t": "Ada Colau es designada portavoz del Frente Amplio en el Congreso",
-   "l": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso de los Diputados, según lo acordado en la primera reunión organizativa y política del grupo. En su intervención prometió no dar ni un minuto de tregua al PP.",
+   "min": 2,
+   "t": "Ada Colau será la portavoz del Frente Amplio en el Congreso",
+   "l": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso, según lo acordado en la primera reunión organizativa y política del grupo. En su intervención prometió no dar ni un minuto de tregua al PP.",
    "e": [
-    "Colau será portavoz del grupo Frente Amplio en el Congreso",
-    "Lo acordaron en la primera reunión organizativa y política del grupo",
-    "Prometió no dar ni un minuto de tregua a Feijóo"
+    "Colau será portavoz del Frente Amplio en el Congreso",
+    "El acuerdo se tomó en la primera reunión organizativa del grupo",
+    "Colau prometió oposición sin tregua a Feijóo"
    ],
-   "izq": "infoLibre y elDiario.es destacan el acuerdo de la reunión y la promesa de no dar tregua al PP.",
-   "der": "The Objective, ABC y Libertad Digital destacan la designación y la ofensiva de la nueva portavoz contra el Gobierno de Feijóo.",
+   "izq": "infoLibre y elDiario.es destacan la promesa de no dar ni un minuto de tregua a Feijóo.",
+   "der": "Libertad Digital la presenta como la figura para liderar la ofensiva contra el Gobierno de Feijóo, y ABC subraya la exigencia de los socios de no repetir la experiencia de Sumar.",
    "co": "Todos coinciden en que Colau será la portavoz del Frente Amplio en el Congreso.",
    "o": [
     "infolibre",
     "eldiario",
     "lavanguardia",
+    "elespanol",
     "theobjective",
     "abc",
-    "libertaddigital",
-    "europapress"
+    "libertaddigital"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
     "eldiario": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html",
     "infolibre": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
-    "abc": "https://www.abc.es/espana/ada-colau-portavoz-grupo-plurinacional-frente-amplio-20261216193655-nt.html",
+    "abc": "https://www.abc.es/espana/socios-colau-exigen-repetir-experiencia-sumar-quedarse-20261216011714-nt.html",
     "theobjective": "https://theobjective.com/espana/politica/2026-12-16/colau-portavoz-frente-amplio-congreso/",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/frente-amplio-nombra-portavoz-a-colau-para-liderar-la-ofensiva-contra-el-gobierno-de-feijoo-7506590/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/frente-amplio-nombra-portavoz-a-colau-para-liderar-la-ofensiva-contra-el-gobierno-de-feijoo-7506590/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/colau-anima-frente-amplio-ponerse-trabajar-psoe-descabezado-no-sabemos-va-rumbo/1003744495695_0.html"
    },
-   "ts": 1797449328
-  },
-  {
-   "id": "h123c532135",
-   "c": "Política",
-   "min": 1,
-   "t": "La Fiscalía Europea pide retirar la inmunidad del eurodiputado Jorge Buxadé",
-   "l": "La Fiscalía Europea contra el Fraude pide al Parlamento Europeo levantar la inmunidad de Jorge Buxadé, jefe de la delegación de Vox en la Eurocámara, para investigarlo. Vox defiende la inocencia del eurodiputado.",
-   "e": [
-    "La Fiscalía Europea pide levantar la inmunidad de Buxadé",
-    "La investigación se refiere a presunto fraude y malversación",
-    "Vox defiende la inocencia del eurodiputado"
-   ],
-   "izq": "infoLibre y El País se centran en la petición de la Fiscalía y en la defensa de Vox frente a la persecución.",
-   "der": "El Confidencial se centra en las irregularidades en dos contrataciones de colaboradores locales del partido.",
-   "co": "Todos coinciden en que la Fiscalía Europea pide retirar la inmunidad a Buxadé para investigarlo.",
-   "o": [
-    "infolibre",
-    "elpais",
-    "elconfidencial",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
-    "infolibre": "https://www.infolibre.es/politica/fiscalia-anti-fraude-ue-pide-retirar-inmunidad-jorge-buxade-investigarlo_1_2242845.html",
-    "elpais": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
-   },
-   "ts": 1797441847
+   "ts": 1797451343
   },
   {
    "id": "h1bdd283071",
    "c": "Mundo online",
-   "min": 2,
-   "t": "Aena sufre un ciberataque con filtración de datos de clientes y empleados",
-   "l": "Aena ha sufrido un acceso no autorizado de un agente externo que ha provocado la filtración de datos. La compañía ha informado a la Policía Nacional y a la Agencia Española de Protección de Datos y trabaja para determinar el alcance.",
+   "min": 1,
+   "t": "Un ciberataque a Aena expone datos de clientes y de repositorios internos",
+   "l": "Aena ha sufrido un acceso no autorizado por un agente externo que ha provocado la filtración de datos. El gestor aeroportuario ha informado a la Policía Nacional y a la Agencia Española de Protección de Datos, y aún no determina el alcance.",
    "e": [
-    "Acceso no autorizado de un agente externo y filtración de datos",
-    "Aena ha informado a la Policía y a la Agencia de Protección de Datos",
-    "El alcance y los colectivos afectados están por determinar"
+    "Acceso no autorizado de un agente externo a Aena",
+    "Filtración de información de repositorios documentales",
+    "Aena informa de que el alcance aún no está determinado"
    ],
-   "izq": "elDiario.es se limita a informar del acceso no autorizado y de la filtración sin valorar responsabilidades.",
-   "der": "El Mundo concreta que el hackeo robó datos identificativos y matrículas de clientes de Aena Parking.",
-   "co": "Todos coinciden en que Aena sufrió un acceso no autorizado con filtración de datos y que la investigación sigue abierta.",
+   "izq": "elDiario.es señala que la investigación sigue abierta sin determinar el volumen de datos ni los colectivos afectados.",
+   "der": "El Mundo concreta que se robaron datos identificativos y matrículas de clientes de Aena Parking.",
+   "co": "Todos coinciden en que Aena sufrió un ciberataque con filtración de datos y que la investigación continúa.",
    "o": [
     "eldiario",
     "20minutos",
@@ -100,74 +72,214 @@
    "id": "h6c874009c0",
    "c": "Economía",
    "min": 1,
-   "t": "El Banco de España pide a las entidades revisar sus actuaciones tras el ciberataque a Redsys",
-   "l": "El Banco de España reclama al sector que proteja a los clientes afectados por el ciberataque a las tarjetas y revise sus políticas. Pide valorar el bloqueo preventivo de tarjetas cuando haya riesgo significativo de fraude.",
+   "t": "El Banco de España pide a las entidades proteger a los clientes tras el ciberataque a Redsys",
+   "l": "El Banco de España ha emitido orientaciones al sector tras el ciberataque a las tarjetas gestionadas por Redsys. Pide informar con claridad a los clientes y valorar el bloqueo preventivo de tarjetas cuando haya riesgo significativo de fraude.",
    "e": [
-    "El supervisor reclama cambios en la información a los clientes",
-    "Propone valorar el bloqueo o sustitución preventiva de tarjetas",
-    "Pide orientaciones comunes para futuros incidentes de seguridad"
+    "El Banco de España emite orientaciones al sector",
+    "Pide informar a los clientes y revisar sus políticas",
+    "Sugiere valorar el bloqueo preventivo de tarjetas"
    ],
-   "izq": "",
+   "izq": "El País destaca que el supervisor exige seis medidas al sector.",
    "der": "",
-   "co": "Todos coinciden en que el Banco de España pide a las entidades proteger a los clientes tras el ciberataque a Redsys.",
+   "co": "Todos coinciden en que el Banco de España pide a las entidades informar y proteger a los clientes afectados.",
    "o": [
     "elpais",
     "20minutos",
-    "lavanguardia"
+    "lavanguardia",
+    "elmundo",
+    "theobjective"
    ],
    "links": {
     "lavanguardia": "https://www.lavanguardia.com/economia/20261216/11710369/banco-espana-pide-sector-revisen-actuaciones-ciberataque-tarjetas.html",
     "elpais": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-reclama-las-entidades-que-informen-protejan-los-clientes-afectados-por-ciberataque-redsys_7074500_0.html"
+    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-reclama-las-entidades-que-informen-protejan-los-clientes-afectados-por-ciberataque-redsys_7074500_0.html",
+    "theobjective": "https://theobjective.com/economia/2026-12-16/banco-espana-pide-banca-informar-proteger-cliente-ciberataque-redsys/",
+    "elmundo": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html"
    },
-   "ts": 1797448690
+   "ts": 1797450817
+  },
+  {
+   "id": "h0e1ab08a2e",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Cuatro cascos azules de la ONU mueren en Siria tras un ataque israelí",
+   "l": "Un bombardeo del Ejército israelí alcanzó una posición de la ONU en el sur de Siria y mató a cuatro cascos azules. Israel afirma que el impacto fue accidental y anuncia una investigación.",
+   "e": [
+    "Cuatro cascos azules muertos en el sur de Siria",
+    "Israel reconoce que el impacto fue accidental",
+    "Israel anuncia una investigación"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que un proyectil israelí impactó en una posición de la ONU en Siria y mató a cuatro cascos azules.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/internacional/noticia-ejercito-israeli-confirma-bombardeo-accidente-instalacion-onu-siria-20261216160326.html",
+    "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261216/israel-mata-cascos-azules-mision-onu-siria-impactar-accidentalmente-proyectil-base/1003744497428_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/israel-mata-por-accidente-a-tres-cascos-azules-en-el-sur-de-siria_4485940/",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html"
+   },
+   "ts": 1797450555
+  },
+  {
+   "id": "h33f617a75f",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Zelenski se ofrece a reunirse con Putin para negociar la paz en Ucrania",
+   "l": "El presidente ucraniano Volodímir Zelenski ha afirmado que está dispuesto a reunirse con Putin para negociar una salida a la guerra. Exige antes un alto el fuego total.",
+   "e": [
+    "Zelenski se ofrece a reunirse con Putin",
+    "Exige un alto el fuego total",
+    "Propone varios países para celebrar el encuentro"
+   ],
+   "izq": "",
+   "der": "Libertad Digital subraya que la reunión debería celebrarse en un país que no sea Rusia ni Bielorrusia.",
+   "co": "Todos coinciden en que Zelenski se ofrece a reunirse con Putin y exige un alto el fuego total.",
+   "o": [
+    "20minutos",
+    "theobjective",
+    "libertaddigital"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-16/zelenski-abre-la-puerta-a-reunirse-con-putin-para-negociar-la-paz-7506592/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "theobjective": "https://theobjective.com/internacional/2026-12-16/zelenski-reunirse-putin-negociar-paz-exige-alto-fuego-total/",
+    "20minutos": "https://www.20minutos.es/internacional/zelenski-se-abre-reunirse-con-putin-para-negociar-paz-ucrania-pero-exige-un-alto-fuego-total_7074506_0.html"
+   },
+   "ts": 1797448380
   },
   {
    "id": "h26b6eae89c",
    "c": "Economía",
-   "min": 2,
-   "t": "Repsol firma un nuevo acuerdo en Venezuela con las indias Reliance y ONGC Videsh",
-   "l": "Repsol se une a las indias Reliance y ONGC Videsh para asumir la operación del bloque Carabobo 1 en Venezuela. Según la empresa, el acuerdo le permitirá elevar la producción de crudo en un 50% en un año.",
+   "min": 1,
+   "t": "Repsol firma un nuevo acuerdo para producir crudo en Venezuela",
+   "l": "Repsol firma un contrato con PDVSA para operar el bloque Carabobo 1 junto a las indias ONGC Videsh y Reliance. La operación elevaría la producción hasta 210.000 barriles diarios.",
    "e": [
-    "Repsol opera el bloque Carabobo 1 junto a Reliance y ONGC Videsh",
-    "La empresa prevé elevar la producción un 50% en un año",
-    "El contrato lo formalizó la presidenta Delcy Rodríguez"
+    "Repsol opera el bloque Carabobo 1 con ONGC Videsh y Reliance",
+    "La producción podría llegar a 210.000 barriles diarios",
+    "Cada socio tendrá un tercio del bloque"
    ],
-   "izq": "El País se centra en el anuncio de la empresa y en el aumento de producción previsto.",
-   "der": "El Mundo y ABC relacionan el acuerdo con la tensión entre Delcy Rodríguez y Feijóo y con las sanciones.",
-   "co": "Todos coinciden en que Repsol firma un acuerdo con Reliance y ONGC Videsh para producir crudo en Venezuela.",
+   "izq": "",
+   "der": "El Mundo y Libertad Digital vinculan el acuerdo con el choque entre Delcy Rodríguez y Feijóo.",
+   "co": "Todos coinciden en que Repsol firma un nuevo acuerdo petrolero en Venezuela con ONGC Videsh y Reliance.",
    "o": [
-    "elpais",
     "lavanguardia",
     "elespanol",
     "elmundo",
     "theobjective",
-    "abc"
+    "abc",
+    "libertaddigital"
    ],
    "links": {
     "elespanol": "https://www.elespanol.com/invertia/empresas/energia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol/1003744497670_0.html",
     "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dbd1e9cf4a2a778b45aa.html",
-    "elpais": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html",
     "theobjective": "https://theobjective.com/internacional/2026-12-16/venezuela-acuerdo-petrolero-repsol/",
     "lavanguardia": "https://www.lavanguardia.com/dinero/20261216/11710396/repsol-reactiva-operacion-venezuela-incrementa-produccion-210-000-barriles-petroleo-dia.html",
-    "abc": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html"
+    "abc": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-16/repsol-firma-un-acuerdo-petrolifero-con-venezuela-a-pesar-de-las-amenazas-de-delcy-a-feijoo-7506632/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797447919
+   "ts": 1797450973
+  },
+  {
+   "id": "h3df3b32651",
+   "c": "Política",
+   "min": 1,
+   "t": "Condenan a 12 años de prisión al exministro Fernández Díaz por el caso Kitchen",
+   "l": "La Justicia ha condenado al exministro del Interior Jorge Fernández Díaz a 12 años de prisión por la trama del caso Kitchen. Rajoy ha respetado la sentencia.",
+   "e": [
+    "Condena de 12 años de prisión a Fernández Díaz",
+    "Caso Kitchen",
+    "Rajoy respeta la sentencia"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que la Justicia condena a 12 años de prisión a Fernández Díaz en el caso Kitchen.",
+   "o": [
+    "lavanguardia",
+    "theobjective",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710337/psoe-estudia-pedir-imputaciones-rajoy-cospedal-pp-fallo-caso-kitchen.html",
+    "abc": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
+    "theobjective": "https://theobjective.com/podcasts/objetivo-directo-podcast/podcast-objetivo-directo-kitchen-exministro-fernandez-diaz/"
+   },
+   "ts": 1797449034
+  },
+  {
+   "id": "h1d871a3dea",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El PSG gana su segunda Copa Intercontinental consecutiva ante el Mamelodi",
+   "l": "El PSG de Luis Enrique ha ganado 2-0 al Mamelodi Sundowns en la final de la Copa Intercontinental, con goles de Ferran Torres y Ndjantou. Es su segunda Intercontinental consecutiva.",
+   "e": [
+    "PSG gana 2-0 al Mamelodi Sundowns",
+    "Goles de Ferran Torres y Ndjantou",
+    "Segunda Intercontinental consecutiva"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el PSG gana la Copa Intercontinental 2-0 al Mamelodi Sundowns con goles de Ferran Torres y Ndjantou.",
+   "o": [
+    "lavanguardia",
+    "abc",
+    "libertaddigital",
+    "marca"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261216/11710357/psg-mamelodi-sundowns-copa-intercontinental-resumen-ferran-torres.html",
+    "abc": "https://www.abc.es/deportes/futbol/ferran-ndjantou-otorgan-intercontinental-psg-luis-enrique-20261216190409-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/el-psg-extiende-su-imperio-y-gana-su-segunda-copa-intercontinental-consecutiva-2-0-7506580/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "marca": "https://www.marca.com/futbol/copa-intercontinental/2026/12/16/luis-enrique-celebrado-victoria-intercontinental-alt-video.html"
+   },
+   "ts": 1797449148
+  },
+  {
+   "id": "ha436f9aaa9",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Detenido el actor porno Nacho Vidal por una presunta agresión sexual",
+   "l": "La Guardia Civil ha detenido en Enguera (Valencia) al actor Nacho Vidal por una supuesta violación en Gavá. Declarará el viernes ante el juez.",
+   "e": [
+    "Nacho Vidal detenido en Enguera (Valencia)",
+    "Denuncia por una supuesta agresión sexual en Gavá",
+    "Declarará ante el juez el viernes"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Nacho Vidal ha sido detenido por una presunta agresión sexual y que declarará ante el juez.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/reportajes/20261216/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual-enguera-valencia/1003744497376_0.html",
+    "abc": "https://www.abc.es/espana/comunidad-valenciana/detienen-nacho-vidal-presunto-delito-agresion-sexual-20261216163208-nt.html",
+    "elmundo": "https://www.elmundo.es/comunidad-valenciana/2026/12/16/6b22ac09fc6c8340638b45a8.html"
+   },
+   "ts": 1797447375
   },
   {
    "id": "h55ef2ffd89",
    "c": "Economía",
    "min": 1,
-   "t": "Rovi nombra consejera externa a Soraya Sáenz de Santamaría",
-   "l": "El consejo de administración de Rovi ha designado a Soraya Sáenz de Santamaría consejera externa independiente. Cubre la vacante dejada por la fallecida Fátima Báñez.",
+   "t": "Rovi nombra consejera a Soraya Sáenz de Santamaría tras la muerte de Fátima Báñez",
+   "l": "El consejo de administración de Rovi ha nombrado a Soraya Sáenz de Santamaría consejera externa independiente. Cubre la vacante dejada por la fallecida Fátima Báñez.",
    "e": [
-    "Soraya Sáenz de Santamaría entra como consejera externa independiente",
-    "Cubre la vacante de Fátima Báñez, fallecida",
-    "La abogada está vinculada a Cuatrecasas desde 2019"
+    "Soraya Sáenz de Santamaría, nueva consejera de Rovi",
+    "Cubre la vacante de Fátima Báñez",
+    "Nombramiento como consejera externa independiente"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Rovi nombra a Soraya Sáenz de Santamaría consejera para sustituir a Fátima Báñez.",
+   "co": "Todos coinciden en que Rovi nombra a Soraya Sáenz de Santamaría consejera independiente en sustitución de Fátima Báñez.",
    "o": [
     "elpais",
     "elespanol",
@@ -185,164 +297,58 @@
    "ts": 1797450039
   },
   {
-   "id": "h1edb3f2791",
+   "id": "h558502f518",
    "c": "Política",
-   "min": 2,
-   "t": "Condenado Jorge Fernández Díaz a 12 años de prisión en el caso Kitchen",
-   "l": "La Justicia ha impuesto 12 años de prisión al exministro del Interior Jorge Fernández Díaz en la trama del caso Kitchen. Mariano Rajoy ha dicho que respeta la sentencia.",
-   "e": [
-    "Fernández Díaz es condenado a 12 años de prisión",
-    "La sentencia corresponde al caso Kitchen",
-    "Rajoy afirma que respeta la sentencia"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en la condena de 12 años de prisión a Fernández Díaz en el caso Kitchen.",
-   "o": [
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html",
-    "abc": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
-    "theobjective": "https://theobjective.com/videos/espana/2026-12-16/caso-kitchen-justicia-sepulta-exministro-fernandez-diaz-objetivo-directo/"
-   },
-   "ts": 1797449034
-  },
-  {
-   "id": "h0e1ab08a2e",
-   "c": "Internacional",
    "min": 1,
-   "t": "Un ataque israelí mata a cuatro cascos azules de la ONU en el sur de Siria",
-   "l": "Un proyectil del Ejército israelí impactó en una base de la ONU en el sur de Siria y mató a cuatro cascos azules. Israel afirma que el impacto fue accidental y anuncia una investigación.",
+   "t": "Sánchez, Armengol y otros despiden a Pasqual Maragall en la capilla ardiente",
+   "l": "Pasqual Maragall ha recibido el homenaje de dirigentes políticos en la capilla ardiente instalada en el Palau de la Generalitat, con largas colas de ciudadanos. El Govern ha ampliado el horario de visitas.",
    "e": [
-    "Cuatro cascos azules de la ONU mueren en el sur de Siria",
-    "Israel dice que el impacto fue accidental",
-    "Anuncia una investigación del incidente"
+    "Capilla ardiente de Maragall en el Palau de la Generalitat",
+    "Sánchez y Armengol acuden a despedirle",
+    "El Govern amplía el horario de visitas"
    ],
    "izq": "",
-   "der": "El Confidencial, El Mundo y El Español destacan la versión del Ejército israelí y su petición de investigación.",
-   "co": "Todos coinciden en que cuatro cascos azules murieron tras un impacto israelí en Siria.",
+   "der": "El Mundo recoge las largas colas y las palabras de despedida de los asistentes.",
+   "co": "Todos coinciden en que la capilla ardiente de Maragall en Barcelona ha recibido gran afluencia y homenajes políticos.",
    "o": [
-    "elconfidencial",
-    "elespanol",
+    "lavanguardia",
     "elmundo",
+    "theobjective",
+    "libertaddigital",
     "europapress"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/internacional/noticia-ejercito-israeli-confirma-bombardeo-accidente-instalacion-onu-siria-20261216160326.html",
-    "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261216/israel-mata-cascos-azules-mision-onu-siria-impactar-accidentalmente-proyectil-base/1003744497428_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/israel-mata-por-accidente-a-tres-cascos-azules-en-el-sur-de-siria_4485940/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html"
+    "europapress": "https://www.europapress.es/catalunya/noticia-sanchez-elogia-maragall-afirma-compartir-vision-espana-plural-diversa-20261216145527.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710353/alarga-horario-capilla-ardiente-pasqual-maragall.html",
+    "libertaddigital": "https://www.libertaddigital.com/cataluna/2026-12-16/sanchez-rinde-homenaje-a-maragall-y-reivindica-su-vision-de-una-espana-plural-7506563/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/armengol-elogia-maragall-absolutamente-excepcional/",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html"
    },
-   "ts": 1797450469
+   "ts": 1797451201
   },
   {
-   "id": "h33f617a75f",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Zelenski se ofrece a reunirse con Putin para negociar la paz en Ucrania",
-   "l": "El presidente ucraniano afirma que está dispuesto a reunirse con Vladímir Putin para negociar una salida a la guerra. Exige antes un alto el fuego total.",
-   "e": [
-    "Zelenski se ofrece a reunirse con Putin",
-    "Exige un alto el fuego total",
-    "Propone celebrar la reunión en un país que no sea Rusia ni Bielorrusia"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Zelenski se ofrece a reunirse con Putin y exige un alto el fuego total.",
-   "o": [
-    "20minutos",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-16/zelenski-abre-la-puerta-a-reunirse-con-putin-para-negociar-la-paz-7506592/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "theobjective": "https://theobjective.com/internacional/2026-12-16/zelenski-reunirse-putin-negociar-paz-exige-alto-fuego-total/",
-    "20minutos": "https://www.20minutos.es/internacional/zelenski-se-abre-reunirse-con-putin-para-negociar-paz-ucrania-pero-exige-un-alto-fuego-total_7074506_0.html"
-   },
-   "ts": 1797448380
-  },
-  {
-   "id": "h1d871a3dea",
+   "id": "he3a8d3b014",
    "c": "Deportes",
    "min": 1,
-   "t": "El PSG gana su segunda Copa Intercontinental consecutiva ante el Mamelodi",
-   "l": "El PSG venció 2-0 al Mamelodi Sundowns en la final de la Copa Intercontinental, con goles de Ferran Torres y Ndjantou. Es su segunda Intercontinental consecutiva.",
+   "t": "El Alavés gana 2-0 al Girona en Montilivi con dos goles de Aleñá",
+   "l": "El Alavés ha pasado de ronda de la Copa del Rey al vencer 2-0 al Girona en Montilivi. Aleñá marcó los dos goles desde fuera del área.",
    "e": [
-    "El PSG gana 2-0 al Mamelodi Sundowns",
-    "Los goles son de Ferran Torres y Ndjantou",
-    "Es la segunda Copa Intercontinental consecutiva del PSG"
+    "Alavés gana 2-0 al Girona en Copa del Rey",
+    "Dos goles de Aleñá desde fuera del área",
+    "El Alavés pasa de ronda"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que el PSG se impuso 2-0 al Mamelodi Sundowns en la final.",
+   "co": "Todos coinciden en que Aleñá marcó dos goles y que el Alavés venció al Girona en la Copa del Rey.",
    "o": [
-    "20minutos",
-    "lavanguardia",
-    "abc",
-    "libertaddigital",
+    "as",
     "marca"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261216/11710357/psg-mamelodi-sundowns-copa-intercontinental-resumen-ferran-torres.html",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/ferran-decisivo-como-mundial-psg-vence-mamelodi-sundowns-sudafricano-se-corona-copa-intercontinental_7074475_0.html",
-    "abc": "https://www.abc.es/deportes/futbol/ferran-ndjantou-otorgan-intercontinental-psg-luis-enrique-20261216190409-nt.html",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/el-psg-extiende-su-imperio-y-gana-su-segunda-copa-intercontinental-consecutiva-2-0-7506580/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "marca": "https://www.marca.com/futbol/copa-intercontinental/2026/12/16/luis-enrique-celebrado-victoria-intercontinental-alt-video.html"
+    "as": "https://as.com/futbol/alena-se-gusta-en-montilivi-f202612-n/",
+    "marca": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/16/alena-vale-octavos-copa.html"
    },
-   "ts": 1797449148
-  },
-  {
-   "id": "h229b5729ac",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Huijsen sufre un esguince de rodilla y estará varias semanas de baja",
-   "l": "El defensa del Real Madrid Dean Huijsen sufre un esguince en el ligamento lateral externo de la rodilla derecha. Estará varias semanas de baja.",
-   "e": [
-    "Esguince en el ligamento lateral externo de la rodilla derecha",
-    "Lesión comunicada este miércoles",
-    "Estará varias semanas de baja"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Huijsen sufre un esguince en la rodilla derecha y estará de baja varias semanas.",
-   "o": [
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/deportes/liga/2026-12-16/huijsen-se-lesiona-la-rodilla-y-estara-varias-semanas-de-baja-7506555/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "theobjective": "https://theobjective.com/deportes/futbol/2026-12-16/huijsen-sufre-esguince-ligamento-lateral-externo-rodilla-derecha/"
-   },
-   "ts": 1797449671
-  },
-  {
-   "id": "ha436f9aaa9",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Detienen al actor porno Nacho Vidal por una presunta agresión sexual",
-   "l": "La Guardia Civil ha detenido en Enguera (Valencia) al actor porno Nacho Vidal por una presunta agresión sexual en Gavá. Declarará ante el juez el viernes.",
-   "e": [
-    "Nacho Vidal es detenido en Enguera (Valencia)",
-    "Se le acusa de una presunta agresión sexual en Gavá",
-    "Declarará ante el juez el viernes"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Nacho Vidal ha sido detenido por una presunta agresión sexual y que declarará el viernes.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "abc"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/reportajes/20261216/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual-enguera-valencia/1003744497376_0.html",
-    "abc": "https://www.abc.es/espana/comunidad-valenciana/detienen-nacho-vidal-presunto-delito-agresion-sexual-20261216163208-nt.html",
-    "elmundo": "https://www.elmundo.es/comunidad-valenciana/2026/12/16/6b22ac09fc6c8340638b45a8.html"
-   },
-   "ts": 1797447375
+   "ts": 1797451252
   }
  ]
 }
