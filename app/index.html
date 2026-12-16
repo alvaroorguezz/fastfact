@@ -284,7 +284,7 @@ function hoy(){
   `<div class="end"><p>${left} noticias pendientes. Aquí no hay scroll infinito: el resumen se termina.</p></div>`);
 }
 function medios(){
-  return `<div class="intro"><h2>¿Quién es quién?</h2><p>Dónde se sitúa cada periódico. Las agencias dan la noticia en bruto, sin línea editorial. Toca uno para ver su ficha.</p></div>
+  return `<div class="intro"><h2>¿Quién es quién?</h2><p>Dónde se sitúa cada periódico. Las agencias dan la noticia en bruto, sin línea editorial. Los deportivos no se sitúan en la escala política. Toca uno para ver su ficha.</p></div>
   <div class="mwrap"><div class="ends" style="padding:0 14px 8px"><span>Izquierda</span><span>Centro</span><span>Derecha</span></div><div class="mlist">${M.map(m=>`<button class="orow mrow" data-medio="${esc(m.id)}"><span><strong>${esc(m.n)}</strong><small>${esc(m.own)}</small></span><span class="pill">${esc(m.lab)}</span>${typeof m.pos==='number'?`<span class="spec" aria-hidden="true"><span style="left:${posOf(m.pos)}"></span></span>`:''}</button>`).join('')}</div>
   <p class="src">Posición aproximada en una escala de 0 (izquierda) a 10 (derecha), según cómo perciben a cada medio los encuestados en España. Fuente de referencia: <a href="https://reutersinstitute.politics.ox.ac.uk/es/digital-news-report/2025/espana">Reuters Institute, Digital News Report 2025 – España</a>.</p></div>`;
 }

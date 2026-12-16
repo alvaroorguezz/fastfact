@@ -179,7 +179,7 @@ ESQUEMA = {
 
 INSTRUCCIONES = f"""Eres el editor de FastFact, una app que resume la actualidad española para gente con poco tiempo y muestra cómo la cuenta cada periódico.
 
-Recibirás titulares y entradillas de varios medios. Cada línea lleva un identificador, el medio y su posición aproximada (izquierda, centro, derecha o agencia).
+Recibirás titulares y entradillas de varios medios. Cada línea lleva un identificador, el medio y su posición aproximada (izquierda, centro, derecha, agencia o deportivo).
 
 Tu trabajo:
 1. Agrupa las noticias que hablan del mismo hecho.
@@ -189,7 +189,7 @@ Tu trabajo:
    - categoria: una de las categorías permitidas. "Mundo online" es lo que pasa en internet y redes (plataformas, creadores, virales, bulos).
    - entradilla: dos frases con lo que ha pasado.
    - esencial: exactamente tres puntos breves con los datos clave.
-   - enfoque_izquierda y enfoque_derecha: en una frase, qué destacan los medios de cada lado según sus titulares. Cuenta solo los medios marcados como izquierda o derecha: las agencias y los de centro no pertenecen a ningún lado. Si no hay medios de un lado o no se aprecia diferencia, deja la cadena vacía.
+   - enfoque_izquierda y enfoque_derecha: en una frase, qué destacan los medios de cada lado según sus titulares. Cuenta solo los medios marcados como izquierda o derecha: las agencias, los deportivos y los de centro no pertenecen a ningún lado. Si no hay medios de un lado o no se aprecia diferencia, deja la cadena vacía.
    - coincidencias: una frase con lo que cuentan todos igual.
    - minutos: 1 si se entiende en un minuto, 2 si necesita más.
    - noticias: los identificadores de todas las noticias del grupo.
@@ -201,7 +201,7 @@ def pedir_a_la_ia(noticias: list[dict], medios: dict) -> dict:
 
     def lado(m: dict) -> str:
         if m.get("pos") is None:
-            return "agencia"
+            return "deportivo" if m.get("tipo") == "deportivo" else "agencia"
         return "izquierda" if m["pos"] < 4.5 else "derecha" if m["pos"] > 5.5 else "centro"
 
     lineas = [
