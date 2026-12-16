@@ -1,115 +1,84 @@
 {
- "actualizado": "2026-12-16T19:08:23+00:00",
+ "actualizado": "2026-12-16T19:23:08+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h1edb3f2791",
-   "c": "Política",
-   "min": 2,
-   "t": "La Justicia condena a 12 años de prisión al exministro Fernández Díaz en el caso Kitchen",
-   "l": "La Justicia ha impuesto 12 años de prisión al exministro del Interior Jorge Fernández Díaz por la trama Kitchen. Rajoy afirma que respeta la sentencia, y el PSOE estudia pedir la imputación de Rajoy y Cospedal.",
-   "e": [
-    "Condena de 12 años de prisión para Jorge Fernández Díaz",
-    "Rajoy asegura que respeta la sentencia",
-    "El PSOE estudia pedir la imputación de Rajoy y Cospedal"
-   ],
-   "izq": "elDiario.es se centra en la petición del PSOE de investigar a Rajoy y Cospedal.",
-   "der": "ABC y The Objective destacan la condena y la reacción de Rajoy.",
-   "co": "Coinciden en que la sentencia condena a Fernández Díaz a 12 años de prisión.",
-   "o": [
-    "eldiario",
-    "lavanguardia",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
-    "eldiario": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710337/psoe-estudia-pedir-imputaciones-rajoy-cospedal-pp-fallo-caso-kitchen.html",
-    "theobjective": "https://theobjective.com/espana/2026-12-16/objetivo-directo-kitchen-exministro-fernandez-diaz/",
-    "abc": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html"
-   },
-   "ts": 1797447215
-  },
-  {
-   "id": "h3dbc2bfd77",
+   "id": "h153d92d5e0",
    "c": "Política",
    "min": 1,
    "t": "Ada Colau será la portavoz del Frente Amplio en el Congreso",
-   "l": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso, según lo acordado en la primera reunión del grupo. Promete no dar 'ni un minuto de tregua' al PP de Feijóo.",
+   "l": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso de los Diputados, según lo acordado en la primera reunión organizativa del grupo. Colau ha prometido no dar 'ni un minuto de tregua' al PP.",
    "e": [
-    "Designada en la primera reunión organizativa del grupo",
-    "Promete una oposición sin tregua a Feijóo",
-    "Vincula al futuro Gobierno con el caso Kitchen"
+    "Colau será portavoz del Frente Amplio en el Congreso",
+    "El acuerdo se alcanzó en la primera reunión organizativa del grupo",
+    "Colau anuncia una oposición sin tregua a Feijóo"
    ],
-   "izq": "infoLibre y elDiario.es informan de su designación y de su promesa de no dar tregua al PP.",
-   "der": "ABC y The Objective destacan la acusación de Colau a Feijóo de liderar el Gobierno de la Kitchen.",
-   "co": "Todos recogen que Colau será portavoz y que promete una oposición sin tregua.",
+   "izq": "infoLibre y elDiario.es destacan la promesa de oposición firme y los reproches de Colau al PP por la sentencia del caso Kitchen.",
+   "der": "ABC y The Objective informan de la designación y de que los socios exigen no repetir la experiencia de Sumar para seguir en la coalición.",
+   "co": "Todos coinciden en que Colau será la portavoz del Frente Amplio en el Congreso.",
    "o": [
     "infolibre",
     "eldiario",
     "lavanguardia",
     "theobjective",
-    "abc",
-    "europapress"
+    "abc"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/colau-feijoo-liderar-gobierno-kitchen-oposicion-sin-tregua/",
     "eldiario": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html",
     "infolibre": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
-    "abc": "https://www.abc.es/espana/ada-colau-portavoz-grupo-plurinacional-frente-amplio-20261216193655-nt.html"
+    "abc": "https://www.abc.es/espana/ada-colau-portavoz-grupo-plurinacional-frente-amplio-20261216193655-nt.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/colau-portavoz-frente-amplio-congreso/"
    },
-   "ts": 1797447051
+   "ts": 1797448452
   },
   {
-   "id": "h123c532135",
-   "c": "Política",
+   "id": "h1bdd283071",
+   "c": "Sociedad",
    "min": 1,
-   "t": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé para investigarlo",
-   "l": "La Fiscalía Europea contra el Fraude pide al Parlamento Europeo retirar la inmunidad del jefe de la delegación de Vox en la Eurocámara. La petición se relaciona con irregularidades en dos contrataciones, y Vox defiende la inocencia del eurodiputado.",
+   "t": "Un ciberataque a Aena expone datos y la empresa investiga su alcance",
+   "l": "Aena ha detectado un acceso no autorizado a sus sistemas y la filtración de información de varios repositorios documentales. La compañía asegura que la operativa de sus aeropuertos en España no se ha visto afectada.",
    "e": [
-    "Solicitud al Parlamento Europeo para retirar la inmunidad",
-    "Investigación relacionada con contratos de colaboradores locales",
-    "Vox defiende la inocencia de Buxadé"
+    "Aena detectó un acceso no autorizado a sus datos el 14 de diciembre",
+    "Se han filtrado documentos de diferentes repositorios internos",
+    "La operativa aeroportuaria en España no se vio afectada"
    ],
-   "izq": "infoLibre y El País informan de la petición; El País recoge la defensa de Vox, que la atribuye a la persecución de Sánchez.",
-   "der": "El Confidencial y ABC se centran en las irregularidades en dos contrataciones.",
-   "co": "Todos cuentan que la Fiscalía Europea pide retirar la inmunidad a Buxadé.",
+   "izq": "",
+   "der": "The Objective y ABC hablan de filtración de información interna; El Español subraya que no se puede determinar el volumen de datos ni de colectivos afectados.",
+   "co": "Todos coinciden en que Aena sufrió un ciberataque con robo o filtración de datos.",
    "o": [
-    "infolibre",
-    "elpais",
-    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "theobjective",
     "abc",
-    "europapress"
+    "larazon"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
-    "infolibre": "https://www.infolibre.es/politica/fiscalia-anti-fraude-ue-pide-retirar-inmunidad-jorge-buxade-investigarlo_1_2242845.html",
-    "elpais": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
-    "abc": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html"
+    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
+    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html",
+    "larazon": "https://www.larazon.es/economia/aena-informa-de-que-detecto-un-acceso-no-autorizado-externo-a-sus-datos_202612166b22e147182d56027db2f861.html",
+    "theobjective": "https://theobjective.com/economia/2026-12-16/aena-sufre-ciberataque-provoca-filtracion-informacion-interna/",
+    "abc": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html"
    },
-   "ts": 1797444288
+   "ts": 1797448366
   },
   {
    "id": "h26b6eae89c",
    "c": "Economía",
-   "min": 1,
-   "t": "Repsol firma un nuevo acuerdo en Venezuela con las indias Reliance y ONGC Videsh",
-   "l": "Repsol, junto a Reliance y ONGC Videsh, reactivará la operación del bloque Carabobo en Venezuela. Los socios podrán invertir, extraer y comercializar crudo, con un incremento de producción de hasta 210.000 barriles diarios.",
+   "min": 2,
+   "t": "Repsol firma un nuevo acuerdo con Venezuela para elevar su producción de crudo",
+   "l": "Repsol se une a Reliance y ONGC Videsh para reactivar la operación del bloque Carabobo 1 en Venezuela. La petrolera prevé elevar la producción bruta de crudo en el país un 50% en un año.",
    "e": [
-    "Acuerdo sobre el bloque Carabobo",
-    "Producción de hasta 210.000 barriles diarios",
-    "Contrato formalizado por la presidenta Delcy Rodríguez"
+    "Acuerdo con las indias Reliance y ONGC Videsh",
+    "Bloque Carabobo 1 en la Faja Petrolífera del Orinoco",
+    "Producción de hasta 210.000 barriles diarios según algunos medios"
    ],
-   "izq": "El País destaca el aumento de producción previsto, de hasta 210.000 barriles diarios.",
-   "der": "El Mundo lo enmarca en el choque con Feijóo y ABC en la tensión por las sanciones.",
-   "co": "Todos coinciden en que Repsol firma un acuerdo para reactivar el bloque Carabobo con Reliance y ONGC.",
+   "izq": "El País se centra en el objetivo de elevar la producción un 50% en un año y triplicarla en tres.",
+   "der": "El Mundo y ABC enmarcan el acuerdo en la tensión entre Delcy Rodríguez y Feijóo y en las sanciones.",
+   "co": "Todos coinciden en que Repsol firma un acuerdo para reactivar su producción de crudo en Venezuela con Reliance y ONGC Videsh.",
    "o": [
     "elpais",
+    "lavanguardia",
     "elespanol",
     "elmundo",
     "theobjective",
@@ -121,60 +90,32 @@
     "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dbd1e9cf4a2a778b45aa.html",
     "elpais": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html",
     "theobjective": "https://theobjective.com/internacional/2026-12-16/venezuela-acuerdo-petrolero-repsol/",
-    "abc": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html",
-    "larazon": "https://www.larazon.es/economia/repsol-firma-un-nuevo-acuerdo-con-venezuela-para-reforzar-su-actividad-en-el-pais_202612166b22dfc7a7447d0a78c431ee.html"
+    "lavanguardia": "https://www.lavanguardia.com/dinero/20261216/11710396/repsol-reactiva-operacion-venezuela-incrementa-produccion-210-000-barriles-petroleo-dia.html",
+    "larazon": "https://www.larazon.es/economia/repsol-firma-un-nuevo-acuerdo-con-venezuela-para-reforzar-su-actividad-en-el-pais_202612166b22dfc7a7447d0a78c431ee.html",
+    "abc": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html"
    },
-   "ts": 1797447775
-  },
-  {
-   "id": "h3b02ca8954",
-   "c": "Internacional",
-   "min": 1,
-   "t": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez",
-   "l": "Los Estados de la UE han acordado prorrogar tres semanas las sanciones contra Delcy Rodríguez, a la espera del nuevo Gobierno español. La decisión llega mientras Caracas libera a varios presos políticos.",
-   "e": [
-    "Prórroga de las sanciones hasta el 31 de enero",
-    "Decisión a la espera del nuevo Gobierno español",
-    "Liberación de varios presos políticos en Venezuela"
-   ],
-   "izq": "",
-   "der": "El Español atribuye a Feijóo el freno del acuerdo impulsado por el Gobierno de Sánchez.",
-   "co": "Todos recogen la prórroga de las sanciones hasta el 31 de enero.",
-   "o": [
-    "elconfidencial",
-    "elespanol",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/ue-prorroga-sanciones-delcy-rodriguez-1tps_4485670/",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261216/ue-prorroga-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-feijoo/1003744496928_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-16/ue-celebra-indultos-venezuela-pide-liberacion-todos-presos-politicos/",
-    "abc": "https://www.abc.es/internacional/ue-acuerda-prorrogar-enero-sanciones-delcy-rodriguez-20261216130812-nt.html"
-   },
-   "ts": 1797444869
+   "ts": 1797447919
   },
   {
    "id": "h0e1ab08a2e",
    "c": "Internacional",
    "min": 1,
-   "t": "Un bombardeo israelí alcanza una base de la ONU en Siria y mata a cascos azules",
-   "l": "El Ejército de Israel reconoce que un proyectil impactó por accidente en una posición de Naciones Unidas en Siria. El suceso ha causado muertos y heridos entre los cascos azules.",
+   "t": "Israel mata a cuatro cascos azules de la ONU en Siria en un ataque accidental",
+   "l": "Un proyectil del Ejército israelí impactó por error en una posición de la ONU en el sur de Siria y causó la muerte de cuatro o tres cascos azules, según el medio. Israel anuncia una investigación exhaustiva.",
    "e": [
-    "Impacto calificado de accidental por el Ejército israelí",
-    "Varios cascos azules muertos y heridos",
-    "Investigación anunciada por Israel"
+    "Impacto accidental en una base de la ONU en el sur de Siria",
+    "Israel anuncia una investigación exhaustiva",
+    "Heridos trasladados a un hospital"
    ],
    "izq": "",
-   "der": "El Español destaca que el Ejército califica el suceso de grave y anuncia una investigación exhaustiva.",
-   "co": "Todos recogen que Israel reconoce un impacto accidental contra una posición de la ONU en Siria.",
+   "der": "El Confidencial, El Español y La Razón recogen la versión israelí de que el impacto fue involuntario y la promesa de investigar.",
+   "co": "Todos coinciden en que un ataque israelí alcanzó a fuerzas de la ONU en Siria y que Israel habla de error.",
    "o": [
     "elconfidencial",
     "elespanol",
     "elmundo",
     "theobjective",
+    "larazon",
     "europapress"
    ],
    "links": {
@@ -182,24 +123,143 @@
     "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261216/israel-mata-cascos-azules-mision-onu-siria-impactar-accidentalmente-proyectil-base/1003744497428_0.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/israel-mata-por-accidente-a-tres-cascos-azules-en-el-sur-de-siria_4485940/",
     "theobjective": "https://theobjective.com/internacional/2026-12-16/eeuu-ataque-accidental-israel-onu/",
+    "larazon": "https://www.larazon.es/internacional/eisenkot-afronta-primera-crisis-diplomatica-muerte-cuatro-cascos-azules-fuego-israeli_202612166b22e314182d56027db2f947.html",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html"
    },
-   "ts": 1797443608
+   "ts": 1797448709
+  },
+  {
+   "id": "h3b02ca8954",
+   "c": "Internacional",
+   "min": 1,
+   "t": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez",
+   "l": "Los Estados miembros de la UE acuerdan prorrogar tres semanas las sanciones contra Delcy Rodríguez. La decisión espera al nuevo Gobierno en España.",
+   "e": [
+    "Prórroga de las sanciones hasta el 31 de enero",
+    "La decisión espera al nuevo Gobierno español",
+    "Caracas libera a varios presos políticos"
+   ],
+   "izq": "",
+   "der": "El Español atribuye el aplazamiento a que Feijóo frenó el acuerdo impulsado por el Gobierno de Sánchez.",
+   "co": "Todos coinciden en que la UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/ue-prorroga-sanciones-delcy-rodriguez-1tps_4485670/",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261216/ue-prorroga-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-feijoo/1003744496928_0.html",
+    "abc": "https://www.abc.es/internacional/ue-acuerda-prorrogar-enero-sanciones-delcy-rodriguez-20261216130812-nt.html"
+   },
+   "ts": 1797444869
+  },
+  {
+   "id": "h1d871a3dea",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El PSG gana la Copa Intercontinental al Mamelodi Sundowns por 2-0",
+   "l": "El PSG de Luis Enrique se proclamó campeón de la Copa Intercontinental tras vencer 2-0 al Mamelodi Sundowns. Los goles fueron de Ferran Torres y Ndjantou.",
+   "e": [
+    "Resultado final 2-0 ante el Mamelodi Sundowns",
+    "Goles de Ferran Torres y Ndjantou",
+    "Segunda Intercontinental consecutiva del PSG"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en el resultado 2-0, los goles de Ferran Torres y Ndjantou y el título para el PSG.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "theobjective",
+    "abc",
+    "libertaddigital",
+    "marca"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/copa-intercontinental/cronica/2026/12/16/ferran-alumbra-psg-epoca-repite-campeon-intercontinental.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261216/11710357/psg-mamelodi-sundowns-copa-intercontinental-resumen-ferran-torres.html",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/ferran-decisivo-como-mundial-psg-vence-mamelodi-sundowns-sudafricano-se-corona-copa-intercontinental_7074475_0.html",
+    "theobjective": "https://theobjective.com/deportes/futbol/2026-12-16/psg-segunda-intercontinental-consecutiva-gol-ferran-torres/",
+    "abc": "https://www.abc.es/deportes/futbol/ferran-ndjantou-otorgan-intercontinental-psg-luis-enrique-20261216190409-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/el-psg-extiende-su-imperio-y-gana-su-segunda-copa-intercontinental-consecutiva-2-0-7506580/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797446198
+  },
+  {
+   "id": "h1edb3f2791",
+   "c": "Política",
+   "min": 2,
+   "t": "Condenan a Fernández Díaz en el caso Kitchen y el PSOE estudia imputar a Rajoy",
+   "l": "La Justicia ha condenado al exministro del Interior Jorge Fernández Díaz en el caso Kitchen. El PSOE estudia pedir la imputación de Rajoy y Cospedal a partir del último atestado del caso Villarejo.",
+   "e": [
+    "Condena a Jorge Fernández Díaz en el caso Kitchen",
+    "Rajoy dice que respeta la sentencia",
+    "El PSOE estudia pedir imputar a Rajoy y Cospedal"
+   ],
+   "izq": "elDiario.es y La Vanguardia recogen que el PSOE estudia pedir la imputación de Rajoy y Cospedal, y su denuncia de corrupción sistémica del PP.",
+   "der": "ABC recoge la reacción de Rajoy, que respeta las sentencias.",
+   "co": "Todos coinciden en la condena a Fernández Díaz en el caso Kitchen y en que el PSOE estudia pedir imputaciones.",
+   "o": [
+    "eldiario",
+    "lavanguardia",
+    "theobjective",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
+    "eldiario": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710337/psoe-estudia-pedir-imputaciones-rajoy-cospedal-pp-fallo-caso-kitchen.html",
+    "abc": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
+    "theobjective": "https://theobjective.com/videos/espana/2026-12-16/caso-kitchen-justicia-sepulta-exministro-fernandez-diaz-objetivo-directo/"
+   },
+   "ts": 1797447215
+  },
+  {
+   "id": "h123c532135",
+   "c": "Política",
+   "min": 2,
+   "t": "La Fiscalía Europea pide retirar la inmunidad de Jorge Buxadé",
+   "l": "La Fiscalía Europea contra el Fraude pide al Parlamento Europeo levantar la inmunidad del jefe de la delegación de Vox en la Eurocámara. La investigación se refiere a presuntos fraude y malversación.",
+   "e": [
+    "Petición de la Fiscalía Europea (EPPO) al Parlamento Europeo",
+    "Investigación por irregularidades en contrataciones",
+    "Metsola dice que la comisión jurídica examinará el caso"
+   ],
+   "izq": "El País recoge que Vox defiende la inocencia de Buxadé y habla de persecución de Sánchez al partido.",
+   "der": "El Confidencial detalla que la investigación afecta a contratos de colaboradores locales de la formación.",
+   "co": "Todos coinciden en que la Fiscalía Europea pide levantar la inmunidad de Buxadé para investigarlo.",
+   "o": [
+    "infolibre",
+    "elpais",
+    "elconfidencial",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
+    "infolibre": "https://www.infolibre.es/politica/fiscalia-anti-fraude-ue-pide-retirar-inmunidad-jorge-buxade-investigarlo_1_2242845.html",
+    "elpais": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
+   },
+   "ts": 1797441847
   },
   {
    "id": "h065a88904d",
    "c": "Economía",
    "min": 1,
-   "t": "Rovi nombra consejera a Soraya Sáenz de Santamaría en sustitución de Fátima Báñez",
-   "l": "El consejo de Rovi ha designado por cooptación a Soraya Sáenz de Santamaría como consejera externa independiente. Cubre la vacante dejada por la fallecida Fátima Báñez.",
+   "t": "Rovi nombra consejera a Soraya Sáenz de Santamaría en sustitución de Báñez",
+   "l": "El consejo de Rovi ha nombrado por cooptación a Soraya Sáenz de Santamaría como consejera externa independiente. Cubre la vacante dejada por la fallecida Fátima Báñez.",
    "e": [
-    "Nombramiento por cooptación",
-    "Sustituye a Fátima Báñez, fallecida",
-    "Abogada de Cuatrecasas desde 2019"
+    "Nombramiento por cooptación como consejera externa independiente",
+    "Cubre la vacante de Fátima Báñez",
+    "Sáenz de Santamaría es exvicepresidenta del Gobierno"
    ],
-   "izq": "El País subraya su trayectoria en Cuatrecasas y en el consejo de Moeve.",
+   "izq": "",
    "der": "",
-   "co": "Todos cuentan que Sáenz de Santamaría entra en el consejo de Rovi en lugar de Fátima Báñez.",
+   "co": "Todos coinciden en que Rovi nombra a Soraya Sáenz de Santamaría consejera para cubrir la vacante de Fátima Báñez.",
    "o": [
     "elpais",
     "20minutos",
@@ -221,110 +281,54 @@
    "ts": 1797446832
   },
   {
-   "id": "h1bdd283071",
-   "c": "Mundo online",
+   "id": "ha436f9aaa9",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Aena detecta un ciberataque a sus datos y trabaja para determinar su alcance",
-   "l": "Aena ha detectado un ataque informático a sus datos el pasado 14 de diciembre. Ha informado a la Policía Nacional y a la Agencia Española de Protección de Datos.",
+   "t": "Detienen al actor porno Nacho Vidal por una presunta agresión sexual",
+   "l": "La Guardia Civil ha detenido en Valencia al actor porno Nacho Vidal por una supuesta agresión sexual en Gavá. Declarará ante el juez el viernes.",
    "e": [
-    "Ataque detectado el 14 de diciembre",
-    "Aviso a la Policía y a la Agencia de Protección de Datos",
-    "Volumen y colectivos afectados sin determinar"
+    "Detención en Enguera (Valencia)",
+    "Presunta agresión sexual en Gavá",
+    "Declarará ante el juez el viernes"
    ],
    "izq": "",
-   "der": "El Español pone el foco en que no se puede determinar el volumen de datos; El Mundo, en que la operativa no se vio afectada.",
-   "co": "Ambos cuentan que Aena ha sufrido un ataque informático que afecta a sus datos.",
+   "der": "El Mundo recuerda que fue condenado en abril por tráfico de drogas y tiene pendiente otro juicio por homicidio imprudente.",
+   "co": "Todos coinciden en la detención de Nacho Vidal por una presunta agresión sexual en Gavá.",
    "o": [
     "elespanol",
-    "elmundo"
+    "elmundo",
+    "abc"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html"
+    "elespanol": "https://www.elespanol.com/reportajes/20261216/detenido-actor-porno-nacho-vidal-supuesta-agresion-sexual-enguera-valencia/1003744497376_0.html",
+    "abc": "https://www.abc.es/espana/comunidad-valenciana/detienen-nacho-vidal-presunto-delito-agresion-sexual-20261216163208-nt.html",
+    "elmundo": "https://www.elmundo.es/comunidad-valenciana/2026/12/16/6b22ac09fc6c8340638b45a8.html"
    },
-   "ts": 1797447443
+   "ts": 1797447375
   },
   {
-   "id": "h1005086c0b",
+   "id": "h6c874009c0",
    "c": "Economía",
    "min": 1,
-   "t": "La UE e India firman un acuerdo comercial que eliminará aranceles por 4.000 millones",
-   "l": "La Unión Europea e India han firmado en Bruselas un Acuerdo de Libre Comercio que ambas partes consideran histórico. Beneficiará a 2.000 millones de personas.",
+   "t": "El Banco de España pide a las entidades revisar sus actuaciones tras el ciberataque",
+   "l": "El Banco de España exige seis medidas al sector tras el ciberataque a las tarjetas. Reclama cambios en la información a los clientes y una revisión de las políticas.",
    "e": [
-    "Firma en Bruselas",
-    "Beneficia a 2.000 millones de personas",
-    "Elimina aranceles por valor de 4.000 millones de euros"
-   ],
-   "izq": "",
-   "der": "The Objective lo presenta como una alianza para hacer frente a Trump y China.",
-   "co": "Ambos cuentan que UE e India sellan un acuerdo comercial que califican de histórico.",
-   "o": [
-    "lavanguardia",
-    "theobjective"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261216/11710328/ue-e-india-ratifican-madre-todos-acuerdos-comerciales.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-16/europa-india-alianza-comercial-historica-hacer-frente-trump-china/"
-   },
-   "ts": 1797441767
-  },
-  {
-   "id": "h1d871a3dea",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El PSG vence 2-0 al Mamelodi Sundowns y gana la Copa Intercontinental",
-   "l": "El París Saint-Germain ha ganado la Copa Intercontinental al Mamelodi Sundowns con goles de Ferran Torres y Quentin Ndjantou. Es su segunda Intercontinental consecutiva.",
-   "e": [
-    "Resultado final de 2-0",
-    "Goles de Ferran Torres y Ndjantou",
-    "Segunda Intercontinental consecutiva para el PSG"
+    "Seis medidas exigidas al sector",
+    "Cambios en la información a los clientes",
+    "Orientaciones para futuros incidentes como el de Redsys"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos recogen la victoria del PSG por 2-0 con goles de Ferran Torres y Ndjantou.",
+   "co": "Todos coinciden en que el Banco de España pide al sector revisar sus actuaciones tras el ciberataque a las tarjetas.",
    "o": [
-    "20minutos",
-    "lavanguardia",
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "marca",
-    "as"
+    "elpais",
+    "lavanguardia"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/copa-intercontinental/cronica/2026/12/16/ferran-alumbra-psg-epoca-repite-campeon-intercontinental.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261216/11710357/psg-mamelodi-sundowns-copa-intercontinental-resumen-ferran-torres.html",
-    "as": "https://as.com/futbol/internacional/historico-ferran-f202612-n/",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/ferran-decisivo-como-mundial-psg-vence-mamelodi-sundowns-sudafricano-se-corona-copa-intercontinental_7074475_0.html",
-    "theobjective": "https://theobjective.com/deportes/futbol/2026-12-16/psg-segunda-intercontinental-consecutiva-gol-ferran-torres/",
-    "abc": "https://www.abc.es/deportes/futbol/ferran-ndjantou-otorgan-intercontinental-psg-luis-enrique-20261216190409-nt.html",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/el-psg-extiende-su-imperio-y-gana-su-segunda-copa-intercontinental-consecutiva-2-0-7506580/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261216/11710369/banco-espana-pide-sector-revisen-actuaciones-ciberataque-tarjetas.html",
+    "elpais": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html"
    },
-   "ts": 1797446198
-  },
-  {
-   "id": "h93edbcf000",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Cristiano Ronaldo marca un doblete y se queda a nueve goles de los 1.000",
-   "l": "Cristiano Ronaldo ha marcado un doblete con Al Nassr y suma 991 goles, según AS. MARCA destaca que su equipo aventaja en tres puntos a Al Hilal.",
-   "e": [
-    "Doblete de Cristiano Ronaldo",
-    "991 goles según AS",
-    "Al Nassr aventaja en tres puntos a Al Hilal"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos coinciden en el doblete y en que el portugués se acerca a los 1.000 goles.",
-   "o": [
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/liga-arabia-saudi/cronica/2026/12/16/doblete-cristiano-ronaldo-991-goles-liderato-nassr.html",
-    "as": "https://as.com/futbol/internacional/cristiano-lo-va-a-conseguir-f202612-n/"
-   },
-   "ts": 1797445966
+   "ts": 1797446342
   }
  ]
 }
