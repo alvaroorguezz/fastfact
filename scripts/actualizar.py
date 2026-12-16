@@ -8,6 +8,7 @@
 
 Variables de entorno:
   ANTHROPIC_API_KEY   clave de la API de Claude (secreto de GitHub).
+  ANTHROPIC_WORKSPACE_ID  solo si la clave no pertenece a un espacio de trabajo.
   FASTFACT_MODELO     modelo de Claude (por defecto claude-haiku-5-5).
   FASTFACT_ESFUERZO   low | medium | high (por defecto medium).
   FASTFACT_MIN_NUEVAS noticias nuevas necesarias para volver a llamar a la IA (por defecto 5).
@@ -207,7 +208,9 @@ def pedir_a_la_ia(noticias: list[dict], medios: dict) -> dict:
         f"{n['id']} | {medios[n['medio']]['n']} ({lado(medios[n['medio']])}) | {n['titulo']} | {n['resumen']}"
         for n in noticias
     ]
-    cliente = anthropic.Anthropic()
+    espacio = os.environ.get("ANTHROPIC_WORKSPACE_ID")
+    # Las claves que no pertenecen a un espacio de trabajo necesitan indicar cuál usar.
+    cliente = anthropic.Anthropic(default_headers={"anthropic-workspace-id": espacio} if espacio else None)
     peticion = dict(
         model=MODELO,
         max_tokens=16000,
