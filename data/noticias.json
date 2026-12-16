@@ -1,21 +1,57 @@
 {
- "actualizado": "2026-12-16T10:09:13+00:00",
+ "actualizado": "2026-12-16T10:11:38+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
+   "id": "h02787ad115",
+   "c": "Política",
+   "min": 2,
+   "t": "La sentencia de Kitchen condena a Fernández Díaz y el PP defiende que Rajoy no lo sabía",
+   "l": "El tribunal condena a 12 años de prisión al exministro del Interior por el espionaje a Bárcenas. El PP sostiene que la sentencia no demuestra que Rajoy supiera de la operación.",
+   "e": [
+    "Fernández Díaz es condenado a 12 años de prisión.",
+    "La sentencia recoge 32 menciones a Rajoy, según la información publicada.",
+    "El PSOE pide el ingreso inmediato en prisión de los condenados."
+   ],
+   "izq": "Destacan que el tribunal no valora la veracidad de la declaración de Rajoy y que el PP defiende que no era consciente.",
+   "der": "Destacan la condena de 12 años y las palabras de Ezcurra, que descarta que Rajoy supiera de la operación.",
+   "co": "Todos informan de la condena de Fernández Díaz y de la reacción del PP sobre Rajoy.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-an-senala-fernandez-diaz-participo-espionaje-barcenas-accedio-informacion-podia-comprometer-pp-20261215181107.html",
+    "infolibre": "https://www.infolibre.es/politica/tribunal-kitchen-cree-fisuras-investigador-gurtel-denuncio-presiones-jefes_1_2242825.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261216/audiencia-condena-anos-ministro-interior-rajoy-robar-informacion-protegerle-caso-gurtel/1003744496032_0.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/colau-sentencia-kitchen-29-n/",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11709816/psoe-pide-ingreso-inmediato-prision-jorge-fernandez-diaz-francisco-martinez.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/caso-kitchen-feijoo-si-respeta-a-los-jueces-7506181/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/politica/pp-defiende-rajoy-no-consciente-kitchen-diez-anos-instruccion-486-paginas-sentencia_1_13739896.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html"
+   },
+   "ts": 1797413218
+  },
+  {
    "id": "h123c532135",
    "c": "Política",
-   "min": 1,
-   "t": "La Fiscalía Europea pide levantar la inmunidad del eurodiputado Jorge Buxadé",
-   "l": "La Fiscalía Europea contra el Fraude ha pedido al Parlamento Europeo retirar la inmunidad a Jorge Buxadé, jefe de la delegación de Vox, para poder investigarle. La petición se refiere a irregularidades presuntas en dos contrataciones de asistentes locales.",
+   "min": 2,
+   "t": "La Fiscalía Europea pide levantar la inmunidad del eurodiputado Jorge Buxadé para ser investigado",
+   "l": "La Fiscalía Europea contra el Fraude ha pedido al Parlamento Europeo retirar la inmunidad a Jorge Buxadé, jefe de la delegación de Vox. La investigación se centra en dos contratos de asistentes locales.",
    "e": [
-    "La petición es al Parlamento Europeo, que debe decidir sobre la inmunidad",
-    "Se investigan dos contratos de asistentes locales de la delegación de Vox",
-    "Vox defiende que los contratos son legales y habla de persecución"
+    "La petición la anunció la presidenta del Parlamento Europeo, Roberta Metsola.",
+    "La investigación afecta a contratos de asistentes locales de la delegación de Vox.",
+    "Vox defiende que los contratos son legales."
    ],
-   "izq": "El Parlamento Europeo y la Fiscalía se centran en la petición de levantar la inmunidad de Buxadé.",
-   "der": "Vox denuncia persecución y defiende la legalidad de los contratos; El Mundo y ABC presentan el caso como una petición de investigación.",
-   "co": "Todos informan de que la Fiscalía Europea pide levantar la inmunidad de Buxadé para investigarle por contratos de asistentes.",
+   "izq": "Subrayan que la investigación afecta a contratos de asistentes de la delegación y que Vox rechaza las irregularidades.",
+   "der": "Destacan la defensa de Vox, que habla de persecución y de contratos perfectamente legales.",
+   "co": "Todos coinciden en que la Fiscalía Europea pide retirar la inmunidad a Buxadé por dos contrataciones.",
    "o": [
     "eldiario",
     "elpais",
@@ -45,55 +81,81 @@
    "ts": 1797414774
   },
   {
-   "id": "h02787ad115",
-   "c": "Política",
+   "id": "h09c62444ce",
+   "c": "Economía",
    "min": 2,
-   "t": "La Audiencia condena a 12 años a Jorge Fernández Díaz por el caso Kitchen",
-   "l": "La Audiencia Nacional condena a 12 años de prisión al exministro del Interior Jorge Fernández Díaz por el espionaje a Luis Bárcenas. La sentencia considera probado que la trama buscaba proteger al PP en el caso Gürtel.",
+   "t": "El BOE publica el decreto de subida de las pensiones para 2027 y prorroga las cuotas de autónomos",
+   "l": "El Boletín Oficial del Estado publica el Real Decreto-ley que revaloriza las pensiones un 3,5%. También prorroga las cuotas de los autónomos y la tarifa plana.",
    "e": [
-    "Condena de 12 años para Fernández Díaz",
-    "El tribunal considera probado el espionaje a Bárcenas",
-    "El PSOE pide su entrada inmediata en prisión"
+    "Las pensiones contributivas suben un 3,5% en 2027.",
+    "El gasto en pensiones alcanzará 247.015 millones el año que viene.",
+    "El decreto deberá ser convalidado por la Diputación Permanente."
    ],
-   "izq": "infoLibre se centra en la credibilidad de los testimonios y en la sentencia sobre Rajoy.",
-   "der": "El Español y The Objective destacan la condena y la petición de prisión del PSOE; El Mundo y ABC resaltan la defensa del PP sobre Rajoy.",
-   "co": "Todos coinciden en que el tribunal condena a Fernández Díaz por el caso Kitchen y en que el PP defiende que Rajoy no sabía.",
+   "izq": "Destacan las subidas por tipo de pensión, incluidas las mínimas y el complemento contra la brecha de género.",
+   "der": "Destacan que el coste supera los 17 millones de euros al día y que la subida no se aplica a las pensiones reconocidas desde enero.",
+   "co": "Todos informan de la publicación del decreto en el BOE y de la subida del 3,5% para 2027.",
    "o": [
-    "infolibre",
     "eldiario",
-    "lavanguardia",
-    "elespanol",
+    "elpais",
+    "elconfidencial",
     "elmundo",
     "theobjective",
-    "libertaddigital",
     "europapress"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-an-senala-fernandez-diaz-participo-espionaje-barcenas-accedio-informacion-podia-comprometer-pp-20261215181107.html",
-    "infolibre": "https://www.infolibre.es/politica/tribunal-kitchen-cree-fisuras-investigador-gurtel-denuncio-presiones-jefes_1_2242825.html",
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261216/audiencia-condena-anos-ministro-interior-rajoy-robar-informacion-protegerle-caso-gurtel/1003744496032_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11709771/ada-colau-destaca-casualidad-sentencia-kitchen-llegue-elecciones.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/colau-sentencia-kitchen-29-n/",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/caso-kitchen-feijoo-si-respeta-a-los-jueces-7506181/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/politica/pp-defiende-rajoy-no-consciente-kitchen-diez-anos-instruccion-486-paginas-sentencia_1_13739896.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html"
+    "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-16/ignacio-solsona-abogado-subida-pensiones-2027-revalorizacion-jubilacion-diciembre-1qrt_4484918/",
+    "elpais": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/cuotas-autonomos-tarifa-plana-80-euros-mantendran/",
+    "eldiario": "https://www.eldiario.es/economia/aumentan-pensiones-minimas-no-contributivas-maxima-complemento-brecha-genero_1_13739784.html"
    },
-   "ts": 1797413218
+   "ts": 1797410683
+  },
+  {
+   "id": "h1dd976b44b",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Venezuela responde a Feijóo que no le corresponde a otro país decidir cuándo habrá elecciones",
+   "l": "El ministro de Exteriores venezolano, Oliver Blanco, rechaza que un Gobierno extranjero defina el calendario electoral. La respuesta llega tras el indulto de presos políticos y las palabras de Feijóo.",
+   "e": [
+    "Oliver Blanco rechaza que otros países marquen el calendario venezolano.",
+    "Feijóo mantiene su compromiso con una Venezuela libre y pide elecciones libres.",
+    "Venezuela ha indultado a más de 1.000 presos políticos."
+   ],
+   "izq": "",
+   "der": "El Español atribuye el indulto a la presión de Feijóo, mientras The Objective y El Confidencial recogen la respuesta de Caracas.",
+   "co": "Todos recogen la respuesta venezolana a Feijóo sobre el calendario electoral.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "theobjective",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-feijoo-asegura-advertencia-delcy-rodriguez-mantiene-compromiso-venezuela-libre-20261215225454.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/logro-indulto-masivo-presos-politicos-venezuela-presion-feijoo-eeuu-ue-clave/1003744495905_0.html",
+    "abc": "https://www.abc.es/espana/pp-cree-amnistia-anunciada-delcy-espaldarazo-feijoo-20261216011752-nt.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/ministro-exteriores-venezuela-elecciones-1tps_4485381/",
+    "theobjective": "https://theobjective.com/internacional/2026-12-16/venezuela-feijoo-espana-elecciones/"
+   },
+   "ts": 1797414607
   },
   {
    "id": "h3bd546de02",
    "c": "Internacional",
    "min": 1,
    "t": "Cuba anuncia un indulto navideño para más de 700 presos",
-   "l": "El Gobierno cubano anuncia la excarcelación de 709 presos por Navidad tras comunicarlo al papa León XIV. Es la tercera medida de gracia masiva del año.",
+   "l": "El Gobierno cubano anuncia la excarcelación de 709 presos tras comunicarlo al papa León XIV. Es la tercera medida de gracia masiva del año.",
    "e": [
-    "709 presos indultados",
-    "Es el tercer indulto masivo de 2026 según El Confidencial",
-    "El Gobierno lo comunicó al Vaticano"
+    "Son 709 presos los indultados según el anuncio.",
+    "El Gobierno afirma haber trasladado la decisión al Papa León XIV.",
+    "No se aclara si el indulto incluye a disidentes."
    ],
    "izq": "",
-   "der": "",
-   "co": "Todos cuentan que Cuba anuncia un indulto navideño de unos 700 presos tras hablarlo con el Papa.",
+   "der": "Destacan que el alcance del indulto es desconocido y que llega en plena presión de Estados Unidos.",
+   "co": "Todos informan del indulto a unos 700 presos anunciado por el Gobierno de Cuba.",
    "o": [
     "elconfidencial",
     "elespanol",
@@ -112,16 +174,16 @@
    "id": "h5ad7d24280",
    "c": "Sociedad",
    "min": 1,
-   "t": "La Policía detiene a 16 miembros del grupo violento Dominican Don't Play",
-   "l": "La Policía Nacional ha desarticulado al grupo violento juvenil Dominican Don't Play con 16 detenidos en Soria, Madrid y Logroño. Entre ellos está su principal encargado de los asaltos.",
+   "t": "La Policía detiene a 16 miembros del grupo violento Dominican Don't Play en Soria, Madrid y Logroño",
+   "l": "La Policía Nacional ha desarticulado al grupo violento juvenil Dominican Don't Play en una operación con siete registros. Entre los detenidos figura el denominado jefe de la guerra.",
    "e": [
-    "16 detenidos en Soria, Madrid y Logroño",
-    "Entre los detenidos figura el 'jefe de la guerra'",
-    "La operación incluyó siete registros"
+    "Hay 16 detenidos en Soria, Madrid y Logroño.",
+    "La operación incluye siete registros y cuatro ingresos en prisión.",
+    "El grupo empleaba armas y distribuía estupefacientes, según las pesquisas."
    ],
    "izq": "",
-   "der": "The Objective y El Confidencial destacan la actuación policial y los registros y el ingreso en prisión.",
-   "co": "Todos cuentan que la Policía ha detenido a 16 miembros de Dominican Don't Play en Soria, Madrid y Logroño.",
+   "der": "Destacan el número de detenidos, los registros y el uso de armas atribuido al grupo.",
+   "co": "Todos informan de las 16 detenciones del grupo juvenil Dominican Don't Play en Soria, Madrid y Logroño.",
    "o": [
     "20minutos",
     "elconfidencial",
@@ -143,23 +205,21 @@
    "c": "Economía",
    "min": 1,
    "t": "La compraventa de viviendas cae un 22,4% en octubre, su mayor descenso en tres años",
-   "l": "Se firmaron 52.172 compraventas de viviendas en octubre, un 22,4% menos que en el mismo mes de 2025. Es el mayor descenso desde septiembre de 2023.",
+   "l": "Se firmaron 52.172 operaciones de compraventa de viviendas en octubre, un 22,4% menos que en el mismo mes de 2025. Es la mayor caída en tres años.",
    "e": [
-    "52.172 operaciones en octubre",
-    "Caída del 22,4% interanual",
-    "La caída media del año acumula un 5,7%"
+    "Se firmaron 52.172 operaciones en octubre.",
+    "La caída interanual es del 22,4%.",
+    "Sigue a un 2025 de récord en compraventas."
    ],
-   "izq": "elDiario.es presenta la caída tras un 2025 de récord.",
-   "der": "",
-   "co": "Todos coinciden en que la compraventa de viviendas cayó un 22,4% en octubre, su mayor descenso en tres años.",
+   "izq": "Subrayan que las operaciones se enfrían tras el récord de 2025.",
+   "der": "Destacan la caída del 22,4%, la mayor en tres años.",
+   "co": "Todos coinciden en la caída del 22,4% de compraventas de viviendas en octubre.",
    "o": [
     "eldiario",
-    "lavanguardia",
     "theobjective",
     "abc"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261216/11709786/compraventa-viviendas-hunde-22-4-octubre.html",
     "theobjective": "https://theobjective.com/economia/2026-12-16/compra-viviendas-hunde-octubre/",
     "abc": "https://www.abc.es/economia/compraventa-viviendas-hunde-224-octubre-mayor-caida-20261216101228-nt.html",
     "eldiario": "https://www.eldiario.es/economia/compra-viviendas-hunde-22-4-octubre-mayor-caida-tres-anos_1_13739973.html"
@@ -167,60 +227,30 @@
    "ts": 1797413385
   },
   {
-   "id": "h09c62444ce",
-   "c": "Economía",
-   "min": 2,
-   "t": "El BOE publica el decreto de subida de las pensiones para 2027",
-   "l": "El Boletín Oficial del Estado publica el decreto que sube las pensiones y prorroga las cuotas de autónomos. Las contributivas suben un 3,5% y las mínimas hasta un 14,2%.",
-   "e": [
-    "Pensiones contributivas suben un 3,5% en 2027",
-    "Mínimas y no contributivas suben hasta un 14,2%",
-    "Se prorrogan las cuotas de autónomos"
-   ],
-   "izq": "",
-   "der": "El Mundo calcula que la subida costará más de 17 millones de euros al día.",
-   "co": "Todos informan de la publicación en el BOE del decreto de subida de pensiones y de la prórroga de las cuotas de autónomos.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elconfidencial",
-    "elmundo",
-    "theobjective",
-    "europapress"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-16/ignacio-solsona-abogado-subida-pensiones-2027-revalorizacion-jubilacion-diciembre-1qrt_4484918/",
-    "elpais": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
-    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/cuotas-autonomos-tarifa-plana-80-euros-mantendran/",
-    "eldiario": "https://www.eldiario.es/economia/aumentan-pensiones-minimas-no-contributivas-maxima-complemento-brecha-genero_1_13739784.html"
-   },
-   "ts": 1797410683
-  },
-  {
    "id": "h18117c235a",
    "c": "Economía",
-   "min": 1,
-   "t": "La UE fija 140 días de pesca en el Mediterráneo para 2027",
-   "l": "Los ministros de Pesca de la UE alcanzan un acuerdo para 2027 con 140 días de actividad en el Mediterráneo. España lo valora como agridulce por el recorte de la merluza sur en el Atlántico.",
+   "min": 2,
+   "t": "La UE acuerda 140 días de pesca en el Mediterráneo para 2027 y un resultado agridulce para España",
+   "l": "Los ministros de Pesca de la UE alcanzan un acuerdo para 2027 con 140 días de actividad en el Mediterráneo. España vota en contra de la propuesta para el Atlántico.",
    "e": [
-    "140 días de pesca en el Mediterráneo, tres menos",
-    "El recorte de la merluza sur baja al 15%",
-    "España rechaza la reducción en el Atlántico"
+    "El Mediterráneo tendrá 140 días de actividad, tres menos que este año.",
+    "El recorte de la merluza sur baja al 15%, frente al 20% inicial.",
+    "España ha votado en contra de la propuesta para el Atlántico."
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que la UE acuerda 140 días de pesca en el Mediterráneo para 2027 con un resultado agridulce para España.",
+   "izq": "Destacan el resultado agridulce y que España votó en contra de la propuesta atlántica.",
+   "der": "Destacan los 140 días, tres menos que este año, y el rechazo de Madrid al reparto atlántico.",
+   "co": "Todos coinciden en los 140 días de pesca en el Mediterráneo y el resultado agridulce para España.",
    "o": [
     "eldiario",
     "elpais",
     "elconfidencial",
     "abc",
-    "larazon"
+    "larazon",
+    "libertaddigital"
    ],
    "links": {
     "elpais": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html",
+    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-16/planas-se-despide-con-otro-hachazo-agridulce-a-la-pesca-en-el-mediterraneo-7506137/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/acuerdo-pesca-ue-mediterraneo-1tps_4485335/",
     "eldiario": "https://www.eldiario.es/economia/acuerdo-agriducle-bruselas-pesca-140-dias-actividad-recortes-capturas_1_13739769.html",
     "abc": "https://www.abc.es/economia/ue-acuerda-cuotas-pesqueras-2027-140-dias-20261216072751-nt.html",
@@ -229,54 +259,104 @@
    "ts": 1797415203
   },
   {
-   "id": "h53f8530e50",
-   "c": "Internacional",
+   "id": "h00ee30bd64",
+   "c": "Cultura",
    "min": 1,
-   "t": "Trump y Xi pactan cooperar en chips en la cumbre del G20 de Miami",
-   "l": "Los presidentes de Estados Unidos y China cierran la cumbre del G20 en Miami con un acuerdo sobre chips y un pacto sobre inteligencia artificial. La reunión duró más de dos horas y media.",
+   "t": "Se retrasa la venta de entradas para el concierto de Supersubmarina en Madrid en 2027",
+   "l": "La banda ofrecerá un concierto en el Movistar Arena de Madrid el 2 de marzo de 2027. La caída de la web de venta ha retrasado la compra de entradas.",
    "e": [
-    "Reunión de más de dos horas y media",
-    "Acuerdo sobre venta de chips a China",
-    "Pacto para contener riesgos de la IA"
+    "El concierto será el 2 de marzo de 2027 en el Movistar Arena.",
+    "La web de venta de entradas se ha caído.",
+    "Acompañan a la banda Viva Suecia, Zahara y Arde Bogotá."
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que Trump y Xi acuerdan cooperar en chips en el marco del G20 de Miami.",
+   "izq": "Informan de la fecha, los precios y cómo registrarse para comprar entradas.",
+   "der": "Destacan la caída de la web de venta de entradas.",
+   "co": "Todos informan del concierto de Supersubmarina en el Movistar Arena de Madrid en 2027.",
    "o": [
-    "elconfidencial",
-    "elmundo"
+    "eldiario",
+    "20minutos",
+    "abc",
+    "as"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/china-eeuu-acuerdan-cooperar-semiconductores-1tps_4485294/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b22538ee85ece6a1e8b4593.html"
+    "eldiario": "https://www.eldiario.es/cultura/musica/entradas-supersubmarina-madrid-2027-registrarse-comprar-tickets-fecha-precios-concierto_1_13739902.html",
+    "as": "https://as.com/tikitakas/musica/entradas-para-supersubmarina-en-madrid-2027-a-que-hora-salen-a-la-venta-precios-donde-comprarlas-y-que-hacer-si-salen-agotadas-f202612-n/",
+    "abc": "https://www.abc.es/cultura/musica/entradas-supersubmarina-madrid-hoy-directo-hora-salen-20261216094559-di.html",
+    "20minutos": "https://www.20minutos.es/musica/locura-por-supersubmarina-se-caen-las-paginas-venta-entradas-para-su-concierto-madrid_7074095_0.html"
    },
-   "ts": 1797412193
+   "ts": 1797413773
   },
   {
-   "id": "h6eacab5e1d",
-   "c": "Internacional",
+   "id": "h79e71c1964",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Zelenski ofrece dimitir si Putin detiene la guerra, según la prensa",
-   "l": "Zelenski dice estar dispuesto a dimitir si Putin pone fin a la guerra, mientras Trump le pide convocar elecciones. Europa exige a Rusia el fin de la guerra en el G20.",
+   "t": "Las víctimas de la intoxicación por la carne mechada de Magrudis recibirán 5 millones en indemnizaciones",
+   "l": "Las víctimas del brote de listeriosis por la carne mechada de Magrudis cierran un acuerdo de indemnizaciones. La contaminación afectó a 250 personas y cuatro fallecieron.",
    "e": [
-    "Zelenski ofrece dimitir a cambio de la paz",
-    "Trump insta a Zelenski a convocar elecciones",
-    "Merz y Meloni piden a Rusia poner fin a la guerra"
+    "El acuerdo asciende a 5 millones de euros.",
+    "Dos millones y medio irán a 257 perjudicados.",
+    "El resto se destinará a dos gemelos con graves secuelas."
    ],
    "izq": "",
    "der": "",
-   "co": "Todos recogen que Zelenski ofrece dimitir si Putin para la guerra y que Trump le presiona.",
+   "co": "Ambos medios informan del acuerdo de 5 millones de euros en indemnizaciones por el brote de Magrudis.",
    "o": [
-    "lavanguardia",
-    "elespanol",
-    "elmundo"
+    "elmundo",
+    "larazon"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261216/europa-frustra-plan-trump-normalizar-rusia-g20-deja-putin-sin-pretextos-no-negociar-paz-ucrania/1003744495845_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261216/11709765/trump-concluye-g-20-putin-quiere-paz-zelenski.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b21c9dbfc6c83e16f8b459a.html"
+    "elmundo": "https://www.elmundo.es/andalucia/2026/12/16/6b22548be4d4d87f538b4593.html",
+    "larazon": "https://www.larazon.es/andalucia/sevilla/victimas-brote-magrudis-cierran-acuerdo-5-millones-indemnizaciones_202612166b22626b5ea92e27763ecc54.html"
    },
-   "ts": 1797414614
+   "ts": 1797415752
+  },
+  {
+   "id": "h69c5340dd5",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Real Madrid pierde otro pulso judicial con LaLiga en la Audiencia Provincial de Madrid",
+   "l": "La Audiencia Provincial desestima el recurso del Real Madrid contra la celebración de una asamblea de LaLiga en Dubái en 2022. El club deberá pagar las costas judiciales.",
+   "e": [
+    "La Audiencia desestima el recurso del club blanco.",
+    "La sentencia confirma que no se vulneró su derecho de participación.",
+    "El Real Madrid debe asumir las costas judiciales."
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios coinciden en el revés judicial del Real Madrid contra LaLiga y en la imposición de costas.",
+   "o": [
+    "lavanguardia",
+    "marca"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/primera-division/2026/12/16/justicia-vuelve-dar-razon-laliga-frente-real-madrid-asamblea-dubai.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/real-madrid/20261216/11709796/real-madrid-pierde-pulso-judicial-laliga.html"
+   },
+   "ts": 1797411749
+  },
+  {
+   "id": "h4c6de2db98",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El sevillista Fran González decide la tanda de penaltis de la Copa del Rey",
+   "l": "Fran González, defensa del Sevilla, aprovecha su envergadura en la tanda de penaltis de la Copa del Rey. Se había mantenido cuatro años sin parar un penalti.",
+   "e": [
+    "Fran González detuvo un penalti en la tanda de la Copa.",
+    "Llevaba cuatro años sin parar un penalti.",
+    "El Sevilla avanza en la competición en la tanda de penaltis."
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios destacan la actuación decisiva de Fran González en la tanda de penaltis de la Copa.",
+   "o": [
+    "marca",
+    "as"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/sevilla/2026/12/16/fran-gonzalez-heroe-inesperado.html",
+    "as": "https://as.com/futbol/primera/la-profecia-de-fran-gonzalez-f202612-n/"
+   },
+   "ts": 1797412925
   }
  ]
 }
