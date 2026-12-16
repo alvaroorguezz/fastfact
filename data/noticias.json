@@ -1,49 +1,109 @@
 {
- "actualizado": "2026-12-16T22:09:29+00:00",
+ "actualizado": "2026-12-16T22:24:10+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h08c23a4e10",
    "c": "Economía",
    "min": 1,
-   "t": "Hernández de Cos será presidente del BCE desde el 8 de febrero tras la ratificación de la UE",
-   "l": "El Consejo Europeo ha ratificado al español Pablo Hernández de Cos como presidente del Banco Central Europeo. Sustituirá a Christine Lagarde a partir del 8 de febrero de 2027.",
+   "t": "El Consejo Europeo ratifica a Pablo Hernández de Cos como presidente del BCE",
+   "l": "Los líderes de la UE han ratificado el nombramiento del español Pablo Hernández de Cos como presidente del Banco Central Europeo. Sustituirá a Christine Lagarde a partir del 8 de febrero de 2027.",
    "e": [
+    "Ratificación en la cumbre europea de este miércoles",
     "Sustituye a Christine Lagarde",
-    "Toma posesión el 8 de febrero",
     "Mandato de ocho años no renovables"
    ],
-   "izq": "El País se limita a la ratificación y al relevo de Lagarde.",
-   "der": "El Mundo recoge la frase de Hernández de Cos sobre el euro y El Confidencial destaca el mandato no renovable.",
-   "co": "Todos cuentan que la UE ratifica a Hernández de Cos como presidente del BCE.",
+   "izq": "El País se limita a informar de la ratificación y del relevo de Lagarde, sin añadir valoración.",
+   "der": "El Confidencial, El Mundo y The Objective destacan la ratificación y citan el mandato de ocho años o el mensaje de que el euro está en buenas manos.",
+   "co": "Todos coinciden en que el Consejo Europeo ratifica a De Cos como relevo de Lagarde en febrero.",
    "o": [
     "elpais",
     "elconfidencial",
     "elmundo",
+    "theobjective",
     "europapress"
    ],
    "links": {
     "elpais": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
     "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-16/pablo-hernandez-de-cos-presidente-banco-central-europeo-bce_4486189/",
     "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b230735fc6c8312718b457c.html",
-    "europapress": "https://www.europapress.es/internacional/noticia-lideres-ue-completan-nombramiento-cos-relevara-febrero-lagarde-frente-bce-20261216225910.html"
+    "europapress": "https://www.europapress.es/internacional/noticia-lideres-ue-completan-nombramiento-cos-relevara-febrero-lagarde-frente-bce-20261216225910.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-16/lideres-ue-ratifican-de-cos-sustituira-lagarde-bce-febrero/"
    },
-   "ts": 1797458350
+   "ts": 1797459483
+  },
+  {
+   "id": "h67f1c2d278",
+   "c": "Internacional",
+   "min": 2,
+   "t": "La Justicia francesa rechaza los recursos de Le Pen contra su condena por malversación",
+   "l": "El Tribunal de Casación francés ha rechazado los recursos de Marine Le Pen contra su condena por desvío de fondos. La sentencia definitiva llegará en abril de 2027, antes de las elecciones presidenciales.",
+   "e": [
+    "Recursos rechazados por el Supremo francés",
+    "Condena por desvío de fondos de la UE",
+    "Sentencia definitiva prevista para abril de 2027"
+   ],
+   "izq": "elDiario.es pone el foco en la fecha de la sentencia definitiva y en que el entorno de Le Pen estudia retirar el recurso.",
+   "der": "El Confidencial y La Razón destacan el rechazo de los recursos y que la candidatura presidencial de Le Pen queda en vilo.",
+   "co": "Todos coinciden en que los recursos de Le Pen contra su condena no prosperan por ahora.",
+   "o": [
+    "eldiario",
+    "elconfidencial",
+    "larazon"
+   ],
+   "links": {
+    "larazon": "https://www.larazon.es/internacional/supremo-frances-rechaza-recursos-pen-condena-desvio-fondos_202612166b22fa56ca3ee244ee0609de.html",
+    "eldiario": "https://www.eldiario.es/internacional/le-pen-conocera-sentencia-definitiva-juicio-malversacion-primera-vuelta-elecciones-francia_1_13742448.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/marine-le-pen-condena-inhabilitacion-presidenciales-1tps_4486175/"
+   },
+   "ts": 1797456480
+  },
+  {
+   "id": "h1bdd283071",
+   "c": "Mundo online",
+   "min": 2,
+   "t": "Aena confirma un acceso no autorizado y la filtración de datos de clientes",
+   "l": "Aena ha sufrido un acceso no autorizado por parte de un agente externo que ha provocado la filtración de información. La investigación sigue abierta para determinar el alcance del incidente.",
+   "e": [
+    "Acceso no autorizado de un agente externo",
+    "Afecta a datos de clientes de salas VIP y parking",
+    "El alcance y los colectivos afectados están por determinar"
+   ],
+   "izq": "elDiario.es subraya que la investigación continúa abierta y que no se conoce aún el volumen de datos comprometidos.",
+   "der": "El Mundo concreta que se sustrajeron datos identificativos y matrículas de coches, y El Español recalca que no se puede determinar el volumen afectado.",
+   "co": "Todos coinciden en que Aena ha sufrido un ciberataque con filtración de datos y que aún no se conoce su alcance total.",
+   "o": [
+    "eldiario",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261216/11710390/aena-sufre-ciberataque-asegura-afecta-operativa-aeropuertos.html",
+    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
+    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html",
+    "eldiario": "https://www.eldiario.es/economia/aena-sufre-acceso-no-autorizado-externo-filtracion-datos_1_13742312.html",
+    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-16/sigue-la-oleada-de-ciberataques-en-espana-aena-la-ultima-en-caer-7506649/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html"
+   },
+   "ts": 1797458884
   },
   {
    "id": "h20932c71ad",
    "c": "Internacional",
    "min": 1,
-   "t": "La ONU fracasa de nuevo en la elección del sucesor de Guterres y queda en interinidad",
-   "l": "El Consejo de Seguridad no logra elegir sustituto a Guterres, que deja el cargo en pocas semanas. El bloqueo se mantiene por los vetos de Londres, Washington y Moscú.",
+   "t": "La ONU vuelve a fracasar en la elección del sucesor de Guterres",
+   "l": "El Consejo de Seguridad de la ONU no ha logrado elegir al sucesor de António Guterres, que deja el cargo en enero. Se abre así una etapa de liderazgo interino.",
    "e": [
-    "Fracasa una nueva votación en el Consejo de Seguridad",
-    "Veto de Londres a la candidata emiratí Nusseibeh",
-    "Bloqueo de Washington y Moscú a Grynspan"
+    "Nueva votación fallida en el Consejo de Seguridad",
+    "Bloqueo por vetos de Londres, Washington y Moscú",
+    "Liderazgo interino tras la marcha de Guterres"
    ],
-   "izq": "El País destaca el veto británico y el papel de Emiratos Árabes en Sudán.",
-   "der": "ABC y El Confidencial subrayan el riesgo de empezar el año sin secretario general.",
-   "co": "Todos cuentan que la votación fracasa y que Guterres deja el cargo sin relevo.",
+   "izq": "El País detalla el veto de Londres a la candidata emiratí Nusseibeh y el bloqueo de Washington y Moscú a la costarricense Grynspan.",
+   "der": "El Confidencial centra su información en la declaración de Guterres pidiendo que la interinidad sea lo más breve posible.",
+   "co": "Todos coinciden en que la votación ha fracasado y que la ONU se dirige a un liderazgo interino.",
    "o": [
     "elpais",
     "20minutos",
@@ -62,16 +122,16 @@
    "id": "h0e1ab08a2e",
    "c": "Internacional",
    "min": 1,
-   "t": "Un proyectil israelí mata a cuatro cascos azules de la ONU en el sur de Siria",
-   "l": "El Ejército israelí reconoce que un proyectil impactó por accidente en una instalación de la ONU en Siria. Cuatro militares de la misión han muerto y los heridos han sido trasladados al hospital.",
+   "t": "Un ataque israelí mata a cuatro cascos azules de la ONU en el sur de Siria",
+   "l": "Cuatro miembros de las fuerzas de la ONU han muerto en el sur de Siria tras un impacto de proyectil israelí. El Ejército de Israel afirma que fue accidental y anuncia una investigación.",
    "e": [
-    "Cuatro cascos azules muertos",
-    "Israel habla de impacto accidental",
-    "Anuncia una investigación"
+    "Cuatro cascos azules muertos en Siria",
+    "Ejército israelí reconoce el impacto por error",
+    "Anuncia una investigación y hay heridos trasladados a hospital"
    ],
    "izq": "",
-   "der": "El Español y El Mundo destacan la investigación anunciada por el Ejército israelí.",
-   "co": "Todos cuentan que cuatro cascos azules murieron tras un impacto israelí que Israel atribuye a un error.",
+   "der": "El Español y El Mundo destacan que el Ejército israelí califica el suceso de grave o error y anuncia una investigación.",
+   "co": "Todos coinciden en que un proyectil israelí alcanzó una base de la ONU en Siria y causó la muerte de cuatro cascos azules.",
    "o": [
     "elconfidencial",
     "elespanol",
@@ -87,53 +147,20 @@
    "ts": 1797450555
   },
   {
-   "id": "h1bdd283071",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Aena confirma un acceso no autorizado y la filtración de datos de clientes y parkings",
-   "l": "Aena ha sufrido un ciberataque por parte de un agente externo que ha provocado la filtración de información. El grupo asegura que no afecta a la operativa de los aeropuertos.",
-   "e": [
-    "Acceso no autorizado de un agente externo",
-    "Afecta a datos de salas VIP y de aparcamientos",
-    "Volumen y alcance aún sin determinar"
-   ],
-   "izq": "elDiario.es subraya que la investigación sigue abierta y no hay datos definitivos.",
-   "der": "El Mundo detalla que se han robado matrículas de coches y ABC y Libertad Digital lo encuadran en una oleada de ciberataques.",
-   "co": "Todos informan de un acceso no autorizado y de una filtración de datos en Aena.",
-   "o": [
-    "eldiario",
-    "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261216/11710390/aena-sufre-ciberataque-asegura-afecta-operativa-aeropuertos.html",
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html",
-    "abc": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html",
-    "eldiario": "https://www.eldiario.es/economia/aena-sufre-acceso-no-autorizado-externo-filtracion-datos_1_13742312.html",
-    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-16/sigue-la-oleada-de-ciberataques-en-espana-aena-la-ultima-en-caer-7506649/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797453067
-  },
-  {
    "id": "h26b6eae89c",
    "c": "Economía",
    "min": 1,
-   "t": "Repsol firma con Reliance y ONGC Videsh para reactivar la operación Carabobo en Venezuela",
-   "l": "Repsol se une a las indias Reliance y ONGC Videsh para asumir la operación del bloque Carabobo 1 en Venezuela. El acuerdo permite llevar la producción hasta 210.000 barriles diarios.",
+   "t": "Repsol firma un nuevo contrato en Venezuela para explotar el yacimiento de Petrocarabobo",
+   "l": "Repsol se ha unido a las indias ONGC Videsh y Reliance para operar el bloque Carabobo 1 en Venezuela. El acuerdo aspira a alcanzar una producción de hasta 210.000 barriles diarios.",
    "e": [
-    "Tres socios con un tercio del bloque cada uno",
-    "Producción de hasta 210.000 barriles diarios",
-    "Aumento de la producción bruta del 50% en un año"
+    "Acuerdo tripartito con ONGC Videsh y Reliance",
+    "Bloque Carabobo 1 en la Faja del Orinoco",
+    "Producción objetivo de hasta 210.000 barriles diarios"
    ],
-   "izq": "El País resalta el aumento de producción previsto en un año y en tres años.",
-   "der": "El Mundo y ABC lo enmarcan en la tensión entre Delcy Rodríguez y el PP por las sanciones.",
-   "co": "Todos cuentan que Repsol opera en Venezuela junto a Reliance y ONGC Videsh.",
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Repsol, junto a dos energéticas indias, firma un contrato para producir hasta 210.000 barriles diarios en Venezuela.",
    "o": [
-    "elpais",
     "20minutos",
     "lavanguardia",
     "elespanol",
@@ -143,7 +170,6 @@
    "links": {
     "elespanol": "https://www.elespanol.com/invertia/empresas/energia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol/1003744497670_0.html",
     "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dbd1e9cf4a2a778b45aa.html",
-    "elpais": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html",
     "lavanguardia": "https://www.lavanguardia.com/dinero/20261216/11710396/repsol-reactiva-operacion-venezuela-incrementa-produccion-210-000-barriles-petroleo-dia.html",
     "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/repsol-dos-energeticas-indias-firman-un-contrato-venezuela-para-explotar-yacimiento-petrocarabobo_7074522_0.html",
     "abc": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html"
@@ -154,16 +180,16 @@
    "id": "h56bb580366",
    "c": "Política",
    "min": 1,
-   "t": "Ada Colau será portavoz del Frente Amplio en el Congreso y promete no dar tregua a Feijóo",
-   "l": "El Frente Amplio designa a Ada Colau como portavoz en el Congreso de los Diputados. Colau promete una oposición sin ni un minuto de tregua al PP.",
+   "t": "Ada Colau, designada portavoz del Frente Amplio en el Congreso",
+   "l": "Ada Colau será la portavoz del grupo parlamentario Frente Amplio en el Congreso de los Diputados. En su primera intervención ha prometido no dar ni un minuto de tregua a Feijóo.",
    "e": [
-    "Primera reunión organizativa del grupo parlamentario",
-    "Colau vincula al futuro Gobierno con el caso Kitchen",
-    "Propone alianzas con otras fuerzas progresistas"
+    "Portavoz del grupo Frente Amplio en el Congreso",
+    "Promete oposición sin tregua al PP",
+    "Critica al PSOE, al que considera descabezado"
    ],
-   "izq": "infoLibre y elDiario.es se centran en la designación y en la oposición sin tregua al PP.",
-   "der": "El Español pone el foco en el PSOE descabezado y en las alianzas con otras fuerzas progresistas.",
-   "co": "Todos cuentan que Colau será portavoz del Frente Amplio en el Congreso.",
+   "izq": "elDiario.es y infoLibre destacan la promesa de no dar ni un minuto de tregua a Feijóo y la relación con la sentencia de Kitchen.",
+   "der": "El Español destaca que Colau pide trabajar ante un PSOE descabezado y sin rumbo claro.",
+   "co": "Todos coinciden en que Colau ha sido designada portavoz del Frente Amplio en el Congreso.",
    "o": [
     "infolibre",
     "eldiario",
@@ -181,105 +207,109 @@
    "ts": 1797451343
   },
   {
-   "id": "hb7663017d7",
-   "c": "Mundo online",
+   "id": "h11d348bed1",
+   "c": "Deportes",
    "min": 1,
-   "t": "Ciberataques con IA golpean a la NASA y a los departamentos de Justicia y Energía de EEUU",
-   "l": "Una nueva oleada de ataques impulsados por inteligencia artificial afecta a más de 80 organismos gubernamentales de EEUU. Han quedado al descubierto datos personales y credenciales.",
+   "t": "Arnau marca cuatro goles en la victoria del Atlético ante el Arosa en Copa",
+   "l": "El Atlético de Madrid ha ganado 0-5 al Arosa en la Copa del Rey y se ha clasificado para la siguiente ronda. El canterano Arnau ha marcado cuatro goles.",
    "e": [
-    "Más de 80 organismos gubernamentales afectados",
-    "Ataques impulsados por inteligencia artificial",
-    "Datos personales y credenciales expuestos"
-   ],
-   "izq": "El País destaca el número de organismos atacados.",
-   "der": "El Español recuerda el ataque previo a FBI y CIA atribuido a piratas vinculados a China.",
-   "co": "Todos cuentan la oleada de ciberataques con IA contra la NASA y el Departamento de Justicia.",
-   "o": [
-    "elpais",
-    "elespanol",
-    "abc"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/us/2026-12-16/la-nasa-y-los-departamentos-de-justicia-y-de-energia-victimas-de-una-oleada-de-ciberataques-impulsados-con-ia.html",
-    "elespanol": "https://www.elespanol.com/omicrono/20261216/nueva-oleada-ciberataques-impulsados-ia-eeuu-nasa-departamentos-justicia-energia-afectados/1003744497775_0.html",
-    "abc": "https://www.abc.es/internacional/oleada-ciberataques-ia-afecta-departamento-justicia-eeuu-20261216221632-nt.html"
-   },
-   "ts": 1797455853
-  },
-  {
-   "id": "h67f1c2d278",
-   "c": "Internacional",
-   "min": 1,
-   "t": "El Supremo francés rechaza los recursos de Le Pen contra su condena por malversación",
-   "l": "El máximo tribunal francés rechaza los recursos de Marine Le Pen contra su condena por desvío de fondos. La dirigente sopesa retirar su recurso para evitar quedar excluida.",
-   "e": [
-    "Recursos rechazados por el tribunal francés",
-    "Sentencia definitiva prevista en abril de 2027",
-    "Candidatura presidencial en vilo"
-   ],
-   "izq": "elDiario.es destaca que la sentencia definitiva llegará antes de las elecciones francesas.",
-   "der": "El Confidencial y La Razón subrayan que la candidatura de Le Pen sigue en vilo.",
-   "co": "Todos cuentan que el Supremo francés rechaza los recursos de Le Pen.",
-   "o": [
-    "eldiario",
-    "elconfidencial",
-    "larazon"
-   ],
-   "links": {
-    "larazon": "https://www.larazon.es/internacional/supremo-frances-rechaza-recursos-pen-condena-desvio-fondos_202612166b22fa56ca3ee244ee0609de.html",
-    "eldiario": "https://www.eldiario.es/internacional/le-pen-conocera-sentencia-definitiva-juicio-malversacion-primera-vuelta-elecciones-francia_1_13742448.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/marine-le-pen-condena-inhabilitacion-presidenciales-1tps_4486175/"
-   },
-   "ts": 1797456480
-  },
-  {
-   "id": "h169b4cf9b1",
-   "c": "Política",
-   "min": 1,
-   "t": "Ratificado el traspaso de poderes: PP y Vox acuden a Moncloa este jueves con el gasto como prioridad",
-   "l": "Los equipos negociadores del PP y del Gobierno se reúnen este jueves en Moncloa para el traspaso de poderes. Vox enviará a Montserrat Lluís a la reunión.",
-   "e": [
-    "Reunión presencial en Moncloa el jueves",
-    "Vox envía a Montserrat Lluís",
-    "El PP reclama informes sobre el estado del gasto"
+    "Victoria del Atlético por 0-5 ante el Arosa",
+    "Cuatro goles de Arnau, todos en la segunda parte",
+    "Cuti Romero abrió el marcador"
    ],
    "izq": "",
-   "der": "El Español y The Objective ponen el foco en las cuentas públicas y el estado del gasto.",
-   "co": "Todos cuentan que el PP acude a la reunión de Moncloa y que Vox confirma su asistencia.",
+   "der": "",
+   "co": "Todos coinciden en que Arnau marcó cuatro goles y que el Atlético se impuso al Arosa en la Copa.",
    "o": [
-    "elespanol",
-    "theobjective",
-    "europapress"
+    "elpais",
+    "elmundo",
+    "abc",
+    "libertaddigital",
+    "marca",
+    "as"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/traspaso-poderes-arranca-jueves-ezcurra-varela-visitaran-moncloa-gasto-prioridad/1003744496998_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/tellado-conocer-cuentas-traspaso-poderes-eficaz/"
+    "elmundo": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/16/6b22f46afdddff7f738b456e.html",
+    "marca": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/16/arnau-bautiza-alto.html",
+    "as": "https://as.com/futbol/arnau-el-goleador-que-se-necesitaba-f202612-n/",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/arnau-le-ensena-a-los-delanteros-del-atletico-como-marcar-goles-0-5-7506670/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/deportes/atletico-madrid/arnau-deja-boquiabierto-atletico-20261216224554-nt.html",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/arnau-ortiz-destroza-al-arosa-con-cuatro-goles-y-alivia-la-tension-en-el-atletico.html"
    },
-   "ts": 1797452246
+   "ts": 1797459075
+  },
+  {
+   "id": "h055b92f151",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Baskonia gana al Barça, que encadena su sexta derrota seguida en Euroliga",
+   "l": "El Baskonia ha derrotado al Barça en Vitoria en la Euroliga. El conjunto azulgrana suma seis derrotas consecutivas en la competición europea.",
+   "e": [
+    "Victoria del Baskonia en Vitoria",
+    "Sexta derrota consecutiva del Barça en Euroliga",
+    "El Baskonia encadena cuatro triunfos seguidos"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el Baskonia gana al Barça y que el conjunto azulgrana encadena seis derrotas seguidas en Europa.",
+   "o": [
+    "elpais",
+    "larazon",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "larazon": "https://www.larazon.es/deportes/barca-sufre-vitoria-sexta-derrota-consecutiva-euroliga_202612166b23046ee379b114e4dee007.html",
+    "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/16/duarte-joksimovic-prolongan-caida-libre-barca-sekulic-empieza-peligrar.html",
+    "as": "https://as.com/baloncesto/euroliga/el-baskonia-de-perasovic-sigue-en-racha-f202612-n/",
+    "elpais": "https://elpais.com/deportes/baloncesto/2026-12-16/el-baskonia-somete-a-un-barca-extraviado.html"
+   },
+   "ts": 1797458440
+  },
+  {
+   "id": "h2217e9743e",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El PSG vence al Mamelodi Sundowns y gana la Copa Intercontinental",
+   "l": "El PSG de Luis Enrique ha derrotado al Mamelodi Sundowns y se ha proclamado campeón de la Copa Intercontinental. Ferran y Ndjantou marcaron los goles.",
+   "e": [
+    "Victoria del PSG sobre el Mamelodi Sundowns",
+    "Goles de Ferran y Ndjantou",
+    "Segunda Copa Intercontinental del club"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el PSG gana al Mamelodi Sundowns y se proclama campeón de la Copa Intercontinental.",
+   "o": [
+    "elpais",
+    "lavanguardia"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261216/11710357/psg-mamelodi-sundowns-copa-intercontinental-resumen-ferran-torres.html",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/el-psg-derrota-al-mamelodi-sundowns-y-consigue-su-segunda-copa-intercontinental.html"
+   },
+   "ts": 1797449158
   },
   {
    "id": "h57b170a9c5",
    "c": "Sociedad",
    "min": 1,
-   "t": "Miles de personas despiden a Pasqual Maragall en el Palau de la Generalitat",
-   "l": "Más de 8.000 personas pasan por la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat. El Govern ha alargado el horario por la alta afluencia.",
+   "t": "Largas colas para despedir a Pasqual Maragall en el Palau de la Generalitat",
+   "l": "Más de 8.000 personas han pasado por la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat. El Govern ha alargado el horario por la alta afluencia.",
    "e": [
-    "Más de 8.000 personas en 13 horas",
-    "Horario de la capilla ardiente ampliado",
-    "Asisten Pedro Sánchez y Francina Armengol"
+    "Más de 8.000 personas en la capilla ardiente",
+    "Horario ampliado por el Govern",
+    "Visitas de Pedro Sánchez y Francina Armengol"
    ],
-   "izq": "El País recoge el mensaje de los vecinos de que no todos los políticos son iguales.",
-   "der": "El Mundo destaca el recuerdo de Maragall como el mejor alcalde y la presencia de Sánchez.",
-   "co": "Todos cuentan la gran afluencia en la capilla ardiente de Pasqual Maragall.",
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la gran afluencia de público a la capilla ardiente de Maragall en el Palau de la Generalitat.",
    "o": [
     "elpais",
     "lavanguardia",
-    "elmundo",
-    "theobjective"
+    "elmundo"
    ],
    "links": {
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/armengol-elogia-maragall-absolutamente-excepcional/",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html",
     "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
     "elpais": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html"
@@ -287,58 +317,28 @@
    "ts": 1797455727
   },
   {
-   "id": "h17221a39ff",
-   "c": "Deportes",
+   "id": "h3471427c91",
+   "c": "Economía",
    "min": 1,
-   "t": "Arnau marca cuatro goles en la goleada del Atlético al Arosa en la Copa del Rey",
-   "l": "El Atlético de Madrid gana 0-5 al Arosa en la Copa del Rey con cuatro goles de Arnau, todos en la segunda parte. Cuti Romero había abierto el marcador.",
+   "t": "Telefónica cierra la venta de su filial en México a Melissa",
+   "l": "Telefónica ha cerrado la venta de su filial en México al comprador Melissa. La operación se estima en 420 millones de euros.",
    "e": [
-    "Atlético 0-5 Arosa",
-    "Cuatro goles de Arnau",
-    "Cuti Romero marcó el primero"
+    "Venta valorada en 420 millones de euros",
+    "Telefónica ingresará 93 millones en efectivo",
+    "El resto se financia mediante un crédito al comprador"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos destacan los cuatro goles de Arnau en la victoria del Atlético.",
+   "co": "Todos coinciden en que Telefónica vende su filial mexicana a Melissa por alrededor de 420 millones de euros.",
    "o": [
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "marca",
-    "as"
+    "elpais",
+    "20minutos"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/16/arnau-bautiza-alto.html",
-    "as": "https://as.com/futbol/arnau-el-goleador-que-se-necesitaba-f202612-n/",
-    "theobjective": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-16/rayo-majadahonda-osasuna-copa-atletico-arosa/",
-    "abc": "https://www.abc.es/deportes/atletico-madrid/arnau-deja-boquiabierto-atletico-20261216224554-nt.html",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/arnau-le-ensena-a-los-delanteros-del-atletico-como-marcar-goles-0-5-7506670/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elpais": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/empresas/telefonica-cierra-venta-su-filial-mexico-por-422-millones-euros_7074543_0.html"
    },
-   "ts": 1797458590
-  },
-  {
-   "id": "h1a9bbcbb58",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Barça cae goleado en Múnich ante el Bayern y cede el primer puesto",
-   "l": "El Barça cae en Múnich ante el Bayern, con dos goles de Bühl en la primera parte. Las azulgranas mejoraron tras el descanso sin evitar la derrota.",
-   "e": [
-    "Derrota en Múnich",
-    "Dos goles de Bühl en la primera parte",
-    "Mejoría del Barça tras el descanso"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "MARCA y AS coinciden en la derrota del Barça ante el Bayern.",
-   "o": [
-    "as",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/el-barca-naufraga-en-munich-f202612-n/",
-    "marca": "https://www.marca.com/futbol/futbol-femenino/champions-league/cronica/2026/12/16/barca-cede-liderato-munich-primera-parte-irreconocible.html"
-   },
-   "ts": 1797458384
+   "ts": 1797458685
   }
  ]
 }
