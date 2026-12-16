@@ -1,5 +1,320 @@
 {
- "actualizado": null,
- "modelo": null,
- "historias": []
+ "actualizado": "2026-12-16T09:32:10+00:00",
+ "modelo": "claude-haiku-5-5",
+ "historias": [
+  {
+   "id": "h02787ad115",
+   "c": "Política",
+   "min": 2,
+   "t": "La Audiencia Nacional condena a 12 años a Fernández Díaz por espiar a Bárcenas en Kitchen",
+   "l": "La Audiencia Nacional condena al exministro del Interior Jorge Fernández Díaz y a su número dos por el espionaje al extesorero del PP Luis Bárcenas. La sentencia considera probado que el Gobierno de Rajoy trató de evitar que el caso Gürtel afectara a más altos cargos del PP.",
+   "e": [
+    "Fernández Díaz es condenado a 12 años de prisión",
+    "El espionaje buscaba material de Bárcenas que pudiera incriminar al PP",
+    "El PSOE pide el ingreso inmediato en prisión y explicaciones a Feijóo"
+   ],
+   "izq": "infoLibre y El País hablan de perversión de Estado y destacan que el tribunal cree sin fisuras al investigador de Gürtel.",
+   "der": "El Mundo titula que el PP aísla a Rajoy del caso y Europa Press subraya que la sentencia despeja la duda razonable sobre su conocimiento.",
+   "co": "Todos coinciden en que la Audiencia condena a Fernández Díaz por el espionaje a Bárcenas para proteger al PP.",
+   "o": [
+    "infolibre",
+    "elpais",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-an-senala-fernandez-diaz-participo-espionaje-barcenas-accedio-informacion-podia-comprometer-pp-20261215181107.html",
+    "infolibre": "https://www.infolibre.es/politica/tribunal-kitchen-cree-fisuras-investigador-gurtel-denuncio-presiones-jefes_1_2242825.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261216/audiencia-condena-anos-ministro-interior-rajoy-robar-informacion-protegerle-caso-gurtel/1003744496032_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-16/la-audiencia-declara-probado-que-el-gobierno-de-rajoy-trato-de-evitar-ilegalmente-que-gurtel-afectara-a-mas-altos-cargos-del-pp.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/la-an-carga-contra-la-operacion-kitchen-por-despreciar-ostensiblemente-los-derechos-y-garantias-constitucionales-7505874/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11709816/psoe-pide-ingreso-inmediato-prision-jorge-fernandez-diaz-francisco-martinez.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/psoe-prision-fernandez-diaz-kitchen/"
+   },
+   "ts": 1797413038
+  },
+  {
+   "id": "h362c4247e1",
+   "c": "Política",
+   "min": 1,
+   "t": "La Fiscalía Europea pide levantar la inmunidad del eurodiputado de Vox Jorge Buxadé",
+   "l": "La Fiscalía Europea ha pedido al Parlamento Europeo retirar la inmunidad a Jorge Buxadé, jefe de la delegación de Vox, para ser investigado. Se examinan dos contrataciones de colaboradores locales de la formación, que Vox defiende como legales.",
+   "e": [
+    "La petición la anunció la presidenta del Parlamento Europeo, Roberta Metsola",
+    "Se investigan dos contrataciones de asistentes locales de la delegación de Vox",
+    "Vox asegura que los contratos son perfectamente legales"
+   ],
+   "izq": "elDiario.es destaca que la formación es ultraderechista y que el Tribunal de Cuentas rechaza avalar su contabilidad.",
+   "der": "El Mundo recoge que Vox defiende que las contrataciones se hicieron de forma legal.",
+   "co": "Todos cuentan que la Fiscalía Europea pide levantar la inmunidad a Buxadé para investigarle por dos contrataciones.",
+   "o": [
+    "eldiario",
+    "20minutos",
+    "lavanguardia",
+    "elconfidencial",
+    "elmundo",
+    "theobjective",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11709798/fiscalia-europea-fraude-pide-levantar-inmunidad-jorge-buxade-vox.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+    "20minutos": "https://www.20minutos.es/internacional/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-para-ser-investigado_7074079_0.html",
+    "eldiario": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/fiscalia-europea-fraude-eurocamara-buxade/",
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-16/la-fiscalia-europea-pide-retirar-la-inmunidad-a-buxade-por-una-investigacion-sobre-dos-contratos-de-vox-7506180/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797413245
+  },
+  {
+   "id": "h09c62444ce",
+   "c": "Economía",
+   "min": 1,
+   "t": "El BOE publica la subida de las pensiones de 2027: un 3,5% para las contributivas",
+   "l": "El Boletín Oficial del Estado ha publicado el decreto que revaloriza las pensiones y prorroga las cuotas de los autónomos. Las contributivas suben un 3,5% y las mínimas y no contributivas hasta un 14,2%.",
+   "e": [
+    "Pensiones contributivas y de clases pasivas suben un 3,5% en 2027",
+    "Mínimas y no contributivas suben hasta un 14,2%",
+    "Las cuotas de autónomos se prorrogan de 2026 a 2027"
+   ],
+   "izq": "",
+   "der": "El Mundo destaca que la subida costará más de 17 millones de euros al día solo para los jubilados actuales.",
+   "co": "Todos informan de la publicación en el BOE del decreto de subida de pensiones y de la prórroga de las cuotas de autónomos.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elconfidencial",
+    "elmundo",
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-16/ignacio-solsona-abogado-subida-pensiones-2027-revalorizacion-jubilacion-diciembre-1qrt_4484918/",
+    "elpais": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
+    "theobjective": "https://theobjective.com/espana/2026-12-16/boe-subida-pensiones/",
+    "eldiario": "https://www.eldiario.es/economia/aumentan-pensiones-minimas-no-contributivas-maxima-complemento-brecha-genero_1_13739784.html"
+   },
+   "ts": 1797410683
+  },
+  {
+   "id": "h11fcf8653c",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Delcy Rodríguez advierte a Feijóo de que no ponga en riesgo las inversiones españolas",
+   "l": "La presidenta encargada de Venezuela, Delcy Rodríguez, pide a Feijóo que no ponga en riesgo las inversiones de empresas españolas por su posición sobre el país. Feijóo responde que mantiene su compromiso con una Venezuela libre y con elecciones libres.",
+   "e": [
+    "Rodríguez lo dice en un acto del Partido Socialista Unido de Venezuela",
+    "Feijóo celebra la liberación de presos políticos pero pide elecciones libres",
+    "Repsol recibe petróleo venezolano al mayor ritmo en casi 25 años"
+   ],
+   "izq": "El País vincula el choque con el relanzamiento de la operativa petrolera en Venezuela.",
+   "der": "El Español y ABC atribuyen a la presión de Feijóo y del PP el indulto de presos y el apoyo europeo.",
+   "co": "Todos recogen la advertencia de Delcy Rodríguez a Feijóo y la excarcelación de presos políticos en Venezuela.",
+   "o": [
+    "elpais",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-15/delcy-rodriguez-advierte-a-feijoo-inversiones-espanolas-venezuela_4485233/",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261215/delcy-amenaza-feijoo-no-ponga-riesgo-inversiones-empresas-espanolas-venezuela/1003744496269_0.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-feijoo-asegura-advertencia-delcy-rodriguez-mantiene-compromiso-venezuela-libre-20261215225454.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/15/6b219b05fc6c83d6698b45c5.html",
+    "elpais": "https://elpais.com/economia/2026-12-16/repsol-recibe-petroleo-de-venezuela-al-mayor-ritmo-en-25-anos-en-plena-ofensiva-de-feijoo-contra-delcy-rodriguez.html",
+    "abc": "https://www.abc.es/espana/delcy-rodriguez-amenaza-feijoo-ponga-riesgo-inversiones-20261215200529-nt.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-16/trump-excarcelaciones-venezuela/"
+   },
+   "ts": 1797410640
+  },
+  {
+   "id": "h04f2a45fe3",
+   "c": "Internacional",
+   "min": 2,
+   "t": "El G20 de Miami acaba con una declaración blanda y choques sobre Ucrania y Rusia",
+   "l": "La cumbre del G20 celebrada en Doral, Miami, se cierra con una declaración final que sale adelante por la mínima. Trump sostiene que Putin quiere la paz y Zelenski no, mientras los líderes europeos exigen a Rusia poner fin a la guerra.",
+   "e": [
+    "La cumbre se celebra en un campo de golf del presidente Trump",
+    "Merz y Meloni encabezan las voces europeas que exigen a Rusia el fin de la guerra",
+    "Trump se reúne con Xi, con quien pacta cooperar en chips"
+   ],
+   "izq": "elDiario.es critica que Trump convierte el G20 en escaparate de su agenda, sus líderes autoritarios y su sintonía con Putin.",
+   "der": "El Español destaca que Europa frustra el plan de Trump de normalizar a Rusia en el G20.",
+   "co": "Todos coinciden en que el G20 de Miami termina dividido, con tensiones sobre Ucrania y Rusia.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "abc"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/internacional/trump-convierte-g20-doral-escaparate-agenda-ultra-lideres-autoritarios-sintonia-putin_129_13739647.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261216/europa-frustra-plan-trump-normalizar-rusia-g20-deja-putin-sin-pretextos-no-negociar-paz-ucrania/1003744495845_0.html",
+    "elpais": "https://elpais.com/internacional/2026-12-16/se-agota-el-tiempo-en-la-carrera-por-la-onu-el-bloqueo-de-las-potencias-aumenta-la-posibilidad-de-un-liderazgo-interino.html",
+    "infolibre": "https://www.infolibre.es/opinion/ideas-propias/g20-ley-fuerte_129_2242795.html",
+    "abc": "https://www.abc.es/internacional/g20-publica-declaracion-apoyo-brasil-mencionar-guerras-20261215223422-nt.html",
+    "20minutos": "https://www.20minutos.es/internacional/trump-se-irrita-cuando-le-preguntan-por-corrupcion-su-cumbre-g20-dice-que-gana-una-miseria_7074061_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261216/11709765/trump-concluye-g-20-putin-quiere-paz-zelenski.html"
+   },
+   "ts": 1797410176
+  },
+  {
+   "id": "h53f8530e50",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Trump y Xi pactan cooperar en chips en su cena de la cumbre del G20",
+   "l": "Los presidentes de Estados Unidos y China cierran la cumbre del G20 con una reunión de más de dos horas y media. Pekín difunde un acuerdo sobre semiconductores y no menciona una posible prórroga de la tregua comercial.",
+   "e": [
+    "La reunión dura más de dos horas y media",
+    "Pekín asegura que Trump está dispuesto a vender más chips a China",
+    "La tregua comercial expira el próximo 10 de enero"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos recogen el acuerdo sobre chips entre Trump y Xi y que Pekín no respalda las posiciones de Taiwán.",
+   "o": [
+    "lavanguardia",
+    "elconfidencial",
+    "elmundo"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/china-eeuu-acuerdan-cooperar-semiconductores-1tps_4485294/",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261216/11709734/trump-pacta-xi-cooperar-chips-g-20.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b22538ee85ece6a1e8b4593.html"
+   },
+   "ts": 1797412193
+  },
+  {
+   "id": "h111809cf19",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Explosión en una mina de carbón en India deja 18 muertos y decenas de atrapados",
+   "l": "Una explosión de gas en la mina de carbón de Chinakuri, en Asansol, ha causado al menos 18 muertos. Los equipos de rescate trabajan desde el domingo para localizar a los trabajadores atrapados.",
+   "e": [
+    "Al menos 18 muertos según las cifras recogidas",
+    "Unos 40 mineros siguen atrapados o desaparecidos",
+    "Las primeras investigaciones apuntan a una acumulación de metano"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que el rescate avanza con dificultad tras la explosión en la mina de carbón de Asansol.",
+   "o": [
+    "eldiario",
+    "theobjective",
+    "larazon",
+    "libertaddigital"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/internacional/2026-12-16/muertos-explosion-mina-carbon-india/",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/mundo/2026-12-16/mina-de-chinakuri-india-18-muertos-y-el-gobierno-recurre-al-geologo-del-rescate-del-tunel-de-silkiara-7506124/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/internacional/rescate-contrarreloj-india-explosion-mina-18-muertos-40-trabajadores-atrapados_1_13739867.html",
+    "larazon": "https://www.larazon.es/internacional/suben-18-muertos-mina-india-mientras-continuan-operaciones-rescate-63-horas_202612166b22585e13cce313d6128d84.html"
+   },
+   "ts": 1797412958
+  },
+  {
+   "id": "h18117c235a",
+   "c": "Economía",
+   "min": 1,
+   "t": "La UE fija 140 días de pesca en el Mediterráneo para 2027 con sabor agridulce para España",
+   "l": "Los ministros de Pesca de la UE alcanzan un acuerdo para 2027 con 140 días de actividad en el Mediterráneo, tres menos que este año. El resultado deja un sabor agridulce a España, que votó en contra de la propuesta para el Atlántico.",
+   "e": [
+    "140 días de actividad en el Mediterráneo en 2027",
+    "El recorte de la merluza sur baja al 15% frente al 20% inicial",
+    "España votó en contra de la propuesta para el Atlántico"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos recogen el acuerdo de 140 días de pesca en el Mediterráneo y el sabor agridulce para España.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elconfidencial",
+    "elmundo",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-16/la-ue-acuerda-que-los-pescadores-del-mediterraneo-puedan-faenar-140-dias-en-2027-tres-menos-que-este-ano.html",
+    "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b222d46e4d4d84f788b45a2.html",
+    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-16/planas-se-despide-con-otro-hachazo-agridulce-a-la-pesca-en-el-mediterraneo-7506137/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/acuerdo-pesca-ue-mediterraneo-1tps_4485335/",
+    "eldiario": "https://www.eldiario.es/economia/acuerdo-agriducle-bruselas-pesca-140-dias-actividad-recortes-capturas_1_13739769.html",
+    "abc": "https://www.abc.es/economia/ue-acuerda-cuotas-pesqueras-2027-140-dias-20261216072751-nt.html"
+   },
+   "ts": 1797411519
+  },
+  {
+   "id": "h16807ce4e1",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Cuba anuncia un indulto navideño a 709 presos en medio de la presión de Estados Unidos",
+   "l": "El Gobierno cubano concede un indulto a 709 personas sancionadas con motivo de la Navidad y lo ha comunicado al papa León XIV. La decisión llega en plena presión de Estados Unidos sobre La Habana.",
+   "e": [
+    "709 personas indultadas según el anuncio oficial",
+    "Cuba eleva a 2.770 los indultados en 2026",
+    "No se aclara si el indulto incluye a disidentes"
+   ],
+   "izq": "",
+   "der": "Libertad Digital lo presenta como un intento de suavizar las tensiones con Washington.",
+   "co": "Todos informan del indulto navideño a 709 presos decidido por el Gobierno cubano.",
+   "o": [
+    "elconfidencial",
+    "elmundo",
+    "abc",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html",
+    "abc": "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/cuba-indulto-navidad-vaticano-claves_4485297/",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-16/cuba-se-suma-a-los-indultos-masivos-y-libera-a-708-personas-en-medio-de-las-presiones-de-eeuu-y-la-crisis-con-colombia-7506125/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797406468
+  },
+  {
+   "id": "h016fee1351",
+   "c": "Cultura",
+   "min": 1,
+   "t": "La bola negra, precandidata a los Óscar en cinco categorías",
+   "l": "La película de Javier Ambrossi y Javier Calvo figura entre las precandidatas a la 99ª edición de los Óscar en cinco categorías. La Academia de Hollywood publicó la lista este martes.",
+   "e": [
+    "Categorías: casting, fotografía, película internacional, banda sonora y canción",
+    "Comparte el número de precandidaturas con La Odisea de Nolan",
+    "Iguala el récord de 20 nominaciones a los Goya de El buen patrón, según El Español"
+   ],
+   "izq": "",
+   "der": "El Español destaca que la película entra pisando fuerte en los Óscar.",
+   "co": "Todos coinciden en que La bola negra es precandidata a los Óscar en cinco categorías.",
+   "o": [
+    "infolibre",
+    "20minutos",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261215/bola-negra-entra-pisando-fuerte-oscar-domina-junto-odisea-nolan-precandidaturas/1003744496061_0.html",
+    "infolibre": "https://www.infolibre.es/cultura/bola-negra-precandidata-premios-oscar-cinco-categorias_1_2242840.html",
+    "20minutos": "https://www.20minutos.es/cinemania/noticias/goya-2027-olvidos-nominaciones-amarga-navidad_7073866_0.html"
+   },
+   "ts": 1797410733
+  }
+ ]
 }
