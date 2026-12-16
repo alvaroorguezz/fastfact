@@ -1,8 +1,11 @@
 name: Actualizar noticias
 
 on:
+  # GitHub lanza los cron cuando puede (a veces pasan horas), así que cada ejecución
+  # se queda unas 5 horas actualizando cada 15 minutos y al terminar lanza la siguiente.
+  # El cron solo sirve para volver a arrancar la cadena si algún día se corta.
   schedule:
-    - cron: "*/15 * * * *"   # cada 15 minutos (GitHub puede retrasarlo unos minutos)
+    - cron: "23 * * * *"
   workflow_dispatch:          # botón "Run workflow" para lanzarlo a mano
     inputs:
       forzar:
@@ -12,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: actualizar-noticias
@@ -20,7 +24,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,22 +32,40 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Leer RSS y resumir con IA
+      - name: Leer RSS y resumir con IA cada 15 minutos
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
           FASTFACT_MODELO: ${{ vars.FASTFACT_MODELO }}
           FASTFACT_ESFUERZO: ${{ vars.FASTFACT_ESFUERZO }}
           FASTFACT_MIN_NUEVAS: ${{ vars.FASTFACT_MIN_NUEVAS }}
-          FASTFACT_FORZAR: ${{ inputs.forzar && '1' || '' }}
-        run: python scripts/actualizar.py
-      - name: Guardar cambios
-        if: always()
+          FORZAR_PRIMERA: ${{ inputs.forzar && '1' || '' }}
+          VUELTAS: ${{ inputs.forzar && '1' || '20' }}
         run: |
           git config user.name "fastfact-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Solo se guarda cuando cambian las noticias, para no llenar el historial cada 15 minutos.
-          if git diff --quiet -- data/noticias.json; then echo "Sin cambios en las noticias"; exit 0; fi
-          git add data/
-          git commit -m "Noticias actualizadas"
-          git pull --rebase && git push
+          for i in $(seq 1 "$VUELTAS"); do
+            inicio=$(date +%s)
+            echo "::group::Vuelta $i ($(date -u +%H:%M) UTC)"
+            if [ "$i" = 1 ]; then export FASTFACT_FORZAR="$FORZAR_PRIMERA"; else export FASTFACT_FORZAR=""; fi
+            python scripts/actualizar.py || echo "Fallo en esta vuelta: se reintenta en la siguiente"
+            # Solo se guarda cuando cambian las noticias, para no llenar el historial.
+            if ! git diff --quiet -- data/noticias.json; then
+              git add data/
+              git commit -q -m "Noticias actualizadas"
+              { git pull -q --rebase && git push -q; } || { git rebase --abort 2>/dev/null; git fetch -q origin main; git reset -q --hard origin/main; echo "No se pudo subir: se intenta en la siguiente vuelta"; }
+            else
+              git checkout -- data/ 2>/dev/null || true
+              echo "Sin cambios en las noticias"
+            fi
+            echo "::endgroup::"
+            [ "$i" = "$VUELTAS" ] && break
+            espera=$(( 900 - ($(date +%s) - inicio) ))
+            [ "$espera" -gt 0 ] && sleep "$espera"
+          done
+
+      - name: Lanzar la siguiente tanda
+        if: ${{ !inputs.forzar }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run actualizar.yml --ref main -R "$GITHUB_REPOSITORY"
