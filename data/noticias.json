@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-16T12:06:48+00:00",
+ "actualizado": "2026-12-16T12:21:53+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h2138a0e2b8",
    "c": "Política",
    "min": 2,
-   "t": "La Audiencia condena a 12 años a Fernández Díaz por el caso Kitchen y Rajoy dice respetar la sentencia",
-   "l": "La Audiencia Nacional condena a 12 años de prisión al exministro del Interior Jorge Fernández Díaz por robar información a Bárcenas para proteger a Rajoy en el caso Gürtel. Rajoy asegura respetar el fallo y afirma que el procedimiento no ha terminado porque hay recursos pendientes.",
+   "t": "La Audiencia condena a 12 años a Fernández Díaz por la operación Kitchen",
+   "l": "La Audiencia Nacional condena a 12 años de prisión al exministro del Interior de Rajoy, Jorge Fernández Díaz, por la operación Kitchen. Rajoy dice que respeta la sentencia y que el procedimiento no ha terminado.",
    "e": [
-    "Fernández Díaz es condenado a 12 años de prisión en la operación Kitchen",
-    "El tribunal concluye que Kitchen buscaba proteger a Rajoy, aunque no valora la veracidad de su declaración",
-    "Rajoy dice que las responsabilidades políticas se sustanciaron hace años y que la causa sigue abierta por recursos"
+    "Condena de 12 años para Fernández Díaz",
+    "La red sustrajo documentación de Bárcenas para proteger al Gobierno",
+    "Rajoy afirma que las responsabilidades políticas ya se sustanciaron"
    ],
-   "izq": "El PSOE exige a Feijóo que pida perdón tras la sentencia y los medios de izquierda subrayan que el tribunal considera que la operación buscaba proteger a Rajoy.",
-   "der": "El PP aísla a Rajoy de la operación y los medios de derecha destacan que Rajoy reitera que no sabía nada y se remite a lo declarado en el juicio.",
-   "co": "Todos informan de la condena de 12 años a Fernández Díaz y de la reacción de Rajoy, que dice respetar la sentencia.",
+   "izq": "infoLibre y elDiario.es se centran en la solidez del testimonio del investigador y en las palabras de Rajoy, y El País en la exigencia del PSOE a Feijóo para que pida perdón.",
+   "der": "El Mundo y The Objective destacan que el PP aísla a Rajoy de la trama y que el expresidente reitera que no sabía nada.",
+   "co": "Todos recogen la condena de 12 años y la respuesta de Rajoy, que respeta la sentencia aunque no la comparte.",
    "o": [
     "infolibre",
     "eldiario",
@@ -25,111 +25,65 @@
     "elmundo",
     "theobjective",
     "abc",
-    "libertaddigital",
     "europapress"
    ],
    "links": {
     "infolibre": "https://www.infolibre.es/politica/tribunal-kitchen-cree-fisuras-investigador-gurtel-denuncio-presiones-jefes_1_2242825.html",
     "elespanol": "https://www.elespanol.com/espana/tribunales/20261216/audiencia-condena-anos-ministro-interior-rajoy-robar-informacion-protegerle-caso-gurtel/1003744496032_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html",
-    "libertaddigital": "https://esradio.libertaddigital.com/es-la-manana-de-federico/tertulia-de-federico/2026-12-16/fernandez-diaz-se-enfrenta-a-12-anos-de-prision-7506235/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/catalunya/exalcalde-barcelona-xavier-trias-condena-fernandez-diaz-mal-no-le-hayan-caido-20-30-anos_1_13740239.html",
+    "20minutos": "https://www.20minutos.es/comunicacion/rafa-latorre-analiza-sentencia-fernandez-diaz-peor-corrupcion-es-que-utiliza-los-cuerpos-estado-pervierte-su-mision_7074174_0.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html",
     "theobjective": "https://theobjective.com/espana/politica/2026-12-16/rajoy-sentencia-kitchen/",
-    "eldiario": "https://www.eldiario.es/politica/rajoy-afirma-respeta-sentencia-operacion-kitchen-le-parezca-mal_1_13740465.html",
-    "20minutos": "https://www.20minutos.es/nacional/rajoy-respeta-sentencia-caso-kitchen-mas-alla-que-le-parezca-bien-mal-dice-que-procedimiento-no-ha-terminado_7074194_0.html",
     "abc": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
     "elpais": "https://elpais.com/espana/2026-12-16/ultima-hora-de-la-actualidad-politica-en-directo.html"
    },
-   "ts": 1797422565
+   "ts": 1797423470
   },
   {
-   "id": "h1c07dc12e4",
-   "c": "Deportes",
+   "id": "h3b02ca8954",
+   "c": "Internacional",
    "min": 1,
-   "t": "Louzán, presidente de la RFEF, se defiende por su salario extra y la autorización de la Asamblea",
-   "l": "El presidente de la Real Federación Española de Fútbol, Rafael Louzán, da explicaciones sobre su salario extra en la Asamblea y en un informe interno. Anuncia que se harán públicas las retribuciones de la federación.",
+   "t": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez",
+   "l": "Los Estados miembros de la Unión Europea acuerdan extender tres semanas las sanciones contra Delcy Rodríguez. La medida se toma a la espera del nuevo Gobierno en España.",
    "e": [
-    "Louzán da explicaciones en la Asamblea de la Federación sobre el caso Novanet",
-    "Anuncia que se harán públicas las retribuciones",
-    "Un informe interno, firmado por una subordinada, no aclara quién aprobó el salario extra"
+    "Prórroga de tres semanas, hasta el 31 de enero",
+    "Las sanciones afectan a Delcy Rodríguez",
+    "Caracas libera a varios presos políticos"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Louzán da explicaciones sobre su salario extra y el caso Novanet en la Asamblea de la RFEF.",
+   "izq": "El País subraya que la prórroga da tiempo a Feijóo para pronunciarse.",
+   "der": "El Mundo destaca que el Gobierno de Feijóo tendrá margen para pronunciarse sobre la medida.",
+   "co": "Todos informan de la prórroga de las sanciones hasta el 31 de enero por la situación política en España.",
    "o": [
-    "elespanol",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261216/louzan-trata-exculparse-mediante-informe-interno-no-puede-justificar-aprobo-salario-extra/1003744496541_0.html",
-    "marca": "https://www.marca.com/futbol/seleccion/2026/12/16/louzan-campanas-orquestadas-pusieron-oscuridad-federacion-triunfar.html",
-    "as": "https://as.com/futbol/louzan-a-la-asamblea-defiende-su-gestion-anuncia-mas-transparencia-y-mencion-velada-a-rubiales-f202612-n/"
-   },
-   "ts": 1797421231
-  },
-  {
-   "id": "h1ce7f48ba2",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Leitón pide una campaña para que el waterpolo siga en el programa olímpico de Brisbane 2032",
-   "l": "La campeona olímpica Paula Leitón reclama que el waterpolo no quede fuera de los Juegos y anuncia una campaña en redes. Defiende que el waterpolo es olímpico desde 1900.",
-   "e": [
-    "Leitón defiende que el waterpolo es olímpico desde 1900",
-    "Propone una campaña en toda la comunidad del waterpolo",
-    "El objetivo es mantener el deporte en el programa de Brisbane 2032"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios recogen la reclamación de Leitón y su campaña para mantener el waterpolo en los Juegos de 2032.",
-   "o": [
-    "as",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/masdeporte/polideportivo/no-pienso-quedarme-callada-no-pueden-dejarnos-fuera-de-los-juegos-f202612-n/",
-    "marca": "https://www.marca.com/natacion/waterpolo/2026/12/16/leiton-alza-voz-dejar-fuera-juegos-pienso-quedarme-callada.html"
-   },
-   "ts": 1797421978
-  },
-  {
-   "id": "h1e81551d90",
-   "c": "Economía",
-   "min": 1,
-   "t": "El Gobierno sube un 3,5% las pensiones contributivas en 2027 y el decreto se publica en el BOE",
-   "l": "El BOE publica el decreto que sube las pensiones contributivas y de clases pasivas un 3,5% para 2027. Las no contributivas y las mínimas aumentan hasta un 14,2%.",
-   "e": [
-    "Las pensiones contributivas y de clases pasivas suben un 3,5% en 2027",
-    "Las no contributivas y las mínimas aumentan hasta un 14,2%",
-    "El decreto deberá ser convalidado por la Diputación Permanente"
-   ],
-   "izq": "",
-   "der": "El Mundo destaca que la subida costará más de 17 millones de euros al día solo para los jubilados actuales.",
-   "co": "Coinciden en la subida de las pensiones y en que el decreto deberá ser convalidado por la Diputación Permanente.",
-   "o": [
+    "elpais",
+    "elconfidencial",
     "elmundo",
+    "abc",
     "europapress"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
-    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html"
+    "elpais": "https://elpais.com/internacional/2026-12-16/bruselas-prorroga-las-sanciones-a-venezuela-hasta-el-31-de-enero-para-dar-tiempo-a-feijoo.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
+    "abc": "https://www.abc.es/internacional/ue-acuerda-prorrogar-enero-sanciones-delcy-rodriguez-20261216130812-nt.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/ue-prorroga-sanciones-delcy-rodriguez-1tps_4485670/"
    },
-   "ts": 1797406730
+   "ts": 1797423600
   },
   {
    "id": "h440a6fad08",
    "c": "Sociedad",
    "min": 1,
-   "t": "El mayor brote de listeriosis de España se cierra con un acuerdo de 5 millones en indemnizaciones",
-   "l": "Las víctimas del brote de listeriosis de 2019 por la carne mechada de Magrudis en Sevilla cierran un acuerdo de 5 millones de euros en indemnizaciones. El pacto evita un macrojuicio con más de 40 sesiones.",
+   "t": "Cinco millones en indemnizaciones por el brote de listeriosis de Magrudis",
+   "l": "Las víctimas del brote de listeriosis de 2019 por la carne mechada de Magrudis cierran un acuerdo de 5 millones de euros. El pacto evita un macrojuicio.",
    "e": [
-    "Los 259 perjudicados recibirán 5 millones de euros en indemnizaciones",
-    "El brote causó cuatro muertes",
-    "Dos hermanos con graves secuelas reciben compensaciones especiales"
+    "Acuerdo de 5 millones de euros",
+    "Afectados 259 víctimas según Europa Press",
+    "Compensaciones especiales para dos hermanos con graves secuelas"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recogen el acuerdo de 5 millones por el brote de Magrudis y que cuatro personas murieron.",
+   "izq": "elDiario.es destaca la cifra de víctimas y el reparto de la indemnización.",
+   "der": "El Confidencial y El Mundo subrayan que el pacto evita un juicio largo y las compensaciones especiales.",
+   "co": "Todos coinciden en que las víctimas recibirán 5 millones en indemnizaciones por el brote de 2019.",
    "o": [
     "eldiario",
     "elconfidencial",
@@ -145,75 +99,45 @@
    "ts": 1797420474
   },
   {
-   "id": "h362c4247e1",
-   "c": "Política",
+   "id": "h041a89d317",
+   "c": "Economía",
    "min": 1,
-   "t": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para investigarle por contratos de Vox",
-   "l": "La Fiscalía Europea pide al Parlamento Europeo quitar la inmunidad al jefe de la delegación de Vox, Jorge Buxadé, para ser investigado. La investigación se centra en contratos de asistentes locales de la delegación.",
+   "t": "Inditex supera a LVMH en capitalización bursátil y se convierte en líder de la moda",
+   "l": "Inditex adelanta a LVMH en capitalización bursátil y pasa a ser la mayor empresa de moda del mundo. El retroceso del sector del lujo explica el movimiento.",
    "e": [
-    "La Fiscalía Europea (EPPO) pide el levantamiento de la inmunidad de Buxadé",
-    "La investigación afecta a dos contrataciones de asistentes locales",
-    "Vox responde que es el último coletazo de persecución del Gobierno"
+    "Inditex supera a LVMH en Bolsa",
+    "Inditex supera los 180.000 millones de euros según La Razón",
+    "El sector del lujo retrocede"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la petición de la Fiscalía Europea y de la respuesta de Vox.",
+   "co": "Todos informan de que Inditex adelanta a LVMH en capitalización bursátil.",
    "o": [
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "europapress"
+    "20minutos",
+    "theobjective",
+    "larazon"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html",
-    "abc": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html"
+    "20minutos": "https://www.20minutos.es/theluxonomist/empresas/fin-una-era-inditex-supera-lvmh-lujo-pierde-trono-bursatil_7074128_0.html",
+    "larazon": "https://www.larazon.es/economia/inditex-destrona-a-lvmh-en-bolsa-y-se-convierte-en-el-grupo-de-moda-mas-valioso-del-mundo_202612166b227f1c13cce313d612acda.html",
+    "theobjective": "https://theobjective.com/economia/2026-12-16/inditex-lvmh-bolsa-lider-mundial/"
    },
-   "ts": 1797414774
-  },
-  {
-   "id": "h3b02ca8954",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Bruselas prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez",
-   "l": "La Unión Europea acuerda prorrogar tres semanas, hasta el 31 de enero, las sanciones contra Delcy Rodríguez. La medida se toma a la espera de que se forme nuevo Gobierno en España.",
-   "e": [
-    "La prórroga dura tres semanas, hasta el 31 de enero",
-    "Las sanciones afectan a Delcy Rodríguez",
-    "La decisión se toma a la espera del nuevo Gobierno español"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que la UE prorroga las sanciones hasta el 31 de enero.",
-   "o": [
-    "elpais",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/internacional/2026-12-16/bruselas-prorroga-las-sanciones-a-venezuela-hasta-el-31-de-enero-para-dar-tiempo-a-feijoo.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html"
-   },
-   "ts": 1797422624
+   "ts": 1797423342
   },
   {
    "id": "h414edf1199",
    "c": "Economía",
    "min": 1,
-   "t": "Nvidia pierde unos 3 billones de dólares de capitalización desde su máximo de octubre",
-   "l": "La capitalización de Nvidia ha caído unos 3 billones de dólares desde su máximo del 6 de octubre. La empresa cerró el martes en mínimos desde marzo de 2025.",
+   "t": "Nvidia pierde unos 3 billones de dólares de capitalización desde su máximo",
+   "l": "Nvidia acumula una caída de unos 3 billones de dólares desde su máximo de octubre. La empresa cerró en mínimos desde marzo de 2025 tras nuevas revelaciones sobre su CEO.",
    "e": [
-    "La capitalización de Nvidia llegó a 5,8 billones de dólares en octubre",
-    "La caída es de unos 3 billones desde entonces",
-    "El cierre del martes fue en mínimos desde marzo de 2025"
+    "Pérdida de unos 3 billones de dólares",
+    "Mínimos desde marzo de 2025",
+    "Revelaciones sobre relaciones de Jensen Huang con mujeres extranjeras"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos recogen la caída de Nvidia desde octubre y las nuevas revelaciones sobre su CEO, Jensen Huang.",
+   "co": "Todos señalan la caída bursátil de Nvidia y las revelaciones sobre su CEO.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -227,19 +151,47 @@
    "ts": 1797420470
   },
   {
-   "id": "h430f59aaa7",
+   "id": "h362c4247e1",
    "c": "Política",
    "min": 1,
-   "t": "Miles de personas acuden a la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat",
-   "l": "La capilla ardiente de Pasqual Maragall se abre en el Saló Sant Jordi del Palau de la Generalitat. Se permitirá el acceso al público hasta las 21.00 horas.",
+   "t": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado",
+   "l": "La Fiscalía Europea contra el Fraude pide al Parlamento Europeo retirar la inmunidad al eurodiputado de Vox Jorge Buxadé. Se investigan contratos de asistentes locales.",
    "e": [
-    "La capilla ardiente se abrió a las 9.12 horas en el Palau de la Generalitat",
-    "Permanecerá abierta al público hasta las 21.00 horas",
-    "Pedro Sánchez acude antes de viajar a Bruselas"
+    "Petición de levantar la inmunidad de Buxadé",
+    "La investigación afecta a dos contrataciones",
+    "Vox denuncia persecución del Gobierno"
+   ],
+   "izq": "",
+   "der": "El Mundo recoge la respuesta de Vox, que habla de último coletazo de persecución del Gobierno de Sánchez.",
+   "co": "Todos informan de la petición de la Fiscalía Europea para levantar la inmunidad de Buxadé.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html"
+   },
+   "ts": 1797413787
+  },
+  {
+   "id": "h430f59aaa7",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Largas colas para despedir a Pasqual Maragall en el Palau de la Generalitat",
+   "l": "La capilla ardiente de Pasqual Maragall se abre en el Palau de la Generalitat. Miles de personas acuden a despedir al expresidente catalán y exalcalde de Barcelona.",
+   "e": [
+    "Capilla ardiente en el Palau de la Generalitat",
+    "Abre a las 9.12 horas",
+    "Permanece abierta hasta las 21.00 horas"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de las colas y de la capilla ardiente de Maragall en el Palau de la Generalitat.",
+   "co": "Todos informan de la capilla ardiente de Maragall y de las largas colas de despedida.",
    "o": [
     "elpais",
     "elmundo",
@@ -255,19 +207,95 @@
    "ts": 1797422642
   },
   {
-   "id": "h26e782230a",
-   "c": "Sociedad",
+   "id": "h73fddcd59e",
+   "c": "Internacional",
    "min": 1,
-   "t": "Europa constata que el otoño fue el más cálido y el 2026 podría ser el año más caluroso en España",
-   "l": "La Aemet calcula que 2026 cerrará como el año más caluroso registrado en España. El otoño ha estado 2,2 grados por encima del promedio normal.",
+   "t": "Zelenski ofrece de nuevo su dimisión a cambio de que Putin pare la guerra",
+   "l": "El presidente ucraniano Volodímir Zelenski vuelve a ofrecer su dimisión si Putin detiene la guerra. Rusia mata a siete personas en una parada de bus en Kiev.",
    "e": [
-    "La temperatura media prevista para 2026 es de 15,7 grados",
-    "El otoño ha estado 2,2 grados por encima del promedio",
-    "El invierno también se prevé más cálido de lo normal en la Península"
+    "Zelenski ofrece dimitir a cambio del fin de la guerra",
+    "Trump aumenta la presión",
+    "Siete muertos en una parada de bus en Kiev"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos recogen la previsión de la Aemet de que 2026 será el año más cálido en España.",
+   "co": "Ambos medios informan de la oferta de Zelenski para dimitir si Putin detiene la guerra.",
+   "o": [
+    "elespanol",
+    "elmundo"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261216/zelenski-vuelve-ofrecer-dimision-cambio-putin-pare-guerra-trump-aumenta-presion-haga/1003744496446_0.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b21c9dbfc6c83e16f8b459a.html"
+   },
+   "ts": 1797414614
+  },
+  {
+   "id": "h1c07dc12e4",
+   "c": "Deportes",
+   "min": 2,
+   "t": "Louzán defiende su gestión ante la Asamblea de la RFEF tras la polémica de Novanet",
+   "l": "El presidente de la RFEF, Rafael Louzán, da explicaciones en la Asamblea sobre su sobresueldo vinculado a Novanet. Anuncia que se harán públicas las retribuciones.",
+   "e": [
+    "Louzán comparece en la Asamblea de la RFEF",
+    "Explica el caso Novanet",
+    "Anuncia que se harán públicas las retribuciones"
+   ],
+   "izq": "",
+   "der": "El Mundo recoge la defensa de Louzán y su acusación de campaña contra quienes sumieron en tinieblas al fútbol español.",
+   "co": "Todos informan de que Louzán da explicaciones sobre su salario extra en la Asamblea y anuncia transparencia.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261216/louzan-trata-exculparse-mediante-informe-interno-no-puede-justificar-aprobo-salario-extra/1003744496541_0.html",
+    "marca": "https://www.marca.com/futbol/seleccion/2026/12/16/louzan-campanas-orquestadas-pusieron-oscuridad-federacion-triunfar.html",
+    "as": "https://as.com/futbol/louzan-a-la-asamblea-defiende-su-gestion-anuncia-mas-transparencia-y-mencion-velada-a-rubiales-f202612-n/",
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/16/6b227762fc6c834d058b457d.html"
+   },
+   "ts": 1797423103
+  },
+  {
+   "id": "hbe56436c21",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Barça presenta una queja formal ante la RFEF por los incidentes en Zaragoza",
+   "l": "El FC Barcelona presenta una queja formal ante la Federación tras el lanzamiento de objetos a su autobús en Zaragoza. Los incidentes rompieron dos lunas del vehículo.",
+   "e": [
+    "Queja formal del Barça a la RFEF",
+    "Lanzamiento de objetos al autobús",
+    "Rotura de dos lunas del autocar"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios informan de la queja del Barça por los incidentes del autobús en Zaragoza.",
+   "o": [
+    "elpais",
+    "marca"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/16/barca-presenta-queja-formal-incidentes-zaragoza.html",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/el-barcelona-presenta-una-queja-formal-ante-la-federacion-por-la-hostilidad-a-su-autobus-en-zaragoza.html"
+   },
+   "ts": 1797421067
+  },
+  {
+   "id": "h26e782230a",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "El verano de 2026 será el más caluroso en España desde que hay registros",
+   "l": "La Aemet calcula que 2026 cerrará como el año más caluroso registrado en España. El otoño ha sido el más cálido desde al menos 1869.",
+   "e": [
+    "2026 será el año más caluroso registrado en España",
+    "Temperatura media prevista de 15,7 ºC",
+    "El otoño estuvo 2,2 ºC por encima de lo normal"
+   ],
+   "izq": "elDiario.es enfatiza la diferencia con el promedio, que califica de amplia.",
+   "der": "",
+   "co": "Todos coinciden en que 2026 será uno de los años más cálidos y que el otoño ha sido muy caluroso.",
    "o": [
     "eldiario",
     "lavanguardia",
@@ -281,28 +309,28 @@
    "ts": 1797421067
   },
   {
-   "id": "h73fddcd59e",
+   "id": "h3a8ff8e482",
    "c": "Internacional",
    "min": 1,
-   "t": "Zelenski ofrece de nuevo su dimisión a cambio de que Putin pare la guerra",
-   "l": "El presidente ucraniano Volodímir Zelenski vuelve a ofrecer su dimisión si Putin detiene la guerra. Asegura que tampoco se presentaría a la reelección.",
+   "t": "Bruselas lleva a España ante el Tribunal de Justicia de la UE por la temporalidad",
+   "l": "La Comisión Europea denuncia a España ante el Tribunal de Justicia de la Unión Europea por el empleo temporal en el sector público. Bruselas señala que alrededor de un millón de empleados públicos son interinos.",
    "e": [
-    "Zelenski dice que dimitiría si Putin para la guerra",
-    "Asegura que no se presentaría a la reelección",
-    "Trump aumenta la presión sobre el conflicto"
+    "Denuncia ante el TJUE por temporalidad en el sector público",
+    "Alrededor de un millón de interinos",
+    "Algunos llevan hasta 20 años en esta situación"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios recogen la oferta de dimisión de Zelenski condicionada al fin de la guerra.",
+   "co": "Ambos medios informan de la denuncia de Bruselas contra España por el empleo temporal en el sector público.",
    "o": [
     "elespanol",
-    "elmundo"
+    "theobjective"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261216/zelenski-vuelve-ofrecer-dimision-cambio-putin-pare-guerra-trump-aumenta-presion-haga/1003744496446_0.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b21c9dbfc6c83e16f8b459a.html"
+    "elespanol": "https://www.elespanol.com/invertia/economia/empleo/20261216/bruselas-lleva-espana-tjue-fracaso-sanchez-combatir-temporalidad-sector-publico/1003744496789_0.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-16/bruselas-espana-justicia-europea/"
    },
-   "ts": 1797414614
+   "ts": 1797423105
   }
  ]
 }
