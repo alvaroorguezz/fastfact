@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FastFact</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#121316">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FastFact">
 <meta name="claude:search" content="FastFact: app móvil de noticias en español. Agrupa las noticias más relevantes del día por categorías, muestra qué periódicos las cubren y cómo cambia el enfoque según su línea editorial, y explica la ideología de cada periódico. Incluye una sección sobre lo que pasa en internet y redes, y logros por estar al día y contrastar fuentes. Tiene aspecto de app de teléfono, con modo claro y oscuro, color personalizable, barra de pestañas, feed finito y fichas de medios.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -147,6 +153,15 @@ a{color:inherit}
 .hint .dot{flex:none;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink)}
 .hint .dot.on{background:var(--hi)}
 .toast{position:absolute;left:16px;right:16px;bottom:78px;background:var(--ink);color:var(--app);border-radius:14px;padding:12px 14px;font-size:14px;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none;z-index:9}
+.alarm{display:flex;align-items:center;gap:10px;margin-top:12px}
+.alarm input[type=time]{font:600 22px/1 Inter,system-ui,sans-serif;color:var(--ink);background:var(--soft);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:48px}
+.alarm input[type=time]:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.dias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:12px}
+.dias button{min-height:40px;border-radius:10px;background:var(--soft);text-align:center;font-weight:700;font-size:14px;color:var(--mut)}
+.dias button[aria-pressed=true]{background:var(--hi);color:var(--onhi)}
+.cta.sec2{background:var(--soft);color:var(--ink);margin-top:10px}
+.ok-al{margin-top:10px;font-size:13px;color:var(--mut)}
+@media(display-mode:standalone){.pitch{display:none}.stage{padding:0}.phone{border:0;border-radius:0;height:100dvh;min-height:0;max-width:none;box-shadow:none}}
 .toast.on{opacity:1;transform:none}
 </style>
 </head>
@@ -188,7 +203,7 @@ a{color:inherit}
 
 <script>
 {
-let M=[],MI={},N=[],ACT=null,FAIL=false;
+let M=[],MI={},N=[],ACT=null,FAIL=false,INST=null;
 const CATS=['Todas','Política','Economía','Internacional','Sociedad','Mundo online','Ciencia','Deportes','Cultura'];
 const $=s=>document.querySelector(s);
 const vis=()=>{if(!st.cinco)return N;let t=0;return N.filter(n=>(t+=n.min)<=5)};
@@ -199,6 +214,28 @@ const hoyStr=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart
 const st={accent:'#ffd400',mode:'dark',tab:'hoy',cat:'Todas',read:new Set(),cinco:true,ext:false,cur:null,sides:{},fichas:new Set()};
 try{const r=JSON.parse(localStorage.getItem('nec-read')||'[]');r.forEach(x=>st.read.add(x));
  const g=JSON.parse(localStorage.getItem('nec-logros')||'{}');st.sides=g.sides||{};(g.fichas||[]).forEach(x=>st.fichas.add(x))}catch(e){}
+const AL={h:'08:30',d:[1,2,3,4,5,6,0],puesta:false};try{Object.assign(AL,JSON.parse(localStorage.getItem('nec-alarma')||'{}'))}catch(e){}
+const saveAl=()=>{try{localStorage.setItem('nec-alarma',JSON.stringify(AL))}catch(e){}};
+const DIAS_AL=[[1,'L','MO'],[2,'M','TU'],[3,'X','WE'],[4,'J','TH'],[5,'V','FR'],[6,'S','SA'],[0,'D','SU']];
+const APP_URL=()=>new URL('./',location.href).href;
+function proxAlarma(){const [h,m]=AL.h.split(':').map(Number),t=new Date();for(let k=0;k<8;k++){const d=new Date(t.getFullYear(),t.getMonth(),t.getDate()+k,h,m);if(d>t&&AL.d.includes(d.getDay()))return d}return new Date(t.getFullYear(),t.getMonth(),t.getDate()+1,h,m)}
+const fmtIcs=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'T'+String(d.getHours()).padStart(2,'0')+String(d.getMinutes()).padStart(2,'0')+'00';
+const reglaAl=()=>'RRULE:FREQ=WEEKLY;BYDAY='+DIAS_AL.filter(x=>AL.d.includes(x[0])).map(x=>x[2]).join(',');
+function descargarIcs(){
+  const ini=proxAlarma(),fin=new Date(ini.getTime()+5*60000),ahora=new Date(),u=APP_URL();
+  const utc=ahora.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//FastFact//Recordatorio//ES','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT',
+   'UID:fastfact-repaso-'+Date.now()+'@fastfact','DTSTAMP:'+utc,'DTSTART:'+fmtIcs(ini),'DTEND:'+fmtIcs(fin),reglaAl(),
+   'SUMMARY:Tu repaso de FastFact','DESCRIPTION:5 minutos para ponerte al día y contrastar: '+u,'URL:'+u,
+   'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Tu repaso de FastFact','TRIGGER:PT0M','END:VALARM','END:VEVENT','END:VCALENDAR'];
+  const b=new Blob([L.join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}),a=document.createElement('a');
+  a.href=URL.createObjectURL(b);a.download='fastfact-recordatorio.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+}
+function enlaceGoogle(){
+  const ini=proxAlarma(),fin=new Date(ini.getTime()+5*60000),q=new URLSearchParams({action:'TEMPLATE',text:'Tu repaso de FastFact',dates:fmtIcs(ini)+'/'+fmtIcs(fin),details:'5 minutos para ponerte al día y contrastar: '+APP_URL(),recur:reglaAl()});
+  try{q.set('ctz',Intl.DateTimeFormat().resolvedOptions().timeZone)}catch(e){}
+  return 'https://calendar.google.com/calendar/render?'+q.toString();
+}
 try{st.mode=localStorage.getItem('nec-mode')||'dark';st.accent=localStorage.getItem('nec-accent')||st.accent}catch(e){}
 const ACC=[['#ffd400','Amarillo'],['#e8b100','Mostaza'],['#ff9f1c','Naranja'],['#ffb38a','Melocotón'],['#ff7a66','Coral'],['#ff6fb0','Rosa'],['#ff4fd8','Fucsia'],['#b9a4ff','Lila'],['#6cc4ff','Azul cielo'],['#1fd1c1','Turquesa'],['#7cf2c5','Menta'],['#8ee05a','Verde manzana'],['#c6f432','Lima'],['#e9d3a3','Arena'],['#f3c278','Arena viva'],['#c9ced6','Plata']];
 const swatches=()=>ACC.map(([c,n])=>`<button style="--c:${c}" data-accent="${c}" aria-label="${n}" title="${n}" aria-pressed="${st.accent===c}"></button>`).join('');
@@ -273,6 +310,13 @@ function ajustes(){
   <div class="sw" style="display:block"><b>Color de la app</b><small style="display:block;color:var(--mut);font-size:13px">Elige uno de la paleta o el que quieras.</small><div class="sw-c">${swatches()}</div>
   <label class="pick" for="c-custom"><input type="color" id="c-custom" value="${st.accent}"><span>Elegir mi propio color${ACC.some(a=>a[0]===st.accent)?'':' · <b>personalizado</b>'}</span></label></div>
   <div class="sw" style="display:block"><b>Apariencia</b><small style="display:block;color:var(--mut);font-size:13px">El modo automático sigue al de tu teléfono.</small><div class="seg" role="group" aria-label="Apariencia">${[['light','Claro'],['dark','Oscuro'],['auto','Automático']].map(([k,l])=>`<button id="m-${k}" data-mode="${k}" aria-pressed="${st.mode===k}">${l}</button>`).join('')}</div></div>
+  <div class="sw" style="display:block"><b>Recordatorio diario</b><small style="display:block;color:var(--mut);font-size:13px">Te llega un aviso a la hora que elijas para hacer tu repaso. Se guarda como alarma en tu calendario, así suena aunque no tengas la app abierta.</small>
+  <div class="alarm"><label for="al-h" style="font-size:14px;color:var(--mut)">Avisarme a las</label><input type="time" id="al-h" value="${esc(AL.h)}"></div>
+  <div class="dias" role="group" aria-label="Días del recordatorio">${DIAS_AL.map(([n,l])=>`<button data-dia="${n}" aria-pressed="${AL.d.includes(n)}" aria-label="${['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'][n]}">${l}</button>`).join('')}</div>
+  <button class="cta" id="al-ics">Crear alarma (iPhone y otros calendarios)</button>
+  <a class="cta sec2" id="al-g" href="${esc(enlaceGoogle())}" target="_blank" rel="noopener" style="text-decoration:none">Crear en Google Calendar (Android)</a>
+  ${AL.puesta?`<p class="ok-al">Ya creaste una alarma. Si cambias la hora, crea otra y borra la anterior en tu calendario.</p>`:''}</div>
+  ${matchMedia('(display-mode: standalone)').matches?'':`<div class="sw" style="display:block"><b>Instalar FastFact</b><small style="display:block;color:var(--mut);font-size:13px">${INST?'Tenla en tu pantalla de inicio como una app más.':/iphone|ipad/i.test(navigator.userAgent)?'En Safari, pulsa Compartir y luego “Añadir a pantalla de inicio”.':'En el menú del navegador, elige “Instalar app” o “Añadir a pantalla de inicio”.'}</small>${INST?'<button class="cta sec2" id="instalar">Instalar en este móvil</button>':''}</div>`}
   ${sw('s-ext','Abrir enlaces fuera','Leer la noticia completa en la web del periódico.',st.ext)}
   <button class="cta" id="reset">Empezar de cero (noticias y logros)</button></div>`;
 }
@@ -320,9 +364,13 @@ document.addEventListener('click',e=>{
   else if(t.dataset.accent){setAccent(t.dataset.accent);render();toast('Color: '+ACC.find(a=>a[0]===t.dataset.accent)[1])}
   else if(t.dataset.mode){setMode(t.dataset.mode);render();toast(t.dataset.mode==='light'?'Modo claro activado':t.dataset.mode==='dark'?'Modo oscuro activado':'Apariencia automática')}
   else if(t.id==='s-ext'){st.ext=!st.ext;t.setAttribute('aria-checked',st.ext);toast('Ajuste guardado')}
+  else if(t.dataset.dia){const n=+t.dataset.dia;if(AL.d.includes(n)){if(AL.d.length===1){toast('Deja al menos un día');return}AL.d=AL.d.filter(x=>x!==n)}else AL.d.push(n);saveAl();t.setAttribute('aria-pressed',AL.d.includes(n));$('#al-g').href=enlaceGoogle()}
+  else if(t.id==='al-ics'){descargarIcs();AL.puesta=true;saveAl();toast('Ábrelo y pulsa “Añadir” en tu calendario')}
+  else if(t.id==='instalar'&&INST){INST.prompt();INST=null;render()}
   else if(t.id==='reset'){st.read.clear();st.sides={};st.fichas.clear();save();toast('Listo: todas las noticias vuelven a estar pendientes')}
 });
-document.addEventListener('change',e=>{if(e.target.id==='c-custom'){setAccent(e.target.value);render();toast('Color personalizado guardado')}});
+document.addEventListener('click',e=>{if(e.target.closest('#al-g')){AL.puesta=true;saveAl()}});
+document.addEventListener('change',e=>{if(e.target.id==='al-h'&&/^\d\d:\d\d$/.test(e.target.value)){AL.h=e.target.value;saveAl();$('#al-g').href=enlaceGoogle();toast('Hora guardada: '+AL.h)}if(e.target.id==='c-custom'){setAccent(e.target.value);render();toast('Color personalizado guardado')}});
 document.addEventListener('input',e=>{if(e.target.id==='c-custom')setAccent(e.target.value)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#sheet').classList.contains('open'))close()});
 async function cargar(){
@@ -335,6 +383,8 @@ async function cargar(){
   if(!$('#sheet').classList.contains('open'))render();
 }
 setMode(st.mode);setAccent(st.accent);render();cargar();
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();INST=e;if(st.tab==='ajustes')render()});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 setInterval(()=>{if(document.visibilityState==='visible')cargar()},5*60*1000);
 }
 </script>
