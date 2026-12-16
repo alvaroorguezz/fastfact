@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-16T14:51:54+00:00",
+ "actualizado": "2026-12-16T15:07:03+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h1565ace568",
-   "c": "Economía",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Transportistas cancelan la huelga de Navidad y pactan paro indefinido desde el 15 de enero",
-   "l": "Los sindicatos del transporte por carretera desconvocan la huelga de los días 23 y 24 de diciembre. Pactan en su lugar un paro indefinido desde el 15 de enero por el retraso del dictamen sobre la jubilación anticipada.",
+   "t": "Los transportistas aplazan la huelga y convocan paro indefinido desde el 15 de enero",
+   "l": "Los transportistas desconvocan la huelga de Navidad por la aplicación de coeficientes reductores para la jubilación anticipada. Los sindicatos convocan un paro indefinido desde el 15 de enero por el bloqueo en la Seguridad Social.",
    "e": [
-    "Paro indefinido desde el 15 de enero",
-    "Reclaman coeficientes reductores para adelantar la jubilación",
-    "El conflicto queda para el próximo Gobierno"
+    "Huelga de Navidad del 23 y 24 de diciembre desconvocada",
+    "Paro indefinido convocado desde el 15 de enero",
+    "Reclaman coeficientes reductores para adelantar la jubilación"
    ],
-   "izq": "elDiario.es informa de la convocatoria y del retraso del dictamen de la Seguridad Social.",
-   "der": "El Mundo destaca que el conflicto queda abierto para el próximo Gobierno.",
-   "co": "Se desconvoca la huelga de Navidad y se convoca un paro indefinido desde el 15 de enero por la jubilación anticipada.",
+   "izq": "elDiario.es informa de que la huelga sigue convocada desde el 15 de enero por el retraso del dictamen sobre la jubilación anticipada.",
+   "der": "El Español y El Mundo destacan que el conflicto queda abierto para el próximo Gobierno.",
+   "co": "Todos recogen que el paro indefinido empezará el 15 de enero por la jubilación anticipada.",
    "o": [
     "eldiario",
     "elespanol",
@@ -35,15 +35,15 @@
    "c": "Internacional",
    "min": 1,
    "t": "La UE prorroga hasta el 31 de enero las sanciones contra Delcy Rodríguez",
-   "l": "Los Estados miembros de la UE acuerdan prorrogar tres semanas las sanciones contra la presidenta encargada de Venezuela. La decisión se toma a la espera de que se forme un nuevo Gobierno en España.",
+   "l": "Los Estados de la UE prorrogan tres semanas las sanciones contra la presidenta encargada de Venezuela. La decisión llega mientras España espera la formación de un nuevo Gobierno.",
    "e": [
     "Prórroga hasta el 31 de enero",
-    "Las sanciones vencían el 10 de enero",
-    "Se espera al nuevo Gobierno español"
+    "El Gobierno en funciones había pedido aplazar el asunto",
+    "Caracas libera a varios presos políticos"
    ],
-   "izq": "elDiario.es recuerda que el Gobierno en funciones había pedido no abordar las sanciones hasta tener nuevo Ejecutivo.",
-   "der": "Los medios de derecha destacan que la prórroga deja margen al Gobierno de Feijóo para pronunciarse.",
-   "co": "La UE prorroga las sanciones hasta el 31 de enero a la espera del nuevo Gobierno español.",
+   "izq": "elDiario.es subraya que el Gobierno en funciones pidió no abordar la cuestión hasta tener nuevo Ejecutivo.",
+   "der": "El Español y El Mundo señalan que Feijóo frenó el acuerdo y que el nuevo Gobierno tendrá margen para pronunciarse.",
+   "co": "Todos coinciden en que las sanciones se prorrogan hasta el 31 de enero a la espera de un nuevo Gobierno en España.",
    "o": [
     "eldiario",
     "elconfidencial",
@@ -63,79 +63,19 @@
    "ts": 1797429354
   },
   {
-   "id": "h1f1f12b69a",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "María Jesús Lamas, elegida para dirigir la Agencia Europea del Medicamento",
-   "l": "La directora de la Agencia Española de Medicamentos es elegida directora ejecutiva de la Agencia Europea del Medicamento. Deberá comparecer ante el Parlamento Europeo en enero.",
-   "e": [
-    "Actual directora de la AEMPS",
-    "Comparecerá ante el Parlamento Europeo en enero",
-    "Toma de posesión prevista para mayo de 2027"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "María Jesús Lamas ha sido elegida directora ejecutiva de la Agencia Europea del Medicamento.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/salud/2026/12/16/6b22824021efa080078b45af.html",
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/sanidad/20261216/espanola-maria-jesus-lamas-dirigira-agencia-europea-medicamento/1003744496983_0.html",
-    "elpais": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-sera-la-nueva-directiva-ejecutiva-de-la-agencia-europea-del-medicamento.html",
-    "eldiario": "https://www.eldiario.es/sociedad/agencia-europea-medicamentos-elige-espanola-maria-jesus-lamas-directora-ejecutiva_1_13740808.html",
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261216/11710112/espanola-maria-jesus-lamas-sera-nueva-directora-ejecutiva-agencia-europea-medicamentos.html"
-   },
-   "ts": 1797425797
-  },
-  {
-   "id": "h123c532135",
-   "c": "Política",
-   "min": 1,
-   "t": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado",
-   "l": "La Fiscalía Europea ha pedido al Parlamento Europeo quitar la inmunidad al eurodiputado de Vox Jorge Buxadé. La investigación se centra en dos contrataciones de asistentes locales.",
-   "e": [
-    "Solicitud dirigida al Parlamento Europeo",
-    "Investigación sobre dos contrataciones",
-    "Vox habla de persecución"
-   ],
-   "izq": "El País señala que Vox defiende la inocencia del eurodiputado y habla de persecución de Sánchez.",
-   "der": "El Confidencial y El Español recogen la petición, y El Mundo incluye la respuesta de Vox.",
-   "co": "La Fiscalía Europea pide quitar la inmunidad a Buxadé y Vox responde que es una persecución.",
-   "o": [
-    "elpais",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
-   },
-   "ts": 1797430001
-  },
-  {
    "id": "h0b1e866187",
    "c": "Política",
-   "min": 1,
+   "min": 2,
    "t": "Bruselas lleva a España ante el TJUE por el abuso de temporalidad en el sector público",
-   "l": "La Comisión Europea denuncia a España ante el Tribunal de Justicia de la UE por el abuso de temporalidad en el empleo público. Considera que la normativa española es contraria a la europea.",
+   "l": "La Comisión Europea denuncia a España ante el Tribunal de Justicia de la UE por la temporalidad en el empleo público. Considera que la normativa española es contraria a la europea.",
    "e": [
     "Denuncia ante el Tribunal de Justicia de la UE",
-    "La Comisión considera contraria la normativa española",
+    "La Comisión considera la normativa española contraria a la europea",
     "Afecta al sector público"
    ],
-   "izq": "",
-   "der": "El Español subraya el fracaso del Gobierno de Sánchez para combatir la temporalidad.",
-   "co": "La Comisión Europea denuncia a España por el abuso de temporalidad en el sector público.",
+   "izq": "elDiario.es y El País presentan la denuncia como una crítica de Bruselas a la normativa española.",
+   "der": "El Español la vincula al fracaso del Gobierno de Sánchez y a alrededor de un millón de interinos.",
+   "co": "Todos recogen que la Comisión lleva a España al TJUE por el abuso de temporalidad en el sector público.",
    "o": [
     "eldiario",
     "elpais",
@@ -156,21 +96,22 @@
    "id": "h0fbbd4e192",
    "c": "Política",
    "min": 2,
-   "t": "Rajoy respeta la sentencia del caso Kitchen y dice que las responsabilidades políticas ya se sustanciaron",
-   "l": "La Audiencia Nacional ha condenado a Jorge Fernández Díaz en el caso Kitchen. Rajoy afirma que respeta la sentencia y que el procedimiento penal no ha terminado porque el fallo está recurrido.",
+   "t": "Condenado Fernández Díaz por Kitchen a más de 12 años; Rajoy respeta el fallo",
+   "l": "La Audiencia Nacional condena al exministro del PP Jorge Fernández Díaz a más de 12 años de prisión por el caso Kitchen. Rajoy declara que respeta la sentencia y que las responsabilidades políticas ya se sustanciaron.",
    "e": [
-    "Condena a Fernández Díaz en el caso Kitchen",
-    "Rajoy dice respetar la sentencia",
-    "El fallo ha sido recurrido"
+    "Condena de más de 12 años de prisión para Fernández Díaz",
+    "Rajoy respeta la sentencia",
+    "El procedimiento penal sigue abierto por los recursos"
    ],
-   "izq": "elDiario.es destaca la condena de Fernández Díaz y su columna posterior sobre la Guerra Civil.",
-   "der": "El Mundo y El Español recogen las palabras de Rajoy, y El Mundo señala que el PP aísla al expresidente del caso.",
-   "co": "Rajoy afirma respetar la sentencia del caso Kitchen, que condena a Fernández Díaz.",
+   "izq": "elDiario.es y El País se centran en la columna de Fernández Díaz y en la declaración de Rajoy como testigo.",
+   "der": "Libertad Digital y El Mundo destacan que el PP aísla a Rajoy del caso y que las responsabilidades políticas ya se sustanciaron.",
+   "co": "Todos informan de la condena a Fernández Díaz y de que Rajoy respeta la sentencia.",
    "o": [
     "eldiario",
     "elpais",
     "elespanol",
     "elmundo",
+    "larazon",
     "libertaddigital",
     "europapress"
    ],
@@ -180,24 +121,55 @@
     "elespanol": "https://www.elespanol.com/espana/politica/20261216/rajoy-sentencia-kitchen-responsabilidades-politicas-sustanciado-hace-anos/1003744496821_0.html",
     "eldiario": "https://www.eldiario.es/rastreador/exministro-pp-fernandez-diaz-dedica-primera-columna-condena-kitchen-hablar-guerra-civil_132_13740358.html",
     "elpais": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/mariano-rajoy-respeta-la-condena-a-fernandez-diaz-y-vuelve-a-asegurar-que-no-sabia-nada-de-la-kitchen-7506427/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-16/mariano-rajoy-respeta-la-condena-a-fernandez-diaz-y-vuelve-a-asegurar-que-no-sabia-nada-de-la-kitchen-7506427/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "larazon": "https://www.larazon.es/espana/barcenas-pedira-prision-condenados-kitchen-fiscal-estudia-que-hara_202612166b22a5fc13cce313d612cab5.html"
    },
-   "ts": 1797432328
+   "ts": 1797432828
+  },
+  {
+   "id": "h123c532135",
+   "c": "Política",
+   "min": 1,
+   "t": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado",
+   "l": "La Fiscalía Europea pide al Parlamento Europeo retirar la inmunidad al jefe de la delegación de Vox, Jorge Buxadé. La investigación se refiere a contratos de asistentes locales de la formación.",
+   "e": [
+    "Petición de levantamiento de inmunidad al Parlamento Europeo",
+    "Investigación por contratos de colaboradores locales",
+    "Vox denuncia persecución"
+   ],
+   "izq": "El País recoge que Vox denuncia la persecución de Sánchez contra el partido.",
+   "der": "El Español y ABC presentan la petición como una investigación por contratos de la delegación de Vox.",
+   "co": "Todos coinciden en que la Fiscalía Europea pide levantar la inmunidad de Buxadé por contratos de colaboradores locales.",
+   "o": [
+    "elpais",
+    "elconfidencial",
+    "elespanol",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+    "abc": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html"
+   },
+   "ts": 1797431973
   },
   {
    "id": "h430f59aaa7",
    "c": "Política",
    "min": 1,
-   "t": "Sánchez y otros dirigentes despiden a Pasqual Maragall en la capilla ardiente de Barcelona",
-   "l": "Miles de personas acuden a la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat. Pedro Sánchez visita la capilla ardiente antes de viajar a Bruselas.",
+   "t": "Miles de personas despiden a Pasqual Maragall en la capilla ardiente de Barcelona",
+   "l": "Largas colas despiden al expresidente de la Generalitat y exalcalde de Barcelona en el Palau de la Generalitat. Pedro Sánchez visita la capilla ardiente y reivindica la España plural que defendió.",
    "e": [
-    "Capilla ardiente en el Palau de la Generalitat",
-    "Visita de Pedro Sánchez",
-    "Barcelona honra a Maragall en un acto institucional"
+    "Colas de más de 600 metros para el último adiós",
+    "Sánchez visita la capilla ardiente",
+    "Homenaje del Ayuntamiento de Barcelona"
    ],
    "izq": "",
-   "der": "",
-   "co": "Pasqual Maragall recibe el último adiós en la capilla ardiente de Barcelona, a la que acude Pedro Sánchez.",
+   "der": "El Mundo, The Objective y ABC destacan la visita de Sánchez y sus palabras sobre la España plural y diversa.",
+   "co": "Todos informan de la capilla ardiente de Maragall y de la visita del presidente del Gobierno en funciones.",
    "o": [
     "lavanguardia",
     "elmundo",
@@ -218,28 +190,26 @@
    "id": "h135469d9cd",
    "c": "Política",
    "min": 1,
-   "t": "Los equipos de Feijóo y Sánchez se reúnen el jueves para iniciar el traspaso de poderes",
-   "l": "Los equipos negociadores del PP y del Gobierno en funciones se reunirán este jueves para el traspaso de poderes. El PP pide informes de ejecución presupuestaria para preparar los Presupuestos de 2027.",
+   "t": "Gobierno y PP se reúnen el jueves para iniciar el traspaso de poderes",
+   "l": "Los equipos negociadores de Sánchez y Feijóo se reunirán este jueves para avanzar en el traspaso de poderes. El PP pide con urgencia informes de ejecución y de estado del gasto.",
    "e": [
     "Primera reunión el jueves",
-    "El PP pide informes de ejecución y estado del gasto",
-    "Vox no se sumará de inicio a la reunión"
+    "El PP pide informes de ejecución del gasto",
+    "Prioridad: presupuestos de 2027"
    ],
    "izq": "",
-   "der": "",
-   "co": "Los equipos del PP y del Gobierno en funciones se reunirán el jueves para el traspaso de poderes.",
+   "der": "El Español y El Mundo ponen el foco en las prioridades del PP: el estado del gasto y los presupuestos.",
+   "co": "Todos coinciden en que los equipos de Gobierno y PP se reúnen este jueves para el traspaso de poderes.",
    "o": [
     "lavanguardia",
     "elespanol",
     "elmundo",
-    "theobjective",
     "abc",
     "europapress"
    ],
    "links": {
     "elespanol": "https://www.elespanol.com/espana/politica/20261216/traspaso-poderes-arranca-jueves-ezcurra-varela-visitaran-moncloa-gasto-prioridad/1003744496998_0.html",
     "europapress": "https://www.europapress.es/nacional/noticia-equipos-negociadores-acordados-sanchez-feijoo-reuniran-jueves-avanzar-traspaso-poderes-20261216134252.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/juan-bravo-gobierno/",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710117/equipos-feijoo-sanchez-citan-manana-dar-inicio-traspaso-poderes.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b228694e85ece57738b45b7.html",
     "abc": "https://www.abc.es/espana/gobierno-pp-reuniran-jueves-primera-vez-avanzar-20261216135138-nt.html"
@@ -247,114 +217,114 @@
    "ts": 1797430531
   },
   {
+   "id": "h0fe7bac203",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Trump pide a Zelenski convocar elecciones y Macron le ofrece nuevas ayudas militares",
+   "l": "Trump exige a Zelenski convocar elecciones y defiende su interlocución con Moscú durante la clausura del G20. Macron recibe a Zelenski y anuncia nuevas ayudas militares y un escudo antimisiles.",
+   "e": [
+    "Trump pide elecciones en Ucrania",
+    "Macron anuncia nuevas ayudas militares",
+    "Sistema antimisiles europeo Freyja con pruebas en 2027"
+   ],
+   "izq": "",
+   "der": "El Mundo se centra en el anuncio de Macron sobre el sistema antimisiles Freyja.",
+   "co": "Todos recogen el choque entre Trump y Zelenski tras el G20 y el apoyo europeo a Ucrania.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "elmundo"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261216/11710120/europa-ucrania-aceleran-proyecto-defensa-misiles-drones.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b229284e9cf4a28038b4577.html",
+    "20minutos": "https://www.20minutos.es/internacional/siesta-trump-erdogan-comentado-momento-melania-las-anecdotas-que-deja-cumbre-g20_7074313_0.html"
+   },
+   "ts": 1797432710
+  },
+  {
+   "id": "h440a6fad08",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Magrudis indemnizará con 5 millones a las víctimas de la listeriosis",
+   "l": "La empresa Magrudis pactará 5 millones de euros de indemnizaciones con las víctimas del brote de listeriosis. La contaminación afectó a 250 personas, de las que cuatro fallecieron.",
+   "e": [
+    "5 millones de euros en indemnizaciones",
+    "Afectó a unas 250 personas",
+    "La mitad irá a dos hermanos con graves secuelas"
+   ],
+   "izq": "",
+   "der": "Libertad Digital subraya que la mitad de la indemnización irá a dos hermanos gemelos con graves secuelas.",
+   "co": "Todos informan de la indemnización de 5 millones a las víctimas de la listeriosis de la carne mechada.",
+   "o": [
+    "elconfidencial",
+    "elmundo",
+    "libertaddigital"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/andalucia/2026/12/16/6b22548be4d4d87f538b4593.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/indemnizaciones-brote-listeriosis-magrudis-1tps_4485514/",
+    "libertaddigital": "https://www.libertaddigital.com/andalucia/2026-12-16/magrudis-indemnizara-con-5-millones-a-las-259-victimas-de-la-listeriosis-7506444/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797433444
+  },
+  {
+   "id": "h2c36a24dd6",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Mourinho responde al agente de Endrick: 'Si le diera tranquilidad, jugaría más'",
+   "l": "Mourinho responde al agente de Endrick, que pedía más minutos para el jugador brasileño. El entrenador del Real Madrid afirma que la tranquilidad psicológica ayudaría al delantero.",
+   "e": [
+    "Mourinho critica al agente de Endrick",
+    "Pide tranquilidad psicológica para el jugador",
+    "Partido de Copa ante el Ávila"
+   ],
+   "izq": "",
+   "der": "El Mundo destaca la advertencia contundente de Mourinho sobre la presión al jugador.",
+   "co": "Todos recogen la respuesta de Mourinho al agente de Endrick sobre sus minutos en el Real Madrid.",
+   "o": [
+    "20minutos",
+    "elmundo",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/16/mourinho-lanza-agentes-endrick-le-dieran-tranquilidad-psicologica-igual-jugaba.html",
+    "as": "https://as.com/futbol/mourinho-endrick-jugaria-mas-si-su-agente-le-diese-tranquilidad-f202612-n/",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/toque-atencion-mourinho-endrick-si-su-agente-le-da-tranquilidad-psicologica-mejor-jugaria-mas_7074322_0.html",
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/16/6b22a22fe85eceb5608b456e.html"
+   },
+   "ts": 1797432891
+  },
+  {
    "id": "h1c07dc12e4",
    "c": "Deportes",
    "min": 2,
-   "t": "Louzán defiende la legalidad de su sueldo extra en Novanet y se enfrenta a la Asamblea de la RFEF",
-   "l": "El presidente de la RFEF defiende ante la Asamblea la legalidad del sueldo extra percibido de Novanet y ataca a Rubiales. Mantuvo antes una cena tensa con barones territoriales.",
+   "t": "Louzán defiende la legalidad de su sueldo extra en Novanet ante la Asamblea de la RFEF",
+   "l": "El presidente de la RFEF defiende ante la Asamblea la legalidad del sobresueldo de Novanet y ataca a Rubiales. No logra aplacar a los barones territoriales que le cuestionan.",
    "e": [
-    "Defiende la legalidad del sueldo extra de Novanet",
-    "Ataca a Rubiales",
-    "Los barones territoriales le cuestionan"
+    "Defensa de la legalidad del sueldo extra de Novanet",
+    "Críticas de los barones territoriales",
+    "Cena tensa con los barones el martes"
    ],
-   "izq": "",
-   "der": "El Mundo recoge su defensa frente a la campaña de quienes sumieron en tinieblas al fútbol español.",
-   "co": "Louzán defiende su sueldo extra de Novanet ante la Asamblea de la RFEF, en medio de las críticas de los barones.",
+   "izq": "El País destaca que no logra aplacar a los barones territoriales que le cuestionan.",
+   "der": "El Español y ABC cuestionan el informe interno y piden más claridad en su gestión.",
+   "co": "Todos informan de la polémica por el sueldo extra de Novanet y de la defensa de Louzán en la Asamblea.",
    "o": [
     "elpais",
     "elespanol",
     "elmundo",
     "abc",
-    "marca",
-    "as"
+    "marca"
    ],
    "links": {
     "elespanol": "https://www.elespanol.com/deportes/futbol/20261216/louzan-trata-exculparse-mediante-informe-interno-no-puede-justificar-aprobo-salario-extra/1003744496541_0.html",
     "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/16/6b227762fc6c834d058b457d.html",
     "marca": "https://www.marca.com/futbol/seleccion/2026/12/16/explicaciones-louzan-sobre-caso-novanet-video.html",
     "elpais": "https://elpais.com/deportes/futbol/2026-12-16/louzan-defiende-la-legalidad-del-sueldo-extra-de-novanet-y-ataca-a-rubiales-ante-la-asamblea-de-la-rfef.html",
-    "abc": "https://www.abc.es/deportes/futbol/louzan-carga-rubiales-compromete-claridad-gestion-20261216151408-nt.html",
-    "as": "https://as.com/futbol/primera/tebas-si-sigue-infantino-la-final-del-mundial-no-se-va-a-jugar-en-espana-f202612-n/"
+    "abc": "https://www.abc.es/deportes/futbol/louzan-carga-rubiales-compromete-claridad-gestion-20261216151408-nt.html"
    },
-   "ts": 1797432056
-  },
-  {
-   "id": "h2c36a24dd6",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Mourinho responde a Endrick y a su agente: jugaría más si tuviera tranquilidad",
-   "l": "El entrenador del Real Madrid critica la situación de Endrick en rueda de prensa. Dice que el delantero jugaría más si su agente le diera tranquilidad.",
-   "e": [
-    "Declaraciones en rueda de prensa previa al partido de Copa contra el Ávila",
-    "Cierra la puerta a una salida en invierno",
-    "Critica a los agentes del jugador"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Mourinho asegura que Endrick jugaría más si su agente le diera tranquilidad.",
-   "o": [
-    "20minutos",
-    "larazon",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "larazon": "https://www.larazon.es/deportes/futbol/mourinho-mas-duro-endrick-sus-representantes_202612166b229f965ea92e27763efd93.html",
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/16/mourinho-lanza-agentes-endrick-le-dieran-tranquilidad-psicologica-igual-jugaba.html",
-    "as": "https://as.com/futbol/mourinho-endrick-jugaria-mas-si-su-agente-le-diese-tranquilidad-f202612-n/",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/toque-atencion-mourinho-endrick-si-su-agente-le-da-tranquilidad-psicologica-mejor-jugaria-mas_7074322_0.html"
-   },
-   "ts": 1797431754
-  },
-  {
-   "id": "h03b52462b3",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Cinco muertos en Kenia tras comer carne de hipopótamo infectado con ántrax",
-   "l": "Cinco personas han muerto en el condado de Kilifi tras consumir carne de hipopótamo contaminada con ántrax. Otras 23 están hospitalizadas y cientos de vecinos permanecen bajo vigilancia.",
-   "e": [
-    "Cinco fallecidos, entre ellos una niña de 12 años",
-    "23 hospitalizados",
-    "Más de mil personas expuestas o en riesgo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Cinco muertos y decenas de afectados en Kenia por el consumo de carne de hipopótamo con ántrax.",
-   "o": [
-    "elconfidencial",
-    "larazon",
-    "marca"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/muertos-kenia-carne-hipopotamo-1qrt_4485674/",
-    "marca": "https://www.marca.com/tiramillas/sociedad/2026/12/16/consumo-carne-hipopotamo-infectado-deja-cinco-muertos-decenas-afectados-kenia.html",
-    "larazon": "https://www.larazon.es/actualidad/mueren-cinco-personas-otras-23-permanecen-hospitalizadas-comer-carne-hipopotamo-kenia-b51m_202612166b229d3b5ea92e27763efc27.html"
-   },
-   "ts": 1797430587
-  },
-  {
-   "id": "h4a73a34d29",
-   "c": "Economía",
-   "min": 1,
-   "t": "Inditex supera a LVMH en Bolsa y se convierte en la empresa de moda cotizada más valiosa",
-   "l": "Inditex ha superado la capitalización bursátil de LVMH tras casi una década. Se corona como la empresa cotizada de moda más valiosa de Europa.",
-   "e": [
-    "Supera a LVMH en capitalización bursátil",
-    "Valoración cercana a 180.600 millones de euros",
-    "Preside la firma Marta Ortega"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Inditex supera a LVMH en Bolsa y se convierte en la firma de moda más valiosa de Europa.",
-   "o": [
-    "lavanguardia",
-    "libertaddigital"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261216/11710126/inditex-destrona-lvmh-bolsa-decada.html",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/negocios/2026-12-16/inditex-ya-es-lider-mundial-de-la-moda-tras-superar-a-la-matriz-de-louis-vuitton-en-la-bolsa-7506370/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797428229
+   "ts": 1797432043
   }
  ]
 }
