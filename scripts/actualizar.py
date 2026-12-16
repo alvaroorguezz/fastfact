@@ -185,7 +185,7 @@ Tu trabajo:
 1. Agrupa las noticias que hablan del mismo hecho.
 2. Elige como máximo {MAX_HISTORIAS} hechos, los más relevantes de hoy para un lector en España. Da prioridad a los que cubren más medios distintos y a los de mayor impacto. Cada hecho debe venir de al menos dos medios distintos. Reserva hasta dos de esos hechos para Deportes si hay alguno contado por dos medios o más (MARCA y AS cuentan como medios distintos).
 3. Para cada hecho escribe, en español neutro y sin adjetivos valorativos:
-   - titulo: titular propio, informativo y neutral, de 90 caracteres como máximo.
+   - titulo: titular propio, informativo y neutral, de 90 caracteres como máximo. Escríbelo de una vez y en limpio, sin puntos suspensivos ni rectificaciones.
    - categoria: una de las categorías permitidas. "Mundo online" es lo que pasa en internet y redes (plataformas, creadores, virales, bulos).
    - entradilla: dos frases con lo que ha pasado.
    - esencial: exactamente tres puntos breves con los datos clave.
@@ -245,6 +245,8 @@ def construir(historias_ia: list[dict], noticias: list[dict], medios: dict) -> l
             enlaces.setdefault(n["medio"], n["enlace"])
         if len(enlaces) < 2:
             continue
+        if re.search(r"\.\.\.|…", h.get("titulo", "")):
+            continue  # titular con rectificaciones o cortado: mejor no publicarlo
         clave = min(n["id"] for n in grupo)
         salida.append({
             "id": "h" + clave,
