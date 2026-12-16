@@ -308,8 +308,12 @@ def main() -> int:
         guardar_json(ESTADO, estado)
         return 1
 
-    historias = construir(resultado.get("historias", []), noticias, medios)
+    crudas = resultado.get("historias", [])
+    historias = construir(crudas, noticias, medios)
+    print(f"La IA propuso {len(crudas)} historias; {len(historias)} válidas (con al menos dos medios)")
     if not historias:
+        for h in crudas[:3]:
+            print(f"  Descartada: {h.get('titulo', '')[:60]!r} -> {h.get('noticias')}")
         print("La IA no devolvió historias válidas: se mantiene la versión anterior")
         guardar_json(ESTADO, estado)
         return 0
