@@ -1,27 +1,27 @@
 {
- "actualizado": "2026-12-16T10:36:58+00:00",
+ "actualizado": "2026-12-16T11:07:09+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h3ac40edcaf",
    "c": "Política",
    "min": 2,
-   "t": "La Audiencia condena a 12 años a Fernández Díaz por espiar a Bárcenas en el caso Gürtel",
-   "l": "La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior Jorge Fernández Díaz y a su número dos por la operación Kitchen. El tribunal considera probado que participaron en el espionaje a Luis Bárcenas para proteger al PP en el caso Gürtel.",
+   "t": "El tribunal de Kitchen condena a 12 años a Fernández Díaz por el espionaje a Bárcenas",
+   "l": "La Audiencia Nacional condena al exministro del Interior Jorge Fernández Díaz a 12 años de cárcel por robar información a Luis Bárcenas. La sentencia de la operación Kitchen también incluye menciones a Mariano Rajoy, al que no juzga.",
    "e": [
-    "Condena de 12 años para Fernández Díaz",
-    "La sentencia considera probado el espionaje a Bárcenas",
-    "El PSOE pide su entrada inmediata en prisión"
+    "Condena de 12 años para Jorge Fernández Díaz",
+    "La sentencia describe el espionaje a Bárcenas para proteger al PP en el caso Gürtel",
+    "El PSOE pide la entrada en prisión de los condenados"
    ],
-   "izq": "infoLibre y elDiario.es se centran en que el tribunal no valora la veracidad de la declaración de Rajoy y en los comisarios que sostienen la versión del investigador.",
-   "der": "El Español y The Objective destacan la condena de 12 años y la petición del PSOE de prisión inmediata para el exministro.",
-   "co": "Todos coinciden en que la Audiencia condena a Fernández Díaz y a su número dos por la operación Kitchen.",
+   "izq": "infoLibre y elDiario.es destacan que el tribunal concluye que Kitchen buscaba proteger a Rajoy y que Trias lamenta que la pena no sea mayor.",
+   "der": "El Español y ABC centran la noticia en la condena y en el uso del Ministerio del Interior, mientras El Mundo y The Objective recogen las reacciones.",
+   "co": "Todos informan de la condena de 12 años a Jorge Fernández Díaz por el caso Kitchen.",
    "o": [
     "infolibre",
+    "eldiario",
     "20minutos",
-    "lavanguardia",
     "elespanol",
-    "theobjective",
+    "abc",
     "europapress",
     "marca"
    ],
@@ -29,76 +29,70 @@
     "europapress": "https://www.europapress.es/nacional/noticia-an-senala-fernandez-diaz-participo-espionaje-barcenas-accedio-informacion-podia-comprometer-pp-20261215181107.html",
     "infolibre": "https://www.infolibre.es/politica/tribunal-kitchen-cree-fisuras-investigador-gurtel-denuncio-presiones-jefes_1_2242825.html",
     "elespanol": "https://www.elespanol.com/espana/tribunales/20261216/audiencia-condena-anos-ministro-interior-rajoy-robar-informacion-protegerle-caso-gurtel/1003744496032_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11709816/psoe-pide-ingreso-inmediato-prision-jorge-fernandez-diaz-francisco-martinez.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/psoe-prision-fernandez-diaz-kitchen/",
     "20minutos": "https://www.20minutos.es/nacional/psoe-solicitara-entrada-inmediata-prision-fernandez-diaz-su-ex-numero-dos-condenados-por-caso-kitchen_7074117_0.html",
-    "marca": "https://www.marca.com/tiramillas/politica/2026/12/16/feijoo-sobre-condena-exministro-diaz-caso-kitchen-decisiones-judiciales-respetan.html"
+    "marca": "https://www.marca.com/tiramillas/politica/2026/12/16/feijoo-sobre-condena-exministro-diaz-caso-kitchen-decisiones-judiciales-respetan.html",
+    "abc": "https://www.abc.es/espana/jorge-fernandez-diaz-ministro-pecaba-fondos-reservados-20261216012559-nt.html",
+    "eldiario": "https://www.eldiario.es/catalunya/exalcalde-barcelona-xavier-trias-condena-fernandez-diaz-mal-no-le-hayan-caido-20-30-anos_1_13740239.html"
    },
-   "ts": 1797416435
+   "ts": 1797417852
   },
   {
    "id": "h02787ad115",
    "c": "Política",
    "min": 1,
-   "t": "El PP defiende a Rajoy tras la sentencia de Kitchen y dice que no era consciente",
-   "l": "La vicesecretaria del PP Alma Ezcurra defiende a Mariano Rajoy tras la sentencia de la operación Kitchen. Afirma que tras diez años de instrucción no hay pruebas de que el expresidente supiera de la operación.",
+   "t": "El PP sostiene que la sentencia de Kitchen no vincula a Rajoy con la trama",
+   "l": "El PP defiende que la sentencia de Kitchen no demuestra que Mariano Rajoy supiera de la trama. La vicesecretaria Alma Ezcurra afirma que de haber habido dudas se habría sabido.",
    "e": [
-    "Ezcurra defiende que Rajoy no sabía de Kitchen",
-    "Habla de una duda que no se ha demostrado",
-    "La sentencia cuenta con 486 páginas"
+    "Alma Ezcurra niega que Rajoy fuera consciente de Kitchen",
+    "La sentencia tiene 486 páginas tras diez años de instrucción",
+    "Europa Press recoge que el PP admite una duda razonable"
    ],
-   "izq": "elDiario.es recoge la respuesta de Ezcurra junto a su petición a Vox sobre la remigración.",
-   "der": "El Mundo y ABC destacan la frase de Ezcurra sobre que nunca hubo una duda de que Rajoy lo supiera.",
-   "co": "Todos recogen que el PP defiende a Rajoy tras la sentencia de Kitchen.",
+   "izq": "infoLibre señala que el tribunal no valora la veracidad de la declaración de Rajoy.",
+   "der": "El Mundo y La Vanguardia destacan que el PP aísla a Rajoy de la trama y que no hubo ninguna duda sobre su implicación.",
+   "co": "Todos recogen la defensa del PP sobre la posición de Rajoy en Kitchen.",
    "o": [
     "eldiario",
-    "elespanol",
+    "lavanguardia",
     "elmundo",
-    "abc",
     "europapress"
    ],
    "links": {
     "europapress": "https://www.europapress.es/nacional/noticia-pp-dice-sentencia-despeja-duda-razonable-pudiera-haber-rajoy-sabia-kitchen-20261216095233.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/ezcurra-kitchen-anos-minima-duda-rajoy-sabia-enterado/1003744496531_0.html",
-    "abc": "https://www.abc.es/espana/pp-defiende-rajoy-tras-sentencia-kitchen-anos-20261216100943-nt.html",
     "eldiario": "https://www.eldiario.es/politica/pp-defiende-rajoy-no-consciente-kitchen-diez-anos-instruccion-486-paginas-sentencia_1_13739896.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html"
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html"
    },
-   "ts": 1797413218
+   "ts": 1797414895
   },
   {
    "id": "h123c532135",
    "c": "Política",
    "min": 1,
-   "t": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para investigarle",
-   "l": "La Fiscalía Europea contra el Fraude pide al Parlamento Europeo retirar la inmunidad a Jorge Buxadé, jefe de la delegación de Vox. La investigación se centra en contratos de asistentes locales de la delegación.",
+   "t": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado",
+   "l": "La Fiscalía Europea pide al Parlamento Europeo quitar la inmunidad al eurodiputado de Vox Jorge Buxadé. La investigación se centra en dos contratos de asistentes locales de la delegación de Vox.",
    "e": [
-    "Piden levantar la inmunidad de Jorge Buxadé",
-    "La investigación afecta a contratos de asistentes locales",
-    "Vox niega irregularidades y habla de persecución"
+    "Se investigan contratos de asistentes locales de la delegación de Vox",
+    "La petición la comunica la presidenta del Parlamento Europeo, Roberta Metsola",
+    "Vox habla de persecución del Gobierno de Sánchez"
    ],
-   "izq": "infoLibre y elDiario.es se limitan a recoger la petición de la Fiscalía y la respuesta de Vox.",
-   "der": "El Español y Libertad Digital destacan la denuncia de Vox sobre la persecución y citan a tres eurodiputados de Alternativa para Alemania en el caso.",
-   "co": "Todos informan de que la Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado.",
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la petición de levantar la inmunidad a Buxadé por los contratos de asistentes.",
    "o": [
     "eldiario",
     "elpais",
-    "lavanguardia",
     "elconfidencial",
     "elespanol",
     "elmundo",
-    "theobjective",
     "abc",
     "libertaddigital",
     "europapress"
    ],
    "links": {
     "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11709798/fiscalia-europea-fraude-pide-levantar-inmunidad-jorge-buxade-vox.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
     "eldiario": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/fiscalia-europea-fraude-eurocamara-buxade/",
     "elpais": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
     "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-16/la-fiscalia-europea-pide-retirar-la-inmunidad-a-buxade-por-una-investigacion-sobre-dos-contratos-de-vox-7506180/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elespanol": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html",
@@ -107,51 +101,96 @@
    "ts": 1797414774
   },
   {
-   "id": "h14c2648f58",
-   "c": "Economía",
+   "id": "h3bd546de02",
+   "c": "Internacional",
    "min": 1,
-   "t": "La compraventa de viviendas cae un 22,4% en octubre, su mayor descenso en tres años",
-   "l": "Las compraventas de viviendas caen un 22,4% en octubre respecto al mismo mes de 2025. Se registraron 52.172 operaciones, según el INE.",
+   "t": "Cuba anuncia un indulto navideño para 709 presos",
+   "l": "El Gobierno de Cuba anuncia un indulto para 709 presos tras comunicarlo al papa León XIV. Es la tercera excarcelación masiva del año.",
    "e": [
-    "52.172 operaciones en octubre",
-    "Caída del 22,4% frente a octubre de 2025",
-    "Descenso del 5,7% en los diez primeros meses del año"
+    "709 presos indultados por Navidad",
+    "Suman 2.770 indultados en 2026 según El Confidencial",
+    "La decisión se comunicó al Papa León XIV"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en la caída del 22,4% en octubre y en las 52.172 operaciones registradas.",
+   "co": "Todos informan del indulto a 709 presos anunciado por Cuba tras hablarlo con el Papa.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html",
+    "elespanol": "https://www.elespanol.com/mundo/america/20261216/gobierno-cuba-anuncia-tercera-excarcelacion-ano-indultara-presos-hablar-papa-leon-xiv/1003744496417_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/cuba-indulto-navidad-vaticano-claves_4485297/"
+   },
+   "ts": 1797402240
+  },
+  {
+   "id": "hbc3b6a8bd3",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Venezuela responde a Feijóo que no corresponde a España fijar sus elecciones",
+   "l": "El ministro de Exteriores venezolano, Oliver Blanco, responde al líder del PP. Rechaza que un gobierno extranjero defina el calendario electoral de Venezuela.",
+   "e": [
+    "Oliver Blanco es el ministro de Exteriores de Venezuela",
+    "Rechaza que otros países marquen el calendario electoral",
+    "Defiende un proceso interno de reformas y diálogo"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos recogen la respuesta venezolana a Feijóo sobre las elecciones.",
+   "o": [
+    "elconfidencial",
+    "theobjective"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/ministro-exteriores-venezuela-elecciones-1tps_4485381/",
+    "theobjective": "https://theobjective.com/internacional/2026-12-16/venezuela-feijoo-espana-elecciones/"
+   },
+   "ts": 1797414607
+  },
+  {
+   "id": "h28d02dd9b8",
+   "c": "Política",
+   "min": 1,
+   "t": "La jueza rechaza imputar a Pradas por la filtración del audio de la Aemet",
+   "l": "La jueza que investiga la filtración del audio manipulado de la dana rechaza imputar a la exconsellera Salomé Pradas. Alega que ha concluido el plazo de instrucción sin pedir prórroga.",
+   "e": [
+    "Rechaza imputar a Salomé Pradas",
+    "El plazo de instrucción ya ha terminado",
+    "Ricardo García queda como único investigado"
+   ],
+   "izq": "elDiario.es y El País destacan que la jueza desestima la petición del PSPV.",
+   "der": "",
+   "co": "Todos informan de que la jueza no imputa a Pradas porque el plazo de instrucción ha concluido.",
    "o": [
     "eldiario",
     "elpais",
-    "theobjective",
-    "abc",
-    "larazon"
+    "lavanguardia"
    ],
    "links": {
-    "elpais": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
-    "theobjective": "https://theobjective.com/economia/2026-12-16/compra-viviendas-hunde-octubre/",
-    "eldiario": "https://www.eldiario.es/economia/compra-viviendas-hunde-22-4-octubre-mayor-caida-tres-anos_1_13739973.html",
-    "abc": "https://www.abc.es/economia/compraventa-viviendas-hunde-224-octubre-mayor-caida-20261216101228-nt.html",
-    "larazon": "https://www.larazon.es/andalucia/compra-viviendas-desplomo-207-octubre-andalucia_202612166b22678d13cce313d61298f3.html"
+    "eldiario": "https://www.eldiario.es/comunitat-valenciana/jueza-rechaza-imputar-exconsellera-pradas-filtracion-audio-reservado-aemet-dana_1_13740155.html",
+    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261216/11709886/jueza-instruye-filtracion-audio-aemet-rechaza-investigar-pradas.html",
+    "elpais": "https://elpais.com/espana/2026-12-16/la-jueza-que-investiga-la-filtracion-del-audio-de-la-dana-rechaza-imputar-a-la-exconsejera-pradas.html"
    },
-   "ts": 1797417065
+   "ts": 1797418543
   },
   {
    "id": "h1e81551d90",
    "c": "Economía",
-   "min": 2,
-   "t": "El BOE publica el decreto de subida de las pensiones para 2027",
-   "l": "El Boletín Oficial del Estado publica el decreto que sube las pensiones. Las contributivas suben un 3,5% y las mínimas y no contributivas hasta un 14,2%, y el decreto deberá ser convalidado por la Diputación Permanente.",
+   "min": 1,
+   "t": "Las pensiones contributivas suben un 3,5% en 2027 tras publicarse el decreto en el BOE",
+   "l": "El BOE publica el decreto que sube las pensiones contributivas un 3,5% en 2027. Las no contributivas y las mínimas aumentan un 14,2%.",
    "e": [
-    "Pensiones contributivas suben un 3,5% en 2027",
-    "Mínimas y no contributivas suben hasta un 14,2%",
+    "Subida del 3,5% en pensiones contributivas",
+    "Subida del 14,2% en no contributivas y mínimas",
     "El decreto debe ser convalidado por la Diputación Permanente"
    ],
    "izq": "",
-   "der": "El Mundo destaca que la subida costará más de 17 millones de euros al día y que el gasto en pensiones alcanzará los 247.015 millones.",
-   "co": "Todos recogen la publicación del decreto de subida de pensiones en el BOE.",
+   "der": "El Mundo destaca que la subida costará más de 17 millones de euros al día.",
+   "co": "Todos recogen la subida de las pensiones para 2027 y su calendario.",
    "o": [
-    "eldiario",
     "elconfidencial",
     "elmundo",
     "europapress"
@@ -159,198 +198,141 @@
    "links": {
     "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
     "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-16/ignacio-solsona-abogado-subida-pensiones-2027-revalorizacion-jubilacion-diciembre-1qrt_4484918/",
-    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html",
-    "eldiario": "https://www.eldiario.es/economia/aumentan-pensiones-minimas-no-contributivas-maxima-complemento-brecha-genero_1_13739784.html"
+    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html"
    },
-   "ts": 1797410683
+   "ts": 1797406730
   },
   {
-   "id": "h3bd546de02",
-   "c": "Internacional",
+   "id": "h14c2648f58",
+   "c": "Economía",
    "min": 1,
-   "t": "Cuba anuncia un indulto navideño para más de 700 presos",
-   "l": "El Gobierno cubano anuncia un indulto navideño para 709 presos y dice que ha comunicado la decisión al papa León XIV. Es la tercera excarcelación masiva del año.",
+   "t": "La compraventa de viviendas cae un 22,4% en octubre, su mayor caída en tres años",
+   "l": "Las compraventas de vivienda caen un 22,4% en octubre respecto al mismo mes de 2025. Se firmaron 52.172 operaciones tras un año de récord.",
    "e": [
-    "Indulto para 709 presos",
-    "Es el tercer perdón masivo de 2026",
-    "El Gobierno lo comunicó al papa León XIV"
+    "52.172 operaciones en octubre",
+    "Caída del 22,4% interanual",
+    "Mayor descenso en tres años"
    ],
    "izq": "",
-   "der": "El Mundo subraya que el alcance del indulto es desconocido, y El Confidencial señala que no aclara si incluye disidentes.",
-   "co": "Todos informan de que Cuba anuncia un indulto navideño para unos 700 presos tras comunicarlo al Papa.",
+   "der": "",
+   "co": "Ambos medios cifran la caída del 22,4% en octubre y la mayor en tres años.",
    "o": [
+    "eldiario",
+    "abc"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/economia/compra-viviendas-hunde-22-4-octubre-mayor-caida-tres-anos_1_13739973.html",
+    "abc": "https://www.abc.es/economia/compraventa-viviendas-hunde-224-octubre-mayor-caida-20261216101228-nt.html"
+   },
+   "ts": 1797416124
+  },
+  {
+   "id": "h1c6d79e8b8",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Las víctimas del brote de listeriosis de Magrudis cierran un acuerdo de 5 millones",
+   "l": "Las víctimas del brote de listeriosis de 2019 alcanzan un acuerdo de 5 millones de euros en indemnizaciones. La compensación la pagan las aseguradoras del Ayuntamiento de Sevilla y de la cárnica Magrudis.",
+   "e": [
+    "Acuerdo de 5 millones de euros",
+    "Afectó a unas 250 personas, cuatro fallecieron",
+    "Pagan las aseguradoras del Ayuntamiento de Sevilla y Magrudis"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan del acuerdo de 5 millones de euros en indemnizaciones por el brote de listeriosis.",
+   "o": [
+    "elpais",
     "elconfidencial",
-    "elespanol",
     "elmundo",
     "europapress"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b21eacd21efa0ef568b4573.html",
-    "elespanol": "https://www.elespanol.com/mundo/america/20261216/gobierno-cuba-anuncia-tercera-excarcelacion-ano-indultara-presos-hablar-papa-leon-xiv/1003744496417_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/cuba-indulto-navidad-vaticano-claves_4485297/"
+    "europapress": "https://www.europapress.es/andalucia/sevilla-00357/noticia-victimas-brote-carne-mechada-magrudis-cierran-acuerdo-millones-indemnizaciones-20261216104550.html",
+    "elmundo": "https://www.elmundo.es/andalucia/2026/12/16/6b22548be4d4d87f538b4593.html",
+    "elpais": "https://elpais.com/sociedad/2026-12-16/las-victimas-del-mayor-brote-de-listeriosis-de-europa-cierran-un-acuerdo-de-cinco-millones-en-indemnizaciones.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/indemnizaciones-brote-listeriosis-magrudis-1tps_4485514/"
    },
-   "ts": 1797402240
+   "ts": 1797417180
   },
   {
-   "id": "h9571f39226",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Feijóo y Venezuela: el indulto a presos políticos y el aviso sobre las elecciones",
-   "l": "Venezuela indulta a más de mil presos políticos y Delcy Rodríguez amenaza a Feijóo tras sus declaraciones. El Gobierno venezolano responde que no corresponde a un Gobierno extranjero decidir cuándo son las elecciones.",
-   "e": [
-    "Indulto a más de mil presos políticos en Venezuela",
-    "Venezuela responde a Feijóo sobre las elecciones",
-    "Feijóo habla de compromiso con una Venezuela libre"
-   ],
-   "izq": "",
-   "der": "El Español atribuye el indulto a la presión de Feijóo en EEUU y ante la UE.",
-   "co": "Todos informan del indulto de presos políticos en Venezuela y de la respuesta del Gobierno venezolano a Feijóo.",
-   "o": [
-    "elconfidencial",
-    "elespanol",
-    "theobjective",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-feijoo-asegura-advertencia-delcy-rodriguez-mantiene-compromiso-venezuela-libre-20261215225454.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/logro-indulto-masivo-presos-politicos-venezuela-presion-feijoo-eeuu-ue-clave/1003744495905_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/ministro-exteriores-venezuela-elecciones-1tps_4485381/",
-    "theobjective": "https://theobjective.com/internacional/2026-12-16/venezuela-feijoo-espana-elecciones/"
-   },
-   "ts": 1797414607
-  },
-  {
-   "id": "h8751efd966",
+   "id": "h430f59aaa7",
    "c": "Sociedad",
    "min": 1,
-   "t": "La Policía detiene a 16 miembros del grupo violento Dominican Don't Play",
-   "l": "La Policía Nacional detiene a 16 personas del grupo violento juvenil Dominican Don't Play en Soria, Madrid y Logroño. La operación incluye siete registros y el arresto del jefe de la guerra.",
+   "t": "Miles de personas despiden a Pasqual Maragall en el Palau de la Generalitat",
+   "l": "Cientos de personas hacen cola en el Palau de la Generalitat para despedir a Pasqual Maragall. La capilla ardiente se abrió este miércoles a las 9.12 horas.",
    "e": [
-    "16 detenidos en Soria, Madrid y Logroño",
-    "Siete registros en la operación",
-    "Detenido el jefe de la guerra del grupo"
+    "Capilla ardiente en el Saló Sant Jordi",
+    "Abrió a las 9.12 horas del miércoles",
+    "Pedro Sánchez acude antes de viajar a Bruselas"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que la Policía detiene a 16 miembros del grupo violento Dominican Don't Play.",
+   "co": "Todos informan de las colas y del último adiós a Pasqual Maragall en el Palau de la Generalitat.",
    "o": [
-    "20minutos",
-    "elconfidencial",
-    "theobjective",
+    "eldiario",
+    "elmundo",
+    "abc",
     "europapress"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-policia-golpea-grupo-violento-dominican-dont-play-16-detenidos-soria-madrid-logrono-20261216100413.html",
-    "20minutos": "https://www.20minutos.es/nacional/policia-golpea-grupo-violento-dominican-don-t-play-con-16-detenidos-soria-madrid-logrono_7074098_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/madrid/2026-12-16/policia-detiene-banda-soria-1tna-1tps_4485409/",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-16/detenidos-16-miembros-dominican-dont-play/"
+    "europapress": "https://www.europapress.es/catalunya/noticia-abre-capilla-ardiente-pasqual-maragall-palau-generalitat-20261216091939.html",
+    "eldiario": "https://www.eldiario.es/catalunya/barceloneses-despiden-pasqual-maragall-hoy-nadie-le-llega-suela-zapatos_1_13740158.html",
+    "abc": "https://www.abc.es/espana/cataluna/cientos-catalanes-acuden-capilla-ardiente-pasqual-maragall-20261216100616-nt.html",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html"
    },
-   "ts": 1797414577
+   "ts": 1797418898
   },
   {
-   "id": "h18117c235a",
-   "c": "Economía",
+   "id": "h1af2ecbb17",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Acuerdo de pesca de la UE: 140 días de actividad y menos recortes en el Mediterráneo",
-   "l": "Los ministros de Pesca de la UE alcanzan un acuerdo para 2027 con 140 días de actividad en el Mediterráneo. El recorte de la merluza sur baja al 15% frente al 20% propuesto inicialmente.",
+   "t": "La Aemet prevé un invierno de 2026 más cálido de lo normal y lluvioso en el norte",
+   "l": "La Aemet avanza el tiempo de Nochebuena y Navidad con un invierno más cálido de lo normal en la Península. Prevé fuertes nevadas en la cordillera Cantábrica y los Pirineos.",
    "e": [
-    "140 días de actividad en el Mediterráneo",
-    "Recorte de la merluza sur del 15%",
-    "Madrid rechaza el reparto atlántico"
+    "Invierno más cálido de lo normal en la Península",
+    "Fuertes nevadas en la cordillera Cantábrica y los Pirineos",
+    "Otoño más cálido en siglo y medio"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que el acuerdo fija 140 días de pesca y deja un sabor agridulce para España.",
+   "co": "Todos recogen la previsión de un invierno más cálido de lo normal y el vuelco meteorológico anunciado para Navidad.",
    "o": [
-    "eldiario",
-    "elconfidencial",
+    "20minutos",
+    "lavanguardia",
+    "elmundo"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/natural/20261216/11709793/ano-2026-sera-mas-calido-espana-hay-registros.html",
+    "20minutos": "https://www.20minutos.es/medio-ambiente/prevision-aemet-para-navidad-lluvias-nevadas-ante-nochebuena-que-registrara-hasta-20oc-mediterraneo_7074148_0.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b226467e85ece33338b4594.html"
+   },
+   "ts": 1797418440
+  },
+  {
+   "id": "h3def9cee48",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "EE.UU. aprueba un test de sangre que detecta varios tipos de cáncer con una muestra",
+   "l": "La FDA aprueba en EE.UU. el test Galleri, que detecta signos de múltiples tipos de cáncer con una sola muestra de sangre. Puede identificar enfermedades sin opciones de detección recomendadas.",
+   "e": [
+    "Prueba aprobada por la FDA en EE.UU.",
+    "Detecta múltiples tipos de cáncer con una sola muestra de sangre",
+    "Requiere prescripción médica"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la aprobación en EE.UU. de un análisis de sangre que detecta varios tipos de cáncer.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
     "abc"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/acuerdo-pesca-ue-mediterraneo-1tps_4485335/",
-    "eldiario": "https://www.eldiario.es/economia/acuerdo-agriducle-bruselas-pesca-140-dias-actividad-recortes-capturas_1_13739769.html",
-    "abc": "https://www.abc.es/economia/ue-acuerda-cuotas-pesqueras-2027-140-dias-20261216072751-nt.html"
+    "abc": "https://www.abc.es/salud/eeuu-aprueba-primer-test-sangre-detecta-signos-20261216105304-nt.html",
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261216/11709903/detectar-multiples-tipos-cancer-sola-muestra-sangre-posible-estados-unidos-aprueba-galleri.html",
+    "20minutos": "https://www.20minutos.es/salud/avance-historico-investigacion-contra-cancer-aprobado-un-test-para-detectar-multiples-tipos-con-solo-una-muestra-sangre_7074118_0.html"
    },
-   "ts": 1797411519
-  },
-  {
-   "id": "h08b41aab54",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Llegan a Canarias más de 300 migrantes en tres embarcaciones en pocas horas",
-   "l": "Salvamento Marítimo rescata y desembarca en El Hierro y Lanzarote a tres embarcaciones con 311 o 322 personas. Las llegadas se suman a rescates previos en las últimas 48 horas.",
-   "e": [
-    "Tres embarcaciones con más de 300 personas",
-    "Desembarcos en El Hierro y Lanzarote",
-    "Se suman a 174 rescates previos"
-   ],
-   "izq": "",
-   "der": "Libertad Digital subraya que se han rescatado 500 inmigrantes en 48 horas y que el Gobierno presupuesta 15 millones para derivarlos.",
-   "co": "Todos informan del rescate de tres embarcaciones con más de 300 migrantes cerca de Canarias.",
-   "o": [
-    "lavanguardia",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11709834/rescatan-tres-embarcaciones-mas-300-migrantes-aguas-proximas-canarias.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-16/canarias-311-inmigrantes-plena-presion-migratoria/",
-    "libertaddigital": "https://www.libertaddigital.com/canarias/2026-12-16/canarias-sin-tregua-tras-bajar-la-alerta-rescatados-500-inmigrantes-por-via-maritima-en-apenas-48-horas-7506220/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797416574
-  },
-  {
-   "id": "h00ee30bd64",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Las entradas para Supersubmarina en Madrid 2027 se agotan con caídas de web",
-   "l": "La venta de entradas para el concierto de Supersubmarina en el Movistar Arena de Madrid el 2 de marzo de 2027 provoca caídas de webs y largas colas virtuales. La venta se retrasa tras la caída de la web.",
-   "e": [
-    "Concierto el 2 de marzo de 2027 en el Movistar Arena",
-    "Caídas de webs y largas colas virtuales",
-    "La venta de entradas se retrasa"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que la venta de entradas para Supersubmarina en Madrid sufre caídas y colas.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "abc",
-    "as"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/cultura/musica/entradas-supersubmarina-madrid-2027-registrarse-comprar-tickets-fecha-precios-concierto_1_13739902.html",
-    "as": "https://as.com/tikitakas/musica/entradas-para-supersubmarina-en-madrid-2027-a-que-hora-salen-a-la-venta-precios-donde-comprarlas-y-que-hacer-si-salen-agotadas-f202612-n/",
-    "abc": "https://www.abc.es/cultura/musica/entradas-supersubmarina-madrid-hoy-directo-hora-salen-20261216094559-di.html",
-    "20minutos": "https://www.20minutos.es/musica/locura-por-supersubmarina-se-caen-las-paginas-venta-entradas-para-su-concierto-madrid_7074095_0.html"
-   },
-   "ts": 1797413773
-  },
-  {
-   "id": "h69c5340dd5",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Real Madrid pierde otro pulso judicial con LaLiga por la asamblea de Dubái",
-   "l": "La Audiencia Provincial de Madrid desestima el recurso del Real Madrid contra la asamblea de LaLiga celebrada en Dubái en 2022. El tribunal confirma que no se vulneró el derecho de participación del club y le impone las costas.",
-   "e": [
-    "La Audiencia desestima el recurso del Real Madrid",
-    "Confirma que no se vulneró su derecho de participación",
-    "Impone las costas judiciales al club"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en que la Audiencia rechaza el recurso del Real Madrid y le impone las costas.",
-   "o": [
-    "lavanguardia",
-    "marca"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/primera-division/2026/12/16/justicia-vuelve-dar-razon-laliga-frente-real-madrid-asamblea-dubai.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/real-madrid/20261216/11709796/real-madrid-pierde-pulso-judicial-laliga.html"
-   },
-   "ts": 1797411749
+   "ts": 1797417527
   }
  ]
 }
