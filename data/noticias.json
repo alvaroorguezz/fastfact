@@ -1,57 +1,22 @@
 {
- "actualizado": "2026-12-16T12:37:00+00:00",
+ "actualizado": "2026-12-16T12:51:48+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
-  {
-   "id": "h1f96891c6e",
-   "c": "Internacional",
-   "min": 1,
-   "t": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez",
-   "l": "Los Estados miembros de la UE han acordado ampliar tres semanas las sanciones contra Delcy Rodríguez, que vencían el 10 de enero. La prórroga se produce mientras España espera la formación de un nuevo Gobierno.",
-   "e": [
-    "Prórroga de tres semanas hasta el 31 de enero",
-    "Las medidas afectan a Delcy Rodríguez, presidenta interina de Venezuela",
-    "El debate sobre levantar las sanciones se celebrará el 25 de enero"
-   ],
-   "izq": "El País señala que la prórroga da tiempo a Feijóo para pronunciarse.",
-   "der": "El Mundo y El Confidencial destacan que el nuevo Gobierno tendrá margen para decidir mientras Madrid prepara el cambio de Ejecutivo.",
-   "co": "Todos coinciden en que la UE amplía las sanciones tres semanas a la espera del nuevo Gobierno español.",
-   "o": [
-    "elpais",
-    "20minutos",
-    "elconfidencial",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/internacional/2026-12-16/bruselas-prorroga-las-sanciones-a-venezuela-hasta-el-31-de-enero-para-dar-tiempo-a-feijoo.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
-    "abc": "https://www.abc.es/internacional/ue-acuerda-prorrogar-enero-sanciones-delcy-rodriguez-20261216130812-nt.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/ue-prorroga-sanciones-delcy-rodriguez-1tps_4485670/",
-    "20minutos": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-16/ue-prorrogar-sanciones-delcy-rodriguez/"
-   },
-   "ts": 1797424140
-  },
   {
    "id": "h2138a0e2b8",
    "c": "Política",
    "min": 2,
-   "t": "Rajoy respeta la sentencia de Kitchen y dice que el procedimiento no ha terminado",
-   "l": "Mariano Rajoy afirma que respeta la sentencia de la operación Kitchen, le parezca bien o mal, y sostiene que las responsabilidades políticas ya se sustanciaron. La Audiencia Nacional condenó a Jorge Fernández Díaz a 12 años por robar información a Bárcenas.",
+   "t": "Rajoy respeta la sentencia de 'Kitchen' y el PSOE exige al PP que pida perdón",
+   "l": "El tribunal condena a 12 años de prisión a Fernández Díaz por el caso Kitchen, y Rajoy afirma que respeta la decisión. El PSOE reclama a Feijóo que pida perdón tras la sentencia.",
    "e": [
-    "Rajoy dice que respeta las decisiones de los tribunales",
-    "El procedimiento penal sigue abierto por los recursos",
-    "El PSOE pide a Feijóo que pida perdón"
+    "La Audiencia condena a Fernández Díaz a más de 12 años de prisión",
+    "Rajoy dice respetar la sentencia y asegura que el procedimiento no ha terminado",
+    "El PSOE exige a Feijóo que pida perdón"
    ],
-   "izq": "elDiario.es recoge que Rajoy no quiso responder si mantiene que desconocía lo ocurrido, mientras El País destaca la exigencia del PSOE a Feijóo.",
-   "der": "El Mundo destaca que el PP aísla a Rajoy del caso, y El Español subraya que la sentencia ya ha sido recurrida.",
-   "co": "Todos recogen que Rajoy respeta la sentencia y que el fallo condena a Fernández Díaz por el caso Kitchen.",
+   "izq": "Destacan la sentencia como demoledora para el PP y la exigencia de perdón a Feijóo.",
+   "der": "Destacan el respeto de Rajoy a la sentencia y que las responsabilidades políticas ya se sustanciaron.",
+   "co": "Todos informan de la condena a Fernández Díaz y de la reacción de Rajoy.",
    "o": [
-    "infolibre",
     "eldiario",
     "elpais",
     "20minutos",
@@ -61,115 +26,64 @@
     "europapress"
    ],
    "links": {
-    "infolibre": "https://www.infolibre.es/politica/tribunal-kitchen-cree-fisuras-investigador-gurtel-denuncio-presiones-jefes_1_2242825.html",
     "elespanol": "https://www.elespanol.com/espana/tribunales/20261216/audiencia-condena-anos-ministro-interior-rajoy-robar-informacion-protegerle-caso-gurtel/1003744496032_0.html",
     "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html",
-    "eldiario": "https://www.eldiario.es/catalunya/exalcalde-barcelona-xavier-trias-condena-fernandez-diaz-mal-no-le-hayan-caido-20-30-anos_1_13740239.html",
+    "eldiario": "https://www.eldiario.es/politica/rajoy-afirma-respeta-sentencia-operacion-kitchen-le-parezca-mal_1_13740465.html",
     "20minutos": "https://www.20minutos.es/nacional/rajoy-respeta-sentencia-caso-kitchen-mas-alla-que-le-parezca-bien-mal-dice-que-procedimiento-no-ha-terminado_7074194_0.html",
     "abc": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
     "elpais": "https://elpais.com/espana/2026-12-16/ultima-hora-de-la-actualidad-politica-en-directo.html"
    },
-   "ts": 1797424297
+   "ts": 1797425242
   },
   {
-   "id": "h1c07dc12e4",
-   "c": "Deportes",
-   "min": 2,
-   "t": "Louzán defiende su gestión y explica el sobresueldo en la Federación de Fútbol",
-   "l": "El presidente de la RFEF, Rafael Louzán, defiende la legalidad de su sobresueldo vinculado a la empresa Novanet. Anuncia que se harán públicas las retribuciones y niega conflicto de intereses.",
-   "e": [
-    "Louzán asegura que el sobresueldo es legal",
-    "Anuncia que se publicarán las retribuciones",
-    "Niega conflicto de intereses con la RFEF"
-   ],
-   "izq": "",
-   "der": "El Español cuestiona que el informe interno no justifique quién autorizó el salario, y El Mundo recoge su defensa frente a quienes, según él, sumieron en tinieblas al fútbol.",
-   "co": "Todos informan de que Louzán defiende su gestión en Novanet y anuncia más transparencia.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "libertaddigital",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261216/louzan-trata-exculparse-mediante-informe-interno-no-puede-justificar-aprobo-salario-extra/1003744496541_0.html",
-    "marca": "https://www.marca.com/futbol/seleccion/2026/12/16/louzan-campanas-orquestadas-pusieron-oscuridad-federacion-triunfar.html",
-    "as": "https://as.com/futbol/louzan-a-la-asamblea-defiende-su-gestion-anuncia-mas-transparencia-y-mencion-velada-a-rubiales-f202612-n/",
-    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/16/6b227762fc6c834d058b457d.html",
-    "theobjective": "https://theobjective.com/deportes/futbol/2026-12-16/louzan-novanet-rfef/",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/champions/2026-12-16/louzan-rompe-su-silencio-sobre-el-sobresueldo-en-la-federacion-es-legal-7506322/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797424323
-  },
-  {
-   "id": "h414edf1199",
-   "c": "Economía",
+   "id": "h1f1f12b69a",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Nvidia pierde unos 3 billones de dólares de capitalización desde su máximo de octubre",
-   "l": "La capitalización de Nvidia ha caído unos 3 billones de dólares desde octubre. La empresa cerró el martes en mínimos desde marzo de 2025 tras nuevas revelaciones sobre su CEO, Jensen Huang.",
+   "t": "María Jesús Lamas, elegida directora ejecutiva de la Agencia Europea del Medicamento",
+   "l": "El Consejo de Administración de la EMA ha elegido a María Jesús Lamas como nueva directora ejecutiva. Su nombramiento definitivo está previsto para mayo de 2027, tras comparecer en el Parlamento Europeo en enero.",
    "e": [
-    "Caída de unos 3 billones de dólares desde octubre",
-    "Mínimos desde marzo de 2025",
-    "Huang admitió ante el Congreso relaciones con mujeres extranjeras"
+    "Lamas es la actual directora de la AEMPS",
+    "Debe comparecer ante la Comisión de Salud Pública del Parlamento Europeo en enero",
+    "Su nombramiento definitivo está previsto para mayo de 2027"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos vinculan la caída bursátil de Nvidia con las revelaciones sobre las relaciones de Jensen Huang.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/economia/noticia-nvidia-pierde-billones-dolares-capitalizacion-octubre-20261216110529.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261216/11709928/nvidia-pierde-3-billones-dolares-capitalizacion-maximo-octubre.html",
-    "20minutos": "https://www.20minutos.es/gente/jensen-huang-ceo-nvidia-admite-ante-congreso-mas-relaciones-con-mujeres-extranjeras_7074155_0.html"
-   },
-   "ts": 1797420470
-  },
-  {
-   "id": "h446addc69f",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Indemnizaciones de 5 millones a las víctimas de la listeriosis de Magrudis",
-   "l": "Las víctimas del brote de listeriosis de la carne mechada de Magrudis recibirán 5 millones de euros en indemnizaciones. El brote de 2019 afectó a unas 250 personas y causó cuatro muertes.",
-   "e": [
-    "Cinco millones de euros en indemnizaciones",
-    "Unas 250 personas afectadas por el brote",
-    "Cuatro personas fallecieron"
-   ],
-   "izq": "elDiario.es detalla que la mitad del dinero va a 257 perjudicados y el resto a dos gemelos.",
-   "der": "El Mundo se centra en el número de afectados y fallecidos del brote.",
-   "co": "Todos coinciden en que las víctimas recibirán 5 millones de euros por el brote de Magrudis.",
+   "co": "Todos coinciden en que Lamas ha sido elegida para dirigir la Agencia Europea del Medicamento.",
    "o": [
     "eldiario",
+    "elpais",
+    "elespanol",
     "elmundo",
-    "europapress"
+    "theobjective",
+    "abc",
+    "larazon"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/andalucia/sevilla-00357/noticia-victimas-brote-carne-mechada-magrudis-cierran-acuerdo-millones-indemnizaciones-20261216104550.html",
-    "elmundo": "https://www.elmundo.es/andalucia/2026/12/16/6b22548be4d4d87f538b4593.html",
-    "eldiario": "https://www.eldiario.es/sevilla/mayor-brote-listeriosis-espana-cierra-cinco-millones-indemnizaciones-259-victimas-sevilla_1_13740108.html"
+    "elmundo": "https://www.elmundo.es/salud/2026/12/16/6b22824021efa080078b45af.html",
+    "elespanol": "https://www.elespanol.com/invertia/observatorios/sanidad/20261216/espanola-maria-jesus-lamas-dirigira-agencia-europea-medicamento/1003744496983_0.html",
+    "larazon": "https://www.larazon.es/sociedad/espanola-maria-jesus-lamas-sera-proxima-directora-ejecutiva-agencia-europea-medicamentos_202612166b228522144bf17854db7756.html",
+    "elpais": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-sera-la-nueva-directiva-ejecutiva-de-la-agencia-europea-del-medicamento.html",
+    "eldiario": "https://www.eldiario.es/sociedad/agencia-europea-medicamentos-elige-espanola-maria-jesus-lamas-directora-ejecutiva_1_13740808.html",
+    "abc": "https://www.abc.es/sociedad/espanola-maria-jesus-lamas-nueva-directora-ejecutiva-20261216133334-nt.html",
+    "theobjective": "https://theobjective.com/sanidad/2026-12-16/maria-jesus-lamas-agencia-europea-medicamentos/"
    },
-   "ts": 1797420474
+   "ts": 1797425298
   },
   {
-   "id": "h068152d39a",
-   "c": "Política",
-   "min": 2,
-   "t": "Bruselas lleva a España ante el Tribunal de Justicia de la UE por temporalidad",
-   "l": "La Comisión Europea denuncia a España ante el Tribunal de Justicia de la UE por el abuso de temporalidad en el empleo público. Lleva también al país por la prórroga de las concesiones de la AP-9 y la AP-66.",
+   "id": "h3a8ff8e482",
+   "c": "Economía",
+   "min": 1,
+   "t": "Bruselas denuncia a España ante el TJUE por la temporalidad en el empleo público",
+   "l": "La Comisión Europea lleva a España ante el Tribunal de Justicia de la UE por el abuso de temporalidad en el empleo público. Bruselas considera insuficiente la protección de los trabajadores interinos.",
    "e": [
-    "Denuncia por el abuso de temporalidad en el sector público",
-    "Asunto separado sobre las concesiones de la AP-9 y AP-66",
-    "Alrededor de un millón de interinos según El Español"
+    "La Comisión Europea denuncia a España ante el TJUE",
+    "Se cuestiona la protección frente al uso abusivo de contratos temporales",
+    "Alrededor de un millón de empleados públicos son interinos, según El Español"
    ],
-   "izq": "elDiario.es centra la noticia en el abuso de temporalidad y en la explicación de España a Bruselas.",
-   "der": "El Español atribuye el fracaso en combatir la temporalidad a Sánchez, y The Objective recalca que la decisión viene de la era de Aznar.",
-   "co": "Todos informan de que la Comisión Europea denuncia a España ante el TJUE por el empleo temporal.",
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de que Bruselas lleva a España al TJUE por la temporalidad en el sector público.",
    "o": [
     "eldiario",
     "20minutos",
@@ -178,128 +92,202 @@
    ],
    "links": {
     "elespanol": "https://www.elespanol.com/invertia/economia/empleo/20261216/bruselas-lleva-espana-tjue-fracaso-sanchez-combatir-temporalidad-sector-publico/1003744496789_0.html",
-    "eldiario": "https://www.eldiario.es/galicia/bruselas-lleva-espana-justicia-europea-irregularidades-prorroga-aznar-concesion-ap-9_1_13740667.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-16/bruselas-denuncia-a-espana-por-dos-autopistas-que-aznar-prorrogo-y-sanchez-mantuvo/",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-denuncia-espana-ante-justicia-europea-por-discriminar-los-empleados-publicos-por-abuso-con-los-interinos_7074235_0.html"
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-16/bruselas-espana-justicia-europea/",
+    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-denuncia-espana-ante-justicia-europea-por-discriminar-los-empleados-publicos-por-abuso-con-los-interinos_7074235_0.html",
+    "eldiario": "https://www.eldiario.es/economia/bruselas-lleva-espana-tribunal-justicia-ue-abuso-temporalidad-empleo-publico_1_13740780.html"
    },
    "ts": 1797423684
   },
   {
-   "id": "h430f59aaa7",
+   "id": "h356b1a1108",
+   "c": "Economía",
+   "min": 1,
+   "t": "Los transportistas aplazan la huelga de Navidad y convocan un paro indefinido desde el 15 de enero",
+   "l": "CCOO cancela el paro navideño tras la primera reunión de la comisión de evaluación de la jubilación anticipada. Los sindicatos pactan una huelga indefinida desde el 15 de enero.",
+   "e": [
+    "Se cancela la huelga de Navidad",
+    "El paro indefinido comenzará el 15 de enero",
+    "El conflicto se centra en la jubilación anticipada de los conductores"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que la huelga indefinida empezará el 15 de enero por el retraso del dictamen sobre la jubilación anticipada.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elmundo"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+    "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
+    "eldiario": "https://www.eldiario.es/economia/transportistas-anuncian-huelga-15-enero-retraso-dictamen-jubilacion-anticipada_1_13740789.html"
+   },
+   "ts": 1797424477
+  },
+  {
+   "id": "h440a6fad08",
    "c": "Sociedad",
    "min": 1,
-   "t": "Largas colas para despedir a Pasqual Maragall en el Palau de la Generalitat",
-   "l": "La capilla ardiente de Pasqual Maragall ha abierto en el Palau de la Generalitat con largas colas de ciudadanos. El presidente del Gobierno en funciones, Pedro Sánchez, acude a la capilla antes de viajar a Bruselas.",
+   "t": "Un hacha de 5 millones indemniza a las víctimas del brote de listeriosis de Magrudis",
+   "l": "Las víctimas del brote de listeriosis de 2019 cierran un acuerdo de 5 millones de euros en indemnizaciones. El pacto evita un macrojuicio de más de 40 sesiones.",
    "e": [
-    "Capilla ardiente en el Palau de la Generalitat",
-    "Colas de ciudadanos para el último adiós",
-    "Sánchez acude antes de viajar a Bruselas"
+    "Se indemniza con 5 millones a 259 afectados",
+    "El brote de la carne mechada de Magrudis causó cuatro muertes",
+    "El acuerdo evita un macrojuicio de más de 40 sesiones"
    ],
-   "izq": "El País recoge el testimonio de una ciudadana sobre el ejemplo que da el gentío frente a los políticos.",
-   "der": "El Mundo destaca la presencia de Sánchez en la capilla.",
-   "co": "Todos coinciden en que el gentío acude a despedir a Maragall en Barcelona.",
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la cifra de 5 millones y en el número de afectados.",
+   "o": [
+    "eldiario",
+    "lavanguardia",
+    "elconfidencial",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/andalucia/sevilla-00357/noticia-victimas-brote-carne-mechada-magrudis-cierran-acuerdo-millones-indemnizaciones-20261216104550.html",
+    "elmundo": "https://www.elmundo.es/andalucia/2026/12/16/6b22548be4d4d87f538b4593.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/indemnizaciones-brote-listeriosis-magrudis-1tps_4485514/",
+    "eldiario": "https://www.eldiario.es/sevilla/mayor-brote-listeriosis-espana-cierra-cinco-millones-indemnizaciones-259-victimas-sevilla_1_13740108.html",
+    "lavanguardia": "https://www.lavanguardia.com/local/andalucia/20261216/11709974/cinco-millones-victimas-brote-listeriosis-magrudis-dejo-cuatro-muertos.html"
+   },
+   "ts": 1797420559
+  },
+  {
+   "id": "h1f96891c6e",
+   "c": "Internacional",
+   "min": 1,
+   "t": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez",
+   "l": "Los Estados miembro de la UE han acordado prorrogar tres semanas las sanciones a la presidenta interina de Venezuela. La medida deja margen al futuro Gobierno español para decidir.",
+   "e": [
+    "Las sanciones se prorrogan hasta el 31 de enero",
+    "El debate sobre su levantamiento se celebrará el 25 de enero",
+    "La prórroga se produce a la espera del nuevo Gobierno español"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la prórroga de las sanciones hasta el 31 de enero.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710021/ue-prorroga-sanciones-dirigentes-venezolanos-31-enero.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-ue-acuerda-prorrogar-31-enero-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana-20261216130344.html",
+    "20minutos": "https://www.20minutos.es/internacional/ue-acuerda-prorrogar-hasta-31-enero-las-sanciones-delcy-rodriguez-espera-nuevo-gobierno-espana_7074237_0.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-16/ue-prorrogar-sanciones-delcy-rodriguez/",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-16/bruselas-prorroga-las-sanciones-a-delcy-rodriguez-a-la-espera-del-futuro-gobierno-de-feijoo-7506335/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/internacional/ue-acuerda-prorrogar-enero-sanciones-delcy-rodriguez-20261216130812-nt.html"
+   },
+   "ts": 1797424596
+  },
+  {
+   "id": "h28227a8efb",
+   "c": "Política",
+   "min": 1,
+   "t": "Miles de personas despiden a Pasqual Maragall en la capilla ardiente de Barcelona",
+   "l": "La capilla ardiente de Pasqual Maragall se ha abierto en el Palau de la Generalitat. Miles de personas y autoridades acuden a darle el último adiós.",
+   "e": [
+    "La capilla ardiente se abre en el Palau de la Generalitat",
+    "Pedro Sánchez acude al velatorio",
+    "Permanecerá abierta hasta las 21.00 horas"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de las colas y el homenaje a Maragall en Barcelona.",
    "o": [
     "elpais",
+    "lavanguardia",
     "elmundo",
     "europapress"
    ],
    "links": {
     "europapress": "https://www.europapress.es/catalunya/noticia-abre-capilla-ardiente-pasqual-maragall-palau-generalitat-20261216091939.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710004/miles-personas-autoridades-heterogeneas-despiden-irrepetible-pasqual-maragall.html",
     "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
     "elpais": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html"
    },
    "ts": 1797422642
   },
   {
-   "id": "h1e81551d90",
-   "c": "Economía",
+   "id": "h362c4247e1",
+   "c": "Política",
    "min": 1,
-   "t": "El BOE publica el decreto de subida de las pensiones de 2027",
-   "l": "El BOE publica el decreto que sube las pensiones contributivas un 3,5% en 2027 y las no contributivas y mínimas hasta un 14,2%. El decreto deberá ser convalidado por la Diputación Permanente.",
+   "t": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado",
+   "l": "La Fiscalía Europea contra el Fraude ha pedido al Parlamento Europeo retirar la inmunidad al eurodiputado de Vox Jorge Buxadé. La investigación se centra en contratos de asistentes locales de la delegación.",
    "e": [
-    "Subida del 3,5% en pensiones contributivas",
-    "Subida de hasta el 14,2% en no contributivas y mínimas",
-    "Requiere convalidación de la Diputación Permanente"
+    "Se pide levantar la inmunidad de Jorge Buxadé",
+    "La investigación se refiere a dos contrataciones de asistentes locales",
+    "Vox denuncia persecución del Gobierno"
    ],
    "izq": "",
-   "der": "",
-   "co": "Ambos informan de la subida de las pensiones en 2027 y de su pendiente convalidación.",
+   "der": "Destacan la respuesta de Vox, que habla de último coletazo de persecución del Gobierno.",
+   "co": "Todos coinciden en la petición de levantar la inmunidad de Buxadé.",
    "o": [
     "elconfidencial",
+    "elespanol",
+    "elmundo",
     "europapress"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-16/ignacio-solsona-abogado-subida-pensiones-2027-revalorizacion-jubilacion-diciembre-1qrt_4484918/",
-    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html"
+    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html"
    },
-   "ts": 1797406730
+   "ts": 1797413787
   },
   {
-   "id": "h041a89d317",
-   "c": "Economía",
-   "min": 1,
-   "t": "Inditex supera a LVMH y se convierte en la empresa de moda más valiosa de Europa",
-   "l": "Inditex ha adelantado a LVMH en capitalización bursátil y se sitúa como la empresa de moda más valiosa de Europa. Es la primera vez que supera al gigante francés desde abril de 2017.",
+   "id": "h1c07dc12e4",
+   "c": "Deportes",
+   "min": 2,
+   "t": "Louzán defiende su sobresueldo en la RFEF y niega conflicto de intereses",
+   "l": "El presidente de la RFEF, Rafael Louzán, defiende la legalidad de su etapa en el consejo de Novanet. Afirma que el sobresueldo no supone conflicto de intereses.",
    "e": [
-    "Inditex supera a LVMH en capitalización bursátil",
-    "Primera vez desde abril de 2017",
-    "Las acciones de LVMH se han desplomado este año"
+    "Louzán defiende la legalidad de su etapa en Novanet",
+    "Niega conflicto de intereses con la RFEF",
+    "Anuncia que se publicarán los sueldos de las participadas"
    ],
    "izq": "",
-   "der": "El Mundo y The Objective destacan que Inditex se convierte en el líder mundial de la moda en Bolsa.",
-   "co": "Todos informan de que Inditex adelanta a LVMH en capitalización bursátil.",
+   "der": "",
+   "co": "Todos informan de la polémica por el sobresueldo de Louzán y de su defensa en la Asamblea.",
    "o": [
-    "elmundo",
-    "theobjective"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/economia/2026-12-16/inditex-lvmh-bolsa-lider-mundial/",
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b227d5ffdddff30428b45cd.html"
-   },
-   "ts": 1797423750
-  },
-  {
-   "id": "h1f1f12b69a",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "La española María Jesús Lamas dirigirá la Agencia Europea del Medicamento",
-   "l": "La directora de la AEMPS, María Jesús Lamas, ha sido elegida para dirigir la Agencia Europea del Medicamento. Su nombramiento definitivo está previsto para mayo y antes comparecerá ante el Parlamento Europeo en enero.",
-   "e": [
-    "Elegida directora ejecutiva de la EMA",
-    "Obtuvo dos tercios de los votos del Consejo de Administración",
-    "Comparecerá ante el Parlamento Europeo en enero"
-   ],
-   "izq": "El País destaca que la figura tendrá gran peso en las instituciones de la UE y en la regulación sanitaria.",
-   "der": "El Español subraya la comparecencia ante la Eurocámara y La Razón destaca la mayoría de dos tercios.",
-   "co": "Todos informan de que María Jesús Lamas dirigirá la Agencia Europea del Medicamento.",
-   "o": [
-    "elpais",
     "elespanol",
     "elmundo",
-    "larazon"
+    "theobjective",
+    "libertaddigital",
+    "marca"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/salud/2026/12/16/6b22824021efa080078b45af.html",
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/sanidad/20261216/espanola-maria-jesus-lamas-dirigira-agencia-europea-medicamento/1003744496983_0.html",
-    "larazon": "https://www.larazon.es/sociedad/espanola-maria-jesus-lamas-sera-proxima-directora-ejecutiva-agencia-europea-medicamentos_202612166b228522144bf17854db7756.html",
-    "elpais": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-sera-la-nueva-directiva-ejecutiva-de-la-agencia-europea-del-medicamento.html"
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261216/louzan-trata-exculparse-mediante-informe-interno-no-puede-justificar-aprobo-salario-extra/1003744496541_0.html",
+    "marca": "https://www.marca.com/futbol/seleccion/2026/12/16/louzan-campanas-orquestadas-pusieron-oscuridad-federacion-triunfar.html",
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/16/6b227762fc6c834d058b457d.html",
+    "theobjective": "https://theobjective.com/deportes/futbol/2026-12-16/louzan-novanet-rfef/",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/champions/2026-12-16/louzan-rompe-su-silencio-sobre-el-sobresueldo-en-la-federacion-es-legal-7506322/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797424511
+   "ts": 1797424323
   },
   {
    "id": "hbe56436c21",
    "c": "Deportes",
    "min": 1,
-   "t": "El Barça presenta una queja formal ante la RFEF por los incidentes en Zaragoza",
-   "l": "El FC Barcelona ha presentado una queja formal ante la Federación por la hostilidad sufrida por su autobús en Zaragoza. Objetos lanzados rompieron dos lunas del autocar.",
+   "t": "El Barça presenta una queja formal ante la RFEF por los incidentes de Zaragoza",
+   "l": "El FC Barcelona ha presentado una queja formal ante la Federación tras los incidentes en Zaragoza. Diversos objetos rompieron dos lunas del autobús azulgrana a su llegada al estadio.",
    "e": [
-    "Queja formal del Barça ante la RFEF",
-    "Lanzamiento de objetos contra el autobús",
-    "Rotura de dos lunas del autocar"
+    "El Barça presenta una queja formal ante la RFEF",
+    "Se rompen dos lunas del autobús del equipo",
+    "La RFEF condena los actos de violencia"
    ],
-   "izq": "El País recoge que la RFEF condenó los actos de violencia y que el club aragonés pidió disculpas.",
+   "izq": "",
    "der": "",
-   "co": "Todos informan de la queja del Barça por los incidentes del autobús en Zaragoza.",
+   "co": "Ambos medios coinciden en la queja del Barça y en los objetos lanzados contra su autobús.",
    "o": [
     "elpais",
     "marca"
@@ -311,28 +299,28 @@
    "ts": 1797421067
   },
   {
-   "id": "h59e361a6da",
-   "c": "Internacional",
+   "id": "h041a89d317",
+   "c": "Economía",
    "min": 1,
-   "t": "Cuba anuncia un indulto navideño para más de 700 presos",
-   "l": "Cuba anuncia un indulto navideño para 709 presos, según informa el Gobierno cubano tras comunicárselo al Papa León XIV. Es el tercer perdón masivo del año.",
+   "t": "Inditex supera a LVMH en Bolsa y se convierte en la mayor empresa de moda de Europa",
+   "l": "Inditex ha superado en capitalización bursátil a LVMH, dueño de Louis Vuitton. Es la primera vez desde abril de 2017 que el grupo gallego supera al gigante francés del lujo.",
    "e": [
-    "Indulto para 709 presos",
-    "Decisión comunicada al Papa León XIV",
-    "Tercer perdón masivo de 2026"
+    "Inditex supera a LVMH en capitalización bursátil",
+    "Es la primera vez desde abril de 2017",
+    "Las acciones de LVMH se han desplomado este año"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que Cuba concede un indulto navideño a cerca de 700 presos.",
+   "co": "Ambos medios coinciden en que Inditex adelanta a LVMH en capitalización bursátil.",
    "o": [
-    "elconfidencial",
-    "europapress"
+    "elmundo",
+    "theobjective"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/cuba-indulto-navidad-vaticano-claves_4485297/"
+    "theobjective": "https://theobjective.com/economia/2026-12-16/inditex-lvmh-bolsa-lider-mundial/",
+    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b227d5ffdddff30428b45cd.html"
    },
-   "ts": 1797402240
+   "ts": 1797423750
   }
  ]
 }
