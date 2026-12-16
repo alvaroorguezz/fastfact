@@ -1,25 +1,26 @@
 {
- "actualizado": "2026-12-16T11:37:01+00:00",
+ "actualizado": "2026-12-16T11:51:53+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h02787ad115",
    "c": "Política",
    "min": 2,
-   "t": "Condenado a 12 años Fernández Díaz por el caso Kitchen; Rajoy dice que respeta la sentencia",
-   "l": "La Audiencia condena a 12 años al exministro del Interior Jorge Fernández Díaz por robar información a Bárcenas para proteger a Rajoy. Rajoy afirma que respeta la sentencia y que las responsabilidades políticas se sustanciaron hace años.",
+   "t": "Rajoy respeta la sentencia de Kitchen y dice que ya hubo responsabilidades políticas",
+   "l": "La Audiencia Nacional condena a 12 años de prisión a Jorge Fernández Díaz por la operación Kitchen. Rajoy afirma que respeta el fallo, aunque el procedimiento no ha terminado porque la sentencia ha sido recurrida.",
    "e": [
-    "Condena de 12 años de prisión para Fernández Díaz",
-    "La red también incluía a su número dos y al jefe operativo de la Policía",
-    "Rajoy dice que respeta la sentencia y no responde si era conocedor de la operación"
+    "Fernández Díaz recibe una condena de 12 años por la operación Kitchen",
+    "Rajoy dice que respeta la sentencia y que las responsabilidades políticas se sustanciaron hace unos años",
+    "El fallo ha sido recurrido y el procedimiento sigue abierto"
    ],
-   "izq": "El PSOE pide la entrada en prisión de Fernández Díaz y exige a Feijóo que pida perdón por la sentencia.",
-   "der": "El PP aísla a Rajoy de la trama y niega que supiera de la operación, mientras The Objective y El Español destacan los 12 años de cárcel.",
-   "co": "Todos coinciden en que el tribunal condena a Fernández Díaz por el caso Kitchen y en que Rajoy reacciona a la sentencia.",
+   "izq": "Los medios de izquierda destacan que el tribunal cree sin fisuras al investigador de Gürtel y reclaman explicaciones al PP y a Feijóo.",
+   "der": "Los medios de derecha subrayan la respuesta de Rajoy y la distancia del PP, que sostiene que el fallo despeja cualquier duda sobre su implicación.",
+   "co": "Todos recogen la condena de 12 años a Fernández Díaz y las declaraciones de Rajoy sobre el fallo.",
    "o": [
     "infolibre",
     "eldiario",
     "elpais",
+    "20minutos",
     "elespanol",
     "elmundo",
     "theobjective",
@@ -31,84 +32,30 @@
     "elespanol": "https://www.elespanol.com/espana/tribunales/20261216/audiencia-condena-anos-ministro-interior-rajoy-robar-informacion-protegerle-caso-gurtel/1003744496032_0.html",
     "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/pnv-feijoo-asumir-responsabilidades-kitchen/",
     "abc": "https://www.abc.es/espana/jorge-fernandez-diaz-ministro-pecaba-fondos-reservados-20261216012559-nt.html",
     "eldiario": "https://www.eldiario.es/catalunya/exalcalde-barcelona-xavier-trias-condena-fernandez-diaz-mal-no-le-hayan-caido-20-30-anos_1_13740239.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/rajoy-sentencia-kitchen/",
+    "20minutos": "https://www.20minutos.es/nacional/rajoy-respeta-sentencia-caso-kitchen-mas-alla-que-le-parezca-bien-mal-dice-que-procedimiento-no-ha-terminado_7074194_0.html",
     "elpais": "https://elpais.com/espana/2026-12-16/ultima-hora-de-la-actualidad-politica-en-directo.html"
    },
-   "ts": 1797420475
+   "ts": 1797421699
   },
   {
-   "id": "h2f76dacb61",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Venezuela amenaza con riesgo para inversiones españolas mientras Feijóo recibe presiones",
-   "l": "Delcy Rodríguez pide a Feijóo que no ponga en riesgo las inversiones españolas en Venezuela. Bruselas prorroga hasta el 31 de enero las sanciones contra el Gobierno venezolano.",
-   "e": [
-    "Delcy Rodríguez advierte a Feijóo por sus críticas al Gobierno venezolano",
-    "Bruselas prorroga las sanciones hasta el 31 de enero",
-    "Venezuela dice que no corresponde a otros países fijar sus elecciones"
-   ],
-   "izq": "elDiario.es y El País centran la información en la prórroga de las sanciones y en las advertencias de Delcy Rodríguez.",
-   "der": "El Español atribuye el indulto masivo a la presión de Feijóo, y El Confidencial recoge la respuesta venezolana a Feijóo.",
-   "co": "Todos cuentan que Delcy Rodríguez reprocha a Feijóo sus declaraciones sobre Venezuela y las inversiones españolas.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-15/delcy-rodriguez-advierte-a-feijoo-inversiones-espanolas-venezuela_4485233/",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/logro-indulto-masivo-presos-politicos-venezuela-presion-feijoo-eeuu-ue-clave/1003744495905_0.html",
-    "eldiario": "https://www.eldiario.es/economia/venezuela-ultima-acuerdo-repsol-disparar-exportaciones-petroleo-espana-maximos-2002_1_13740243.html",
-    "elpais": "https://elpais.com/internacional/2026-12-16/bruselas-prorroga-las-sanciones-a-venezuela-hasta-el-31-de-enero-para-dar-tiempo-a-feijoo.html"
-   },
-   "ts": 1797419847
-  },
-  {
-   "id": "h1c6d79e8b8",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Las víctimas de la listeriosis de Magrudis pactan indemnizaciones de cinco millones de euros",
-   "l": "Las víctimas del brote de listeriosis de 2019 provocado por carne mechada de Magrudis en Sevilla llegan a un acuerdo de indemnización de cinco millones. Los gemelos afectados recibirán 2,5 millones.",
-   "e": [
-    "Indemnización total de cinco millones de euros",
-    "Los gemelos con discapacidad recibirán 2,5 millones",
-    "El resto se reparte entre 257 víctimas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que las víctimas del brote de Magrudis cierran un acuerdo de cinco millones de euros en indemnizaciones.",
-   "o": [
-    "elpais",
-    "20minutos",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/andalucia/sevilla-00357/noticia-victimas-brote-carne-mechada-magrudis-cierran-acuerdo-millones-indemnizaciones-20261216104550.html",
-    "elmundo": "https://www.elmundo.es/andalucia/2026/12/16/6b22548be4d4d87f538b4593.html",
-    "elpais": "https://elpais.com/sociedad/2026-12-16/las-victimas-del-mayor-brote-de-listeriosis-de-europa-cierran-un-acuerdo-de-cinco-millones-en-indemnizaciones.html",
-    "20minutos": "https://www.20minutos.es/andalucia/sevilla/las-victimas-listeriosis-por-carne-mechada-magrudis-cierran-un-acuerdo-cinco-millones-indemnizaciones_7074156_0.html"
-   },
-   "ts": 1797417952
-  },
-  {
-   "id": "h441ef4373c",
+   "id": "h362c4247e1",
    "c": "Política",
    "min": 1,
-   "t": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado",
-   "l": "La Fiscalía Europea pide al Parlamento Europeo retirar la inmunidad al jefe de la delegación de Vox en la Eurocámara. La investigación se centra en contratos de asistentes locales.",
+   "t": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para investigarle",
+   "l": "La Fiscalía Europea ha pedido al Parlamento Europeo retirar la inmunidad al jefe de la delegación de Vox en la Eurocámara. La investigación se centra en dos contratos de colaboradores locales.",
    "e": [
-    "La Fiscalía Europea pide levantar la inmunidad de Buxadé",
-    "La investigación se refiere a varios contratos de asistentes",
-    "Vox habla de persecución del Gobierno de Sánchez"
+    "La Fiscalía Europea pide quitar la inmunidad a Jorge Buxadé",
+    "La investigación afecta a contratos de asistentes locales de Vox",
+    "Metsola ha informado de que el Parlamento ha recibido la petición"
    ],
    "izq": "",
-   "der": "El Mundo y Libertad Digital destacan la reacción de Vox y su denuncia de persecución.",
-   "co": "Todos cuentan que la Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado por contratos de Vox.",
+   "der": "Vox denuncia el último coletazo de la persecución del Gobierno de Sánchez.",
+   "co": "Todos informan de que la Fiscalía Europea pide levantar la inmunidad de Buxadé por irregularidades en dos contrataciones.",
    "o": [
+    "elconfidencial",
     "elespanol",
     "elmundo",
     "abc",
@@ -118,6 +65,7 @@
    "links": {
     "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/fiscalia-europea-retirar-inmunidad-buxade-1tps_4485411/",
     "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-16/la-fiscalia-europea-pide-retirar-la-inmunidad-a-buxade-por-una-investigacion-sobre-dos-contratos-de-vox-7506180/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elespanol": "https://www.elespanol.com/espana/politica/20261216/fiscalia-antifraude-europea-pide-eurocamara-levantar-inmunidad-buxade-investigado/1003744496599_0.html",
     "abc": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html"
@@ -125,45 +73,49 @@
    "ts": 1797414774
   },
   {
-   "id": "h1e81551d90",
-   "c": "Economía",
+   "id": "h1c6d79e8b8",
+   "c": "Sociedad",
    "min": 1,
-   "t": "El BOE publica el decreto de subida de las pensiones para 2027",
-   "l": "El BOE publica el decreto que sube las pensiones contributivas un 3,5% y las no contributivas y mínimas hasta un 14,2%. El decreto deberá ser convalidado por la Diputación Permanente.",
+   "t": "Las víctimas de la listeriosis de Magrudis pactan indemnizaciones por cinco millones",
+   "l": "Las víctimas del brote de listeriosis de 2019 provocado por la carne mechada de Magrudis alcanzan un acuerdo de cinco millones de euros. Los gemelos con graves secuelas recibirán 2,5 millones y el resto se repartirá entre otras víctimas.",
    "e": [
-    "Pensiones contributivas suben un 3,5% en 2027",
-    "Pensiones no contributivas y mínimas suben hasta un 14,2%",
-    "El decreto debe ser convalidado por la Diputación Permanente"
+    "Acuerdo de cinco millones de euros en indemnizaciones",
+    "Los gemelos con secuelas recibirán 2,5 millones",
+    "El pacto evita un macrojuicio con más de 40 sesiones"
    ],
    "izq": "",
-   "der": "El Mundo calcula que la subida costará más de 17 millones de euros al día solo para los jubilados actuales.",
-   "co": "Todos cuentan que la subida de las pensiones para 2027 ya está aprobada y que su gasto aumentará.",
+   "der": "",
+   "co": "Todos coinciden en la cifra de cinco millones y en que el acuerdo incluye compensaciones especiales para los gemelos afectados.",
    "o": [
+    "elpais",
+    "20minutos",
     "elconfidencial",
     "elmundo",
     "europapress"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-16/ignacio-solsona-abogado-subida-pensiones-2027-revalorizacion-jubilacion-diciembre-1qrt_4484918/",
-    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html"
+    "europapress": "https://www.europapress.es/andalucia/sevilla-00357/noticia-victimas-brote-carne-mechada-magrudis-cierran-acuerdo-millones-indemnizaciones-20261216104550.html",
+    "elmundo": "https://www.elmundo.es/andalucia/2026/12/16/6b22548be4d4d87f538b4593.html",
+    "elpais": "https://elpais.com/sociedad/2026-12-16/las-victimas-del-mayor-brote-de-listeriosis-de-europa-cierran-un-acuerdo-de-cinco-millones-en-indemnizaciones.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-16/indemnizaciones-brote-listeriosis-magrudis-1tps_4485514/",
+    "20minutos": "https://www.20minutos.es/andalucia/sevilla/las-victimas-listeriosis-por-carne-mechada-magrudis-cierran-un-acuerdo-cinco-millones-indemnizaciones_7074156_0.html"
    },
-   "ts": 1797406730
+   "ts": 1797417952
   },
   {
    "id": "h0230a4c808",
    "c": "Economía",
    "min": 1,
-   "t": "Nvidia pierde unos tres billones de dólares de capitalización desde su máximo de octubre",
-   "l": "La capitalización bursátil de Nvidia cae unos tres billones de dólares desde su máximo del 6 de octubre. La empresa cerró el martes en mínimos desde marzo de 2025 tras nuevas revelaciones sobre su CEO.",
+   "t": "Nvidia pierde unos tres billones de dólares de capitalización desde su máximo",
+   "l": "La empresa tecnológica cerró el martes en mínimos desde marzo de 2025. La caída llega tras nuevas revelaciones sobre las relaciones de su CEO, Jensen Huang, con mujeres extranjeras.",
    "e": [
-    "Caída de unos tres billones de dólares desde octubre",
-    "Cierre en mínimos desde marzo de 2025",
-    "Nuevas revelaciones sobre las relaciones de Jensen Huang"
+    "Nvidia pierde unos tres billones de dólares desde octubre",
+    "Cerró el martes en mínimos desde marzo de 2025",
+    "Se suma a nuevas revelaciones sobre su CEO"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que Nvidia ha perdido unos tres billones de dólares de capitalización desde octubre.",
+   "co": "Todos recogen la pérdida de unos tres billones de dólares de capitalización desde el máximo de octubre.",
    "o": [
     "lavanguardia",
     "theobjective",
@@ -177,43 +129,95 @@
    "ts": 1797418282
   },
   {
-   "id": "h2d2b8ca6e7",
-   "c": "Internacional",
+   "id": "h0131f8a641",
+   "c": "Política",
    "min": 1,
-   "t": "Trump y Xi acuerdan cooperar en chips tras una cena en Florida al término del G20",
-   "l": "Trump y Xi Jinping acuerdan cooperar en el sector de los chips tras cenar en Florida al término del G20. Washington podría ampliar la venta de componentes tecnológicos a Pekín.",
+   "t": "La jueza de la filtración del audio de la dana rechaza imputar a Pradas",
+   "l": "La magistrada que investiga la filtración del audio manipulado de la dana desestima la petición del PSPV de imputar a la exconsejera Pradas. Argumenta que ya ha concluido el plazo de instrucción.",
    "e": [
-    "Acuerdo de cooperación en chips entre EEUU y China",
-    "Washington podría ampliar la venta de componentes a Pekín",
-    "Xi niega respaldar las posiciones del presidente taiwanés"
+    "La jueza rechaza imputar a la exconsejera Pradas",
+    "La petición había sido presentada por el PSPV",
+    "Ya ha concluido el plazo de instrucción"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que Trump y Xi acuerdan cooperar en chips tras la cena posterior al G20.",
+   "co": "Todos informan de que la jueza rechaza imputar a Pradas porque la instrucción ha finalizado.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "lavanguardia"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261216/11709886/jueza-instruye-filtracion-audio-aemet-rechaza-investigar-pradas.html",
+    "elpais": "https://elpais.com/espana/2026-12-16/la-jueza-que-investiga-la-filtracion-del-audio-de-la-dana-rechaza-imputar-a-la-exconsejera-pradas.html",
+    "20minutos": "https://www.20minutos.es/comunidad-valenciana/valencia/magistrada-audio-dana-rechaza-imputar-exconsellera-pradas-porque-instruccion-ha-finalizado_7074176_0.html"
+   },
+   "ts": 1797419312
+  },
+  {
+   "id": "h1e81551d90",
+   "c": "Economía",
+   "min": 1,
+   "t": "El BOE publica el decreto de subida de las pensiones para 2027",
+   "l": "El BOE publica el decreto que sube las pensiones contributivas un 3,5% en 2027. Las no contributivas y las mínimas aumentan hasta un 14,2%.",
+   "e": [
+    "Las pensiones contributivas suben un 3,5% en 2027",
+    "Las no contributivas y mínimas suben hasta un 14,2%",
+    "El decreto deberá ser convalidado por la Diputación Permanente"
+   ],
+   "izq": "",
+   "der": "Los medios de derecha destacan que la subida costará más de 17 millones de euros al día solo para los jubilados actuales.",
+   "co": "Todos recogen la subida del 3,5% para las pensiones contributivas en 2027.",
    "o": [
     "elconfidencial",
+    "elmundo",
     "europapress"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-15/trump-venezuela-petroleo-rechaza-regimen-globalista-ia_4485244/",
-    "europapress": "https://www.europapress.es/internacional/noticia-trump-abordara-xi-posibles-limites-ia-cifra-580000-millones-euros-inversiones-logradas-g20-20261216033033.html"
+    "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-16/ignacio-solsona-abogado-subida-pensiones-2027-revalorizacion-jubilacion-diciembre-1qrt_4484918/",
+    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-boe-publica-decreto-subida-pensiones-debera-ser-convalidado-diputacion-permanente-20261216083850.html"
    },
-   "ts": 1797401580
+   "ts": 1797406730
   },
   {
-   "id": "h430f59aaa7",
-   "c": "Sociedad",
+   "id": "h347690498b",
+   "c": "Política",
    "min": 1,
-   "t": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat",
-   "l": "La capilla ardiente de Pasqual Maragall se ha abierto en el Saló Sant Jordi del Palau de la Generalitat. Centenares de vecinos hacen cola para darle el último adiós.",
+   "t": "Fiscalía abre diligencias por las humedades en la vivienda de Feijóo",
+   "l": "La Fiscalía Provincial de Madrid abre diligencias preprocesales tras una denuncia por la demora municipal en resolver obras vinculadas con la vivienda de Feijóo. La denuncia la presentó el PSOE en el Ayuntamiento.",
    "e": [
-    "Capilla ardiente abierta en el Palau de la Generalitat",
-    "Centenares de personas hacen cola para despedirle",
-    "Pedro Sánchez acude a la capilla ardiente antes de viajar a Bruselas"
+    "La Fiscalía de Madrid abre diligencias preprocesales",
+    "La investigación parte de una denuncia del PSOE",
+    "Se refiere a la demora municipal en obras de la vivienda de Feijóo"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que la capilla ardiente de Maragall ya está abierta y que hay gente haciendo cola.",
+   "co": "Ambos informan de que la Fiscalía abre diligencias tras la denuncia por las obras en la vivienda de Feijóo.",
+   "o": [
+    "elconfidencial",
+    "theobjective"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-16/fiscalia-diligencias-denuncia-psoe-feijoo/",
+    "elconfidencial": "https://www.elconfidencial.com/espana/madrid/2026-12-16/fiscalia-madrid-expediente-urbanistico-almeida-1tps_4485564/"
+   },
+   "ts": 1797419760
+  },
+  {
+   "id": "h430f59aaa7",
+   "c": "Política",
+   "min": 1,
+   "t": "Miles de personas despiden a Pasqual Maragall en el Palau de la Generalitat",
+   "l": "La capilla ardiente de Pasqual Maragall se ha abierto en el Saló Sant Jordi del Palau de la Generalitat. Centenares de vecinos hacen largas colas para darle el último adiós.",
+   "e": [
+    "La capilla ardiente se abre en el Palau de la Generalitat",
+    "Centenares de personas hacen cola para despedirle",
+    "Pedro Sánchez acude a la capilla ardiente"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de las largas colas de personas que acuden a despedir a Maragall en el Palau de la Generalitat.",
    "o": [
     "eldiario",
     "elmundo",
@@ -226,105 +230,83 @@
     "abc": "https://www.abc.es/espana/cataluna/cientos-catalanes-acuden-capilla-ardiente-pasqual-maragall-20261216100616-nt.html",
     "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html"
    },
-   "ts": 1797420402
+   "ts": 1797421385
+  },
+  {
+   "id": "h26e782230a",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Aemet prevé que 2026 sea el año más cálido registrado en España",
+   "l": "La Aemet calcula que 2026 cerrará como el año más caluroso registrado en España. El otoño ha sido el más cálido en siglo y medio y el invierno tendrá temperaturas por encima de lo normal.",
+   "e": [
+    "La Aemet prevé que 2026 sea el año más cálido desde que hay registros",
+    "El otoño ha estado 2,2 grados por encima de lo normal",
+    "El invierno tendrá temperaturas superiores a lo normal"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que 2026 será el año más cálido registrado en España y en que el otoño ha sido muy cálido.",
+   "o": [
+    "eldiario",
+    "lavanguardia",
+    "elmundo"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/natural/20261216/11709793/ano-2026-sera-mas-calido-espana-hay-registros.html",
+    "eldiario": "https://www.eldiario.es/sociedad/aemet-calcula-2026-cerrara-ano-caluroso-registrado-espana_1_13740355.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b226467e85ece33338b4594.html"
+   },
+   "ts": 1797421067
+  },
+  {
+   "id": "h59e361a6da",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Cuba anuncia un indulto navideño para más de 700 presos",
+   "l": "El Gobierno cubano anuncia un indulto navideño para 709 presos y afirma haber comunicado la decisión al papa León XIV. Es el tercer perdón masivo del año.",
+   "e": [
+    "Cuba concede un indulto navideño a 709 presos",
+    "La Habana comunicó la decisión al papa León XIV",
+    "Es el tercer perdón masivo de 2026"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan del indulto navideño para más de 700 presos y de la comunicación al papa León XIV.",
+   "o": [
+    "elconfidencial",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/internacional/noticia-cuba-anuncia-indulto-navideno-mas-700-personas-20261216022616.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/cuba-indulto-navidad-vaticano-claves_4485297/"
+   },
+   "ts": 1797402240
   },
   {
    "id": "h1c07dc12e4",
    "c": "Deportes",
-   "min": 2,
-   "t": "El informe de compliance sobre el salario de Louzán recomienda más transparencia en la RFEF",
-   "l": "El órgano de Cumplimiento Normativo de la RFEF considera justificada la remuneración de 140.432 euros anuales de Louzán. Propone publicar los pagos a directivos.",
-   "e": [
-    "Remuneración de 140.432 euros anuales del presidente",
-    "El informe considera justificado el salario",
-    "Propone publicar los pagos a directivos"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos cuentan que el informe encargado por Louzán analiza su salario en la Federación Española de Fútbol.",
-   "o": [
-    "elpais",
-    "elespanol"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/el-informe-de-compliance-encargado-por-louzan-para-la-asamblea-recomienda-mas-transparencia-a-la-federacion-espanola-de-futbol.html",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261216/louzan-trata-exculparse-mediante-informe-interno-no-puede-justificar-aprobo-salario-extra/1003744496541_0.html"
-   },
-   "ts": 1797415170
-  },
-  {
-   "id": "h4035d53430",
-   "c": "Deportes",
    "min": 1,
-   "t": "Stefano Domenicali, CEO de la F1, promete proteger el deporte tras la temporada 2026",
-   "l": "Stefano Domenicali ha escrito una carta a los aficionados tras la conclusión de la temporada 2026. Califica el curso como extraordinario y promete proteger el deporte.",
+   "t": "Louzán defiende su gestión en la Asamblea de la Federación de Fútbol",
+   "l": "El presidente de la RFEF, Rafael Louzán, da explicaciones en la Asamblea sobre el caso Novanet y su salario extra. Anuncia que se harán públicas las retribuciones.",
    "e": [
-    "Carta de Domenicali a los aficionados",
-    "Califica el curso 2026 como extraordinario",
-    "Promete proteger el deporte"
+    "Louzán comparece en la Asamblea de la RFEF",
+    "Da explicaciones sobre el caso Novanet",
+    "Anuncia que se harán públicas las retribuciones"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos cuentan que Domenicali promete proteger la F1 tras el cierre de la temporada.",
+   "co": "Todos informan de la comparecencia de Louzán en la Asamblea y de su defensa de la gestión.",
    "o": [
-    "20minutos",
-    "marca"
+    "elespanol",
+    "marca",
+    "as"
    ],
    "links": {
-    "marca": "https://www.marca.com/motor/formula1/2026/12/16/f1-balance-promete-proteger-deporte.html",
-    "20minutos": "https://www.20minutos.es/deportes/deportes_motor/formula-1/stefano-domenicali-presidente-ceo-formula-1-siempre-hare-todo-que-este-mi-mano-para-proteger-este-deporte_7074149_0.html"
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261216/louzan-trata-exculparse-mediante-informe-interno-no-puede-justificar-aprobo-salario-extra/1003744496541_0.html",
+    "marca": "https://www.marca.com/futbol/seleccion/2026/12/16/louzan-campanas-orquestadas-pusieron-oscuridad-federacion-triunfar.html",
+    "as": "https://as.com/futbol/louzan-a-la-asamblea-defiende-su-gestion-anuncia-mas-transparencia-y-mencion-velada-a-rubiales-f202612-n/"
    },
-   "ts": 1797418270
-  },
-  {
-   "id": "h3def9cee48",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Aprobado un test de sangre que detecta múltiples tipos de cáncer en una sola muestra",
-   "l": "EE.UU. aprueba un análisis de sangre que utiliza una sola extracción para detectar signos tempranos de múltiples tipos de cáncer. Podría identificar enfermedades sin detección recomendada.",
-   "e": [
-    "Aprobado por la FDA en EE.UU.",
-    "Usa una sola muestra de sangre",
-    "Podría detectar enfermedades sin opciones de cribado recomendadas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que EE.UU. aprueba un test de sangre para detectar múltiples tipos de cáncer.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/salud/eeuu-aprueba-primer-test-sangre-detecta-signos-20261216105304-nt.html",
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261216/11709903/detectar-multiples-tipos-cancer-sola-muestra-sangre-posible-estados-unidos-aprueba-galleri.html",
-    "20minutos": "https://www.20minutos.es/salud/avance-historico-investigacion-contra-cancer-aprobado-un-test-para-detectar-multiples-tipos-con-solo-una-muestra-sangre_7074118_0.html"
-   },
-   "ts": 1797417527
-  },
-  {
-   "id": "h87384d0a89",
-   "c": "Cultura",
-   "min": 1,
-   "t": "El anuncio de Navidad de Campofrío celebra su 75 aniversario con Antonio de la Torre",
-   "l": "Campofrío presenta su anuncio de Navidad dirigido por Isaki Lacuesta, protagonizado por Antonio de la Torre, Pilar Castro y Milo Quifes. Recorre las décadas desde 1952 hasta la actualidad.",
-   "e": [
-    "Dirigido por Isaki Lacuesta",
-    "Protagonizado por Antonio de la Torre, Pilar Castro y Milo Quifes",
-    "Celebra los 75 años de la marca"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos cuentan que el anuncio de Campofrío recorre las décadas con una familia y celebra sus 75 años.",
-   "o": [
-    "elpais",
-    "lavanguardia"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/television/2026-12-16/espana-cambia-las-discusiones-familiares-no-asi-es-el-anuncio-de-navidad-de-campofrio.html",
-    "lavanguardia": "https://www.lavanguardia.com/television/20261216/11709943/antonio-torre-pilar-castro-milo-quifes-unen-generaciones-anuncio-navidad-campofrio-75-aniversario.html"
-   },
-   "ts": 1797419085
+   "ts": 1797421231
   }
  ]
 }
