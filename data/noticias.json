@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-16T22:39:06+00:00",
+ "actualizado": "2026-12-16T22:54:13+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h08c23a4e10",
    "c": "Economía",
    "min": 1,
-   "t": "El Consejo Europeo ratifica a Pablo Hernández de Cos como presidente del BCE desde febrero",
-   "l": "Los líderes de la UE han ratificado el nombramiento del español Pablo Hernández de Cos como presidente del Banco Central Europeo. Sustituirá a Christine Lagarde a partir del 8 de febrero de 2027.",
+   "t": "Pablo Hernández de Cos será presidente del BCE desde el 8 de febrero tras la ratificación de la UE",
+   "l": "El Consejo Europeo ha ratificado el nombramiento de Pablo Hernández de Cos como presidente del Banco Central Europeo. Sustituirá a Christine Lagarde en febrero de 2027 para un mandato de ocho años no renovables.",
    "e": [
-    "Sustituirá a Christine Lagarde a partir del 8 de febrero de 2027",
+    "Sustituye a Christine Lagarde en el cargo",
     "Mandato de ocho años no renovables",
-    "La decisión se tomó en la cumbre de líderes de la UE de este miércoles"
+    "Toma de posesión prevista el 8 de febrero de 2027"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de la ratificación de Hernández de Cos como próximo presidente del BCE en febrero.",
+   "izq": "El País lo presenta como un trámite formalizado por el Consejo Europeo.",
+   "der": "Los medios de derecha destacan el mandato de ocho años y la frase de De Cos de que el euro está en buenas manos.",
+   "co": "Todos coinciden en que la UE ratifica a De Cos como sucesor de Lagarde en febrero.",
    "o": [
     "elpais",
     "elconfidencial",
@@ -33,47 +33,167 @@
    "ts": 1797459483
   },
   {
-   "id": "h20932c71ad",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Un nuevo intento de elegir sucesor de Guterres en la ONU fracasa y deja una interinidad",
-   "l": "El Consejo de Seguridad de la ONU no ha logrado elegir al sucesor de Guterres en una nueva votación. El bloqueo se debe al veto de miembros permanentes sobre los candidatos propuestos.",
+   "id": "h190ac6b4fe",
+   "c": "Economía",
+   "min": 1,
+   "t": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
+   "l": "Telefónica ha completado la venta de su negocio en México al comprador Melissa. La operadora ingresará 93 millones en efectivo y financiará el resto con un crédito.",
    "e": [
-    "Hay un liderazgo interino tras el fracaso de la votación",
-    "Londres veta a la emiratí Nusseibeh",
-    "Washington y Moscú bloquean a la costarricense Grynspan"
+    "Venta por unos 420 millones de euros",
+    "93 millones se ingresan en efectivo",
+    "Es la séptima venta bajo la presidencia de Marc Murtra"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que la votación fracasó y que la ONU se encamina a un liderazgo interino.",
+   "co": "Todos informan del cierre de la venta de la filial mexicana a Melissa y de su importe.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "larazon"
+   ],
+   "links": {
+    "elpais": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/empresas/telefonica-cierra-venta-su-filial-mexico-por-422-millones-euros_7074543_0.html",
+    "larazon": "https://www.larazon.es/economia/telefonica-completa-la-venta-de-su-negocio-en-mexico-por-420-millones_202612166b230ef5e379b114e4dee500.html"
+   },
+   "ts": 1797459722
+  },
+  {
+   "id": "h57b170a9c5",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "Miles de personas despiden a Pasqual Maragall en la capilla ardiente del Palau de la Generalitat",
+   "l": "Más de 8.000 personas han pasado por la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat. El Govern ha ampliado el horario por la alta afluencia.",
+   "e": [
+    "Más de 8.000 personas en la capilla ardiente",
+    "El acto duró 13 horas",
+    "El Govern amplió el horario"
+   ],
+   "izq": "El País destaca las largas colas y la frase de que el gentío demuestra que no todos los políticos son iguales.",
+   "der": "El Mundo destaca la presencia de Pedro Sánchez y de Francina Armengol en el acto.",
+   "co": "Todos coinciden en las largas colas y la alta asistencia en la capilla ardiente de Maragall.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elmundo",
+    "larazon"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
+    "elpais": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
+    "larazon": "https://www.larazon.es/cataluna/ultimo-acto-despedir-maragall-fin-luto-oficial-cataluna_202612166b2313d6182d56027db31156.html"
+   },
+   "ts": 1797460951
+  },
+  {
+   "id": "h11d348bed1",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Arnau Ortiz marca cuatro goles en la victoria del Atlético sobre el Arosa en Copa del Rey",
+   "l": "El Atlético de Madrid ha ganado 0-5 al Arosa en la Copa del Rey con cuatro goles de Arnau Ortiz. Cuti Romero abrió el marcador.",
+   "e": [
+    "Resultado final 0-5 en A Lomba",
+    "Cuatro goles de Arnau Ortiz",
+    "Cuti Romero marcó el primero"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en el resultado y en el póker de Arnau Ortiz.",
+   "o": [
+    "elpais",
+    "elmundo",
+    "abc",
+    "larazon",
+    "libertaddigital",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/16/6b22f46afdddff7f738b456e.html",
+    "marca": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/16/arnau-bautiza-alto.html",
+    "as": "https://as.com/opinion/arnau-pone-en-un-brete-a-simeone-f202612-n/",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/arnau-le-ensena-a-los-delanteros-del-atletico-como-marcar-goles-0-5-7506670/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/arnau-ortiz-destroza-al-arosa-con-cuatro-goles-y-alivia-la-tension-en-el-atletico.html",
+    "abc": "https://www.abc.es/deportes/atletico-madrid/arnau-deja-boquiabierto-atletico-20261216224554-nt.html",
+    "larazon": "https://www.larazon.es/deportes/futbol/cuatro-goles-arnau-ortiz-dan-victoria-atletico-frente-arosa-05-copa_202612166b2310d0182d56027db30f64.html"
+   },
+   "ts": 1797460176
+  },
+  {
+   "id": "h055b92f151",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Barça encadena su sexta derrota seguida en la Euroliga tras caer ante el Baskonia",
+   "l": "El Barça ha perdido en Vitoria ante el Baskonia y encadena su sexta derrota consecutiva en la Euroliga. En la fase liga europea también cayó goleado ante el Bayern en Múnich.",
+   "e": [
+    "Sexta derrota seguida en la Euroliga",
+    "Derrota ante el Baskonia en Vitoria",
+    "Derrota abultada ante el Bayern en Múnich"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la racha negativa del Barça en Europa.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "larazon",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "larazon": "https://www.larazon.es/deportes/barca-sufre-vitoria-sexta-derrota-consecutiva-euroliga_202612166b23046ee379b114e4dee007.html",
+    "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/16/duarte-joksimovic-prolongan-caida-libre-barca-sekulic-empieza-peligrar.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/baloncesto/20261216/11710439/baskonia-barca-euroliga-resumen.html",
+    "as": "https://as.com/futbol/el-barca-naufraga-en-munich-f202612-n/",
+    "elpais": "https://elpais.com/deportes/baloncesto/2026-12-16/el-baskonia-somete-a-un-barca-extraviado.html"
+   },
+   "ts": 1797458440
+  },
+  {
+   "id": "h0e6bdfed06",
+   "c": "Internacional",
+   "min": 1,
+   "t": "La ONU fracasa de nuevo en la votación para elegir sucesor de Guterres",
+   "l": "El Consejo de Seguridad no ha logrado elegir sucesor de Antonio Guterres, que deja el cargo el 31 de diciembre. La ONU se encamina a un liderazgo interino por primera vez en su historia.",
+   "e": [
+    "Nueva votación fallida en el Consejo de Seguridad",
+    "Veto de Reino Unido a Lana Nusseibeh",
+    "Bloqueo de EEUU y Rusia a Rebeca Grynspan"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en el fracaso de la votación y en el liderazgo interino que se avecina.",
    "o": [
     "elpais",
     "20minutos",
     "elconfidencial",
+    "elmundo",
     "abc"
    ],
    "links": {
     "elpais": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/consejo-de-seguridad-guterres-sucesor-onu-fracasa_4486160/",
     "20minutos": "https://www.20minutos.es/internacional/consejo-seguridad-onu-vuelve-fracasar-eleccion-sucesor-guterres-dos-semanas-su-marcha_7074532_0.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b230d54fc6c83f3518b45a1.html",
     "abc": "https://www.abc.es/internacional/consejo-seguridad-onu-vota-desbloquear-nombramiento-nuevo-20261216225450-nt.html"
    },
-   "ts": 1797458245
+   "ts": 1797460234
   },
   {
    "id": "h0e1ab08a2e",
    "c": "Internacional",
    "min": 1,
-   "t": "Un bombardeo israelí mata a cuatro cascos azules de la ONU en el sur de Siria",
-   "l": "El Ejército israelí reconoce que un proyectil impactó por accidente en una posición de la ONU en Siria y mata a cuatro militares. Israel anuncia una investigación sobre lo ocurrido.",
+   "t": "Un proyectil israelí mata a cuatro cascos azules de la ONU en el sur de Siria",
+   "l": "Un ataque del Ejército israelí ha alcanzado una posición de la ONU en el sur de Siria y ha causado la muerte de cuatro cascos azules. Israel afirma que el impacto fue accidental y anuncia una investigación.",
    "e": [
-    "Mueren cuatro cascos azules, de nacionalidad nepalí",
-    "El Ejército israelí habla de impacto accidental",
-    "La UE pide a Israel investigar el bombardeo"
+    "Cuatro cascos azules muertos",
+    "Israel habla de impacto accidental",
+    "Se anuncia una investigación"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la muerte de cuatro cascos azules por un bombardeo israelí accidental en Siria.",
+   "co": "Todos coinciden en las cuatro muertes y en que Israel reconoce el impacto y abre una investigación.",
    "o": [
     "elconfidencial",
     "elespanol",
@@ -94,16 +214,16 @@
    "id": "h1bdd283071",
    "c": "Mundo online",
    "min": 2,
-   "t": "Aena confirma un acceso no autorizado y la filtración de datos de clientes",
+   "t": "Aena confirma un acceso no autorizado y la filtración de datos de clientes y repositorios",
    "l": "Aena ha sufrido un acceso no autorizado por un agente externo que ha derivado en la filtración de información. La compañía asegura que no afecta a la operativa de los aeropuertos.",
    "e": [
-    "Afecta a datos de salas VIP y de Aena Parking, según El Mundo",
-    "Incluye matrículas de coches de los clientes de parking",
-    "El alcance total aún no se ha determinado"
+    "Acceso no autorizado por un agente externo",
+    "Datos de clientes de salas VIP y parking afectados",
+    "No afecta a la operativa de los aeropuertos"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan del ciberataque y de la filtración de datos, mientras la investigación sigue abierta.",
+   "co": "Todos coinciden en el ciberataque y en la filtración de datos, aunque no en su alcance.",
    "o": [
     "eldiario",
     "lavanguardia",
@@ -123,75 +243,19 @@
    "ts": 1797458884
   },
   {
-   "id": "h57b170a9c5",
-   "c": "Política",
-   "min": 1,
-   "t": "La capilla ardiente de Pasqual Maragall recibe a miles de personas en el Palau de la Generalitat",
-   "l": "Más de 8.000 personas han pasado por la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat. El Govern ha alargado el horario por la alta afluencia.",
-   "e": [
-    "Más de 8.000 personas durante 13 horas",
-    "El Govern amplía el horario de la capilla ardiente",
-    "Asisten Pedro Sánchez, Francina Armengol y la Infanta Cristina, según El Mundo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de las largas colas y la alta asistencia en la despedida a Maragall.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "elmundo"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html",
-    "elmundo": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
-    "elpais": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html"
-   },
-   "ts": 1797455727
-  },
-  {
-   "id": "h56bb580366",
-   "c": "Política",
-   "min": 2,
-   "t": "Colau, portavoz del Frente Amplio en el Congreso, promete oposición sin tregua a Feijóo",
-   "l": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso, según lo acordado en la primera reunión del grupo. Ha prometido no dar ni un minuto de tregua al PP.",
-   "e": [
-    "Colau será portavoz del Frente Amplio en el Congreso",
-    "Promete no dar ni un minuto de tregua a Feijóo",
-    "Vincula al PP con la sentencia del caso Kitchen"
-   ],
-   "izq": "Elige el enfoque en la oposición al PP y su vínculo con la sentencia del caso Kitchen.",
-   "der": "Pone el foco en el PSOE, al que describe como descabezado y sin rumbo claro.",
-   "co": "Todos informan de que Colau será portavoz del Frente Amplio y de su promesa de oposición dura.",
-   "o": [
-    "infolibre",
-    "eldiario",
-    "lavanguardia",
-    "elespanol",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
-    "eldiario": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html",
-    "infolibre": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/colau-anima-frente-amplio-ponerse-trabajar-psoe-descabezado-no-sabemos-va-rumbo/1003744495695_0.html"
-   },
-   "ts": 1797451343
-  },
-  {
    "id": "h67f1c2d278",
    "c": "Internacional",
-   "min": 2,
+   "min": 1,
    "t": "El Supremo francés rechaza los recursos de Le Pen contra su condena por malversación",
-   "l": "El Tribunal de Casación francés rechaza los recursos de Marine Le Pen contra su condena por desvío de fondos. La sentencia definitiva llegará antes de las elecciones francesas, según los textos.",
+   "l": "El Tribunal de Casación francés ha rechazado los recursos de Marine Le Pen contra su condena por desvío de fondos. La sentencia definitiva se conocerá antes de las elecciones francesas.",
    "e": [
-    "Rechaza los recursos de Le Pen contra la condena",
-    "Le Pen estudia retirar su recurso para aceptar la pena",
-    "La sentencia definitiva se prevé para abril de 2027"
+    "Recursos rechazados por el Supremo francés",
+    "Sentencia definitiva prevista para abril de 2027",
+    "Le Pen valora retirar el recurso"
    ],
-   "izq": "",
+   "izq": "elDiario.es subraya que la sentencia definitiva llegará antes de las elecciones en Francia.",
    "der": "",
-   "co": "Todos informan del rechazo de los recursos de Le Pen y de la posible retirada de su recurso.",
+   "co": "Todos coinciden en el rechazo de los recursos y en la posible retirada del recurso por parte de Le Pen.",
    "o": [
     "eldiario",
     "elconfidencial",
@@ -205,45 +269,47 @@
    "ts": 1797456480
   },
   {
-   "id": "h190ac6b4fe",
+   "id": "h55ef2ffd89",
    "c": "Economía",
    "min": 1,
-   "t": "Telefónica cierra la venta de su filial en México a Melissa por unos 420 millones",
-   "l": "Telefónica ha completado la venta de su filial en México al comprador Melissa. Es la séptima venta de la operadora desde la llegada de Marc Murtra a la presidencia.",
+   "t": "Rovi nombra consejera a Soraya Sáenz de Santamaría en sustitución de Fátima Báñez",
+   "l": "El consejo de administración de Rovi ha designado a Soraya Sáenz de Santamaría consejera externa independiente. Cubre la vacante dejada por el fallecimiento de Fátima Báñez.",
    "e": [
-    "Venta por unos 420 millones de euros",
-    "Telefónica ingresará 93 millones en efectivo",
-    "Séptima venta bajo la presidencia de Marc Murtra"
+    "Consejera externa independiente",
+    "Sustituye a Fátima Báñez",
+    "Tiene vínculo con la firma Cuatrecasas"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la venta de la filial mexicana de Telefónica por unos 420 millones.",
+   "co": "Todos coinciden en el nombramiento de Sáenz de Santamaría como consejera de Rovi.",
    "o": [
     "elpais",
-    "20minutos",
-    "larazon"
+    "elespanol",
+    "abc",
+    "europapress"
    ],
    "links": {
-    "elpais": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/empresas/telefonica-cierra-venta-su-filial-mexico-por-422-millones-euros_7074543_0.html",
-    "larazon": "https://www.larazon.es/economia/telefonica-completa-la-venta-de-su-negocio-en-mexico-por-420-millones_202612166b230ef5e379b114e4dee500.html"
+    "elespanol": "https://www.elespanol.com/invertia/observatorios/sanidad/20261216/rovi-nombra-soraya-saenz-santamaria-nueva-consejera-independiente/1003744497583_0.html",
+    "europapress": "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html",
+    "elpais": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
+    "abc": "https://www.abc.es/economia/rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-20261216185114-nt.html"
    },
-   "ts": 1797459722
+   "ts": 1797453879
   },
   {
    "id": "h26b6eae89c",
    "c": "Economía",
    "min": 1,
-   "t": "Repsol firma un contrato en Venezuela para explotar el yacimiento Carabobo con dos indias",
-   "l": "Repsol firma un acuerdo con las indias Reliance y ONGC Videsh para explotar el bloque Carabobo 1 en Venezuela. Aspiran a una producción de hasta 210.000 barriles diarios.",
+   "t": "Repsol firma un contrato en Venezuela para explotar el yacimiento de Petrocarabobo",
+   "l": "Repsol ha firmado con las indias Reliance y ONGC Videsh un acuerdo para operar el bloque Carabobo 1 en Venezuela. El objetivo es alcanzar una producción de hasta 210.000 barriles diarios.",
    "e": [
     "Acuerdo tripartito con Reliance y ONGC Videsh",
-    "Bloque Carabobo 1 en la Faja del Orinoco",
-    "Producción de hasta 210.000 barriles diarios"
+    "Objetivo de 210.000 barriles diarios",
+    "Bloque Carabobo 1 en la Faja del Orinoco"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan del acuerdo de Repsol con las dos energéticas indias para producir crudo en Venezuela.",
+   "co": "Todos coinciden en el acuerdo con las indias y en la cifra de 210.000 barriles diarios.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -261,98 +327,34 @@
    "ts": 1797456807
   },
   {
-   "id": "h55ef2ffd89",
-   "c": "Economía",
+   "id": "h56bb580366",
+   "c": "Política",
    "min": 1,
-   "t": "Rovi nombra consejera a Soraya Sáenz de Santamaría en lugar de Fátima Báñez",
-   "l": "El consejo de administración de Rovi ha designado a Soraya Sáenz de Santamaría consejera externa independiente. Cubrirá la vacante dejada por la fallecida Fátima Báñez.",
+   "t": "Colau será portavoz de Frente Amplio en el Congreso y promete no dar tregua a Feijóo",
+   "l": "Ada Colau será la portavoz del grupo parlamentario Frente Amplio en el Congreso, según se ha acordado en la primera reunión organizativa. Ha prometido no dar ni un minuto de tregua al PP.",
    "e": [
-    "Cubre la vacante de Fátima Báñez, fallecida",
-    "Es consejera externa independiente",
-    "Es abogada vinculada a Cuatrecasas"
+    "Portavoz del grupo Frente Amplio en el Congreso",
+    "Promete no dar ni un minuto de tregua a Feijóo",
+    "Pide alianzas con otras fuerzas progresistas"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan del nombramiento de Soraya Sáenz de Santamaría como consejera de Rovi.",
+   "izq": "infoLibre y elDiario.es destacan que Colau será portavoz y que promete no dar ni un minuto de tregua a Feijóo.",
+   "der": "El Español destaca su llamamiento a Frente Amplio a ponerse a trabajar ante un PSOE descabezado.",
+   "co": "Todos coinciden en que Colau será la portavoz de Frente Amplio en el Congreso.",
    "o": [
-    "elpais",
+    "infolibre",
+    "eldiario",
+    "lavanguardia",
     "elespanol",
-    "elmundo",
-    "abc",
     "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/sanidad/20261216/rovi-nombra-soraya-saenz-santamaria-nueva-consejera-independiente/1003744497583_0.html",
-    "europapress": "https://www.europapress.es/economia/noticia-rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-santamaria-20261216185609.html",
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22d00ffdddff19468b456f.html",
-    "elpais": "https://cincodias.elpais.com/companias/2026-12-16/rovi-nombra-consejera-a-la-ex-vicepresidenta-del-gobierno-soraya-saenz-de-santamaria.html",
-    "abc": "https://www.abc.es/economia/rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-20261216185114-nt.html"
+    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
+    "eldiario": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261216/11710375/colau-liderara-frente-amplio-congreso-anuncia-oposicion-tregua-feijoo.html",
+    "infolibre": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261216/colau-anima-frente-amplio-ponerse-trabajar-psoe-descabezado-no-sabemos-va-rumbo/1003744495695_0.html"
    },
-   "ts": 1797453879
-  },
-  {
-   "id": "h11d348bed1",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Atlético golea al Arosa en la Copa del Rey con cuatro goles de Arnau Ortiz",
-   "l": "El Atlético de Madrid ha ganado 0-5 al Arosa en la Copa del Rey. Arnau Ortiz marcó cuatro goles y Cuti Romero abrió el marcador.",
-   "e": [
-    "Resultado final 0-5 en la Copa del Rey",
-    "Arnau Ortiz marca cuatro goles en la segunda parte",
-    "Cuti Romero abre el marcador"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de la goleada del Atlético con cuatro goles de Arnau Ortiz.",
-   "o": [
-    "elpais",
-    "elmundo",
-    "abc",
-    "larazon",
-    "libertaddigital",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/16/6b22f46afdddff7f738b456e.html",
-    "marca": "https://www.marca.com/futbol/copa-rey/cronica/2026/12/16/arnau-bautiza-alto.html",
-    "as": "https://as.com/opinion/arnau-pone-en-un-brete-a-simeone-f202612-n/",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/arnau-le-ensena-a-los-delanteros-del-atletico-como-marcar-goles-0-5-7506670/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "abc": "https://www.abc.es/deportes/atletico-madrid/arnau-deja-boquiabierto-atletico-20261216224554-nt.html",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/arnau-ortiz-destroza-al-arosa-con-cuatro-goles-y-alivia-la-tension-en-el-atletico.html",
-    "larazon": "https://www.larazon.es/deportes/futbol/cuatro-goles-arnau-ortiz-dan-victoria-atletico-frente-arosa-05-copa_202612166b2310d0182d56027db30f64.html"
-   },
-   "ts": 1797460176
-  },
-  {
-   "id": "h055b92f151",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Barça encadena su sexta derrota seguida en la Euroliga tras caer ante el Baskonia",
-   "l": "El Barça ha perdido en Vitoria ante el Baskonia y encadena su sexta derrota consecutiva en la Euroliga. Los azulgrana quedan fuera de los puestos de play-in.",
-   "e": [
-    "Sexta derrota consecutiva del Barça en la Euroliga",
-    "El Baskonia suma cuatro triunfos seguidos",
-    "El Barça queda fuera de los puestos de play-in"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de la sexta derrota seguida del Barça en Euroliga tras caer ante el Baskonia.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "larazon",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "larazon": "https://www.larazon.es/deportes/barca-sufre-vitoria-sexta-derrota-consecutiva-euroliga_202612166b23046ee379b114e4dee007.html",
-    "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/16/duarte-joksimovic-prolongan-caida-libre-barca-sekulic-empieza-peligrar.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/baloncesto/20261216/11710439/baskonia-barca-euroliga-resumen.html",
-    "as": "https://as.com/baloncesto/euroliga/el-baskonia-de-perasovic-sigue-en-racha-f202612-n/",
-    "elpais": "https://elpais.com/deportes/baloncesto/2026-12-16/el-baskonia-somete-a-un-barca-extraviado.html"
-   },
-   "ts": 1797458440
+   "ts": 1797451343
   }
  ]
 }
