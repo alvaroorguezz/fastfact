@@ -1,23 +1,23 @@
 {
- "actualizado": "2026-12-17T17:10:17+00:00",
+ "actualizado": "2026-12-17T17:25:23+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h68930c87a1",
    "c": "Política",
    "min": 2,
-   "t": "La Fiscalía pide investigar a 38 personas vinculadas a Marruecos por la entrada masiva en Ceuta",
-   "l": "La Fiscalía ha pedido a la jueza de la Audiencia Nacional investigar los movimientos de 38 personas presuntamente vinculadas a los servicios de seguridad marroquíes en Ceuta. La petición cubre los días previos a las entradas masivas del 30 y 31 de julio.",
-   "x": "El ministerio público sostiene que la presencia de estas personas en Ceuta aumentó de forma significativa antes de las entradas masivas de migrantes. También pide practicar 13 diligencias para reconstruir la actuación de la Guardia Civil durante esos dos días, incluido qué información tenía el cuerpo y qué decisiones se tomaron para movilizar refuerzos. Un informe del CENIF citado por El Español identificó a 62 espías y agentes marroquíes en la ciudad 24 horas antes de la entrada de unos 100.000 migrantes, mientras Libertad Digital eleva a más de 200 las personas identificadas por ese informe. Los textos no detallan qué pasará después de la petición.",
+   "t": "La Fiscalía pide investigar a 38 personas vinculadas a Marruecos por su presencia en Ceuta",
+   "l": "La Fiscalía ha pedido a la jueza de la Audiencia Nacional investigar los movimientos de 38 personas presuntamente vinculadas a los servicios de seguridad marroquíes. Según los medios, su presencia en Ceuta aumentó en los días previos a las entradas masivas de migrantes del 30 y 31 de julio.",
+   "x": "El escrito del ministerio público también pide practicar 13 diligencias para reconstruir la actuación de la Guardia Civil durante esos dos días, incluido qué información tenía el cuerpo y qué decisiones se tomaron para movilizar refuerzos. Un informe del CENIF citado por El Español e identificado también por Libertad Digital señala a 62 espías y agentes marroquíes presentes en Ceuta 24 horas antes de la entrada de unos 100.000 migrantes, cifra que Libertad Digital eleva a más de 200 personas identificadas.",
    "e": [
-    "38 personas investigadas según la Fiscalía",
-    "13 diligencias pedidas sobre la actuación de la Guardia Civil",
+    "38 personas investigadas por presunta vinculación con los servicios marroquíes",
     "Entradas masivas en Ceuta los días 30 y 31 de julio",
-    "El CENIF habría identificado 62 agentes marroquíes en la ciudad"
+    "13 diligencias pedidas sobre la actuación de la Guardia Civil",
+    "El CENIF identificó a 62 agentes según El Español"
    ],
-   "izq": "infoLibre y El País se centran en el escrito de la Fiscalía y en las investigaciones sobre los movimientos de personas vinculadas a Marruecos.",
-   "der": "El Español y Libertad Digital destacan el informe del CENIF y el cuestionamiento del despliegue de la Guardia Civil.",
-   "co": "La Fiscalía pide investigar a 38 personas vinculadas a los servicios marroquíes por su presencia en Ceuta antes de la entrada masiva.",
+   "izq": "infoLibre se centra en la petición de investigar los movimientos de los 38 presuntos agentes marroquíes.",
+   "der": "El Español y Libertad Digital destacan el informe del CENIF y la cifra de espías identificados en Ceuta.",
+   "co": "La Fiscalía pide investigar a 38 personas vinculadas a Marruecos por su presencia en Ceuta antes de las entradas masivas de julio.",
    "o": [
     "infolibre",
     "20minutos",
@@ -35,20 +35,122 @@
    "ts": 1797523100
   },
   {
+   "id": "h0cb638aaec",
+   "c": "Economía",
+   "min": 2,
+   "t": "El BCE sube los tipos de interés al 2,75% por tercera vez en 2026",
+   "l": "El Banco Central Europeo ha subido 25 puntos básicos sus tipos de interés, hasta el 2,75%, su tercera subida del año. La decisión responde al repunte de la inflación provocado por la guerra de Irán.",
+   "x": "Es el máximo de los últimos dos años, según El Mundo, y el BCE sitúa los tipos en lo que llama terreno ligeramente restrictivo. La decisión se toma en la última reunión de Christine Lagarde antes de que Pablo Hernández de Cos asuma la presidencia. Los medios señalan que el organismo teme que el encarecimiento de la energía se traslade al conjunto de la economía y que los mercados esperan una última subida en marzo de 2027.",
+   "e": [
+    "Subida de 25 puntos básicos hasta el 2,75%",
+    "Tercera subida de tipos en lo que va de año",
+    "Causa: repunte de la inflación por la guerra de Irán",
+    "Hernández de Cos sustituirá a Lagarde al frente del BCE"
+   ],
+   "izq": "elDiario.es subraya que la subida llega tras el impacto de la guerra en los precios.",
+   "der": "El Confidencial y El Mundo destacan el temor del BCE a que la energía encarezca toda la economía.",
+   "co": "El BCE sube los tipos al 2,75% por el repunte de la inflación ligado a la guerra de Irán.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/economia/bce-cierra-2026-subida-tipos-2-75-impacto-precios-guerra-iran_1_13742841.html",
+    "elespanol": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261217/bce-sube-tipos-interes-tercera-vez-ano-repunte-inflacion-guerra-iran/1003744497971_0.html",
+    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-eleva-tasa-deposito-275-tercera-subida-tipos-va-ano-20261217141821.html",
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-17/bce-sube-tipos-interes-sienta-bases-nuevos-incrementos_4486698/",
+    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
+    "elpais": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
+    "abc": "https://www.abc.es/economia/bce-cierra-ano-subida-tipos-cuarto-punto-20261217141608-nt.html"
+   },
+   "ts": 1797523449
+  },
+  {
+   "id": "h2a30cca3df",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Óscar Freire, detenido por una presunta agresión a su exmujer y a otro hombre",
+   "l": "La Guardia Civil ha detenido al exciclista Óscar Freire por presunta agresión a su exmujer y a un hombre que estaba con ella. Freire había sido condenado en abril a seis meses de alejamiento por un delito leve de vejaciones.",
+   "x": "Los hechos ocurrieron en el domicilio de ella en Santillana del Mar (Cantabria), según El Mundo, que indica que el exciclista acudió tras ver por las cámaras que estaba con un amigo. El hombre fue intervenido de un corte cerca de la yugular, según el mismo medio. Freire fue trasladado a las dependencias de la Guardia Civil en Torrelavega, y El Diario Montañés, citado por ABC, recoge que su historial incluye otros episodios de violencia.",
+   "e": [
+    "Detención en Santillana del Mar (Cantabria)",
+    "Condena previa de seis meses de alejamiento",
+    "Un hombre herido con un corte cerca de la yugular",
+    "Traslado a Torrelavega"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Óscar Freire ha sido detenido por presunta agresión a su exmujer y a un hombre que estaba con ella.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "elespanol",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/deportes/ciclismo/20261217/detienen-exciclista-oscar-freire-agredir-exmujer-hombre/1003744497964_0.html",
+    "elmundo": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b23a749e85ece07578b4571.html",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/asi-fue-presunta-agresion-oscar-freire-su-exmujer-un-hombre-casa-ella-sangre-objetos-rotos-todo-revuelto_7074808_0.html",
+    "abc": "https://www.abc.es/deportes/ciclismo/oscar-freire-campeon-mundo-acusado-agresor-20261217170517-nt.html",
+    "elpais": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html"
+   },
+   "ts": 1797527007
+  },
+  {
+   "id": "h2a7e55bd36",
+   "c": "Internacional",
+   "min": 2,
+   "t": "La Cámara de Representantes de EEUU anula el veto de Trump a la ley Epstein",
+   "l": "La Cámara de Representantes de Estados Unidos ha revocado el veto de Donald Trump a la ley que obliga a publicar más documentos del caso Epstein. Es la primera vez en su segundo mandato que la Cámara anula un veto del presidente.",
+   "x": "El Mundo recoge que la votación obtuvo 415 votos a favor, cinco en contra y diez abstenciones. Para que la ley entre en vigor, el Senado debe aprobarla también por mayoría de dos tercios. Los medios recuerdan que los republicanos se preparan para perder el control del Congreso en enero, tras las elecciones de medio mandato de noviembre.",
+   "e": [
+    "415 votos a favor, 5 en contra y 10 abstenciones",
+    "Primera revocación de un veto de Trump en su segundo mandato",
+    "El Senado debe aprobar la ley con dos tercios",
+    "Trump defendió el veto alegando sobrecarga para Justicia"
+   ],
+   "izq": "elDiario.es y El País destacan la reprimenda política al presidente republicano.",
+   "der": "El Mundo y El Español subrayan la mayoría abrumadora y lo que falta para que la ley sea efectiva.",
+   "co": "La Cámara de Representantes anula el veto de Trump a la ley de publicación de documentos del caso Epstein.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "theobjective"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/internacional/2026-12-17/trump-archivos-epstein-justicia/",
+    "elpais": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261217/camara-representantes-eeuu-revoca-veto-trump-publicacion-total-archivos-epstein/1003744498764_0.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html",
+    "eldiario": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/camara-de-represerntantes-anula-veto-trump-a-ley-archivos-epstein_4486897/"
+   },
+   "ts": 1797523140
+  },
+  {
    "id": "h4003b04cf9",
    "c": "Política",
    "min": 2,
-   "t": "La UDEF entra en la sede nacional de Vox en una investigación de la Fiscalía Europea",
-   "l": "Agentes de la UDEF han acudido a la sede de Vox en Madrid para requerir documentación en una investigación por un presunto fraude al presupuesto de la UE. La Fiscalía Europea sostiene que se investigan posibles malversación y falsedad documental al contratar asistentes en el Parlamento Europeo.",
-   "x": "La Fiscalía Europea pidió a la Eurocámara levantar la inmunidad de Jorge Buxadé, líder de la delegación de Vox en Bruselas, por los contratos de sus asistentes. La UDEF se personó en la sede de Bambú con cinco agentes para buscar documentos y correos. Vox dice tener absoluta tranquilidad y atribuye la investigación a una persecución de Sánchez, mientras el PSOE calificó la imagen de desoladora. El Mundo plantea si el caso puede ser un nuevo caso Le Pen y si afectará a la negociación del futuro gobierno.",
+   "t": "La UDEF entra en la sede de Vox en Madrid por la investigación europea a Buxadé",
+   "l": "Agentes de la UDEF han acudido a la sede nacional de Vox, en la calle Bambú de Madrid, para requerir documentación. La medida forma parte de una investigación de la Fiscalía Europea por presunto fraude al presupuesto de la UE.",
+   "x": "La Fiscalía Europea pidió a la Eurocámara levantar la inmunidad de Jorge Buxadé, líder de la delegación de Vox en Bruselas, por contratos de sus asistentes en el Parlamento Europeo. Se investigan posibles delitos de fraude, malversación y falsedad documental. Dirigentes de Vox han cerrado filas con Buxadé y han criticado la actuación de la UDEF, mientras el PSOE la ha calificado de desoladora.",
    "e": [
+    "Operación en la sede nacional de Vox en Bambú (Madrid)",
     "Investigación por presunto fraude al presupuesto de la UE",
-    "Cinco agentes de la UDEF en la sede de Vox",
-    "Implicado: Jorge Buxadé, líder de la delegación en Bruselas",
-    "Vox asegura que colaborará con la investigación"
+    "Investigado: Jorge Buxadé, líder de Vox en Bruselas",
+    "Delitos investigados: fraude, malversación y falsedad documental"
    ],
-   "izq": "infoLibre y elDiario.es destacan la entrada de la UDEF y la investigación por corrupción, mientras El País recoge la reacción del PSOE.",
-   "der": "El Mundo y ABC se fijan en las dudas sobre el futuro del Gobierno y en la reacción de Vox, que habla de persecución.",
+   "izq": "infoLibre y El País subrayan la entrada de la UDEF y el registro de la sede del partido.",
+   "der": "El Español, La Razón y Libertad Digital centran el foco en la investigación a Buxadé y en la reacción de Vox.",
    "co": "La UDEF entra en la sede de Vox por una investigación de la Fiscalía Europea sobre presunto fraude con fondos de la UE.",
    "o": [
     "infolibre",
@@ -63,27 +165,287 @@
     "elespanol": "https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html",
     "infolibre": "https://www.infolibre.es/politica/fiscalia-europea-acude-sede-vox-presunto-fraude-presupuesto-ue_1_2242889.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
-    "elpais": "https://elpais.com/espana/2026-12-17/vox-carga-contra-la-fiscalia-que-sanchez-puso-en-bruselas-tras-la-entrada-de-la-udef-en-su-sede-central.html",
-    "abc": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html"
+    "abc": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html",
+    "elpais": "https://elpais.com/espana/2026-12-17/ultima-hora-de-la-actualidad-politica-en-directo.html"
    },
-   "ts": 1797527208
+   "ts": 1797527670
+  },
+  {
+   "id": "h70f78ec790",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Bruselas multa a TikTok con 1.910 millones por su diseño adictivo",
+   "l": "La Comisión Europea ha multado a TikTok con 1.910 millones de euros por infringir la Ley de Servicios Digitales. Bruselas considera que el diseño adictivo de la aplicación afecta al bienestar de los usuarios, especialmente de los menores.",
+   "x": "Es la mayor sanción de Bruselas hasta la fecha, según ABC. La Comisión denuncia que el scroll infinito y la reproducción automática fomentan un uso excesivo, y la vicepresidenta Henna Virkkunen señala que los menores pueden acceder las 24 horas. TikTok ha anunciado que no está de acuerdo en absoluto y que dará batalla judicial.",
+   "e": [
+    "Multa de 1.910 millones de euros",
+    "Infracción de la Ley de Servicios Digitales",
+    "Crítica al scroll infinito y la reproducción automática",
+    "TikTok anuncia batalla judicial"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Bruselas multa a TikTok con 1.910 millones por el diseño adictivo de su aplicación.",
+   "o": [
+    "elpais",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+    "elpais": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
+    "abc": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html"
+   },
+   "ts": 1797527737
+  },
+  {
+   "id": "h1d5668491d",
+   "c": "Economía",
+   "min": 2,
+   "t": "Acciona absorberá su filial de renovables cinco años después de salir a Bolsa",
+   "l": "Acciona ha anunciado la absorción de Acciona Energía, su filial de renovables, cinco años después de sacarla a Bolsa. La ecuación de canje valora el 100% de la división en unos 6.400 millones de euros.",
+   "x": "Según elDiario.es, la valoración queda un 26% por debajo de la salida a Bolsa, y muy por debajo de los hasta 10.000 millones que el grupo intentó obtener al sondear sin éxito la venta a fondos. La matriz ofrecerá 0,1067 acciones propias por cada título de Acciona Energía, de la que ya controla el 91%, y prevé completar la fusión en abril de 2027. El Mundo y El País señalan que la operación pone fin a la aventura bursátil de la filial.",
+   "e": [
+    "Valoración de la división en unos 6.400 millones",
+    "Canje de 0,1067 acciones de Acciona por cada una de Acciona Energía",
+    "Acciona controla el 91% de la filial",
+    "Fusión prevista para abril de 2027"
+   ],
+   "izq": "elDiario.es y El País se centran en la valoración por debajo de la salida a Bolsa.",
+   "der": "El Mundo destaca la reabsorción y el control del 91% que ya tiene la matriz.",
+   "co": "Acciona absorbe su filial de renovables con una ecuación de canje y pone fin a su cotización.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elmundo",
+    "theobjective"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/17/6b23f60be4d4d888188b45c9.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/empresas/acciona-vuelve-absorber-su-filial-renovable-cinco-anos-despues-sacarla-bolsa_7074875_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/dinero/20261217/11711178/acciona-absorbe-filial-renovables-apenas-cinco-anos-sacarla-bolsa.html",
+    "eldiario": "https://www.eldiario.es/economia/acciona-absorbera-filial-energia-precio-26-debajo-precio-salida-bolsa_1_13744559.html",
+    "theobjective": "https://theobjective.com/economia/2026-12-17/acciona-filial-renovables-bolsa/",
+    "elpais": "https://cincodias.elpais.com/companias/2026-12-17/acciona-absorbe-su-filial-de-renovables-por-debajo-del-precio-de-la-salida-a-bolsa.html"
+   },
+   "ts": 1797527760
+  },
+  {
+   "id": "h092ebe8f8a",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "Adif y la juez de Adamuz, en el centro de las dudas sobre el balasto de la vía",
+   "l": "La juez ha dado tres días a Adif para identificar la cantera del balasto de 1990 que estaba bajo la soldadura del accidente de Adamuz. La línea Madrid-Andalucía ha reabierto tras 50 días de cierre por la tragedia de Urda.",
+   "x": "El Español indica que la Guardia Civil pidió los datos el 30 de noviembre sin obtener respuesta, y que 7.299 metros de vía conservaban la piedra de 1990. El Mundo añade que Adif solo renovó el 8% del balasto en el tramo del accidente. El primer AVE tras la reapertura se detuvo en Adamuz por una incidencia técnica, y los viajeros expresaron miedo, según El Confidencial y 20minutos.",
+   "e": [
+    "Plazo de tres días a Adif para identificar la cantera",
+    "Balasto de 1990 bajo la soldadura del accidente",
+    "Solo el 8% del balasto del tramo renovado, según El Mundo",
+    "Línea reabierta tras 50 días de cierre"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "La juez exige a Adif identificar el balasto de 1990 bajo la soldadura del accidente de Adamuz, y la línea Madrid-Sevilla ha reabierto.",
+   "o": [
+    "20minutos",
+    "elconfidencial",
+    "elespanol",
+    "elmundo"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/",
+    "elespanol": "https://www.elespanol.com/reportajes/20261217/miedo-silencio-primer-ave-sevilla-urda-vagones-vacios-jovenes-rezando-rosario-averia-adamuz/1003744495908_0.html",
+    "elmundo": "https://www.elmundo.es/andalucia/2026/12/17/6b23e091e4d4d8c0448b457c.html",
+    "20minutos": "https://www.20minutos.es/nacional/miedo-se-sube-ave-madrid-sevilla-dia-su-reapertura-estoy-un-poco-asustada-no-olvido-que-ha-ocurrido_7074803_0.html"
+   },
+   "ts": 1797526667
+  },
+  {
+   "id": "h596404f187",
+   "c": "Internacional",
+   "min": 2,
+   "t": "El Reino Unido plantea sustituir la Cámara de los Lores por una asamblea electa",
+   "l": "El primer ministro británico, Andy Burnham, ha anunciado un plan para abolir la Cámara de los Lores y sustituirla por una asamblea elegida. De aprobarse, sería una de las reestructuraciones más radicales del sistema de gobierno británico.",
+   "x": "ABC recuerda que la Cámara de los Lores lleva siete siglos de historia parlamentaria y que sus miembros no son elegidos por votación. El País precisa que la Cámara baja cuenta con 800 nobles nombrados por el rey a propuesta del primer ministro, entre ellos 26 obispos y arzobispos anglicanos. El Español señala que el plan contempla un senado de países y regiones y una gran inversión en vivienda pública.",
+   "e": [
+    "Propuesta de sustituir la Cámara de los Lores por una asamblea electa",
+    "La Cámara cuenta con 800 nobles nombrados",
+    "Incluye 26 obispos y arzobispos anglicanos",
+    "El plan se presentó ante la Cámara de los Comunes"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "El Gobierno británico propone abolir la Cámara de los Lores y crear otra cámara elegida por votación.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elespanol",
+    "abc"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261217/burnham-propone-abolir-camara-lores-senado-paises-regiones-integran-reino-unido/1003744498366_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261217/11711117/burnham-anuncia-plan-sustituir-camara-lores-asamblea-electa.html",
+    "elpais": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
+    "abc": "https://www.abc.es/internacional/burnham-plan-diez-anos-20261217130947-nt.html"
+   },
+   "ts": 1797527889
+  },
+  {
+   "id": "h29d6c2381f",
+   "c": "Política",
+   "min": 2,
+   "t": "Pérez Dolset niega ante el juez que se reuniera con Sánchez en Moncloa",
+   "l": "El empresario Javier Pérez Dolset ha dicho al juez Santiago Pedraz que nunca estuvo en Moncloa ni se reunió con Pedro Sánchez. La negativa responde a un informe de la UCO que apunta a esa reunión.",
+   "x": "Dolset está investigado en el caso Leire Díez. El Español señala que el día del supuesto encuentro escribió por WhatsApp a tres contactos mencionando la cita. Según El País, el empresario reconoce que fue inexacto cuando dijo a un periodista que entraba en La Moncloa, y reclama que se eliminen de la causa sus conversaciones con tres abogados. La UCO pide a Pedraz investigar a Sánchez como conocedor y beneficiario de la trama.",
+   "e": [
+    "Dolset niega la reunión con Sánchez en Moncloa",
+    "Está investigado en el caso Leire Díez",
+    "La UCO pide investigar a Sánchez",
+    "Dolset admite que fue inexacto con un periodista"
+   ],
+   "izq": "elDiario.es subraya que la UCO enmienda la versión de Dolset y critica la teoría del entorno.",
+   "der": "ABC y El Español destacan que Dolset niega la reunión y que la UCO pide investigar a Sánchez.",
+   "co": "Pérez Dolset niega haberse reunido con Pedro Sánchez en Moncloa, según el informe de la UCO.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elespanol",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261217/perez-dolset-dice-juez-reunion-moncloa-no-existio-alardeado-leire-llegaban-sanchez/1003744498065_0.html",
+    "eldiario": "https://www.eldiario.es/politica/perez-dolset-niega-haberse-reunido-pedro-sanchez-enmienda-uco-reunion-moncloa-no-existio_1_13744049.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
+    "elpais": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+    "abc": "https://www.abc.es/espana/perez-dolset-traslada-juez-estado-moncloa-reunido-20261217133337-nt.html"
+   },
+   "ts": 1797519954
+  },
+  {
+   "id": "h7d25ffe24d",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Detectan una cripta inédita y una estrella de Belén sin explicación astronómica",
+   "l": "Un nuevo estudio descarta que la estrella de Belén fuera un fenómeno astronómico, invalidando explicaciones sobre cometas, supernovas o conjunciones. El análisis apunta al carácter legendario del relato bíblico.",
+   "x": "El País recoge la conclusión de que el fenómeno es incompatible con un objeto celeste natural. La Vanguardia explica que un análisis de la mecánica orbital y de la lingüística aporta nuevas evidencias a favor del carácter legendario del relato de la señal que guió a los Reyes Magos.",
+   "e": [
+    "Descartadas explicaciones de cometas, supernovas o conjunciones",
+    "Análisis de mecánica orbital y lingüística",
+    "Relato vinculado a los Reyes Magos"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Un nuevo estudio descarta que la estrella de Belén tenga una explicación astronómica natural.",
+   "o": [
+    "elpais",
+    "lavanguardia"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
+    "lavanguardia": "https://www.lavanguardia.com/ciencia/20261217/11709274/estrella-belen-guio-reyes-magos-explicarse-ningun-fenomeno-astronomico.html"
+   },
+   "ts": 1797523200
+  },
+  {
+   "id": "h4357164a80",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Consumo alerta de patés con semillas tóxicas vendidos en España y otros cuatro países",
+   "l": "Consumo ha alertado de varios patés con semillas tóxicas de las marcas Mitjans, Casa Forner, Ametller Origen y Establiments Andreu. Los productos se venden en España y en otros cuatro países europeos.",
+   "x": "Libertad Digital cita a la Aesan, que advierte de que contienen semillas altamente tóxicas capaces de provocar vómitos con sangre, convulsiones y daños neurológicos. Los medios no detallan lotes concretos en los textos recibidos.",
+   "e": [
+    "Marcas: Mitjans, Casa Forner, Ametller Origen y Establiments Andreu",
+    "Venta en España y otros cuatro países europeos",
+    "Semillas altamente tóxicas, según la Aesan"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Consumo alerta de varios patés con semillas tóxicas vendidos en España y otros países europeos.",
+   "o": [
+    "elpais",
+    "libertaddigital"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html",
+    "libertaddigital": "https://www.libertaddigital.com/sociedad/2026-12-17/consumo-alerta-de-pates-con-una-toxina-mortal-que-se-venden-en-media-espana-y-otros-cuatro-paises-7506999/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797523485
+  },
+  {
+   "id": "h94cbc9d395",
+   "c": "Economía",
+   "min": 2,
+   "t": "Fondos europeos: Bruselas autoriza 21.322 millones y congela 1.555 millones",
+   "l": "La Comisión Europea ha autorizado el pago de 21.322 millones de fondos europeos a España, pero ha suspendido 1.555 millones del último tramo. Considera que siete hitos, entre ellos la ley de lobbies, han sido incumplidos.",
+   "x": "Bruselas da dos meses para presentar alegaciones a la evaluación. Según El Español, las subvenciones se perderán de forma definitiva si España no aporta pruebas adicionales de que ejecutó los compromisos, y el Gobierno saliente ya dejó escapar 824 millones por el diésel y los interinos. La Comisión vigilará la reversión de reformas vinculadas a los fondos por parte de PP y Vox, según elDiario.es.",
+   "e": [
+    "Autorizados 21.322 millones de fondos europeos",
+    "Congelados 1.555 millones del último tramo",
+    "Siete hitos considerados incumplidos",
+    "Dos meses para presentar alegaciones"
+   ],
+   "izq": "elDiario.es destaca la vigilancia de Bruselas sobre la reversión de reformas por parte de PP y Vox.",
+   "der": "El Español pone el foco en los incumplimientos del Gobierno de Sánchez y los 824 millones perdidos.",
+   "co": "Bruselas congela 1.555 millones del último tramo de fondos europeos por hitos incumplidos.",
+   "o": [
+    "eldiario",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261217/bruselas-congela-millones-ultimo-pago-fondos-nextgen-incumplimientos-sanchez/1003744497597_0.html",
+    "eldiario": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html"
+   },
+   "ts": 1797511789
+  },
+  {
+   "id": "h355d42d167",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "El concejal del PP de Ribeira, detenido en la operación contra Sito Miñanco",
+   "l": "El concejal del PP de Ribeira Eladio Muñiz ha quedado en libertad con medidas cautelares tras ser detenido en la operación contra el narco Sito Miñanco. Está investigado por tres delitos, entre ellos contra la salud pública.",
+   "x": "Según elDiario.es, debe comparecer cada mes ante la jueza de Cambados que instruye el caso. ABC señala que los investigadores lo sitúan entre los encargados de recoger en tierra una partida de droga desembarcada el 16 de junio. El Español y Europa Press recogen que Miñanco cayó tras ser delatado por la luz de su móvil cuando intentó huir a nado desde A Guarda.",
+   "e": [
+    "Eladio Muñiz, concejal del PP en Ribeira, investigado por tres delitos",
+    "Obligación de comparecer cada mes ante la jueza de Cambados",
+    "Operación Nemiña con cerca de una treintena de detenidos",
+    "Miñanco detenido en la madrugada del 5 al 6 de diciembre"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "El concejal del PP de Ribeira queda en libertad con medidas cautelares tras la operación contra Sito Miñanco.",
+   "o": [
+    "eldiario",
+    "elespanol",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/galicia/noticia-ultima-caida-sito-minanco-luz-encendida-movil-delato-cuando-intento-huir-nado-guarda-20261217144522.html",
+    "elespanol": "https://www.elespanol.com/treintayseis/actualidad/o-salnes/20261217/luz-movil-responsable-ultima-caida-historico-narco-gallego-sito-minanco/1003744498577_0.html",
+    "eldiario": "https://www.eldiario.es/galicia/libertad-medidas-cautelares-concejal-pp-ribeira-detenido-operacion-sito-minanco_1_13743687.html",
+    "abc": "https://www.abc.es/espana/galicia/policia-situa-concejal-ribeira-recogida-tierra-alijo-20261217124636-nt.html"
+   },
+   "ts": 1797520641
   },
   {
    "id": "h03bfb370bd",
    "c": "Política",
    "min": 1,
-   "t": "La Junta Electoral Central no ve delito en el mensaje de Ester Muñoz con su papeleta del PP",
-   "l": "La Junta Electoral Central descarta que la portavoz del PP cometiera un delito al difundir su voto el día de las elecciones del 29N. Deja abierta la puerta a un expediente sancionador por parte de la Junta de León.",
-   "x": "La Junta Electoral de León había acordado enviar el caso a la Fiscalía tras una denuncia del Frente Amplio por publicar su papeleta el día de las elecciones. La JEC corrige esa decisión y considera que el mensaje no incluía una petición expresa de voto ni propaganda suficiente. Según la JEC, ahora corresponde a la Junta de León valorar si merece una sanción administrativa. Varios medios recuerdan que la práctica de campaña está prohibida el día de la votación.",
+   "t": "La Junta Electoral Central no ve delito en la papeleta de Ester Muñoz",
+   "l": "La Junta Electoral Central no aprecia delito en el mensaje en el que Ester Muñoz, portavoz del PP, mostró su papeleta el día de las elecciones. Sí abre la puerta a un expediente sancionador.",
+   "x": "La Junta Electoral de León había acordado enviar el caso a la Fiscalía a instancias de Frente Amplio, según El Confidencial. La JEC considera que el mensaje no incluía una petición expresa de voto. Libertad Digital señala que la Junta acredita que Muñoz no pidió votar por el PP.",
    "e": [
-    "Elecciones del 29 de noviembre (29N)",
-    "La JEC corrige a la Junta Electoral de León",
-    "No hay delito según la JEC",
-    "Posible expediente sancionador en León"
+    "La JEC descarta delito electoral",
+    "Abre la puerta a un expediente sancionador",
+    "La denuncia partió de Frente Amplio",
+    "Muñoz mostró su papeleta el 29N"
    ],
-   "izq": "elDiario.es subraya que la Junta Electoral Central corrige a la de León y descarta denunciar a la portavoz.",
-   "der": "El Confidencial y El Mundo destacan que la JEC no ve delito y deja la sanción en manos de la Junta de León.",
-   "co": "La JEC no aprecia delito en el mensaje de Ester Muñoz, pero abre la puerta a una sanción administrativa.",
+   "izq": "",
+   "der": "",
+   "co": "La Junta Electoral Central no ve delito en que Ester Muñoz mostrara su papeleta del PP el 29N.",
    "o": [
     "eldiario",
     "20minutos",
@@ -105,379 +467,91 @@
    "ts": 1797525767
   },
   {
-   "id": "h29d6c2381f",
-   "c": "Política",
-   "min": 2,
-   "t": "El juez instructor recibe la negativa de Pérez Dolset a haberse reunido con Sánchez en Moncloa",
-   "l": "El empresario Javier Pérez Dolset asegura al juez Santiago Pedraz que nunca estuvo en la Moncloa ni se reunió con Pedro Sánchez. La versión contradice el informe de la UCO, que pide investigar al presidente en funciones.",
-   "x": "Pérez Dolset está investigado en el caso Leire Díez y afirma que su declaración anterior fue inexacta cuando dijo a un periodista que entraba en la Moncloa. El empresario también niega haber manejado información reservada, pues los audios de las saunas del suegro de Sánchez ya habían sido publicados. El informe de la UCO sostiene que existió un encuentro, mientras la UCO pide investigar a Sánchez como conocedor y beneficiario de la trama. Según El Español, el empresario escribió por WhatsApp a tres contactos mencionando la cita el día del supuesto encuentro.",
-   "e": [
-    "Caso Leire Díez",
-    "Niega la reunión con Sánchez en la Moncloa",
-    "La UCO pide investigar a Sánchez",
-    "Juez: Santiago Pedraz, Audiencia Nacional"
-   ],
-   "izq": "elDiario.es y El País recogen la negativa de Pérez Dolset y la enmienda a la UCO.",
-   "der": "El Español y ABC destacan que la reunión negada habría sido mencionada en mensajes y que la UCO pide investigar a Sánchez.",
-   "co": "Pérez Dolset niega ante el juez haberse reunido con Sánchez en la Moncloa, en contra de lo que apunta la UCO.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elespanol",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261217/perez-dolset-dice-juez-reunion-moncloa-no-existio-alardeado-leire-llegaban-sanchez/1003744498065_0.html",
-    "eldiario": "https://www.eldiario.es/politica/perez-dolset-niega-haberse-reunido-pedro-sanchez-enmienda-uco-reunion-moncloa-no-existio_1_13744049.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
-    "elpais": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
-    "abc": "https://www.abc.es/espana/perez-dolset-traslada-juez-estado-moncloa-reunido-20261217133337-nt.html"
-   },
-   "ts": 1797519954
-  },
-  {
-   "id": "h0cb638aaec",
-   "c": "Economía",
+   "id": "h4d19f830aa",
+   "c": "Deportes",
    "min": 1,
-   "t": "El BCE sube los tipos de interés al 2,75% por tercera vez este año",
-   "l": "El Banco Central Europeo eleva 25 puntos básicos sus tipos de interés, hasta el 2,75%. Es la tercera subida de 2026 y responde al repunte de la inflación por la guerra de Irán.",
-   "x": "El BCE coloca sus tipos fuera del rango neutral y los analistas hablan de terreno ligeramente restrictivo. La institución prevé que la inflación no vuelva al 2% hasta 2029 y no descarta más alzas en 2027. Varios medios señalan que la decisión llega en la última reunión de Christine Lagarde, mientras Pablo Hernández de Cos asumirá la presidencia. Los depósitos bancarios empiezan a reflejar la subida, aunque no de forma inmediata.",
+   "t": "Ducati elige a Raúl Fernández como sustituto de Marc Márquez junto a Pedro Acosta",
+   "l": "Ducati ha confirmado a Raúl Fernández como sustituto de Marc Márquez en su equipo oficial. El piloto madrileño será compañero de Pedro Acosta.",
+   "x": "ABC indica que la elección se confirma tras semanas de rumores y que el acuerdo abarca las temporadas 2027 y 2028. Márquez anunció su despedida del Mundial de MotoGP con un año de contrato pendiente, según el mismo medio. AS destaca que el piloto ocupa el box rojo más deseado.",
    "e": [
-    "Subida de 25 puntos básicos hasta el 2,75%",
-    "Tercera subida de 2026, tras junio y septiembre",
-    "Inflación no vuelve al 2% hasta 2029, según la previsión",
-    "Relevo: Pablo Hernández de Cos sustituye a Lagarde"
+    "Raúl Fernández sustituye a Marc Márquez en Ducati",
+    "Será compañero de Pedro Acosta",
+    "Contrato para las temporadas 2027 y 2028"
    ],
    "izq": "",
    "der": "",
-   "co": "El BCE sube los tipos al 2,75% por el repunte de la inflación ligado a la guerra de Irán.",
+   "co": "Raúl Fernández será el compañero de Pedro Acosta en Ducati en lugar de Marc Márquez.",
    "o": [
-    "eldiario",
-    "elpais",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/economia/bce-cierra-2026-subida-tipos-2-75-impacto-precios-guerra-iran_1_13742841.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261217/bce-sube-tipos-interes-tercera-vez-ano-repunte-inflacion-guerra-iran/1003744497971_0.html",
-    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-eleva-tasa-deposito-275-tercera-subida-tipos-va-ano-20261217141821.html",
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-17/bce-sube-tipos-interes-sienta-bases-nuevos-incrementos_4486698/",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-17/el-bce-sube-los-tipos-al-2-75-por-ciento-y-preve-que-la-inflacion-no-vuelva-al-2-por-ciento-hasta-2029-7506924/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
-    "elpais": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
-    "abc": "https://www.abc.es/economia/bce-cierra-ano-subida-tipos-cuarto-punto-20261217141608-nt.html"
-   },
-   "ts": 1797523449
-  },
-  {
-   "id": "h1d5668491d",
-   "c": "Economía",
-   "min": 2,
-   "t": "Acciona absorberá su filial de renovables cinco años después de salir a Bolsa",
-   "l": "Acciona fusionará su filial Acciona Energía, cotizada desde hace cinco años, con una ecuación de canje que valora el 100% en unos 6.400 millones. La operación supone sacarla de Bolsa.",
-   "x": "La ecuación de canje es de 0,1067 acciones de Acciona por cada acción de Acciona Energía. El precio queda un 26% por debajo de su salida a Bolsa, cuando la OPV se valoró por encima de 26,7 euros por acción. El grupo había intentado vender la división a fondos por hasta 10.000 millones sin éxito. El Mundo indica que la matriz ya controla el 91% y prevé completar la fusión en abril de 2027.",
-   "e": [
-    "Valoración de la filial en unos 6.400 millones",
-    "Ecuación de canje: 0,1067 acciones por cada una",
-    "Precio un 26% por debajo de la salida a Bolsa",
-    "Fusión prevista para abril de 2027"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Acciona absorbe su filial de energía renovable, que dejará de cotizar, con una valoración muy inferior a la de su salida a Bolsa.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elmundo",
-    "theobjective"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/17/6b23f60be4d4d888188b45c9.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/empresas/acciona-vuelve-absorber-su-filial-renovable-cinco-anos-despues-sacarla-bolsa_7074875_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/dinero/20261217/11711178/acciona-absorbe-filial-renovables-apenas-cinco-anos-sacarla-bolsa.html",
-    "eldiario": "https://www.eldiario.es/economia/acciona-absorbera-filial-energia-precio-26-debajo-precio-salida-bolsa_1_13744559.html",
-    "theobjective": "https://theobjective.com/economia/2026-12-17/acciona-filial-renovables-bolsa/",
-    "elpais": "https://cincodias.elpais.com/companias/2026-12-17/acciona-absorbe-su-filial-de-renovables-por-debajo-del-precio-de-la-salida-a-bolsa.html"
-   },
-   "ts": 1797521634
-  },
-  {
-   "id": "h2a7e55bd36",
-   "c": "Internacional",
-   "min": 1,
-   "t": "La Cámara de Representantes de EEUU anula el veto de Trump a la ley sobre archivos de Epstein",
-   "l": "La Cámara de Representantes ha revocado el veto de Donald Trump a la ley que obliga a publicar más documentos del caso Epstein, con 415 votos a favor. Es la primera vez que la Cámara anula un veto del presidente en su segundo mandato.",
-   "x": "La ley busca obligar al Departamento de Justicia a publicar más documentos sobre el financiero fallecido, condenado por abusos sexuales. Para entrar en vigor necesita también la aprobación del Senado por mayoría de dos tercios. Varios medios recuerdan que los republicanos se preparan para perder el control del Congreso cuando entren los congresistas elegidos en las elecciones de noviembre. Trump había defendido el veto argumentando que desclasificar más archivos sobrecargaría al Departamento de Justicia.",
-   "e": [
-    "415 votos a favor, 5 en contra y 10 abstenciones",
-    "Primer veto de Trump revocado en su segundo mandato",
-    "El Senado debe aprobarlo por dos tercios",
-    "Trump argumentó sobrecarga para Justicia"
-   ],
-   "izq": "elDiario.es y El País destacan la reprimenda política al presidente y la presión de los legisladores republicanos.",
-   "der": "El Confidencial, El Mundo y El Español recogen la votación y la necesidad de que el Senado también la apruebe.",
-   "co": "La Cámara de Representantes anula el veto de Trump a la ley de transparencia sobre el caso Epstein.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "theobjective"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/internacional/2026-12-17/trump-archivos-epstein-justicia/",
-    "elpais": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261217/camara-representantes-eeuu-revoca-veto-trump-publicacion-total-archivos-epstein/1003744498764_0.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html",
-    "eldiario": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/camara-de-represerntantes-anula-veto-trump-a-ley-archivos-epstein_4486897/"
-   },
-   "ts": 1797523140
-  },
-  {
-   "id": "h0e75a8fbb0",
-   "c": "Internacional",
-   "min": 2,
-   "t": "El secretario de Comercio de EEUU anuncia que la exdirectiva de Nvidia será imputada muy pronto",
-   "l": "Howard Lutnick ha anunciado ante el Senado que Alice Huang, relacionada con Jensen Huang, será imputada muy pronto por presunto espionaje. El caso está ligado al paso de chips de IA de Nvidia a China.",
-   "x": "Lutnick compareció ante la Comisión de Banca del Senado, que investiga cómo llegaron a China chips avanzados de inteligencia artificial pese a las restricciones de EEUU. Huang fue directiva de la empresa Megaspeed y la justicia estadounidense sospecha que habría hecho labores de espionaje industrial para el Gobierno chino. El Español señala que el secretario admitió el contrabando de miles de millones de dólares en chips. Varios medios apuntan que el Senado presionó a Lutnick por su responsabilidad y su laxitud con Nvidia.",
-   "e": [
-    "Alice Huang, exdirectiva de Megaspeed",
-    "Investigación de chips de IA de Nvidia hacia China",
-    "Comparecencia ante la Comisión de Banca del Senado",
-    "Imputación anunciada como inminente"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Lutnick anuncia que la exdirectiva vinculada a Jensen Huang será imputada muy pronto por presunto espionaje con chips de Nvidia.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
     "theobjective",
     "abc",
-    "larazon"
+    "marca",
+    "as"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/economia/secretario-comercio-trump-anuncia-senado-imputacion-espia-china-tuvo-relacion-jensen-huang-ceo-nvidia_1_13744329.html",
-    "elpais": "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html",
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261217/lutnick-secretario-comercio-admite-contrabando-chips-nvidia-china-espera-alice-huang-procesada/1003744498636_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-17/lutnick-amante-huang-imputada/",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261217/11711212/secretario-comercio-trump-cree-amante-fundador-nvidia-sera-imputada-pronto.html",
-    "abc": "https://www.abc.es/internacional/secretario-comercio-eeuu-afirma-alice-huang-imputada-20261217155454-nt.html",
-    "20minutos": "https://www.20minutos.es/internacional/eeuu-espera-imputar-muy-pronto-exdirectiva-megaspeed-vinculada-jensen-huang-acusada-espiar-para-china_7074927_0.html",
-    "larazon": "https://www.larazon.es/internacional/preve-imputar-muy-pronto-exdirectiva-alice-huang-acusada-espiar-china_202612176b240f54182d56027db39c09.html"
+    "marca": "https://www.marca.com/motor/motogp/2026/12/17/oficial-raul-fernandez-ducati-marc-marquez.html",
+    "as": "https://as.com/motor/motociclismo/oficial-raul-fernandez-es-el-sustituto-de-marquez-f202612-n/",
+    "theobjective": "https://theobjective.com/deportes/2026-12-17/ducati-raul-fernande-sustituto-marc-marquez/",
+    "abc": "https://www.abc.es/deportes/motos/marc-marquez-sustituto-ducati-raul-fernandez-20261217174516-nt.html"
    },
-   "ts": 1797525332
+   "ts": 1797527515
   },
   {
-   "id": "h596404f187",
-   "c": "Internacional",
+   "id": "h0d8270afa2",
+   "c": "Deportes",
    "min": 1,
-   "t": "El Reino Unido de Burnham plantea sustituir la Cámara de los Lores por un Senado electo",
-   "l": "El primer ministro británico, Andy Burnham, anuncia que presentará un proyecto para abolir la Cámara de los Lores y crear una asamblea electa. La propuesta forma parte de un plan a diez años para el país.",
-   "x": "Burnham comunicó la iniciativa ante la Cámara de los Comunes. Según El Español, el plan incluye un senado formado por países y regiones del Reino Unido y una gran inversión en vivienda pública. Los miembros de la Cámara de los Lores no son elegidos por votación, por lo que la reforma supondría una de las reestructuraciones más radicales desde la Ley del Parlamento de 1911. ABC recuerda que la cámara tiene siete siglos de historia.",
+   "t": "Asencio vuelve a operarse de una fisura en la tibia y podría estar de baja hasta febrero",
+   "l": "El central del Real Madrid Raúl Asencio ha sido operado de nuevo de una fisura en la tibia. Ya había pasado por quirófano en octubre por la misma lesión.",
+   "x": "AS indica que podría permanecer de baja hasta febrero. 20minutos señala que la operación la practicó el doctor Manuel Leyes bajo la supervisión de los servicios médicos del club. MARCA resume la noticia con el titular de que el defensor se ha vuelto a romper la tibia.",
    "e": [
-    "Abolición de la Cámara de los Lores",
-    "Plan a diez años",
-    "Propuesta de senado electo",
-    "Antecedente: Ley del Parlamento de 1911"
+    "Nueva operación por fisura en la tibia",
+    "Ya fue operado en octubre de la misma lesión",
+    "Posible baja hasta febrero",
+    "Operación del doctor Manuel Leyes"
    ],
    "izq": "",
    "der": "",
-   "co": "Burnham propone sustituir la Cámara de los Lores por una cámara electa.",
-   "o": [
-    "lavanguardia",
-    "elespanol",
-    "abc"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261217/burnham-propone-abolir-camara-lores-senado-paises-regiones-integran-reino-unido/1003744498366_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261217/11711117/burnham-anuncia-plan-sustituir-camara-lores-asamblea-electa.html",
-    "abc": "https://www.abc.es/internacional/burnham-plan-diez-anos-20261217130947-nt.html"
-   },
-   "ts": 1797526073
-  },
-  {
-   "id": "h2a30cca3df",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La Guardia Civil detiene al exciclista Óscar Freire tras una presunta agresión a su exmujer",
-   "l": "El triple campeón del mundo de ciclismo ha sido detenido por presunta agresión a su exmujer y a un hombre que estaba con ella en Santillana del Mar. El hombre fue intervenido de un corte cerca de la yugular.",
-   "x": "Freire había sido condenado en abril a seis meses de alejamiento por un delito leve de vejaciones tras un juicio rápido en Torrelavega. Según El Mundo, acudió al domicilio de ella tras ver por las cámaras que estaba con un amigo. El Español recuerda que la denuncia de su mujer por maltrato en el ámbito familiar dio lugar a una condena por injurias. Posteriormente, el Gobierno de Cantabria inició el procedimiento para retirarle el título de Hijo Predilecto concedido en 2001.",
-   "e": [
-    "Detenido por presunta agresión",
-    "Víctimas: su exmujer y un acompañante",
-    "Condena previa de seis meses de alejamiento",
-    "Procedimiento para retirarle el título de Hijo Predilecto"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Freire es detenido por presunta agresión a su exmujer y a un hombre que estaba con ella.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "elespanol",
-    "elmundo",
-    "abc"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/deportes/ciclismo/20261217/detienen-exciclista-oscar-freire-agredir-exmujer-hombre/1003744497964_0.html",
-    "eldiario": "https://www.eldiario.es/cantabria/gobierno-cantabria-inicia-procedimiento-retirar-oscar-freire-titulo-hijo-predilecto-comunidad-concedido-2001_1_13743975.html",
-    "elmundo": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b23a749e85ece07578b4571.html",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/asi-fue-presunta-agresion-oscar-freire-su-exmujer-un-hombre-casa-ella-sangre-objetos-rotos-todo-revuelto_7074808_0.html",
-    "abc": "https://www.abc.es/deportes/ciclismo/oscar-freire-campeon-mundo-acusado-agresor-20261217170517-nt.html",
-    "elpais": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html"
-   },
-   "ts": 1797527007
-  },
-  {
-   "id": "h092ebe8f8a",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "El AVE Madrid-Sevilla reabre tras 50 días de cierre por la tragedia de Urda y Adamuz",
-   "l": "La línea de alta velocidad Madrid-Sevilla reabre tras 50 días cerrada por la tragedia de Urda. El primer tren se detuvo 20 minutos en Adamuz por una incidencia técnica.",
-   "x": "La reapertura se ha fijado inicialmente al 60% de la capacidad operativa, según El Mundo. Los viajeros expresaron miedo y temor a que se repita lo ocurrido, según 20minutos y El Español. Adif ha reconocido que solo renovó el 8% del balasto en el tramo del accidente y dejó el original de 1990 en el punto del siniestro, según El Mundo. El Ministerio de Transportes se reúne con las comunidades autónomas por donde pasa la línea.",
-   "e": [
-    "Reapertura tras 50 días de cierre",
-    "Capacidad inicial del 60%",
-    "Tren detenido 20 minutos en Adamuz",
-    "Adif renovó solo el 8% del balasto en el tramo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "La línea Madrid-Sevilla reabre tras la tragedia de Urda, con un primer viaje marcado por el miedo y una incidencia en Adamuz.",
+   "co": "Raúl Asencio vuelve a pasar por quirófano por una fisura en la tibia.",
    "o": [
     "20minutos",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "theobjective"
+    "marca",
+    "as"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/",
-    "elespanol": "https://www.elespanol.com/reportajes/20261217/miedo-silencio-primer-ave-sevilla-urda-vagones-vacios-jovenes-rezando-rosario-averia-adamuz/1003744495908_0.html",
-    "elmundo": "https://www.elmundo.es/andalucia/2026/12/17/6b23e091e4d4d8c0448b457c.html",
-    "20minutos": "https://www.20minutos.es/nacional/miedo-se-sube-ave-madrid-sevilla-dia-su-reapertura-estoy-un-poco-asustada-no-olvido-que-ha-ocurrido_7074803_0.html",
-    "theobjective": "https://theobjective.com/economia/transporte/2026-12-17/transportes-adif-se-reunen-autonomias-reabrir-linea-madrid-andalucia/"
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/17/asencio-vuelve-fracturar-tibia.html",
+    "as": "https://as.com/futbol/primera/asencio-operado-de-una-nueva-fisura-en-la-tibia-f202612-n/",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/raul-asencio-recae-fisura-tibia-vuelve-pasar-por-quirofano_7074855_0.html"
    },
-   "ts": 1797526667
+   "ts": 1797518279
   },
   {
-   "id": "hc3fa89d484",
-   "c": "Mundo online",
+   "id": "h77028d14a8",
+   "c": "Deportes",
    "min": 1,
-   "t": "Bruselas multa a TikTok con 1.900 millones por su diseño adictivo",
-   "l": "La Comisión Europea multa a TikTok con unos 1.900 millones de euros por su diseño adictivo. La vicepresidenta Henna Virkkunen dice que la aplicación funciona como una tragaperras.",
-   "x": "La Comisión denuncia que el scroll infinito y la reproducción automática fomentan un uso excesivo de la aplicación. Virkkunen lamenta que los menores puedan acceder a la plataforma las 24 horas. TikTok ha respondido que no está de acuerdo en absoluto y promete una guerra judicial, según El Mundo. El Mundo cifra la multa en 1.910 millones.",
+   "t": "Homenaje a Maragall y a Marc Márquez y palco para Puigdemont en el Barça-Real Sociedad",
+   "l": "El Barça ha detallado los actos del partido contra la Real Sociedad, con un minuto de silencio por Pasqual Maragall y homenajes a Pau Cubarsí y Marc Márquez. Carles Puigdemont asistirá desde el palco.",
+   "x": "La Vanguardia indica que se homenajeará a Cubarsí y que Márquez hará el saque de honor. El Mundo y MARCA señalan que Puigdemont estará en el palco presidencial. Libertad Digital añade que la muerte de Maragall frustró el regreso triunfal del expresidente.",
    "e": [
-    "Multa de unos 1.900 millones de euros",
-    "Acusación de diseño adictivo",
-    "Scroll infinito y reproducción automática",
-    "TikTok anuncia que recurrirá"
+    "Minuto de silencio por Pasqual Maragall",
+    "Homenaje a Pau Cubarsí",
+    "Marc Márquez hace el saque de honor",
+    "Puigdemont en el palco"
    ],
    "izq": "",
    "der": "",
-   "co": "Bruselas multa a TikTok por diseño adictivo y la empresa anuncia que lo recurrirá.",
-   "o": [
-    "elpais",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-    "elpais": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html"
-   },
-   "ts": 1797516175
-  },
-  {
-   "id": "h57f0486bb1",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Italia prohíbe las redes sociales a menores de 13 años a la espera de Bruselas",
-   "l": "Italia ha prohibido el uso de redes sociales a menores de 13 años tras la aprobación del Senado. La medida aún necesita el visto bueno de Bruselas.",
-   "x": "El Senado fija controles de edad y exige vincular las cuentas de adolescentes de 13 y 14 años con sus progenitores. Según El Confidencial, la medida espera la autorización de la Comisión Europea. El Español recoge que Von der Leyen ha presentado una ley para prohibir que los menores de 15 años tengan cuenta propia en redes sociales.",
-   "e": [
-    "Prohibición para menores de 13 años",
-    "Cuentas de 13 y 14 años vinculadas a progenitores",
-    "Pendiente de autorización de Bruselas",
-    "Von der Leyen propone elevar la edad a 15 años"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Italia prohíbe las redes sociales a menores de 13 años, a la espera de la autorización europea.",
-   "o": [
-    "elconfidencial",
-    "elespanol",
-    "theobjective"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261217/tc-elimina-custodia-compartida-niegue-forma-automatica-progenitor-investigado-violencia/1003744497757_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/italia-prohibe-redes-sociales-menores-1tps_4486787/",
-    "theobjective": "https://theobjective.com/internacional/2026-12-17/italia-prohibe-redes-sociales-menores-trece-anos/"
-   },
-   "ts": 1797519430
-  },
-  {
-   "id": "h7d25ffe24d",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Un estudio sitúa la estrella de Belén fuera de cualquier fenómeno astronómico natural",
-   "l": "Un nuevo análisis descarta que la estrella de Belén fuera un fenómeno astronómico. Los autores la consideran incompatible con un objeto celeste natural.",
-   "x": "El estudio invalida las explicaciones habituales sobre cometas, supernovas o conjunciones planetarias vinculadas al relato bíblico de la señal que guió a los Reyes Magos. La Vanguardia indica que el análisis combina mecánica orbital y lingüística para aportar evidencias a favor del carácter legendario del relato. El País recoge que el trabajo descarta todas las explicaciones astronómicas propuestas hasta ahora.",
-   "e": [
-    "Descarta cometas, supernovas y conjunciones planetarias",
-    "Combina mecánica orbital y lingüística",
-    "Apoya el carácter legendario del relato"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Un nuevo estudio descarta que la estrella de Belén tenga una explicación astronómica natural.",
-   "o": [
-    "elpais",
-    "lavanguardia"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
-    "lavanguardia": "https://www.lavanguardia.com/ciencia/20261217/11709274/estrella-belen-guio-reyes-magos-explicarse-ningun-fenomeno-astronomico.html"
-   },
-   "ts": 1797523200
-  },
-  {
-   "id": "h197ff8ecfe",
-   "c": "Cultura",
-   "min": 1,
-   "t": "El Auditorio presenta las 18 canciones del Benidorm Fest 2027",
-   "l": "RTVE ha dado a conocer las 18 canciones íntegras que compiten en el Benidorm Fest 2027. El festival será en Benidorm, la sexta edición de este certamen musical.",
-   "x": "Los temas corresponden a los artistas que lucharán por ganar la Sirenita de Oro y recoger el testigo de Tony Grox y LUCYCALYS, ganadores de la edición anterior. ABC indica que el festival se celebrará en Benidorm entre finales de enero y febrero y que todavía no se sabe si España regresará a Eurovisión en 2027.",
-   "e": [
-    "18 canciones en competición",
-    "Sexta edición del Benidorm Fest",
-    "Premio: la Sirenita de Oro",
-    "Evento organizado por RTVE"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "RTVE publica las 18 canciones que compiten en el Benidorm Fest 2027.",
+   "co": "El Barça homenajeará a Maragall y contará con la presencia de Puigdemont en el palco ante la Real Sociedad.",
    "o": [
     "lavanguardia",
-    "abc"
+    "elmundo",
+    "as",
+    "marca"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/television/20261217/11710195/son-18-canciones-completas-benidorm-fest-2027.html",
-    "abc": "https://www.abc.es/play/television/noticias/benidorm-fest-2027-suenan-canciones-participan-festival-20261217165606-nt.html"
+    "lavanguardia": "https://www.lavanguardia.com/deportes/fc-barcelona/20261217/11711181/barca-homenajes-maragall-puigdemont-marc-marquez-cubarsi.html",
+    "as": "https://as.com/futbol/primera/puigdemont-homenaje-a-maragall-y-marc-marquez-en-el-barca-real-sociedad-f202612-n/",
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/17/barca-invita-puigdemont.html",
+    "elmundo": "https://www.elmundo.es/deportes/2026/12/17/6b240ff1e4d4d8bc648b4572.html"
    },
-   "ts": 1797526420
+   "ts": 1797525684
   }
  ]
 }
