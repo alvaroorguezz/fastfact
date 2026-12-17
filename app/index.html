@@ -36,7 +36,7 @@ a{color:inherit}
 @media(max-width:899px){.pitch{order:2}}
 .phone{color:var(--ink);width:100%;max-width:420px;height:min(860px,calc(100dvh - 48px));min-height:640px;background:var(--app);border-radius:44px;border:10px solid #050506;box-shadow:0 30px 60px -20px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.05);overflow:hidden;display:flex;flex-direction:column;position:relative}
 @media(max-width:520px){.stage{padding:0;gap:24px}.phone{border:0;border-radius:0;height:100dvh;min-height:0;max-width:none;box-shadow:none}.pitch{padding:0 16px 32px}}
-.bar{background:var(--top);color:var(--topink);border-bottom:1px solid var(--line);padding:14px 20px 0;flex:none}
+.bar{background:var(--top);color:var(--topink);border-bottom:1px solid var(--line);padding:max(16px,env(safe-area-inset-top)) 20px 0;flex:none}
 .status{display:flex;justify-content:space-between;font-size:13px;font-weight:600;opacity:.9;padding:0 6px 10px}
 .brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .brand h2{font-size:26px}
@@ -185,7 +185,6 @@ a{color:inherit}
 
   <div class="phone" id="phone">
     <header class="bar" id="bar">
-      <div class="status"><span id="clock">9:41</span><span>5G ▮▮▮</span></div>
       <div class="brand"><h2>Fast<b>Fact</b></h2><span class="date" id="today"></span></div>
       <div id="barx"></div>
     </header>
@@ -264,7 +263,7 @@ const posOf=p=>p*10+'%';
 const dots=ids=>ids.filter(i=>MI[i]&&typeof MI[i].pos==='number').map(i=>`<span style="left:${posOf(MI[i].pos)}" title="${esc(MI[i].n)}"></span>`).join('');
 const now=new Date();
 $('#today').textContent=now.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
-$('#clock').textContent=now.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'});
+
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),2200)}
 function bar(){
   if(st.tab!=='hoy'){$('#barx').innerHTML='<div style="height:14px"></div>';return}
