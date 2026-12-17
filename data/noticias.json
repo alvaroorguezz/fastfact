@@ -1,27 +1,28 @@
 {
- "actualizado": "2026-12-17T06:41:20+00:00",
+ "actualizado": "2026-12-17T06:56:06+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h364500da51",
    "c": "Sociedad",
    "min": 2,
-   "t": "Vuelve la alta velocidad entre Madrid y Andalucía tras el accidente de Urda",
-   "l": "El primer tren AVE desde Andalucía a Madrid salió este jueves a las 6.05 desde Sevilla, tras casi 50 días de interrupción por el accidente de Urda. El corredor reabre con el 60% de los servicios previos y con menos pasajeros de lo habitual.",
+   "t": "Sale el primer AVE de Andalucía a Madrid tras el accidente de Urda",
+   "l": "El primer tren de Renfe salió a las 6.05 horas desde Santa Justa con destino a Atocha, reabriendo la alta velocidad entre Andalucía y Madrid al 60% de su capacidad. La línea llevaba cerca de 50 días cerrada tras el accidente de Urda (Toledo).",
    "e": [
-    "Reapertura con el 60% de los trenes que circulaban antes del accidente",
-    "El accidente de Urda (Toledo) dejó 69 muertos el 28 de octubre",
-    "Juanma Moreno pide garantías de seguridad"
+    "Salida a las 6.05 horas desde Santa Justa",
+    "Servicio al 60% de la capacidad previa",
+    "Cierre de unos 50 días tras el accidente de Urda"
    ],
-   "izq": "El País destaca la tranquilidad de los viajeros y que el alarmismo lo han puesto los políticos.",
-   "der": "El Español y Libertad Digital destacan billetes baratos, vías deformadas y las exigencias de garantías de seguridad.",
-   "co": "Todos informan de la salida del primer tren y de la reactivación parcial del servicio.",
+   "izq": "El diario elDiario.es y El País se centran en la tranquilidad de los viajeros y en el alarmismo atribuido a los políticos.",
+   "der": "Los medios de derecha destacan las garantías de seguridad que exige Moreno y el precio de 7 euros de los billetes.",
+   "co": "Todos informan de que el primer tren de alta velocidad entre Andalucía y Madrid ha salido tras el accidente de Urda.",
    "o": [
     "elpais",
     "20minutos",
     "elconfidencial",
     "elespanol",
     "elmundo",
+    "theobjective",
     "abc",
     "larazon",
     "libertaddigital"
@@ -33,25 +34,26 @@
     "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-17/sale-el-primer-ave-entre-andalucia-y-madrid-tras-el-accidente-de-urda-7506684/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "larazon": "https://www.larazon.es/andalucia/sale-primer-ave-andalucia-madrid-accidente-urda-toledo_202612176b237a15a7447d0a78c47050.html",
     "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html",
-    "abc": "https://www.abc.es/sevilla/ciudad/sevilla-recupera-ave-madrid-tras-accidente-urda-20261217070105-nts.html",
-    "20minutos": "https://www.20minutos.es/nacional/sale-primer-tren-ave-desde-andalucia-madrid-casi-dos-meses-despues-accidente-urda_7074566_0.html"
+    "20minutos": "https://www.20minutos.es/nacional/sale-primer-tren-ave-desde-andalucia-madrid-casi-dos-meses-despues-accidente-urda_7074566_0.html",
+    "theobjective": "https://theobjective.com/economia/transporte/2026-12-17/ave-madrid-andalucia-urda/",
+    "abc": "https://www.abc.es/sevilla/ciudad/sevilla-recupera-ave-madrid-tras-accidente-urda-20261217070105-nts.html"
    },
-   "ts": 1797489436
+   "ts": 1797490201
   },
   {
    "id": "h202867b4be",
    "c": "Internacional",
-   "min": 2,
-   "t": "Trump veta la ley de transparencia de archivos del caso Epstein",
-   "l": "El presidente de Estados Unidos ha vetado una ley que obligaba al Departamento de Justicia a publicar más documentos de la investigación sobre Jeffrey Epstein. La Cámara de Representantes prevé votar este jueves para intentar anular el veto.",
+   "min": 1,
+   "t": "Trump veta la ley que obligaba a publicar más archivos del caso Epstein",
+   "l": "El presidente de Estados Unidos vetó la norma que obligaba al Departamento de Justicia a publicar más documentos de la investigación sobre Jeffrey Epstein, poco antes de su entrada en vigor. La Cámara de Representantes prevé votar este jueves para anular el veto.",
    "e": [
-    "El veto se produjo minutos antes de que la ley entrara en vigor",
-    "La Cámara de Representantes votará para anular el veto",
-    "La ley buscaba reforzar la entrega de documentos a las víctimas"
+    "Veto presidencial a la ley de transparencia de los archivos Epstein",
+    "Obligaba al Departamento de Justicia a publicar más documentos",
+    "La Cámara de Representantes votará para intentar anularlo"
    ],
-   "izq": "elDiario.es subraya que Trump lo ha bloqueado justo antes de que entrara en vigor.",
-   "der": "El Español habla de boicotear una legislación con apoyo mayoritario; ABC destaca el daño al presidente por el caso.",
-   "co": "Todos coinciden en que Trump vetó la ley a última hora y que el Congreso intentará anular el veto.",
+   "izq": "elDiario.es subraya que la norma obligaba a publicar más documentos sobre el pederasta y que Trump lo bloqueó justo antes de entrar en vigor.",
+   "der": "El Español habla de un veto para boicotear una ley con apoyo mayoritario, mientras The Objective lo califica de inconstitucional.",
+   "co": "Todos coinciden en que Trump vetó la ley de archivos Epstein en el último minuto y que el Congreso intentará anular el veto.",
    "o": [
     "eldiario",
     "20minutos",
@@ -73,101 +75,19 @@
    "ts": 1797489149
   },
   {
-   "id": "h10ef8fa09d",
-   "c": "Política",
-   "min": 2,
-   "t": "Condena del caso Kitchen y debate sobre las responsabilidades políticas",
-   "l": "Una sentencia condena al exministro del Interior Jorge Fernández Díaz y a otros acusados por la operación Kitchen. Los partidos debaten sobre las responsabilidades políticas del caso, que afecta al Gobierno de Mariano Rajoy.",
-   "e": [
-    "Fernández Díaz fue condenado a 12 años y 3 meses de prisión, según The Objective",
-    "La sentencia tarda más de una década en llegar",
-    "El PP descarta un indulto para Fernández Díaz"
-   ],
-   "izq": "infoLibre y El País señalan que la operación fue ilegal y diseñada desde el Ministerio del Interior.",
-   "der": "El Mundo, Libertad Digital y The Objective centran el debate en la sentencia y en si Rajoy debe pedir perdón.",
-   "co": "Todos coinciden en que la sentencia condena a exdirigentes del Ministerio del Interior por el caso Kitchen.",
-   "o": [
-    "infolibre",
-    "elpais",
-    "lavanguardia",
-    "elmundo",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/opinion/columnas/segunda-vuelta/rajoy-sombra-kitchen-feijoo_129_2242883.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22dd35e85ece56598b4597.html",
-    "theobjective": "https://theobjective.com/elsubjetivo/opinion/2026-12-17/sentencia-kitchen-articulo-guadalupe-sanchez/",
-    "elpais": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-17/quien-va-a-asumir-las-responsabilidades-politicas-del-caso-kitchen.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11710394/fanatismo-jorge-fernandez-diaz.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-17/el-pp-descarta-un-indulto-a-jorge-fernandez-diaz-no-habra-amnistia-para-los-corruptos-7506689/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797489358
-  },
-  {
-   "id": "h10f3da1e9f",
-   "c": "Política",
-   "min": 1,
-   "t": "Equipos de PP, PSOE y Vox se reúnen en Moncloa para el traspaso de poderes",
-   "l": "Los equipos negociadores del PP y del Gobierno en funciones se reúnen en Moncloa para preparar el traspaso de poderes. Vox confirma la asistencia de su secretaria general adjunta.",
-   "e": [
-    "Reunión presencial de los equipos negociadores este jueves",
-    "Vox enviará a Montserrat Lluís, secretaria general adjunta",
-    "Tellado pide eficacia y respeto institucional"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de la reunión en Moncloa de los equipos para el traspaso y de la asistencia de Vox.",
-   "o": [
-    "elespanol",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261217/montse-lluis-primera-dirigente-vox-pisa-moncloa-feijoo-logra-numero-abascal-participe-traspaso/1003744497716_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-17/los-escuderos-de-feijoo-sanchez-y-abascal-para-el-traspaso-de-poderes-mas-convulso-7506535/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797485590
-  },
-  {
-   "id": "hf5ed2c68cd",
-   "c": "Política",
-   "min": 1,
-   "t": "Armengol irá a la ronda de consultas del Rey mientras el PSOE busca nuevo líder",
-   "l": "La presidenta del Congreso, Francina Armengol, acudirá a la ronda de consultas del Rey para tratar la investidura. La gestora del PSOE ultima los nuevos portavoces mientras no hay fecha para el congreso extraordinario.",
-   "e": [
-    "Armengol acudirá a la ronda de consultas del Rey",
-    "Patxi López seguirá en el Congreso, según El Español",
-    "Ferraz no ha fijado fecha para el congreso extraordinario"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Armengol irá a la ronda de consultas y en que el PSOE no tiene fecha para su congreso.",
-   "o": [
-    "elespanol",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261217/armengol-afianza-liderazgo-actual-psoe-transicion-ira-ronda-consultas-rey-tratar-investidura/1003744497496_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-17/armengol-asistira-a-la-ronda-de-consultas-del-rey-mientras-trata-de-contener-la-crisis-en-ferraz-7506558/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797485748
-  },
-  {
    "id": "h24bb452bca",
    "c": "Economía",
    "min": 1,
-   "t": "El Consejo Europeo ratifica a Pablo Hernández de Cos al frente del BCE",
-   "l": "Los líderes europeos han dado luz verde al español Pablo Hernández de Cos como relevo de Christine Lagarde. Ocupará el cargo a partir del 8 de febrero de 2027 durante ocho años no renovables.",
+   "t": "Hernández de Cos, ratificado como presidente del Banco Central Europeo",
+   "l": "El Consejo Europeo dio luz verde definitiva al nombramiento del español Pablo Hernández de Cos como relevo de Christine Lagarde. Asumirá el cargo el 8 de febrero de 2027 para un mandato de ocho años no renovables.",
    "e": [
+    "Sustituirá a Lagarde el 8 de febrero de 2027",
     "Mandato de ocho años no renovables",
-    "Sustituye a Christine Lagarde a partir del 8 de febrero de 2027",
-    "La decisión se tomó en la cumbre del Consejo Europeo"
+    "Ratificado por el Consejo Europeo"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que Hernández de Cos será el nuevo presidente del BCE tras la ratificación europea.",
+   "co": "Todos informan de que Hernández de Cos será el nuevo presidente del BCE en sustitución de Lagarde.",
    "o": [
     "elconfidencial",
     "europapress"
@@ -179,152 +99,90 @@
    "ts": 1797458350
   },
   {
-   "id": "h413d9b086f",
-   "c": "Deportes",
-   "min": 2,
-   "t": "El Real Ávila recibe al Real Madrid en Copa y la demanda de acreditaciones se dispara",
-   "l": "El Real Ávila jugará la Copa del Rey ante el Real Madrid en el Estadio Adolfo Suárez. Más de 300 solicitudes de acreditación de prensa han desbordado al club, que multiplicará por diez su espacio.",
-   "e": [
-    "Unas 300 solicitudes de acreditación de medios nacionales e internacionales",
-    "El Real Madrid debutará en la Copa 2026-27 en ese estadio",
-    "Parte de las gradas llegaron desde el Bernabéu"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en la expectación por el partido del Real Ávila ante el Real Madrid y en la demanda de acreditaciones.",
-   "o": [
-    "20minutos",
-    "as",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/opinion/avila-derribo-la-muralla-f202612-n/",
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/17/siempre-hemos-pedido-ayuda-real-madrid-correspondido-club-senor.html",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/locura-avila-por-real-madrid-demanda-acreditaciones-para-periodistas-se-dispara-se-multiplica-por-diez-su-espacio_7074503_0.html"
-   },
-   "ts": 1797487669
-  },
-  {
-   "id": "h1f4f3e1235",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Mourinho mantiene cerrada la puerta de Endrick en el mercado de invierno",
-   "l": "El agente del delantero Endrick critica su falta de minutos ante el interés del Milan. El Real Madrid respalda a Mourinho y frena cualquier negociación en enero.",
-   "e": [
-    "El agente de Endrick, Frederico Pena, critica la falta de minutos",
-    "El Milan ha mostrado interés por el jugador",
-    "El club respalda a Mourinho"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en que el club no negociará la salida de Endrick en el mercado de invierno.",
-   "o": [
-    "elespanol",
-    "as"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261217/estalla-caso-endrick-club-mourinho-mantienen-puerta-cerrada-enero-dan-tiron-orejas-entorno/1003744497594_0.html",
-    "as": "https://as.com/futbol/primera/quien-es-frederico-pena-el-agente-de-endrick-al-que-critico-mourinho-f202612-n/"
-   },
-   "ts": 1797489119
-  },
-  {
-   "id": "h1cc4e85a93",
+   "id": "h10ef8fa09d",
    "c": "Política",
-   "min": 1,
-   "t": "Maragall recibe los últimos actos funerarios en Barcelona",
-   "l": "Barcelona despide a Pasqual Maragall con una ceremonia simbólica que cierra los actos funerarios. Medios de Cataluña recuerdan su trayectoria política e intelectual.",
+   "min": 2,
+   "t": "Kitchen: condena al exministro Fernández Díaz y debate sobre Rajoy",
+   "l": "Una sentencia condena al exministro del Interior Jorge Fernández Díaz y a otros acusados por la operación Kitchen. El PP descarta pedir perdón por el caso y el PSOE estudia recurrir la sentencia.",
    "e": [
-    "Ceremonia de cierre de los actos funerarios",
-    "El historiador Josep Maria Muñoz i Lloret evocará su trayectoria",
-    "Maragall fue president de la Generalitat"
+    "Condena de 12 años y 3 meses al exministro Fernández Díaz",
+    "El PP descarta un indulto",
+    "El PSOE estudia recurrir la sentencia"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recuerdan a Maragall y coinciden en que sus actos funerarios se cierran hoy en Barcelona.",
+   "izq": "elDiario.es y El País ponen el foco en la sombra de Kitchen sobre Feijóo y en quién asumirá responsabilidades políticas.",
+   "der": "El Mundo y ABC recogen que el PP no exigirá a Rajoy que pida perdón y que el PSOE reclama la culpa in vigilando.",
+   "co": "Todos coinciden en que la sentencia de Kitchen condena al exministro Fernández Díaz y tiene repercusiones políticas.",
    "o": [
-    "20minutos",
-    "lavanguardia"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/cataluna/barcelona/adios-maragall-gran-iconoclasta_7074545_3.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11710406/ceremonia-llena-detalles-simbolicos-cierra-hoy-actos-funerarios-maragall.html"
-   },
-   "ts": 1797486434
-  },
-  {
-   "id": "hbc57b698db",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Bruselas y los líderes de la UE despiden a Sánchez en su última cumbre",
-   "l": "Pedro Sánchez ha participado en su último Consejo Europeo como presidente en funciones tras ocho años acudiendo a Bruselas. Los líderes europeos le despiden con aplausos.",
-   "e": [
-    "Es el último Consejo Europeo de Sánchez tras ocho años",
-    "Los líderes le despiden con aplausos",
-    "El presupuesto plurianual europeo se negocia en la cumbre"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios informan de la despedida de Sánchez en la cumbre de Bruselas.",
-   "o": [
+    "infolibre",
     "eldiario",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-sanchez-despide-lideres-ue-ultima-cumbre-bruselas-20261217000921.html",
-    "eldiario": "https://www.eldiario.es/internacional/ultima-cumbre-europea-pedro-sanchez-reunion-transcendencia-agasajar-primer-ministro-indio_1_13742476.html"
-   },
-   "ts": 1797464614
-  },
-  {
-   "id": "h60be753529",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Excarcelaciones en Venezuela y crítica del abogado de Machado al indulto",
-   "l": "Tras los indultos en Venezuela, el abogado de María Corina Machado denuncia que desconoce la situación jurídica de su cliente. Reclama justicia y reparación para las víctimas de la represión.",
-   "e": [
-    "El abogado Perkins Rocha recupera la libertad de movimiento",
-    "Denuncia que nadie sabe en qué condición jurídica sale",
-    "Reclama reparación para las víctimas de la represión"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en que el abogado cuestiona el indulto y reclama justicia para las víctimas.",
-   "o": [
-    "20minutos",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/america/20261217/rocha-letrado-maria-corina-machado-denuncia-extrano-indulto-nadie-sabe-condicion-juridica-sale/1003744497580_0.html",
-    "20minutos": "https://www.20minutos.es/internacional/abogado-maria-corina-machado-cuestiona-los-indultos-delcy-rodriguez-tras-recuperar-libertad-no-somos-delincuentes_7074560_0.html"
-   },
-   "ts": 1797485798
-  },
-  {
-   "id": "h313333eb28",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Lluvias, nevadas y viento se extienden por buena parte de España este jueves",
-   "l": "Dos frentes dejan lluvias generalizadas, nevadas y rachas de viento fuertes en gran parte de la España peninsular. La Aemet activa avisos en varias comunidades.",
-   "e": [
-    "La Aemet activa avisos en tres comunidades",
-    "Cota de nieve entre 1.400 y 1.500 metros en la Sierra",
-    "Descenso notable de las máximas en las montañas del este"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el jueves llegarán lluvias y nevadas por el paso de frentes, con avisos de la Aemet.",
-   "o": [
-    "eldiario",
-    "larazon",
+    "elpais",
+    "elmundo",
+    "theobjective",
     "libertaddigital"
    ],
    "links": {
-    "libertaddigital": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-17/media-espana-en-alerta-por-lluvias-viento-y-nevadas-con-un-descenso-de-temperaturas-7506395/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/lluvias-extienden-jueves-aemet-activa-avisos-tres-comunidades-pm_1_13741200.html",
-    "larazon": "https://www.larazon.es/el-tiempo/aemet-advierte-jueves-marcado-lluvias-nevadas-rachas-viento-muy-fuertes-practicamente-toda-espana-peninsular-b50m_202612176b22ab635ea92e27763f0632.html"
+    "infolibre": "https://www.infolibre.es/opinion/columnas/segunda-vuelta/rajoy-sombra-kitchen-feijoo_129_2242883.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22dd35e85ece56598b4597.html",
+    "theobjective": "https://theobjective.com/elsubjetivo/opinion/2026-12-17/sentencia-kitchen-articulo-guadalupe-sanchez/",
+    "elpais": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-17/quien-va-a-asumir-las-responsabilidades-politicas-del-caso-kitchen.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-17/el-pp-descarta-un-indulto-a-jorge-fernandez-diaz-no-habra-amnistia-para-los-corruptos-7506689/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/blog/sin-filtro/autenticas-cloacas-irrumpen-investidura-feijoo_132_13739918.html"
    },
-   "ts": 1797487216
+   "ts": 1797490114
+  },
+  {
+   "id": "h10f3da1e9f",
+   "c": "Política",
+   "min": 2,
+   "t": "Negociación PP y Vox: traspaso de poderes y reunión de equipos en Moncloa",
+   "l": "Los equipos negociadores del PP y del Gobierno en funciones se reúnen para el traspaso de poderes, con Vox presente a través de Montserrat Lluís. Vox y PP discrepan sobre la definición de la remigración en el pacto de Gobierno.",
+   "e": [
+    "Reunión presencial de los equipos para el traspaso",
+    "Vox enviará a Montserrat Lluís",
+    "PP y Vox discrepan sobre la remigración"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la reunión de los equipos para el traspaso de poderes y de la presencia de Vox.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "abc",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261217/montse-lluis-primera-dirigente-vox-pisa-moncloa-feijoo-logra-numero-abascal-participe-traspaso/1003744497716_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/madrid/2026-12-17/ayuso-poli-malo-vox-prioridad-nacional-negociaciones-gobierno_4485766/",
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-17/los-escuderos-de-feijoo-sanchez-y-abascal-para-el-traspaso-de-poderes-mas-convulso-7506535/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/pp-vox-chocan-definir-remigracion-pacto-gobierno-20261217015321-nt.html"
+   },
+   "ts": 1797490323
+  },
+  {
+   "id": "h6588f747e3",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Louzán supera la Asamblea de la RFEF sin rivales y su sueldo genera críticas",
+   "l": "El presidente de la Real Federación Española de Fútbol superó la Asamblea entre críticas por su sueldo de 400.000 euros. El presidente renunció a su cargo en Novanet, filial del ente rector.",
+   "e": [
+    "Sueldo de 400.000 euros",
+    "Renuncia a su cargo en Novanet",
+    "Tensa asamblea bajo la sombra de Rubiales"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la tensa asamblea de la Federación y del sueldo de Louzán.",
+   "o": [
+    "20minutos",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/16/6b22ca28e4d4d83b698b4577.html",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/una-tensa-asamblea-bajo-alargada-sombra-luis-rubiales-hay-campanas-por-quienes-sumieron-oscuridad-futbol-espanol_7074476_0.html"
+   },
+   "ts": 1797487647
   }
  ]
 }
