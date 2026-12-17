@@ -42,6 +42,7 @@ VENTANA_HORAS = 18          # solo noticias de las últimas 18 horas
 MAX_POR_MEDIO = 15          # para acotar el tamaño de la petición a la IA
 MAX_ESPERA_S = 2 * 3600     # aunque haya pocas novedades, refrescar cada 2 h
 MAX_HISTORIAS = 12
+MIN_DEPORTES, MAX_DEPORTES = 2, 3
 AGENTE = "FastFactBot/1.0 (+lector de RSS)"
 
 CATEGORIAS = ["Política", "Economía", "Internacional", "Sociedad", "Mundo online",
@@ -145,36 +146,38 @@ def leer_rss(medios: list[dict]) -> tuple[list[dict], dict]:
                     "enlace": enlace, "ts": int(ts),
                 })
         propias.sort(key=lambda n: n["ts"], reverse=True)
-        noticias.extend(propias[:MAX_POR_MEDIO])
+        tope = MAX_POR_MEDIO + 10 if medio.get("tipo") == "deportivo" else MAX_POR_MEDIO
+        noticias.extend(propias[:tope])
     return noticias, fallos
 
 
+HISTORIA = {
+    "type": "object",
+    "properties": {
+        "titulo": {"type": "string"},
+        "categoria": {"type": "string", "enum": CATEGORIAS},
+        "entradilla": {"type": "string"},
+        "contexto": {"type": "string"},
+        "esencial": {"type": "array", "items": {"type": "string"}},
+        "enfoque_izquierda": {"type": "string"},
+        "enfoque_derecha": {"type": "string"},
+        "coincidencias": {"type": "string"},
+        "minutos": {"type": "integer"},
+        "noticias": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["titulo", "categoria", "entradilla", "contexto", "esencial", "enfoque_izquierda",
+                 "enfoque_derecha", "coincidencias", "minutos", "noticias"],
+    "additionalProperties": False,
+}
+
+# Los deportes van en su propia lista para que no se queden fuera por competir con la política.
 ESQUEMA = {
     "type": "object",
     "properties": {
-        "historias": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "properties": {
-                    "titulo": {"type": "string"},
-                    "categoria": {"type": "string", "enum": CATEGORIAS},
-                    "entradilla": {"type": "string"},
-                    "contexto": {"type": "string"},
-                    "esencial": {"type": "array", "items": {"type": "string"}},
-                    "enfoque_izquierda": {"type": "string"},
-                    "enfoque_derecha": {"type": "string"},
-                    "coincidencias": {"type": "string"},
-                    "minutos": {"type": "integer"},
-                    "noticias": {"type": "array", "items": {"type": "string"}},
-                },
-                "required": ["titulo", "categoria", "entradilla", "contexto", "esencial", "enfoque_izquierda",
-                             "enfoque_derecha", "coincidencias", "minutos", "noticias"],
-                "additionalProperties": False,
-            },
-        }
+        "historias": {"type": "array", "items": HISTORIA},
+        "deportes": {"type": "array", "items": HISTORIA},
     },
-    "required": ["historias"],
+    "required": ["historias", "deportes"],
     "additionalProperties": False,
 }
 
@@ -184,7 +187,10 @@ Recibirás titulares y entradillas de varios medios. Cada línea lleva un identi
 
 Tu trabajo:
 1. Agrupa las noticias que hablan del mismo hecho.
-2. Elige como máximo {MAX_HISTORIAS} hechos, los más relevantes de hoy para un lector en España. Da prioridad a los que cubren más medios distintos y a los de mayor impacto. Cada hecho debe venir de al menos dos medios distintos. Además, incluye siempre uno o dos hechos de Deportes (los más importantes del día) cuando haya alguno contado por dos medios o más: MARCA y AS cuentan como medios distintos y bastan.
+2. Rellena dos listas:
+   - historias: como máximo {MAX_HISTORIAS} hechos de actualidad general (sin deportes), los más relevantes de hoy para un lector en España. Da prioridad a los que cubren más medios distintos y a los de mayor impacto.
+   - deportes: de {MIN_DEPORTES} a {MAX_DEPORTES} hechos deportivos, los más importantes del día (partidos, fichajes, lesiones, competiciones), con categoria "Deportes". MARCA y AS son medios distintos: un hecho que cuentan los dos ya vale. Déjala vacía solo si no hay ningún hecho deportivo contado por dos medios.
+   Cada hecho, de cualquiera de las dos listas, debe venir de al menos dos medios distintos.
 3. Para cada hecho escribe, en español neutro y sin adjetivos valorativos:
    - titulo: titular propio, informativo y neutral, de 90 caracteres como máximo. Escríbelo de una vez y en limpio, sin puntos suspensivos ni rectificaciones.
    - categoria: una de las categorías permitidas. "Mundo online" es lo que pasa en internet y redes (plataformas, creadores, virales, bulos).
@@ -315,6 +321,12 @@ def main() -> int:
 
     crudas = resultado.get("historias", [])
     historias = construir(crudas, noticias, medios)
+    deportes = construir(resultado.get("deportes", []), noticias, medios)[:MAX_DEPORTES]
+    for d in deportes:
+        d["c"] = "Deportes"
+    vistas = {h["id"] for h in historias}
+    historias += [d for d in deportes if d["id"] not in vistas]
+    print(f"Deportes: {len(deportes)}")
     print(f"La IA propuso {len(crudas)} historias; {len(historias)} válidas (con al menos dos medios)")
     if not historias:
         for h in crudas[:3]:

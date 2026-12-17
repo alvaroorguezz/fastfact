@@ -40,7 +40,7 @@ jobs:
           FASTFACT_ESFUERZO: ${{ vars.FASTFACT_ESFUERZO }}
           FASTFACT_MIN_NUEVAS: ${{ vars.FASTFACT_MIN_NUEVAS }}
           FORZAR_PRIMERA: ${{ inputs.forzar && '1' || '' }}
-          VUELTAS: ${{ inputs.forzar && '1' || '20' }}
+          VUELTAS: 20
         run: |
           git config user.name "fastfact-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -65,7 +65,6 @@ jobs:
           done
 
       - name: Lanzar la siguiente tanda
-        if: ${{ !inputs.forzar }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run actualizar.yml --ref main -R "$GITHUB_REPOSITORY"
