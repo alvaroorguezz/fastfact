@@ -1,6 +1,6 @@
 // FastFact: guarda la app para que abra rápido y sin conexión.
 // Las noticias se piden siempre a la red; si no hay red, se usan las últimas guardadas.
-const CACHE = 'fastfact-v2';
+const CACHE = 'fastfact-v3';
 const BASE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

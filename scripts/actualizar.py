@@ -141,7 +141,7 @@ def leer_rss(medios: list[dict]) -> tuple[list[dict], dict]:
                 vistos.add(nid)
                 propias.append({
                     "id": nid, "medio": medio["id"], "titulo": titulo,
-                    "resumen": limpiar(e.get("summary", ""), 180),
+                    "resumen": limpiar(e.get("summary", ""), 350),
                     "enlace": enlace, "ts": int(ts),
                 })
         propias.sort(key=lambda n: n["ts"], reverse=True)
@@ -160,6 +160,7 @@ ESQUEMA = {
                     "titulo": {"type": "string"},
                     "categoria": {"type": "string", "enum": CATEGORIAS},
                     "entradilla": {"type": "string"},
+                    "contexto": {"type": "string"},
                     "esencial": {"type": "array", "items": {"type": "string"}},
                     "enfoque_izquierda": {"type": "string"},
                     "enfoque_derecha": {"type": "string"},
@@ -167,7 +168,7 @@ ESQUEMA = {
                     "minutos": {"type": "integer"},
                     "noticias": {"type": "array", "items": {"type": "string"}},
                 },
-                "required": ["titulo", "categoria", "entradilla", "esencial", "enfoque_izquierda",
+                "required": ["titulo", "categoria", "entradilla", "contexto", "esencial", "enfoque_izquierda",
                              "enfoque_derecha", "coincidencias", "minutos", "noticias"],
                 "additionalProperties": False,
             },
@@ -187,8 +188,9 @@ Tu trabajo:
 3. Para cada hecho escribe, en español neutro y sin adjetivos valorativos:
    - titulo: titular propio, informativo y neutral, de 90 caracteres como máximo. Escríbelo de una vez y en limpio, sin puntos suspensivos ni rectificaciones.
    - categoria: una de las categorías permitidas. "Mundo online" es lo que pasa en internet y redes (plataformas, creadores, virales, bulos).
-   - entradilla: dos frases con lo que ha pasado.
-   - esencial: exactamente tres puntos breves con los datos clave.
+   - entradilla: dos frases con lo que ha pasado (se muestra en la portada).
+   - contexto: un párrafo de 4 a 6 frases que amplía la entradilla sin repetirla: quién, qué, cuándo, por qué importa, qué antecedentes citan los medios y qué viene después. Junta los datos que aporta cada medio. Si los textos no dan para tanto, escribe menos antes que inventar.
+   - esencial: de tres a cinco puntos breves con los datos clave (cifras, nombres, fechas).
    - enfoque_izquierda y enfoque_derecha: en una frase, qué destacan los medios de cada lado según sus titulares. Cuenta solo los medios marcados como izquierda o derecha: las agencias, los deportivos y los de centro no pertenecen a ningún lado. Si no hay medios de un lado o no se aprecia diferencia, deja la cadena vacía.
    - coincidencias: una frase con lo que cuentan todos igual.
    - minutos: 1 si se entiende en un minuto, 2 si necesita más.
@@ -254,7 +256,8 @@ def construir(historias_ia: list[dict], noticias: list[dict], medios: dict) -> l
             "min": 2 if h.get("minutos", 1) >= 2 else 1,
             "t": h["titulo"].strip(),
             "l": h["entradilla"].strip(),
-            "e": [p.strip() for p in h.get("esencial", [])][:3],
+            "x": h.get("contexto", "").strip(),
+            "e": [p.strip() for p in h.get("esencial", [])][:5],
             "izq": h.get("enfoque_izquierda", "").strip(),
             "der": h.get("enfoque_derecha", "").strip(),
             "co": h.get("coincidencias", "").strip(),
