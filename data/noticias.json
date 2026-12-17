@@ -1,30 +1,29 @@
 {
- "actualizado": "2026-12-17T14:40:25+00:00",
+ "actualizado": "2026-12-17T14:55:20+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h19fcb55ed4",
+   "id": "h4003b04cf9",
    "c": "Política",
    "min": 2,
-   "t": "La UDEF entra en la sede de Vox por una investigación de la Fiscalía Europea",
-   "l": "La UDEF acudió a la sede nacional de Vox en Madrid por orden de la Fiscalía Europea, que investiga un presunto fraude al presupuesto de la UE. La investigación afecta a Jorge Buxadé, jefe de la delegación de Vox en la Eurocámara.",
-   "x": "La Fiscalía Europea pidió al Parlamento Europeo retirar la inmunidad de Buxadé y después realizó medidas de investigación en la sede de Vox en la calle Bambú. Los medios citan posibles delitos de fraude contra el presupuesto europeo, malversación y falsedad documental en la contratación de asistentes. Vox dice que colaborará y sus dirigentes han arropado a Buxadé. La entrada coincide con las negociaciones para formar Gobierno.",
+   "t": "La UDEF entra en la sede de Vox por una investigación europea sobre Buxadé",
+   "l": "La UDEF ha acudido a la sede de Vox en Madrid por orden de la Fiscalía Europea, que investiga un presunto fraude al presupuesto de la UE. La investigación afecta a Jorge Buxadé, jefe de la delegación de Vox en la Eurocámara.",
+   "x": "La Fiscalía Europea pidió al Parlamento Europeo retirar la inmunidad de Buxadé, y después realizó medidas de investigación en la sede de Vox. Según los textos, se investigan posibles delitos de fraude al presupuesto europeo, malversación y falsedad documental por la contratación de asistentes. La entrada se produce en plena negociación para formar Gobierno. Vox asegura que colaborará y el PP dice respetar la actuación.",
    "e": [
-    "La Fiscalía Europea investiga un presunto fraude al presupuesto de la UE",
-    "Jorge Buxadé, jefe de la delegación de Vox en la Eurocámara, es el investigado",
-    "Vox afirma que colaborará con la investigación",
-    "La entrada se produce en plenas negociaciones para formar Gobierno"
+    "Sede de Vox en la calle Bambú, Madrid",
+    "Investigación de la Fiscalía Europea",
+    "Jorge Buxadé, líder de Vox en la Eurocámara",
+    "Delitos investigados: fraude, malversación y falsedad documental"
    ],
-   "izq": "elDiario.es y El País destacan la reacción de Vox y sus críticas a la Fiscalía.",
-   "der": "El Mundo y El Español subrayan los interrogantes que abre el caso para el futuro Gobierno.",
-   "co": "La UDEF entró en la sede de Vox por una investigación de la Fiscalía Europea sobre Buxadé.",
+   "izq": "infoLibre y El País destacan la búsqueda de documentos por un caso de corrupción y la reacción de Vox contra la fiscalía.",
+   "der": "El Mundo, El Español y La Razón centran el foco en el dirigente investigado y en cómo afecta a la negociación del futuro Gobierno.",
+   "co": "Todos coinciden en que la UDEF entró en la sede de Vox por la investigación de la Fiscalía Europea sobre Buxadé.",
    "o": [
     "infolibre",
     "elpais",
     "20minutos",
     "elespanol",
     "elmundo",
-    "theobjective",
     "abc",
     "larazon",
     "europapress"
@@ -35,7 +34,6 @@
     "infolibre": "https://www.infolibre.es/politica/fiscalia-europea-acude-sede-vox-presunto-fraude-presupuesto-ue_1_2242889.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
     "20minutos": "https://www.20minutos.es/nacional/pp-expresa-su-respeto-ante-registro-sede-vox-defiende-maxima-transparencia_7074796_0.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-17/barbon-vox-explicaciones-udef-sede/",
     "elpais": "https://elpais.com/espana/2026-12-17/la-policia-requirio-a-la-empresa-que-tramita-los-pagos-de-vox-informacion-sobre-los-asesores-del-parlamento-europeo.html",
     "abc": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html",
     "larazon": "https://www.larazon.es/espana/dirigentes-vox-arropan-buxade-cargan-udef-pretenden-amedentrarle-que-conocen_202612176b23ec36a7447d0a78c4c123.html"
@@ -45,26 +43,25 @@
   {
    "id": "h0cb638aaec",
    "c": "Economía",
-   "min": 2,
-   "t": "El BCE sube los tipos de interés al 2,75% por tercera vez este año",
-   "l": "El Banco Central Europeo ha subido 25 puntos básicos los tipos de interés, hasta el 2,75%. Es la tercera subida de 2026 y la decisión se toma para contener la inflación.",
-   "x": "Según los medios, el BCE justifica la subida por el impacto de la perturbación energética que empezó en marzo, vinculada a la guerra de Irán, y por una inflación por encima del objetivo. La institución reconoce que aún no hay efectos indirectos claros, pero prefiere una posición prudente. Los tipos quedan en terreno restrictivo y se aplicarán desde el 23 de diciembre. Christine Lagarde hace su penúltima reunión y Pablo Hernández de Cos la sucederá.",
+   "min": 1,
+   "t": "El BCE sube los tipos de interés al 2,75% por tercera vez en 2026",
+   "l": "El Banco Central Europeo ha subido 25 puntos básicos los tipos de interés, que quedan en el 2,75%. Es la tercera subida del año y la decisión se toma para frenar la inflación.",
+   "x": "Los textos señalan que la subida se debe al impacto de la guerra de Irán en los precios de la energía, que según el BCE ha resultado más persistente de lo previsto. Christine Lagarde preside su penúltima reunión y Pablo Hernández de Cos la sustituirá. Los medios indican que los tipos ya están en terreno restrictivo. Los analistas creen que la medida puede afectar a la economía más de lo deseable.",
    "e": [
-    "Subida de 25 puntos básicos, hasta el 2,75%",
-    "Es la tercera subida en 2026, tras junio y septiembre",
-    "La tasa de depósito, la de refinanciación y la marginal suben según el mismo criterio",
-    "Los nuevos tipos se aplicarán desde el 23 de diciembre"
+    "Tipos de interés al 2,75%, tercera subida de 2026",
+    "Subida de 25 puntos básicos",
+    "Motivo: inflación y energía tras la guerra de Irán",
+    "Lagarde deja el cargo; relevo de Hernández de Cos"
    ],
    "izq": "",
    "der": "",
-   "co": "El BCE sube los tipos al 2,75% por la inflación ligada a la energía y la tercera subida del año.",
+   "co": "Todos coinciden en que el BCE sube los tipos al 2,75% por la inflación, en su tercera subida del año.",
    "o": [
     "eldiario",
     "elpais",
     "20minutos",
     "lavanguardia",
     "elconfidencial",
-    "elespanol",
     "elmundo",
     "theobjective",
     "abc",
@@ -74,7 +71,6 @@
    "links": {
     "elpais": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
     "eldiario": "https://www.eldiario.es/economia/bce-cierra-2026-subida-tipos-2-75-impacto-precios-guerra-iran_1_13742841.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261217/bce-sube-tipos-interes-tercera-vez-ano-repunte-inflacion-guerra-iran/1003744497971_0.html",
     "abc": "https://www.abc.es/economia/bce-cierra-ano-subida-tipos-cuarto-punto-20261217141608-nt.html",
     "lavanguardia": "https://www.lavanguardia.com/economia/20261217/11711066/bce-vuelve-subir-tipos-cuarto-punto-2-75-pese-descenso-inflacion.html",
     "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-eleva-tasa-deposito-275-tercera-subida-tipos-va-ano-20261217141821.html",
@@ -84,58 +80,24 @@
     "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-17/el-bce-sube-los-tipos-al-2-75-por-ciento-y-preve-que-la-inflacion-no-vuelva-al-2-por-ciento-hasta-2029-7506924/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html"
    },
-   "ts": 1797514894
-  },
-  {
-   "id": "h27427c827b",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Bruselas multa a TikTok con 1.900 millones por su diseño adictivo",
-   "l": "La Comisión Europea ha impuesto a TikTok una multa de unos 1.910 millones de euros por incumplir la Ley de Servicios Digitales. Bruselas considera que el diseño de la app es adictivo.",
-   "x": "La Comisión sostiene que TikTok no adoptó medidas eficaces para mitigar los riesgos de su diseño, como el scroll infinito y la reproducción automática, que según Bruselas fomentan un uso excesivo. Los medios citan que los menores pueden usar la app las 24 horas. Es la mayor sanción de Bruselas hasta la fecha. La compañía anuncia que no está de acuerdo y que recurrirá judicialmente.",
-   "e": [
-    "Multa de 1.910 millones de euros",
-    "Incumplimiento de la Ley de Servicios Digitales (DSA)",
-    "Bruselas cita el scroll infinito y la reproducción automática",
-    "TikTok anuncia batalla judicial"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Bruselas multa a TikTok por el impacto de su diseño adictivo en los usuarios, especialmente menores.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elmundo",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261217/11710452/ue-multa-tiktok-2-000-millones-euros-diseno-adictivo.html",
-    "eldiario": "https://www.eldiario.es/tecnologia/bruselas-impone-multa-record-1-900-millones-tiktok-impacto-perjudicial-diseno-adictivo_1_13741506.html",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-17/la-ue-impone-una-multa-record-a-tiktok-por-atentar-contra-el-bienestar-de-los-europeos-7506898/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "abc": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html",
-    "elpais": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html"
-   },
-   "ts": 1797516175
+   "ts": 1797514833
   },
   {
    "id": "h16348f27c1",
    "c": "Política",
    "min": 2,
-   "t": "Pérez Dolset niega ante el juez una reunión con Sánchez en la Moncloa",
-   "l": "El empresario Javier Pérez Dolset, investigado en el caso Leire Díez, ha escrito al juez Santiago Pedraz negando que se reuniera con Pedro Sánchez en la Moncloa. Lo hace tras el informe de la UCO que pide investigar al presidente.",
-   "x": "La UCO pidió al juez investigar a Sánchez como conocedor y beneficiario de la trama que bloqueó causas judiciales que le afectaban. Los medios recogen que Dolset asegura que la reunión no existió y que tampoco manejó información reservada, porque los audios ya se habían publicado. Algunos medios recuerdan que el empresario había dicho previamente que sí llegó a la Moncloa y que escribió mensajes sobre esa cita. Dolset también admitió reuniones en Ferraz, según algunos medios.",
+   "t": "Pérez Dolset niega ante el juez que se reuniera con Sánchez en Moncloa",
+   "l": "El empresario Javier Pérez Dolset, investigado en el caso Leire Díez, asegura al juez Santiago Pedraz que la reunión con Pedro Sánchez en Moncloa no existió. Lo dice tras el informe de la UCO que pide investigar al presidente.",
+   "x": "La UCO pidió al juez investigar a Sánchez como conocedor y beneficiario de la trama que bloqueó causas judiciales. Según los medios, Dolset se dirige al juez para explicar que no manejó información secreta y que sus audios ya se habían publicado. Un medio recoge que Dolset admite reuniones en Ferraz. El escrito reclama eliminar de la causa sus conversaciones con tres abogados.",
    "e": [
-    "Dolset está investigado en el caso Leire Díez",
-    "La UCO pide investigar a Sánchez como beneficiario de la trama",
-    "Dolset niega la reunión en la Moncloa en un escrito al juez Pedraz",
-    "Según algunos medios, el empresario había afirmado antes que sí había ido"
+    "Caso Leire Díez, juez Santiago Pedraz",
+    "Dolset niega la reunión en Moncloa",
+    "La UCO pide investigar a Sánchez",
+    "Dolset admite reuniones en Ferraz según The Objective"
    ],
-   "izq": "El País y elDiario.es se centran en la rectificación de Dolset ante el juez.",
-   "der": "El Español y The Objective ponen el foco en la contradicción con sus declaraciones previas y en la petición de la UCO contra Sánchez.",
-   "co": "Dolset niega haberse reunido con Sánchez en la Moncloa en un escrito al juez.",
+   "izq": "elDiario.es y El País destacan que Dolset reconoce haber sido impreciso y reclaman eliminar sus conversaciones de la causa.",
+   "der": "El Español, ABC y The Objective subrayan que la UCO pide investigar a Sánchez y que Dolset admite reuniones en Ferraz.",
+   "co": "Todos coinciden en que Dolset niega haberse reunido con Sánchez en Moncloa.",
    "o": [
     "eldiario",
     "elpais",
@@ -143,39 +105,66 @@
     "elespanol",
     "theobjective",
     "abc",
-    "libertaddigital",
     "europapress"
    ],
    "links": {
     "elespanol": "https://www.elespanol.com/espana/tribunales/20261217/perez-dolset-dice-juez-reunion-moncloa-no-existio-alardeado-leire-llegaban-sanchez/1003744498065_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-17/las-cloacas-defienden-a-sanchez-dolset-niega-su-reunion-en-monlcloa-y-los-mariachis-eran-una-expresion-coloquial-7506810/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-17/dolset-niega-reunion-sanchez/",
-    "abc": "https://www.abc.es/espana/perez-dolset-traslada-juez-estado-moncloa-reunido-20261217133337-nt.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-17/dolset-sanchez-moncloa-reuniones-ferraz/",
     "eldiario": "https://www.eldiario.es/politica/perez-dolset-niega-haberse-reunido-pedro-sanchez-enmienda-uco-reunion-moncloa-no-existio_1_13744049.html",
     "20minutos": "https://www.20minutos.es/nacional/empresario-imputado-caso-cloacas-perez-dolset-niega-los-encuentros-con-pedro-sanchez-reunion-moncloa-no-existio_7074809_0.html",
     "europapress": "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html",
-    "elpais": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
+    "elpais": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+    "abc": "https://www.abc.es/espana/perez-dolset-traslada-juez-estado-moncloa-reunido-20261217133337-nt.html"
    },
-   "ts": 1797517822
+   "ts": 1797518339
+  },
+  {
+   "id": "h631c2e5ea3",
+   "c": "Política",
+   "min": 1,
+   "t": "Una jueza suspende el proceso para extinguir la Fundación Franco",
+   "l": "Una jueza civil ha paralizado el proceso para decidir la extinción de la Fundación Francisco Franco. Lo hace tras la suspensión cautelar que la Audiencia Nacional ha dictado sobre el trámite del Ministerio de Cultura.",
+   "x": "El Ministerio de Cultura había iniciado el trámite para cerrar la fundación. La Audiencia Nacional lo suspendió cautelarmente y la entidad pidió a la jueza que parara el proceso civil. Según el auto citado por EFE, el juicio civil depende de lo que decida antes la jurisdicción contencioso-administrativa.",
+   "e": [
+    "Jueza de lo civil de Madrid",
+    "Proceso para extinguir la Fundación Franco paralizado",
+    "Audiencia Nacional suspende cautelarmente el trámite",
+    "Decisión dependiente de la vía contencioso-administrativa"
+   ],
+   "izq": "infoLibre presenta la suspensión como un nuevo paso judicial en la extinción de la fundación.",
+   "der": "",
+   "co": "Todos coinciden en que la jueza paraliza el proceso civil tras la suspensión cautelar de la Audiencia Nacional.",
+   "o": [
+    "infolibre",
+    "lavanguardia",
+    "europapress"
+   ],
+   "links": {
+    "infolibre": "https://www.infolibre.es/politica/jueza-debe-decidir-extincion-fundacion-francisco-franco-suspende-proceso-civil_1_2242895.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11711028/juez-paraliza-demanda-disolver-fundacion-franco-freno-audiencia-nacional.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-jueza-frena-proceso-extinguir-fundacion-franco-suspension-cautelar-resolucion-gobierno-20261217142839.html"
+   },
+   "ts": 1797514119
   },
   {
    "id": "h26205e6c6d",
    "c": "Internacional",
-   "min": 1,
-   "t": "Burnham propone sustituir la Cámara de los Lores por un Senado electo",
-   "l": "El primer ministro británico, Andy Burnham, ha presentado un plan para reemplazar la Cámara de los Lores por un Senado elegido por sufragio. La propuesta forma parte de un plan a diez años.",
-   "x": "Los medios explican que la Cámara de los Lores tiene miembros nombrados de forma vitalicia por el primer ministro y que también tienen asiento obispos. Burnham prevé presentar una legislación y el Senado representaría a los países y regiones del Reino Unido, según algunos medios. El plan incluye también inversión en vivienda pública. Algunos medios recuerdan el reciente memorándum filtrado en el G20.",
+   "min": 2,
+   "t": "El Gobierno británico plantea sustituir la Cámara de los Lores por un Senado electo",
+   "l": "El primer ministro británico, Andy Burnham, ha presentado un plan para abolir la Cámara de los Lores y crear una asamblea elegida por sufragio. La reforma se presentará como legislación.",
+   "x": "La mayoría de los miembros de la Cámara de los Lores son nombrados de por vida por el primer ministro, y allí tienen asiento también los obispos. El plan incluye un senado de países y regiones del Reino Unido y forma parte de un proyecto a diez años que incluye inversión en vivienda pública. Los medios recuerdan que sería una de las mayores reestructuraciones del sistema desde la Ley del Parlamento de 1911.",
    "e": [
-    "Sustituir la Cámara de los Lores por un Senado electo",
-    "Los Lores son en su mayoría nombrados de por vida",
-    "Se presentará una legislación específica",
-    "Plan a diez años que incluye vivienda pública"
+    "Primer ministro Andy Burnham",
+    "Sustituir los Lores por un senado electo",
+    "Los Lores tienen miembros vitalicios nombrados por el primer ministro",
+    "Plan a diez años con inversión en vivienda pública"
    ],
    "izq": "",
-   "der": "",
-   "co": "Burnham plantea reemplazar la Cámara de los Lores por una cámara elegida.",
+   "der": "El Español y The Objective destacan el senado de países y regiones y la inversión en vivienda pública.",
+   "co": "Todos coinciden en que Burnham quiere reemplazar la Cámara de los Lores por una asamblea elegida.",
    "o": [
     "elpais",
+    "lavanguardia",
     "elespanol",
     "theobjective",
     "abc"
@@ -183,27 +172,82 @@
    "links": {
     "elpais": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
     "elespanol": "https://www.elespanol.com/mundo/europa/20261217/burnham-propone-abolir-camara-lores-senado-paises-regiones-integran-reino-unido/1003744498366_0.html",
-    "abc": "https://www.abc.es/internacional/burnham-plan-diez-anos-20261217130947-nt.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-17/burnham-sustituir-camara-lores-senado-electo/"
+    "theobjective": "https://theobjective.com/internacional/2026-12-17/burnham-sustituir-camara-lores-senado-electo/",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261217/11711117/burnham-anuncia-plan-sustituir-camara-lores-asamblea-electa.html",
+    "abc": "https://www.abc.es/internacional/burnham-plan-diez-anos-20261217130947-nt.html"
    },
-   "ts": 1797514588
+   "ts": 1797518501
+  },
+  {
+   "id": "h7fa51d80ee",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Trump veta la ley que obligaba a publicar más archivos del caso Epstein",
+   "l": "El presidente de Estados Unidos ha vetado una ley que buscaba forzar la publicación de los archivos del caso Epstein. El veto llegó minutos antes de que la norma entrara en vigor.",
+   "x": "La ley había recibido apoyo mayoritario en el Congreso y buscaba reforzar los mecanismos para exigir al Departamento de Justicia la entrega de documentos. Permitía también que las víctimas y los fiscales estatales acudieran a los tribunales. La Cámara de Representantes votará este jueves para intentar anular el veto. Un juez ha desclasificado por otro lado la supuesta nota de suicidio de Epstein.",
+   "e": [
+    "Veto presidencial de Trump",
+    "Ley de publicación de archivos de Epstein",
+    "La Cámara de Representantes votará para anular el veto",
+    "La ley tenía apoyo mayoritario en el Congreso"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Trump vetó la ley de archivos de Epstein y que la Cámara votará para intentar anularlo.",
+   "o": [
+    "elpais",
+    "elconfidencial",
+    "elespanol"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/trump-veta-documentos-jeffrey-epstein-1tps_4486210/",
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261217/trump-veta-ley-obligaria-departamento-justicia-publicar-archivos-caso-epstein-ultimo-minuto/1003744497889_0.html",
+    "elpais": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html"
+   },
+   "ts": 1797517065
+  },
+  {
+   "id": "hcbc031ab06",
+   "c": "Internacional",
+   "min": 1,
+   "t": "La filipina Sara Duterte es destituida como vicepresidenta por el Senado",
+   "l": "El Senado de Filipinas ha destituido a Sara Duterte como vicepresidenta y le ha vetado presentarse a las elecciones de 2028. Se la acusa de enriquecimiento ilícito y fraude.",
+   "x": "Sara Duterte es hija del expresidente Rodrigo Duterte y era una de las favoritas para suceder a Ferdinand Marcos Júnior. Según los medios, se convierte en la primera vicepresidenta destituida en un juicio político del país. Un tribunal había ordenado antes detenerla por decir que tenía un sicario para matar al presidente.",
+   "e": [
+    "Destitución por el Senado de Filipinas",
+    "Acusaciones de enriquecimiento ilícito y fraude",
+    "No podrá presentarse en 2028",
+    "Primera vicepresidenta destituida en juicio político"
+   ],
+   "izq": "",
+   "der": "El Español subraya que la destitución le impide presentarse en 2028 y recuerda la orden de detención.",
+   "co": "Todos coinciden en que el Senado destituyó a Sara Duterte y que no podrá presentarse en 2028.",
+   "o": [
+    "elpais",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/asia/20261217/golpe-senado-filipinas-sara-duterte-destituye-enriquecimiento-ilicito-veta-candidatura-presidenta/1003744498055_0.html",
+    "elpais": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html"
+   },
+   "ts": 1797510490
   },
   {
    "id": "h2dcc20749b",
    "c": "Sociedad",
    "min": 2,
-   "t": "Óscar Freire, detenido por presunta agresión a su exmujer y a un hombre",
-   "l": "La Guardia Civil detuvo al exciclista Óscar Freire por presunta agresión a su expareja y a un hombre que estaba con ella. El Gobierno de Cantabria ha iniciado el procedimiento para retirarle el título de Hijo Predilecto.",
-   "x": "Según los medios, la detención se produjo en Santillana del Mar tras ver Freire por las cámaras de la vivienda que su exmujer estaba acompañada. El hombre fue operado de un corte cerca de la yugular. Freire había aceptado en abril seis meses de alejamiento tras un juicio rápido en Torrelavega. El Gobierno cántabro ha suspendido provisionalmente los efectos del reconocimiento concedido en 2001.",
+   "t": "Cantabria inicia la retirada del título de Hijo Predilecto a Óscar Freire",
+   "l": "El Gobierno de Cantabria ha iniciado el procedimiento para retirar a Óscar Freire el título de Hijo Predilecto. Lo hace tras la detención del exciclista por presunta agresión a su exmujer.",
+   "x": "Freire fue detenido el miércoles por la noche en Santillana del Mar por presuntamente agredir a su expareja y a un hombre que la acompañaba, que fue operado por un corte cerca de la yugular. El Gobierno también ha suspendido provisionalmente los efectos del reconocimiento. Los medios recuerdan que Freire había aceptado en abril seis meses de alejamiento tras un juicio rápido.",
    "e": [
-    "Detención en Santillana del Mar",
-    "El acompañante fue operado de un corte cerca de la yugular",
-    "Freire tenía un alejamiento de seis meses desde abril",
-    "Cantabria inicia la revocación del título de Hijo Predilecto de 2001"
+    "Detención de Óscar Freire el miércoles",
+    "Presunta agresión a su exmujer y a un hombre",
+    "Cantabria inicia la revocación del título de 2001",
+    "Suspensión provisional de los efectos del reconocimiento"
    ],
-   "izq": "elDiario.es subraya los antecedentes y la suspensión provisional del reconocimiento.",
-   "der": "",
-   "co": "Freire fue detenido por presunta agresión a su exmujer y a un hombre, y Cantabria inicia la retirada del título.",
+   "izq": "elDiario.es se centra en el inicio del procedimiento y en los antecedentes de condena.",
+   "der": "El Mundo y El Español destacan la detención y el alejamiento que había aceptado en abril.",
+   "co": "Todos coinciden en que Freire fue detenido por presunta agresión a su exmujer y que Cantabria inicia la retirada del título.",
    "o": [
     "eldiario",
     "20minutos",
@@ -225,158 +269,47 @@
    "ts": 1797516557
   },
   {
-   "id": "h65d838c992",
-   "c": "Economía",
-   "min": 2,
-   "t": "Bruselas congela 1.555 millones del último pago de fondos europeos a España",
-   "l": "La Comisión Europea ha autorizado 21.322 millones en fondos europeos a España, pero ha suspendido 1.555 millones por considerar incumplidos siete hitos. España tiene dos meses para presentar alegaciones.",
-   "x": "Los medios citan que entre los hitos incumplidos figura la ley de lobbies. Bruselas vigilará también la reversión de reformas vinculadas a los fondos por parte de PP y Vox, según algunos medios. Algunos medios recuerdan que el Gobierno saliente ya había perdido 824 millones por el diésel y los interinos. Si no se aportan pruebas, las subvenciones se perderán de forma definitiva.",
-   "e": [
-    "Autorizados 21.322 millones",
-    "Suspendidos 1.555 millones del último tramo",
-    "Siete hitos considerados incumplidos",
-    "Dos meses para presentar alegaciones"
-   ],
-   "izq": "elDiario.es se centra en la vigilancia de Bruselas sobre PP y Vox.",
-   "der": "El Español y Libertad Digital atribuyen el incumplimiento al Gobierno de Sánchez.",
-   "co": "Bruselas suspende 1.555 millones de fondos europeos a España por hitos incumplidos.",
-   "o": [
-    "eldiario",
-    "elespanol",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261217/bruselas-congela-millones-ultimo-pago-fondos-nextgen-incumplimientos-sanchez/1003744497597_0.html",
-    "eldiario": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-17/bruselas-suspende-1-555-millones-del-ultimo-pago-de-fondos-a-espana-por-incumplimientos-7506899/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797512494
-  },
-  {
-   "id": "h7fa51d80ee",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Trump veta la ley que buscaba forzar la publicación de archivos de Epstein",
-   "l": "El presidente de Estados Unidos, Donald Trump, ha vetado una ley que pretendía obligar a publicar más archivos del caso Epstein. La Cámara de Representantes votará este jueves para intentar anular el veto.",
-   "x": "Según los medios, la ley reforzaba los mecanismos para exigir al Departamento de Justicia la entrega de documentos, y permitía a víctimas, fiscales estatales y miembros del Congreso acudir a los tribunales. La ley había logrado apoyo mayoritario en el Congreso. El veto se produjo a pocos minutos de su entrada en vigor, según El País.",
-   "e": [
-    "Veto presidencial de Trump",
-    "La ley obligaba a entregar más archivos del caso Epstein",
-    "La Cámara de Representantes votará para anular el veto",
-    "La ley había logrado apoyo mayoritario en el Congreso"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Trump veta la ley de archivos de Epstein y el Congreso intentará anular el veto.",
-   "o": [
-    "elpais",
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/trump-veta-documentos-jeffrey-epstein-1tps_4486210/",
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261217/trump-veta-ley-obligaria-departamento-justicia-publicar-archivos-caso-epstein-ultimo-minuto/1003744497889_0.html",
-    "elpais": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html"
-   },
-   "ts": 1797517065
-  },
-  {
-   "id": "h631c2e5ea3",
-   "c": "Política",
-   "min": 1,
-   "t": "La Fundación Franco: una jueza suspende el proceso civil de extinción",
-   "l": "Una jueza civil ha paralizado el proceso para decidir si se extingue la Fundación Franco, tras la suspensión cautelar por la Audiencia Nacional del trámite del Ministerio de Cultura.",
-   "x": "Según los medios, la entidad pidió la suspensión después de que la Audiencia Nacional frenara la resolución del Ministerio de Cultura para cerrar la organización. El proceso civil depende de lo que decida antes la jurisdicción contencioso-administrativa. El auto ha sido consultado por EFE.",
-   "e": [
-    "La jueza paraliza el proceso civil de extinción",
-    "La Audiencia Nacional suspendió cautelarmente la resolución de Cultura",
-    "El proceso civil depende de la vía contencioso-administrativa"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "La jueza paraliza el proceso para extinguir la Fundación Franco tras la suspensión de la Audiencia Nacional.",
-   "o": [
-    "infolibre",
-    "lavanguardia",
-    "europapress"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/politica/jueza-debe-decidir-extincion-fundacion-francisco-franco-suspende-proceso-civil_1_2242895.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11711028/juez-paraliza-demanda-disolver-fundacion-franco-freno-audiencia-nacional.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-jueza-frena-proceso-extinguir-fundacion-franco-suspension-cautelar-resolucion-gobierno-20261217142839.html"
-   },
-   "ts": 1797514119
-  },
-  {
-   "id": "h355d42d167",
+   "id": "h092ebe8f8a",
    "c": "Sociedad",
-   "min": 1,
-   "t": "Detenido Sito Miñanco en una macrooperación en Pontevedra",
-   "l": "El narcotraficante gallego Sito Miñanco ha sido detenido en la Operación Nemiña, en la que se han incautado más de cinco toneladas de cocaína. Fue localizado por la luz de su móvil al intentar huir a nado.",
-   "x": "Según los medios, la detención se produjo en la madrugada del 5 al 6 de diciembre en A Guarda. La operación ha implicado a cerca de una treintena de personas. ABC informa de que un concejal del PP en Ribeira habría participado en la recogida de droga en tierra en otro alijo.",
+   "min": 2,
+   "t": "Adif usó balasto de 1990 en el tramo del accidente de Adamuz",
+   "l": "Adif solo renovó el 8% del balasto del tramo del accidente de Adamuz y dejó el original de 1990 en el punto del siniestro. Una juez ha dado tres días a Adif para identificar la cantera.",
+   "x": "La Guardia Civil pidió los datos de la cantera el 30 de noviembre sin obtener respuesta. Según los textos, 7.299 metros de vía conservaban la piedra de 1990 y el tramo bajo la soldadura del accidente no se sustituyó. Un testigo alertó a la juez de que Adif instaló balasto defectuoso de su cantera. La línea Madrid-Andalucía ha reabierto tras mes y medio de interrupción.",
    "e": [
-    "Detenido en la Operación Nemiña",
-    "Más de cinco toneladas de cocaína incautadas",
-    "Detención en la madrugada del 5 al 6 de diciembre",
-    "Cerca de treinta detenidos en la operación"
+    "Balasto de 1990 en el punto del accidente",
+    "Solo el 8% del tramo renovado",
+    "7.299 metros de vía con piedra de 1990",
+    "Juez da tres días a Adif para identificar la cantera"
    ],
    "izq": "",
-   "der": "",
-   "co": "Sito Miñanco fue detenido en la Operación Nemiña tras una huida en el río.",
+   "der": "El Mundo y El Español destacan el balasto original en el punto del accidente y la falta de respuesta de Adif.",
+   "co": "Todos coinciden en que Adif mantuvo balasto de 1990 en el tramo del accidente de Adamuz y que la juez le ha pedido datos.",
    "o": [
     "elespanol",
-    "abc",
-    "europapress"
+    "elmundo"
    ],
    "links": {
-    "abc": "https://www.abc.es/espana/galicia/policia-situa-concejal-ribeira-recogida-tierra-alijo-20261217124636-nt.html",
-    "europapress": "https://www.europapress.es/galicia/noticia-ultima-caida-sito-minanco-luz-encendida-movil-delato-cuando-intento-huir-nado-guarda-20261217144522.html",
-    "elespanol": "https://www.elespanol.com/treintayseis/actualidad/o-salnes/20261217/luz-movil-responsable-ultima-caida-historico-narco-gallego-sito-minanco/1003744498577_0.html"
+    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261217/juez-da-dias-adif-identificar-cantera-balasto-soldadura-iryo-adamuz/1003744498440_0.html",
+    "elmundo": "https://www.elmundo.es/andalucia/2026/12/17/6b23e091e4d4d8c0448b457c.html"
    },
-   "ts": 1797517180
-  },
-  {
-   "id": "hb79951811f",
-   "c": "Internacional",
-   "min": 1,
-   "t": "La Corte Penal Internacional pide detener a dos militares venezolanos",
-   "l": "La Corte Penal Internacional ha dictado las primeras órdenes de arresto contra dos mandos militares de Venezuela por crímenes de lesa humanidad, entre 2017 y 2020.",
-   "x": "Los medios detallan que se atribuyen posibles crímenes de encarcelamiento, tortura, violación, violencia sexual y persecución política a dos cargos de la Dirección General de Contrainteligencia Militar. La Corte afirma que formaron parte del plan del régimen para erradicar a la oposición. Venezuela ha indultado a más de 1.000 personas vinculadas al conflicto político.",
-   "e": [
-    "Primeras órdenes de arresto de la CPI contra militares venezolanos",
-    "Crímenes de lesa humanidad entre 2017 y 2020",
-    "Los acusados son Alexander Granko Arteaga e Iván Hernández Dala",
-    "Venezuela indultó a más de 1.000 personas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "La CPI pide detener a dos mandos militares venezolanos por crímenes de lesa humanidad.",
-   "o": [
-    "eldiario",
-    "elpais"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
-    "eldiario": "https://www.eldiario.es/internacional/corte-penal-internacional-pide-detener-mandos-militares-venezuela-crimenes-lesa-humanidad_1_13743522.html"
-   },
-   "ts": 1797508309
+   "ts": 1797513894
   },
   {
    "id": "h5844e18fc0",
    "c": "Sociedad",
    "min": 1,
-   "t": "Comienza la extracción del gasóleo del Med Emre en Cartagena",
-   "l": "Empieza la extracción de unas 7.000 toneladas de gasóleo del petrolero Med Emre, accidentado frente a Ibiza. La operación durará entre seis y siete días.",
-   "x": "Los medios explican que el combustible se transferirá a un buque tanque contratado por el armador. El barco está boca abajo y se necesita entrar agua para nivelarlo. Hay barreras anticontaminación y los trabajos nocturnos están restringidos. La extracción es complicada porque el petrolero no se enderezará hasta sacar el cargamento de sus 16 tanques.",
+   "t": "Comienza la extracción de 7.000 toneladas de gasóleo del Med Emre en Ibiza",
+   "l": "Ha empezado la extracción del gasóleo que transportaba el buque Med Emre, accidentado frente a Ibiza. Se transferirán 7.000 toneladas a un buque tanque y la operación durará entre seis y siete días.",
+   "x": "El barco se accidentó frente a las costas de Ibiza y ahora está en el puerto de Cartagena. El trasvase se hará de forma secuencial para evitar que el carguero pierda estabilidad, con barreras anticontaminación y sin trabajos nocturnos. Los expertos han planteado perforar el casco en frío para bombear el combustible. Un medio alerta de una mancha de residuo oleoso en el puerto.",
    "e": [
-    "Unas 7.000 toneladas de gasóleo",
-    "Duración de seis o siete días",
-    "Trasvase a un buque tanque contratado por el armador",
-    "Barreras anticontaminación y restricción de trabajos nocturnos"
+    "7.000 toneladas de gasóleo",
+    "Operación de 6 o 7 días",
+    "Trasvase a un buque tanque",
+    "Barreras anticontaminación y sin trabajos nocturnos"
    ],
    "izq": "",
    "der": "",
-   "co": "La extracción de 7.000 toneladas de gasóleo del Med Emre comienza en el puerto de Cartagena.",
+   "co": "Todos coinciden en que la extracción de 7.000 toneladas de gasóleo del Med Emre ha empezado y durará entre seis y siete días.",
    "o": [
     "20minutos",
     "elconfidencial",
@@ -392,47 +325,50 @@
    "ts": 1797515562
   },
   {
-   "id": "h5b48df9cbb",
-   "c": "Cultura",
+   "id": "h27427c827b",
+   "c": "Mundo online",
    "min": 1,
-   "t": "'Vivienda', palabra del año 2026 según la FundéuRAE",
-   "l": "La FundéuRAE ha elegido 'vivienda' como palabra del año 2026. La fundación considera que el término remite a un problema global que ha sido protagonista de la actualidad.",
-   "x": "Según los medios, la elección se basa en que el término ha sido protagonista indiscutible de la actualidad. Entre las finalistas están algoritmo, aura, cayuco, ciberataque, eclipse, elecciones, geopolítica, guerra híbrida, humano, migrante y transparencia.",
+   "t": "La UE multa a TikTok con 1.900 millones por su diseño adictivo",
+   "l": "La Comisión Europea ha impuesto a TikTok la mayor multa de su historia por incumplir la Ley de Servicios Digitales. Bruselas considera que el diseño adictivo de la aplicación perjudica a los menores.",
+   "x": "La Comisión acusa a la plataforma china de no adoptar medidas razonables para mitigar los riesgos de su diseño, con el scroll infinito y la reproducción automática. La vicepresidenta Henna Virkkunen lamentó que los menores puedan acceder las 24 horas. TikTok anuncia que no está de acuerdo en absoluto y que iniciará una guerra judicial. Un día después, la UE aprobó el 22º paquete de sanciones contra Rusia.",
    "e": [
-    "Palabra del año 2026: 'vivienda'",
-    "Once palabras finalistas",
-    "La fundación la vincula a un problema global"
+    "Multa de 1.900 millones de euros",
+    "Incumplimiento de la Ley de Servicios Digitales",
+    "Scroll infinito y reproducción automática",
+    "TikTok anuncia recurso judicial"
    ],
-   "izq": "",
-   "der": "",
-   "co": "La FundéuRAE elige 'vivienda' como palabra del año 2026.",
+   "izq": "El País recoge la comparación de Virkkunen con una tragaperras.",
+   "der": "El Mundo destaca la promesa de TikTok de iniciar una guerra judicial.",
+   "co": "Todos coinciden en que Bruselas multa a TikTok con 1.900 millones por su diseño adictivo y que la empresa no lo acepta.",
    "o": [
-    "elespanol",
+    "eldiario",
+    "elpais",
     "elmundo",
-    "abc"
+    "libertaddigital"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/el-cultural/letras/20261217/vivienda-palabra-ano-fundeurae/1003744497985_0.html",
-    "elmundo": "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html",
-    "abc": "https://www.abc.es/cultura/aura-migrante-guerra-hibrida-vivienda-palabra-ano-20261217111603-nt.html"
+    "eldiario": "https://www.eldiario.es/tecnologia/bruselas-impone-multa-record-1-900-millones-tiktok-impacto-perjudicial-diseno-adictivo_1_13741506.html",
+    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-17/la-ue-impone-una-multa-record-a-tiktok-por-atentar-contra-el-bienestar-de-los-europeos-7506898/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elpais": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html"
    },
-   "ts": 1797513766
+   "ts": 1797516175
   },
   {
    "id": "h4144a7aa4c",
    "c": "Ciencia",
    "min": 1,
-   "t": "Un neandertal extraía la carne de sus difuntos sin practicar canibalismo",
-   "l": "Un descubrimiento realizado en Francia revela que los neandertales extraían carne de sus difuntos hace 57.000 años. Según los investigadores, la práctica no tenía relación con el canibalismo.",
-   "x": "La Vanguardia explica que el hallazgo se ha hecho en Francia y describe una práctica alejada del consumo de los congéneres. El texto disponible no ofrece más detalles sobre el método ni sobre otros yacimientos.",
+   "t": "El neandertal desollaba a sus difuntos, según una investigación en Francia",
+   "l": "Una investigación realizada en Francia revela que los neandertales desollaban a sus difuntos, y no lo hacían para comérselos. La práctica se data hace unos 57.000 años.",
+   "x": "El descubrimiento se ha realizado en yacimientos franceses y apunta a una práctica alejada del consumo de los congéneres. La noticia la recoge La Vanguardia como hallazgo sobre el comportamiento de estos homínidos. Los textos no aportan más datos sobre el método ni sobre otros yacimientos.",
    "e": [
     "Hallazgo realizado en Francia",
-    "Práctica datada hace 57.000 años",
-    "No se trataba de canibalismo según la investigación"
+    "Práctica hace unos 57.000 años",
+    "Uso no alimentario de los cuerpos"
    ],
    "izq": "",
    "der": "",
-   "co": "Los neandertales extraían carne de sus difuntos sin relación con el canibalismo.",
+   "co": "",
    "o": [
     "lavanguardia"
    ],
@@ -442,46 +378,72 @@
    "ts": 1797512797
   },
   {
-   "id": "h99a2633cae",
-   "c": "Deportes",
+   "id": "hfeb7440c1b",
+   "c": "Cultura",
    "min": 1,
-   "t": "Asencio se rompe de nuevo la tibia y vuelve a ser operado",
-   "l": "El central del Real Madrid, Asencio, ha sufrido una recaída de la fisura de tibia de la que fue operado en octubre. Podría permanecer de baja hasta febrero.",
-   "x": "MARCA y AS coinciden en la recaída y en la nueva operación, realizada por el doctor Leyes según MARCA. La lesión es la misma que motivó la intervención de octubre. La baja podría prolongarse hasta febrero, según AS.",
+   "t": "El Senado de Filipinas y la obra del homenaje a la Generación del 27 en Valladolid",
+   "l": "El Ayuntamiento de Valladolid propone un homenaje despolitizado a la Generación del 27. La concejala de Cultura, Irene Carvajal (Vox), pide que no sea un territorio ideológico.",
+   "x": "El texto recuerda que la mayoría de los miembros de la Generación del 27 fueron represaliados por sus ideas. La concejala destaca la gran amistad que unía a los artistas. La propuesta ha generado debate por su enfoque. El artículo no aporta más detalles sobre el formato del homenaje.",
    "e": [
-    "Recaída de la fisura de tibia",
-    "Operado de nuevo por el doctor Leyes",
-    "Operado previamente en octubre",
-    "Baja que podría llegar a febrero"
+    "Homenaje a la Generación del 27 en Valladolid",
+    "Propuesta de la concejala Irene Carvajal (Vox)",
+    "La mayoría de sus miembros fueron represaliados"
    ],
    "izq": "",
    "der": "",
-   "co": "Asencio vuelve a romperse la tibia y es operado de nuevo.",
+   "co": "",
    "o": [
+    "elpais"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/espana/2026-12-17/valladolid-propone-un-homenaje-despolitizado-a-la-generacion-del-27-pese-a-que-la-mayoria-de-sus-miembros-fueron-represaliados-por-sus-ideas.html"
+   },
+   "ts": 1797506212
+  },
+  {
+   "id": "h0d8270afa2",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Asencio recae de la fisura de tibia y vuelve a pasar por el quirófano",
+   "l": "El defensor del Real Madrid Raúl Asencio ha sufrido una recaída de la fisura de tibia y ha sido operado de nuevo. La intervención la ha practicado el doctor Manuel Leyes.",
+   "x": "La recaída afecta a la fisura de tibia de la que fue operado en octubre. Según AS, el jugador podría permanecer de baja hasta febrero. El club sigue las indicaciones de sus servicios médicos. Los medios coinciden en que la operación se ha realizado bajo la supervisión del conjunto blanco.",
+   "e": [
+    "Recaída de la fisura de tibia",
+    "Nueva operación a cargo del doctor Manuel Leyes",
+    "Operado en octubre de la misma lesión",
+    "Podría estar de baja hasta febrero"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Asencio recae de la fisura de tibia y ha sido operado de nuevo.",
+   "o": [
+    "20minutos",
     "marca",
     "as"
    ],
    "links": {
     "marca": "https://www.marca.com/futbol/real-madrid/2026/12/17/asencio-vuelve-fracturar-tibia.html",
-    "as": "https://as.com/futbol/primera/nueva-recaida-de-asencio-f202612-n/"
+    "as": "https://as.com/futbol/primera/nueva-recaida-de-asencio-f202612-n/",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/raul-asencio-recae-fisura-tibia-vuelve-pasar-por-quirofano_7074855_0.html"
    },
-   "ts": 1797514871
+   "ts": 1797518279
   },
   {
    "id": "h0432b4492d",
    "c": "Deportes",
    "min": 1,
-   "t": "Mourinho convoca a Vinicius y deja fuera a su guardia pretoriana para la Copa",
-   "l": "El Real Madrid jugará su primera ronda de Copa del Rey contra el Real Ávila. Mourinho ha convocado a Vinicius y ha dejado fuera a parte de sus jugadores habituales.",
-   "x": "MARCA informa de la lista para la Copa y de la convocatoria de Naasei, central del Castilla. AS señala que Mourinho cierra la puerta a una salida de Thiago y que será titular en la Copa. El partido se juega contra el Ávila en la primera ronda.",
+   "t": "Real Madrid y Ávila: Mourinho apuesta por Vinicius en la Copa del Rey",
+   "l": "El Real Madrid disputa la primera ronda de la Copa del Rey contra el Real Ávila. Mourinho ha convocado a Vinicius y deja fuera a parte de su guardia pretoriana.",
+   "x": "MARCA informa de la convocatoria y de la lista de Mourinho, que incluye al central ghanés del Castilla Naasei. AS indica que Thiago Pereira se alineará con el club y que será titular en Copa, afrontándolo como punto de inflexión. Según Movistar Plus, el partido se podrá ver en su plan de promoción.",
    "e": [
-    "Primera ronda de Copa del Rey contra el Real Ávila",
-    "Vinicius convocado",
-    "Thiago no saldrá según Mourinho, según AS"
+    "Primera ronda de la Copa del Rey",
+    "Rival: Real Ávila",
+    "Vinicius convocado por Mourinho",
+    "Naasei incluido en la lista"
    ],
    "izq": "",
    "der": "",
-   "co": "El Real Madrid juega la primera ronda de Copa contra el Real Ávila con Mourinho al frente.",
+   "co": "Todos coinciden en que el Real Madrid debuta en la Copa del Rey contra el Ávila.",
    "o": [
     "marca",
     "as"
@@ -493,29 +455,34 @@
    "ts": 1797505818
   },
   {
-   "id": "h8760bbae81",
+   "id": "h552f11d8e7",
    "c": "Deportes",
    "min": 1,
-   "t": "Visma y Lease a Bike perfilan su plan para 2027 con Vingegaard en el Tour",
-   "l": "El equipo Visma, ahora Lease a Bike, reparte a sus figuras entre las grandes vueltas de 2027. Vingegaard volverá a desafiar a Pogacar en el Tour como líder.",
-   "x": "MARCA detalla el reparto: Vingegaard al Tour, Jorgenson al Giro y Van Aert a La Vuelta. AS recoge el anuncio del calendario en el día de medios celebrado en La Nucía. Vingegaard se centrará en el Tour.",
+   "t": "Entran a robar en la casa de Koundé en Sitges por tercera vez",
+   "l": "Dos ladrones han entrado a robar en la casa del futbolista del Barça Jules Koundé en Sitges. Es el tercer robo que sufre el defensor francés, según los textos.",
+   "x": "Los asaltantes sortearon la seguridad privada de la vivienda aprovechando que el jugador disputaba un partido de Liga. Los Mossos d'Esquadra investigan lo sucedido y huyeron con varias pertenencias. La Vanguardia adelantó la noticia de un nuevo robo en su domicilio.",
    "e": [
-    "Vingegaard al Tour de 2027",
-    "Jorgenson al Giro",
-    "Van Aert a La Vuelta"
+    "Robo en la casa de Koundé en Sitges",
+    "Tercer asalto según Libertad Digital",
+    "Los asaltantes burlaron la seguridad privada",
+    "Investigación de los Mossos d'Esquadra"
    ],
    "izq": "",
    "der": "",
-   "co": "Vingegaard será el líder del equipo en el Tour de 2027.",
+   "co": "Todos coinciden en que dos ladrones entraron en la casa de Koundé en Sitges mientras no estaba.",
    "o": [
+    "abc",
+    "libertaddigital",
     "marca",
     "as"
    ],
    "links": {
-    "marca": "https://www.marca.com/ciclismo/2026/12/17/visma-dibuja-plan-2027-vingegaard-tour-jorgenson-giro-aert-lavuelta.html",
-    "as": "https://as.com/ciclismo/mas_ciclismo/vingegaard-volvera-a-desafiar-a-pogacar-en-el-tour-como-lider-del-lease-a-bike-f202612-n/"
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/17/asaltan-tercera-vez-casa-kounde-pese-contar-seguridad-permanente.html",
+    "as": "https://as.com/futbol/primera/nuevo-robo-en-la-casa-de-kounde-f202612-n/",
+    "abc": "https://www.abc.es/espana/cataluna/entran-robar-casa-futbolista-barca-jules-kounde-20261217153602-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-17/tercer-robo-a-kounde-asaltan-su-casa-en-sitges-burlando-la-seguridad-privada-7506944/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797512719
+   "ts": 1797518368
   }
  ]
 }
