@@ -1,22 +1,227 @@
 {
- "actualizado": "2026-12-17T18:40:19+00:00",
+ "actualizado": "2026-12-17T18:55:13+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
+   "id": "h1ac3ba19fe",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "La Agencia Tributaria detecta consultas masivas no autorizadas a datos de contribuyentes",
+   "l": "La Agencia Tributaria ha reconocido consultas masivas no autorizadas en su web entre el 4 y el 9 de diciembre, por las que se accedió a nombres y apellidos a partir del NIF. Hacienda alerta de posibles estafas por correo y SMS.",
+   "x": "Según el Ministerio de Hacienda, los accesos se produjeron a través del sistema de ayuda a la presentación del formulario del modelo 289. Los medios coinciden en que la información obtenida se limita a la identidad asociada al NIF, sin acceso a declaraciones, cuentas bancarias ni contraseñas. Varias noticias recuerdan que se suman a otras brechas recientes en empresas como Aena, SEUR, Redsys o LaLiga. Hacienda advierte del posible uso de esos datos para estafas mediante correos y SMS fraudulentos.",
+   "e": [
+    "Accesos entre el 4 y el 9 de diciembre",
+    "Consultas masivas a partir del NIF",
+    "Datos expuestos: nombre y apellidos",
+    "Sin acceso a declaraciones, cuentas ni contraseñas",
+    "Riesgo de estafas por correo y SMS"
+   ],
+   "izq": "infoLibre y elDiario.es y El País se centran en el alcance del acceso y en la alerta de estafas, recogiendo que Hacienda admite consultas masivas no autorizadas.",
+   "der": "El Confidencial, El Mundo, Libertad Digital y El Español destacan que los datos expuestos se limitan a nombres y apellidos, sin declaraciones ni cuentas.",
+   "co": "Hacienda reconoce consultas masivas no autorizadas entre el 4 y el 9 de diciembre, con acceso a nombres y apellidos a partir del NIF.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261217/11711240/agencia-tributaria-sufrio-hackeo-nombres-apellidos-partir-nif-robados.html",
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261217/hackeo-agencia-tributaria-roban-nombres-apellidos-ciudadanos-mediante-consultas-masivas-no-autorizadas/1003744498919_0.html",
+    "eldiario": "https://www.eldiario.es/economia/agencia-tributaria-reconoce-acceso-masivo-no-autorizado-datos-personales-web_1_13744963.html",
+    "elpais": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hackeo-agencia-tributaria-roban-forma-masiva-nombres-apellidos-contribuyentes_7074979_0.html",
+    "infolibre": "https://www.infolibre.es/politica/agencia-tributaria-sufre-acceso-masivo-no-autorizado-datos-personales-alerta-posibles-estafas_1_2242928.html",
+    "europapress": "https://www.europapress.es/economia/fiscal-00347/noticia-agencia-tributaria-detecta-consultas-masivas-no-autorizadas-nombres-apellidos-sede-electronica-20261217185057.html",
+    "abc": "https://www.abc.es/economia/agencia-tributaria-admite-acceso-autorizado-plataforma-obtener-20261217183412-nt.html",
+    "theobjective": "https://theobjective.com/tecnologia/2026-12-17/agencia-tributaria-consultas-masivas/",
+    "elmundo": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/17/6b241d1de4d4d8920c8b457f.html",
+    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-17/la-agencia-tributaria-sufre-un-incidente-de-seguridad-que-dejo-al-descubierto-nombres-de-contribuyentes-7507115/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797532931
+  },
+  {
+   "id": "h2e0ad3d555",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Bruselas multa a TikTok con 1.910 millones de euros por su diseño adictivo",
+   "l": "La Comisión Europea ha multado a TikTok con 1.910 millones de euros por incumplir la Ley de Servicios Digitales. Bruselas considera que la plataforma no evaluó ni mitigó el impacto de su diseño adictivo.",
+   "x": "La Comisión concluyó que funciones como el desplazamiento infinito y la reproducción automática afectan al bienestar de los usuarios, en particular de menores y adultos vulnerables. Según El Mundo, la Comisión señala que el uso excesivo se fomenta por estas funciones y que los menores pueden acceder las 24 horas. La compañía ha anunciado que no está de acuerdo y que recurrirá judicialmente.",
+   "e": [
+    "Multa de 1.910 millones de euros",
+    "Incumple la Ley de Servicios Digitales (DSA)",
+    "Afecta a menores y adultos vulnerables",
+    "Funciones citadas: scroll infinito y reproducción automática",
+    "TikTok anuncia que recurrirá"
+   ],
+   "izq": "infoLibre se limita a describir la multa y el incumplimiento de la DSA sin más valoraciones.",
+   "der": "El Mundo subraya la comparación con las tragaperras y la promesa de guerra judicial de la compañía.",
+   "co": "La Comisión Europea multa a TikTok por incumplir la DSA al no mitigar el impacto de su diseño adictivo.",
+   "o": [
+    "infolibre",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+    "infolibre": "https://www.infolibre.es/economia-y-sociedad/bruselas-sanciona-tiktok-multa-record-1-910-millones-euros-diseno-adictivo_1_2242926.html"
+   },
+   "ts": 1797529010
+  },
+  {
+   "id": "h2a7e55bd36",
+   "c": "Internacional",
+   "min": 2,
+   "t": "La Cámara de Representantes de EEUU anula el veto de Trump a la ley Epstein",
+   "l": "La Cámara de Representantes de Estados Unidos ha revocado el veto de Trump a la ley de transparencia sobre el caso Epstein. Es la primera vez que la Cámara anula un veto del presidente en su segundo mandato.",
+   "x": "La ley busca obligar al Departamento de Justicia a publicar más documentos sobre el caso del financiero fallecido. El Mundo señala que la votación fue de 415 votos a 5 y que el presidente queda aislado incluso entre sus aliados. Según varios medios, el texto deberá superar ahora una votación en el Senado, que se espera que siga el mismo camino. Los republicanos se preparan para perder el control del Congreso en enero tras las elecciones de noviembre.",
+   "e": [
+    "Votación de 415 a 5 según El Mundo",
+    "Primera revocación de un veto de Trump en su segundo mandato",
+    "La ley obliga a publicar más documentos del caso Epstein",
+    "Debe pasar ahora por el Senado"
+   ],
+   "izq": "elDiario.es y El País destacan el reproche político a Trump y la presión de los legisladores sobre los documentos.",
+   "der": "El Confidencial y La Razón señalan la mayoría histórica y el apoyo de aliados republicanos como Mike Johnson.",
+   "co": "La Cámara de Representantes anula el veto de Trump a la ley de transparencia sobre los archivos Epstein.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "larazon"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/trump-veta-documentos-jeffrey-epstein-1tps_4486210/",
+    "elpais": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261217/camara-representantes-eeuu-revoca-veto-trump-publicacion-total-archivos-epstein/1003744498764_0.html",
+    "eldiario": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html",
+    "larazon": "https://www.larazon.es/internacional/camara-representantes-revoca-veto-trump-archivos-epstein-mayoria-historica_202612176b24244fe379b114e4df844f.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html"
+   },
+   "ts": 1797532966
+  },
+  {
+   "id": "h0cb638aaec",
+   "c": "Economía",
+   "min": 2,
+   "t": "El BCE sube los tipos de interés al 2,75% por el impacto de la guerra de Irán",
+   "l": "El Banco Central Europeo ha subido 25 puntos básicos los tipos de interés, hasta el 2,75%, su tercera subida del año. La decisión responde al repunte de la inflación derivado de la guerra de Irán.",
+   "x": "Según El Español, la de este jueves es la tercera subida del año y el mercado aún espera un último incremento en marzo de 2027. La institución coloca los tipos en un terreno ligeramente restrictivo, según elDiario.es, y el Confidencial señala que anticipa una crisis inflacionista más larga. El cambio supone que los tipos no alcanzaban ese nivel desde enero de 2025, según ABC. Pablo Hernández de Cos estrena así la presidencia del BCE.",
+   "e": [
+    "Subida de 25 puntos básicos hasta el 2,75%",
+    "Tercera subida del año",
+    "Tasa de refinanciación al 2,90%",
+    "Causa principal: presión de la energía y la guerra de Irán",
+    "Hernández de Cos estrena presidencia"
+   ],
+   "izq": "elDiario.es hace hincapié en el terreno restrictivo y el posible efecto sobre la economía.",
+   "der": "El Confidencial y El Mundo subrayan la anticipación de una crisis inflacionista y el temor a que la energía se traslade a la economía.",
+   "co": "El BCE sube los tipos al 2,75% por el repunte de la inflación ligado a la guerra de Irán.",
+   "o": [
+    "eldiario",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/economia/bce-cierra-2026-subida-tipos-2-75-impacto-precios-guerra-iran_1_13742841.html",
+    "elespanol": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261217/bce-sube-tipos-interes-tercera-vez-ano-repunte-inflacion-guerra-iran/1003744497971_0.html",
+    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-eleva-tasa-deposito-275-tercera-subida-tipos-va-ano-20261217141821.html",
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-17/bce-sube-tipos-interes-sienta-bases-nuevos-incrementos_4486698/",
+    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
+    "abc": "https://www.abc.es/economia/cuentas-corrientes/bce-sube-tipos-interes-275-afecta-hipoteca-20261217144702-nt.html"
+   },
+   "ts": 1797531942
+  },
+  {
+   "id": "h7baae95b6f",
+   "c": "Economía",
+   "min": 2,
+   "t": "Acciona absorberá su filial de energía por debajo del precio de su salida a Bolsa",
+   "l": "Acciona ha anunciado la absorción de su filial de energía renovable, Acciona Energía, con una valoración de unos 6.400 millones de euros. La cifra queda un 26% por debajo de su salida a Bolsa.",
+   "x": "Según elDiario.es, la ecuación de canje valora el 100% de la división en unos 6.400 millones, frente a los hasta 10.000 millones que el grupo intentó obtener al sondear su venta a fondos. El País señala que la matriz había pedido a los fondos una valoración superior a los 26,7 euros de la OPV de hace cinco años. El Mundo precisa que Acciona ya controla el 91% de la filial y prevé completar la fusión en abril de 2027.",
+   "e": [
+    "Valoración de unos 6.400 millones de euros",
+    "Un 26% por debajo de la salida a Bolsa",
+    "Acciona controla el 91% de la filial",
+    "Fusión prevista para abril de 2027",
+    "Venta a fondos intentada sin éxito, hasta 10.000 millones"
+   ],
+   "izq": "elDiario.es y El País centran la noticia en el fracaso de la venta a fondos y la valoración inferior a la OPV.",
+   "der": "El Mundo destaca el canje de 0,1067 acciones propias por cada título de la filial.",
+   "co": "Acciona absorbe su filial de energía renovable con una valoración de unos 6.400 millones, muy por debajo de la OPV.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/17/6b23f60be4d4d888188b45c9.html",
+    "eldiario": "https://www.eldiario.es/economia/acciona-absorbera-filial-energia-precio-26-debajo-precio-salida-bolsa_1_13744559.html",
+    "elpais": "https://cincodias.elpais.com/companias/2026-12-17/acciona-absorbe-su-filial-de-renovables-por-debajo-del-precio-de-la-salida-a-bolsa.html"
+   },
+   "ts": 1797527760
+  },
+  {
+   "id": "h4003b04cf9",
+   "c": "Política",
+   "min": 2,
+   "t": "La UDEF registra la sede de Vox en una investigación por presunto fraude a la UE",
+   "l": "Agentes de la UDEF han permanecido unas ocho horas en la sede nacional de Vox en Madrid. La actuación forma parte de una investigación de la Fiscalía Europea por un presunto fraude al presupuesto de la UE.",
+   "x": "La investigación se centra en el eurodiputado Jorge Buxadé, líder de la delegación de Vox en Bruselas, según varios medios. La Fiscalía Europea pidió al Parlamento Europeo levantar su inmunidad. Los delitos investigados incluyen fraude contra el presupuesto de la UE, malversación de fondos y falsedad documental en la contratación de asistentes. Europa Press recoge que dirigentes de Vox han cerrado filas con Buxadé y han criticado a la UDEF.",
+   "e": [
+    "Ocho horas de intervención según El Mundo y infoLibre",
+    "Investigación de la Fiscalía Europea",
+    "Delitos: fraude a la UE, malversación y falsedad documental",
+    "Afectado: Jorge Buxadé",
+    "Vox respalda a Buxadé"
+   ],
+   "izq": "infoLibre resalta la duración de la actuación y el envío de cinco policías al cuartel de Vox.",
+   "der": "El Mundo y Libertad Digital subrayan el posible caso Le Pen y el impacto en la negociación del futuro gobierno.",
+   "co": "La UDEF entra en la sede de Vox por una investigación de la Fiscalía Europea sobre presunto fraude a fondos de la UE.",
+   "o": [
+    "infolibre",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-acude-sede-vox-pedir-investigar-buxade-20261217092023.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html",
+    "infolibre": "https://www.infolibre.es/politica/fiscalia-europea-acude-sede-vox-presunto-fraude-presupuesto-ue_1_2242889.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
+    "abc": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html"
+   },
+   "ts": 1797531374
+  },
+  {
    "id": "h02d484b159",
    "c": "Política",
-   "min": 1,
-   "t": "PP y Vox salen de Moncloa tras la primera reunión técnica del traspaso de poderes",
-   "l": "El equipo del Gobierno en funciones, PP y Vox se reunieron 80 minutos en Moncloa para preparar el traspaso de poderes. Acordaron nuevas reuniones técnicas el próximo martes sobre economía y política exterior.",
-   "x": "La reunión transcurrió en un clima de cordialidad y productividad, según las partes. El PP reprocha que sigue sin recibir la información prometida, mientras el Gobierno en funciones prepara dosieres sobre expedientes abiertos y un documento que responderá a 93 peticiones. PP y Vox han pedido expresamente que no se conceda un indulto al exfiscal general Álvaro García Ortiz, y el ministro Félix Bolaños no ha querido comprometerse a no hacerlo.",
+   "min": 2,
+   "t": "Gobierno, PP y Vox acuerdan nuevas reuniones técnicas para el traspaso de poderes",
+   "l": "Las reuniones de traspaso entre el Gobierno en funciones, el PP y Vox han terminado con la convocatoria de citas técnicas sobre economía y política exterior. PP y Vox reclaman más información.",
+   "x": "La primera reunión en Moncloa duró unos 80 minutos, según ABC, y todas las partes hablaron de un clima cordial. El PP y Vox han pedido que el Gobierno no conceda un indulto al exfiscal general Álvaro García Ortiz, sin que el ministro Félix Bolaños se comprometa a ello, según Europa Press. La próxima semana habrá reuniones técnicas, y el Gobierno prepara dosieres sobre expedientes abiertos, según El Mundo.",
    "e": [
-    "Reunión de 80 minutos en Moncloa",
-    "Próxima cita técnica el martes sobre economía y política exterior",
-    "PP y Vox piden que no haya indulto a García Ortiz"
+    "Reunión de unos 80 minutos en Moncloa",
+    "Próxima reunión técnica el martes",
+    "Temas: economía y política exterior",
+    "PP y Vox piden que no haya indulto a García Ortiz",
+    "Gobierno prepara dosieres y un documento con 93 peticiones"
    ],
-   "izq": "El País solo recoge el emplazamiento a nuevas reuniones y la petición del PP de no indultar al exfiscal.",
-   "der": "Los medios de derecha destacan la información prometida que no llega y las dudas sobre un indulto a García Ortiz.",
-   "co": "La reunión fue cordial, duró unos 80 minutos y se acordaron nuevas reuniones técnicas.",
+   "izq": "",
+   "der": "El Español y Libertad Digital destacan que PP y Vox salen sin la información prometida y con dudas sobre el indulto.",
+   "co": "Las partes acuerdan nuevas reuniones técnicas sobre economía y política exterior para el traspaso de poderes.",
    "o": [
     "elpais",
     "20minutos",
@@ -39,306 +244,25 @@
     "elpais": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
     "abc": "https://www.abc.es/espana/pp-reprocha-moncloa-siguen-recibir-informacion-prometida-20261217182355-nt.html"
    },
-   "ts": 1797532390
-  },
-  {
-   "id": "h0cb638aaec",
-   "c": "Economía",
-   "min": 1,
-   "t": "El BCE sube los tipos de interés al 2,75%, su tercera subida del año",
-   "l": "El Banco Central Europeo eleva 25 puntos básicos su tasa de depósito hasta el 2,75%. Es la tercera subida de 2026 y responde al repunte de la inflación por la guerra en Irán.",
-   "x": "La institución sitúa los tipos en terreno ligeramente restrictivo y reconoce que aún no hay efectos indirectos claros sobre la inflación. Aumenta sus previsiones de inflación para el próximo año. Es la última reunión de Christine Lagarde antes de su relevo por Pablo Hernández de Cos, que llega a la presidencia en marzo de 2027. Los medios señalan que el encarecimiento de la energía podría trasladarse al conjunto de la economía.",
-   "e": [
-    "Tasa de depósito en el 2,75%",
-    "Tercera subida de tipos en 2026",
-    "Repunte de la inflación ligado a la guerra en Irán"
-   ],
-   "izq": "El País subraya que Lagarde deja en el aire nuevas alzas en 2027 por las previsiones de inflación.",
-   "der": "El Confidencial y El Mundo destacan el temor a que la energía encarezca toda la economía.",
-   "co": "El BCE sube 25 puntos básicos los tipos hasta el 2,75% por el repunte de la inflación.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/economia/bce-cierra-2026-subida-tipos-2-75-impacto-precios-guerra-iran_1_13742841.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/bancos-centrales/20261217/bce-sube-tipos-interes-tercera-vez-ano-repunte-inflacion-guerra-iran/1003744497971_0.html",
-    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-eleva-tasa-deposito-275-tercera-subida-tipos-va-ano-20261217141821.html",
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-17/bce-sube-tipos-interes-sienta-bases-nuevos-incrementos_4486698/",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
-    "elpais": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/lagarde-pide-cos-descanse-presidencia-bce_7074893_0.html",
-    "abc": "https://www.abc.es/economia/cuentas-corrientes/bce-sube-tipos-interes-275-afecta-hipoteca-20261217144702-nt.html"
-   },
-   "ts": 1797531942
-  },
-  {
-   "id": "h1ac3ba19fe",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La Agencia Tributaria confirma consultas masivas no autorizadas con nombres y NIF",
-   "l": "Hacienda admite que se realizaron consultas masivas no autorizadas en su web entre el 4 y el 9 de diciembre. Se accedió a nombres y apellidos a partir del NIF, sin afectar a declaraciones ni cuentas bancarias.",
-   "x": "Las consultas se hicieron a través del sistema de ayuda a la presentación del modelo 289. Según Hacienda, los datos obtenidos no permiten identificarse ni hacer trámites en nombre de otra persona. El organismo alerta de que esos datos podrían usarse para estafas por correo electrónico o SMS fraudulentos. Algunos medios señalan que los NIF usados podrían haber sido sustraídos.",
-   "e": [
-    "Consultas entre el 4 y el 9 de diciembre",
-    "Se accedió a nombres y apellidos a partir del NIF",
-    "Hacienda alerta de posibles estafas por SMS y correo"
-   ],
-   "izq": "infoLibre y elDiario.es insisten en la brecha de datos personales y en el riesgo de estafas.",
-   "der": "Los medios de derecha subrayan que no se tocaron declaraciones, cuentas bancarias ni contraseñas.",
-   "co": "Hubo consultas masivas no autorizadas que dieron acceso a nombres y apellidos a partir del NIF.",
-   "o": [
-    "infolibre",
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261217/11711240/agencia-tributaria-sufrio-hackeo-nombres-apellidos-partir-nif-robados.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261217/hackeo-agencia-tributaria-roban-nombres-apellidos-ciudadanos-mediante-consultas-masivas-no-autorizadas/1003744498919_0.html",
-    "eldiario": "https://www.eldiario.es/economia/agencia-tributaria-reconoce-acceso-masivo-no-autorizado-datos-personales-web_1_13744963.html",
-    "elpais": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hackeo-agencia-tributaria-roban-forma-masiva-nombres-apellidos-contribuyentes_7074979_0.html",
-    "infolibre": "https://www.infolibre.es/politica/agencia-tributaria-sufre-acceso-masivo-no-autorizado-datos-personales-alerta-posibles-estafas_1_2242928.html",
-    "europapress": "https://www.europapress.es/economia/fiscal-00347/noticia-agencia-tributaria-detecta-consultas-masivas-no-autorizadas-nombres-apellidos-sede-electronica-20261217185057.html",
-    "abc": "https://www.abc.es/economia/agencia-tributaria-admite-acceso-autorizado-plataforma-obtener-20261217183412-nt.html",
-    "theobjective": "https://theobjective.com/tecnologia/2026-12-17/agencia-tributaria-consultas-masivas/",
-    "elmundo": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/17/6b241d1de4d4d8920c8b457f.html"
-   },
-   "ts": 1797531381
-  },
-  {
-   "id": "h2a7e55bd36",
-   "c": "Internacional",
-   "min": 1,
-   "t": "La Cámara de Representantes de EEUU anula el veto de Trump a la ley Epstein",
-   "l": "La Cámara de Representantes revoca por primera vez en el segundo mandato de Trump uno de sus vetos. La votación respalda el proyecto de ley de transparencia sobre los archivos del caso Epstein.",
-   "x": "La Cámara aprobó la revocación con 415 votos a favor, cinco en contra y diez abstenciones. Para que el texto se convierta en ley debe superar ahora una votación en el Senado con mayoría de dos tercios. El proyecto busca obligar al Departamento de Justicia a publicar más documentos sobre el financiero fallecido. Los republicanos se preparan para perder el control del Congreso a partir de enero.",
-   "e": [
-    "415 votos a favor, 5 en contra y 10 abstenciones",
-    "Primera revocación de un veto de Trump en su segundo mandato",
-    "El Senado debe votar después con dos tercios"
-   ],
-   "izq": "elDiario.es y El País destacan la reprimenda política al presidente y su dificultad para divulgar documentos.",
-   "der": "El Confidencial, El Español y El Mundo señalan la mayoría abrumadora y el apoyo republicano como Mike Johnson.",
-   "co": "La Cámara revoca el veto de Trump y el texto pasa ahora al Senado.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "larazon"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261217/camara-representantes-eeuu-revoca-veto-trump-publicacion-total-archivos-epstein/1003744498764_0.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html",
-    "eldiario": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/camara-de-represerntantes-anula-veto-trump-a-ley-archivos-epstein_4486897/",
-    "larazon": "https://www.larazon.es/internacional/camara-representantes-revoca-veto-trump-archivos-epstein-mayoria-historica_202612176b24244fe379b114e4df844f.html"
-   },
-   "ts": 1797530703
-  },
-  {
-   "id": "h2e0ad3d555",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Bruselas multa a TikTok con 1.910 millones por su diseño adictivo",
-   "l": "La Comisión Europea sanciona a TikTok con 1.910 millones de euros por incumplir la Ley de Servicios Digitales. Considera que su diseño adictivo afecta al bienestar de los usuarios, especialmente menores.",
-   "x": "El Ejecutivo comunitario concluyó que funciones como el scroll infinito y la reproducción automática fomentan un uso excesivo de la aplicación. TikTok no evaluó ni mitigó ese impacto. La compañía anuncia que recurrirá la decisión y afirma no estar de acuerdo en absoluto. Los medios recuerdan que los menores pueden acceder a la aplicación a cualquier hora.",
-   "e": [
-    "Multa de 1.910 millones de euros",
-    "Incumple la Ley de Servicios Digitales",
-    "TikTok anuncia que recurrirá"
-   ],
-   "izq": "infoLibre sitúa la sanción en el contexto del diseño adictivo y la protección de menores.",
-   "der": "El Mundo recoge la reacción de TikTok y la frase sobre el uso excesivo de la app.",
-   "co": "Bruselas multa a TikTok por no evaluar el impacto de su diseño adictivo.",
-   "o": [
-    "infolibre",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-    "infolibre": "https://www.infolibre.es/economia-y-sociedad/bruselas-sanciona-tiktok-multa-record-1-910-millones-euros-diseno-adictivo_1_2242926.html"
-   },
-   "ts": 1797529010
-  },
-  {
-   "id": "h4003b04cf9",
-   "c": "Política",
-   "min": 2,
-   "t": "La UDEF permanece ocho horas en la sede de Vox por una investigación europea",
-   "l": "Agentes de la UDEF pasaron ocho horas en la sede nacional de Vox en Madrid. Buscan documentos en una investigación de la Fiscalía Europea sobre el eurodiputado Jorge Buxadé.",
-   "x": "La Fiscalía Europea pidió al Parlamento Europeo que levantara la inmunidad de Buxadé, líder de la delegación de Vox en Bruselas. Se investigan posibles delitos de fraude contra el presupuesto de la UE, malversación de fondos y falsedad documental al contratar asistentes. Varios dirigentes de Vox cerraron filas con Buxadé y criticaron a la UDEF. El caso llega en plena negociación del futuro Gobierno.",
-   "e": [
-    "Ocho horas en la sede de Vox en la calle Bambú",
-    "Investigación de la Fiscalía Europea sobre Buxadé",
-    "Posibles delitos de fraude, malversación y falsedad"
-   ],
-   "izq": "infoLibre resalta la presencia de cinco policías y la investigación por fraude a fondos europeos.",
-   "der": "El Mundo y ABC se centran en la duración del registro y las dudas sobre el futuro Gobierno.",
-   "co": "La UDEF entra en la sede de Vox por la investigación de la Fiscalía Europea sobre Buxadé.",
-   "o": [
-    "infolibre",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-acude-sede-vox-pedir-investigar-buxade-20261217092023.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261217/udef-entra-sede-vox-pedir-fiscalia-europea-investigar-buxade-contratos-asistentes/1003744497945_0.html",
-    "infolibre": "https://www.infolibre.es/politica/fiscalia-europea-acude-sede-vox-presunto-fraude-presupuesto-ue_1_2242889.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
-    "abc": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html"
-   },
-   "ts": 1797531374
-  },
-  {
-   "id": "h2a30cca3df",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Óscar Freire, detenido por presunta agresión a su exmujer y a otra persona",
-   "l": "La Guardia Civil detuvo al exciclista Óscar Freire por presunta agresión a su exmujer y a un hombre que estaba con ella. El triple campeón del mundo ya había sido condenado en abril por vejaciones.",
-   "x": "Los hechos ocurrieron en el domicilio que compartían en Santillana del Mar (Cantabria). El hombre que estaba con ella resultó herido con un corte cerca de la yugular, según El Mundo. En abril, Freire aceptó seis meses de alejamiento en un juicio rápido por un delito leve de vejaciones. El Gobierno de Cantabria inició el procedimiento para retirarle el título de Hijo Predilecto.",
-   "e": [
-    "Detenido en Santillana del Mar",
-    "Presunta agresión a su exmujer y a un acompañante",
-    "Condenado en abril a seis meses de alejamiento"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Óscar Freire fue detenido por presunta agresión a su exmujer y a un hombre que estaba con ella.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "elespanol",
-    "elmundo",
-    "abc"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/deportes/ciclismo/20261217/detienen-exciclista-oscar-freire-agredir-exmujer-hombre/1003744497964_0.html",
-    "eldiario": "https://www.eldiario.es/cantabria/gobierno-cantabria-inicia-procedimiento-retirar-oscar-freire-titulo-hijo-predilecto-comunidad-concedido-2001_1_13743975.html",
-    "elmundo": "https://www.elmundo.es/deportes/ciclismo/2026/12/17/6b23a749e85ece07578b4571.html",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/asi-fue-presunta-agresion-oscar-freire-su-exmujer-un-hombre-casa-ella-sangre-objetos-rotos-todo-revuelto_7074808_0.html",
-    "elpais": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html",
-    "abc": "https://www.abc.es/deportes/ciclismo/oscar-freire-campeon-mundo-acusado-agresor-20261217170517-nt.html"
-   },
-   "ts": 1797531342
-  },
-  {
-   "id": "h7bb1590393",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Gemma Arias-Vásquez asume la jefatura del Gobierno de Gibraltar",
-   "l": "Gemma Arias-Vásquez se convierte en la primera mujer al frente del Gobierno de Gibraltar, relevando a Fabián Picardo. En su discurso inaugural subrayó la defensa de la soberanía.",
-   "x": "Arias-Vásquez pertenece al Partido Socialista Laborista y dijo que, si alguien cree que sus predecesores fueron firmes en soberanía, no conoce a esta mujer. El Gobierno británico y el futuro tratado con la UE generan incertidumbre sobre la relación con España. Los medios de derecha destacan un tono más duro hacia España, mientras El País habla de un estilo menos combativo.",
-   "e": [
-    "Primera mujer al frente del Gobierno de Gibraltar",
-    "Releva a Fabián Picardo",
-    "Defiende la soberanía del Peñón"
-   ],
-   "izq": "El País describe a Arias-Vásquez con un estilo menos combativo que su predecesor.",
-   "der": "The Objective y ABC destacan su mensaje duro contra España sobre la soberanía.",
-   "co": "Arias-Vásquez asume el cargo como primera mujer y reivindica la soberanía de Gibraltar.",
-   "o": [
-    "elpais",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/andalucia/noticia-primera-ministra-principal-gibraltar-prioriza-soberania-si-creen-demas-sido-duros-no-me-conocen-20261217160742.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-17/ministra-principal-gibraltar-picardo-espana/",
-    "elpais": "https://elpais.com/espana/2026-12-17/gemma-arias-vasquez-sucede-a-fabian-picardo-al-frente-de-gibraltar-entre-las-incertidumbres-sobre-el-tratado.html",
-    "abc": "https://www.abc.es/espana/andalucia/gemma-ariasvasquez-asume-mando-gibraltar-marcando-territorio-20261217173828-nts.html"
-   },
-   "ts": 1797531298
-  },
-  {
-   "id": "h7baae95b6f",
-   "c": "Economía",
-   "min": 1,
-   "t": "Acciona absorberá su filial de renovables por debajo de su precio de salida a Bolsa",
-   "l": "Acciona absorberá Acciona Energía con una ecuación de canje que valora la filial en unos 6.400 millones. Es una cifra muy inferior a los 10.000 millones que el grupo buscó al sondear su venta.",
-   "x": "La ecuación de canje es de 0,1067 acciones de Acciona por cada acción de Acciona Energía, y la matriz ya controla el 91% de la filial. La fusión se completaría en abril de 2027. Acciona Energía salió a Bolsa hace cinco años con un precio de 26,7 euros por acción. Los medios señalan que la operación queda por debajo de esa referencia.",
-   "e": [
-    "Valoración de la filial en unos 6.400 millones",
-    "Canje de 0,1067 acciones por cada una de Energía",
-    "Fusión prevista para abril de 2027"
-   ],
-   "izq": "elDiario.es destaca que la valoración queda un 26% por debajo de la salida a Bolsa.",
-   "der": "",
-   "co": "Acciona absorberá su filial de energía renovables por debajo de su precio de salida a Bolsa.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/17/6b23f60be4d4d888188b45c9.html",
-    "lavanguardia": "https://www.lavanguardia.com/dinero/20261217/11711178/acciona-absorbe-filial-renovables-apenas-cinco-anos-sacarla-bolsa.html",
-    "eldiario": "https://www.eldiario.es/economia/acciona-absorbera-filial-energia-precio-26-debajo-precio-salida-bolsa_1_13744559.html",
-    "elpais": "https://cincodias.elpais.com/companias/2026-12-17/acciona-absorbe-su-filial-de-renovables-por-debajo-del-precio-de-la-salida-a-bolsa.html"
-   },
-   "ts": 1797527760
-  },
-  {
-   "id": "h7d25ffe24d",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "La ciencia descarta que la estrella de Belén fuera un fenómeno astronómico",
-   "l": "Un nuevo estudio descarta que la estrella de Belén fuera un fenómeno astronómico natural. Invalida explicaciones como cometas, supernovas o conjunciones planetarias.",
-   "x": "El análisis combina la mecánica orbital y la lingüística para aportar evidencias a favor del carácter legendario del relato bíblico. El trabajo concluye que el fenómeno es incompatible con un objeto celeste natural. Estas conclusiones son recogidas por El País y La Vanguardia.",
-   "e": [
-    "Descarta cometas, supernovas y conjunciones planetarias",
-    "Análisis de mecánica orbital y lingüística",
-    "Apoya el carácter legendario del relato"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Un nuevo estudio descarta que la estrella de Belén fuera un fenómeno astronómico natural.",
-   "o": [
-    "elpais",
-    "lavanguardia"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
-    "lavanguardia": "https://www.lavanguardia.com/ciencia/20261217/11709274/estrella-belen-guio-reyes-magos-explicarse-ningun-fenomeno-astronomico.html"
-   },
-   "ts": 1797523200
+   "ts": 1797532583
   },
   {
    "id": "h68930c87a1",
    "c": "Política",
-   "min": 1,
-   "t": "La Fiscalía pide investigar a 38 personas vinculadas a Marruecos en Ceuta",
-   "l": "La Fiscalía pide investigar los movimientos de 38 personas presuntamente vinculadas a los servicios de seguridad marroquíes en Ceuta. Ocurrió antes de las entradas masivas de migrantes del 30 y 31 de julio.",
-   "x": "El ministerio público remitió un escrito a la jueza de la Audiencia Nacional y pide 13 diligencias para reconstruir la actuación de la Guardia Civil durante esos días. Un informe del CENIF identificó a 62 espías y agentes marroquíes en Ceuta 24 horas antes de la entrada. Los medios citan la cifra de unos 100.000 inmigrantes que entraron.",
+   "min": 2,
+   "t": "La Fiscalía pide investigar a personas vinculadas a Marruecos por la entrada en Ceuta",
+   "l": "La Fiscalía ha pedido investigar los movimientos de 38 personas vinculadas a los servicios de seguridad marroquíes en Ceuta antes de las entradas masivas del 30 y 31 de julio. También pide indagar la actuación de la Guardia Civil.",
+   "x": "El escrito se ha remitido a la jueza de la Audiencia Nacional, según infoLibre. El Español cita un informe del CENIF que identificó a 62 espías y agentes marroquíes en Ceuta 24 horas antes de la entrada de unos 100.000 migrantes, según sus datos. La Fiscalía solicita también 13 diligencias para reconstruir la actuación de la Guardia Civil. Defensa replica a la magistrada Tardón que 49 informes reclamados son de carácter reservado, según La Razón.",
    "e": [
-    "38 personas investigadas por posible vinculación con Marruecos",
-    "13 diligencias sobre la actuación de la Guardia Civil",
-    "Entradas masivas los días 30 y 31 de julio"
+    "38 personas investigadas según la Fiscalía",
+    "Entradas masivas del 30 y 31 de julio",
+    "13 diligencias sobre la Guardia Civil",
+    "Informe CENIF: 62 espías y agentes identificados según El Español",
+    "Defensa alega carácter reservado de 49 informes"
    ],
-   "izq": "infoLibre se centra en los 38 movimientos investigados y el escrito a la jueza.",
-   "der": "El Español amplía la cifra con el informe del CENIF y menciona 62 agentes.",
-   "co": "La Fiscalía pide investigar la presencia de agentes marroquíes en Ceuta antes de la entrada masiva de julio.",
+   "izq": "infoLibre se centra en la petición de investigar a los 38 vinculados con los servicios marroquíes.",
+   "der": "El Español y La Razón destacan el número de espías y agentes y la resistencia de Defensa a entregar informes.",
+   "co": "La Fiscalía pide investigar movimientos de personas vinculadas a Marruecos en Ceuta antes de la entrada masiva.",
    "o": [
     "infolibre",
     "20minutos",
@@ -354,176 +278,202 @@
    "ts": 1797523100
   },
   {
-   "id": "h020644e12d",
-   "c": "Internacional",
-   "min": 1,
-   "t": "La juez del caso Maduro pospone su decisión sobre la inmunidad presidencial",
-   "l": "La jueza federal del caso Maduro pospone la decisión sobre la inmunidad del expresidente venezolano. El juicio está previsto para el 14 de junio de 2027.",
-   "x": "Maduro, secuestrado el 3 de enero según La Vanguardia, defiende en Nueva York su inmunidad presidencial para evitar ser juzgado en EE.UU. La jueza se muestra escéptica y ha recordado que Washington no lo reconoció como presidente entre 2019 y 2025.",
-   "e": [
-    "Decisión sobre inmunidad pospuesta",
-    "Juicio previsto para el 14 de junio de 2027",
-    "Washington no le reconoció entre 2019 y 2025"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "La jueza del caso Maduro aplaza su decisión sobre la inmunidad del presidente venezolano.",
-   "o": [
-    "lavanguardia",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261217/11711265/maduro-defiende-nueva-york-inmunidad-presidencial-evitar-juzgado-ee-uu.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-17/la-juez-del-caso-maduro-pospone-la-decision-sobre-su-inmunidad/",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-17/la-juez-del-caso-maduro-duda-de-su-inmunidad-eeuu-no-lo-reconocio-como-presidente-entre-2019-y-2025-7507106/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797531166
-  },
-  {
-   "id": "h324c30844d",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "El AVE Madrid-Sevilla reabre tras 50 días de cierre por la tragedia de Urda",
-   "l": "La línea de alta velocidad Madrid-Sevilla reabrió tras 50 días cerrada por el accidente de Urda. El primer tren se detuvo 20 minutos en Adamuz por una incidencia técnica.",
-   "x": "La reapertura se ha fijado inicialmente al 60% de la capacidad operativa. Las operadoras recuperan sus frecuencias de forma gradual. Transportes y ADIF se reúnen con las comunidades autónomas por las que pasa la línea. Algunos viajeros expresaron miedo a volver a subirse al tren.",
-   "e": [
-    "Cierre de 50 días tras el accidente de Urda",
-    "Parada de 20 minutos en Adamuz",
-    "Capacidad inicial del 60%"
-   ],
-   "izq": "",
-   "der": "El Español y El Mundo recogen el miedo de los viajeros y la avería en Adamuz.",
-   "co": "La línea Madrid-Sevilla reabre tras el accidente de Urda y el primer tren sufre una incidencia en Adamuz.",
-   "o": [
-    "20minutos",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "theobjective"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/",
-    "elespanol": "https://www.elespanol.com/reportajes/20261217/miedo-silencio-primer-ave-sevilla-urda-vagones-vacios-jovenes-rezando-rosario-averia-adamuz/1003744495908_0.html",
-    "20minutos": "https://www.20minutos.es/nacional/miedo-se-sube-ave-madrid-sevilla-dia-su-reapertura-estoy-un-poco-asustada-no-olvido-que-ha-ocurrido_7074803_0.html",
-    "theobjective": "https://theobjective.com/economia/transporte/2026-12-17/transportes-adif-se-reunen-autonomias-reabrir-linea-madrid-andalucia/",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b2407a7fdddff26688b459e.html"
-   },
-   "ts": 1797526667
-  },
-  {
-   "id": "h03bfb370bd",
+   "id": "h56b8a3b508",
    "c": "Política",
-   "min": 1,
-   "t": "La Junta Electoral no ve delito en el voto mostrado por Ester Muñoz el 29N",
-   "l": "La Junta Electoral Central descarta que Ester Muñoz cometiera un delito al difundir su papeleta del PP el 29N. Abre la puerta a un expediente sancionador administrativo.",
-   "x": "La portavoz del PP exhibió su papeleta el día de las elecciones. La Junta Electoral de León había llevado el caso a la Fiscalía, pero la JEC corrige esa decisión. El organismo considera que el mensaje no incluía una petición expresa de voto ni propaganda suficiente.",
+   "min": 2,
+   "t": "El empresario Pérez Dolset niega ante el juez que hubiera una reunión en Moncloa",
+   "l": "Javier Pérez Dolset ha dicho al juez Pedraz que la reunión en Moncloa con Pedro Sánchez no existió. Lo dice tras un informe de la UCO que pide investigar al presidente del Gobierno en funciones.",
+   "x": "Según Europa Press, el empresario investigado en el caso Leire Díez niega haber manejado información reservada sobre los audios de las saunas del suegro de Sánchez, ya publicados en prensa. El Español señala que el día del supuesto encuentro escribió por WhatsApp a tres contactos mencionando la cita. La UCO pide al juez investigar a Sánchez como conocedor y beneficiario de la trama, según el mismo medio.",
    "e": [
-    "Descarta delito electoral",
-    "Abre expediente sancionador",
-    "Mensaje difundido el día de las elecciones del 29N"
+    "Declaración ante el juez Santiago Pedraz",
+    "Niega la reunión en Moncloa",
+    "La UCO pide investigar a Sánchez",
+    "Investigado en el caso Leire Díez",
+    "Mensajes de WhatsApp sobre la cita según El Español"
    ],
-   "izq": "elDiario.es recuerda que la Junta de León había acordado llevar el caso a la Fiscalía.",
-   "der": "",
-   "co": "La JEC no ve delito en el mensaje de Ester Muñoz y deja el asunto en un expediente sancionador.",
+   "izq": "elDiario.es titula en torno a la negativa de Dolset y la enmienda a la UCO.",
+   "der": "El Español subraya que Dolset y Leire Díez habían alardeado de la reunión.",
+   "co": "Dolset niega que se reuniera con Pedro Sánchez en Moncloa, según la UCO.",
    "o": [
     "eldiario",
-    "20minutos",
-    "elconfidencial"
+    "elespanol",
+    "europapress"
    ],
    "links": {
-    "20minutos": "https://www.20minutos.es/nacional/jec-descarta-que-ester-munoz-cometiera-un-delito-publicar-su-voto-pp-29n-pero-abre-puerta-un-expediente-sancionador_7074898_0.html",
-    "eldiario": "https://www.eldiario.es/politica/junta-electoral-central-corrige-leon-descarta-denunciar-ester-munoz-pedir-voto-29n_1_13744600.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-17/ester-munoz-jec-no-delito-1tps_4486895/"
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261217/perez-dolset-dice-juez-reunion-moncloa-no-existio-alardeado-leire-llegaban-sanchez/1003744498065_0.html",
+    "eldiario": "https://www.eldiario.es/politica/perez-dolset-niega-haberse-reunido-pedro-sanchez-enmienda-uco-reunion-moncloa-no-existio_1_13744049.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-empresario-perez-dolset-niega-encuentro-sanchez-moncloa-apunta-uco-reunion-no-existio-20261217145249.html"
    },
-   "ts": 1797523020
+   "ts": 1797515569
   },
   {
-   "id": "h4d19f830aa",
-   "c": "Deportes",
+   "id": "h7bb1590393",
+   "c": "Internacional",
    "min": 1,
-   "t": "Raúl Fernández sustituye a Marc Márquez en Ducati junto a Pedro Acosta",
-   "l": "Ducati confirma a Raúl Fernández como sustituto de Marc Márquez en su equipo oficial. El piloto madrileño será compañero de Pedro Acosta en 2027 y 2028.",
-   "x": "Fernández llega desde Trackhouse, donde alcanzó un acuerdo para abandonar el equipo. Según El País, se lleva parte de los secretos de Aprilia a la fábrica de Bolonia. Márquez anunció su despedida del Mundial de MotoGP tras un año de contrato. Manu González pasa al Trackhouse.",
+   "t": "Gemma Arias-Vásquez asume como primera mujer ministra principal de Gibraltar",
+   "l": "Gemma Arias-Vásquez ha tomado posesión como ministra principal de Gibraltar, sucediendo a Fabián Picardo. Es la primera mujer al frente del Peñón.",
+   "x": "Según Europa Press, en su primer discurso advirtió de que será tan dura en la defensa de la soberanía como sus predecesores. El País y ABC la describen como alguien con menos estilo combativo que Picardo, aunque con firmeza en la soberanía. El Peñón afronta las incertidumbres sobre el tratado con España, según El País. La nueva ministra es dirigente del Partido Socialista Laborista.",
    "e": [
-    "Compañero de Pedro Acosta en 2027 y 2028",
-    "Sustituye a Marc Márquez, recién retirado",
-    "Manu González pasa al Trackhouse"
+    "Primera mujer al frente de Gibraltar",
+    "Sucede a Fabián Picardo",
+    "Partido Socialista Laborista (GSLP)",
+    "Discurso firme sobre soberanía",
+    "Incertidumbre por el tratado con España"
+   ],
+   "izq": "El País destaca el estilo menos combativo que el de su predecesor, con firmeza en soberanía.",
+   "der": "ABC y The Objective resaltan su desafío a España y la promesa de ser más dura que Picardo.",
+   "co": "Arias-Vásquez asume la ministra principal de Gibraltar como primera mujer y reivindica la soberanía.",
+   "o": [
+    "elpais",
+    "theobjective",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/andalucia/noticia-primera-ministra-principal-gibraltar-prioriza-soberania-si-creen-demas-sido-duros-no-me-conocen-20261217160742.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-17/ministra-principal-gibraltar-picardo-espana/",
+    "elpais": "https://elpais.com/espana/2026-12-17/gemma-arias-vasquez-sucede-a-fabian-picardo-al-frente-de-gibraltar-entre-las-incertidumbres-sobre-el-tratado.html",
+    "abc": "https://www.abc.es/espana/andalucia/gemma-ariasvasquez-asume-mando-gibraltar-marcando-territorio-20261217173828-nts.html"
+   },
+   "ts": 1797531298
+  },
+  {
+   "id": "h27bbde8fba",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Burnham propone abolir la Cámara de los Lores y crear un Senado de naciones y regiones",
+   "l": "El primer ministro británico, Andy Burnham, ha anunciado la abolición de la Cámara de los Lores para sustituirla por un Senado elegido por sufragio. Lo anunció ante la Cámara de los Comunes.",
+   "x": "Según El País, la Cámara de los Lores cuenta con unos 800 nobles nombrados por el rey a propuesta del primer ministro, y entre ellos hay 26 obispos anglicanos. El Mundo precisa que sus miembros son nombrados de por vida y examinan la legislación de los Comunes. El nuevo Senado representaría a naciones y regiones del Reino Unido. El Español señala que el plan incluye también una inversión en vivienda pública a diez años.",
+   "e": [
+    "Abolición de la Cámara de los Lores, con 700 años de historia",
+    "Unos 800 miembros nombrados",
+    "Nuevo Senado de naciones y regiones",
+    "Plan a diez años con inversión en vivienda pública"
+   ],
+   "izq": "El País se centra en el sistema de nombramiento de los Lores y en el sufragio del nuevo Senado.",
+   "der": "El Mundo y El Español subrayan la duración histórica de la cámara y el plan de vivienda pública.",
+   "co": "Burnham anuncia la abolición de la Cámara de los Lores y su sustitución por un Senado de naciones y regiones.",
+   "o": [
+    "elpais",
+    "elespanol",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261217/burnham-propone-abolir-camara-lores-senado-paises-regiones-integran-reino-unido/1003744498366_0.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/17/6b23d85ae9cf4a0f738b4593.html",
+    "elpais": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
+    "abc": "https://www.abc.es/internacional/burnham-plan-diez-anos-20261217130947-nt.html"
+   },
+   "ts": 1797531403
+  },
+  {
+   "id": "h73af2b7668",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Los documentos de la Agencia Tributaria y la gestión de las brechas de datos en España",
+   "l": "Varias empresas y organismos españoles han sufrido brechas de datos recientes. Las noticias de la semana recogen cómo consultar qué datos pueden haber quedado expuestos.",
+   "x": "",
+   "e": [
+    "Brechas recientes en Aena, SEUR, Milanuncios, Redsys y LaLiga",
+    "Hacienda incluida entre los afectados",
+    "Web Brechas.es recopila empresas afectadas"
    ],
    "izq": "",
    "der": "",
-   "co": "Raúl Fernández ficha por Ducati y sustituye a Marc Márquez junto a Pedro Acosta.",
+   "co": "Varias empresas españolas han sufrido brechas de seguridad con datos personales expuestos.",
+   "o": [
+    "20minutos",
+    "larazon"
+   ],
+   "links": {
+    "larazon": "https://www.larazon.es/economia/asi-es-la-web-espanola-que-recopila-todas-las-empresas-que-han-perdido-datos-por-fallos-de-seguridad_202612176b242264ca3ee244ee06b260.html",
+    "20minutos": "https://www.20minutos.es/tecnologia/ciberseguridad/ciberataques-espana-hacienda-aena-seur-milanuncios-redsys-laliga-datos-expuestos_7075009_0.html"
+   },
+   "ts": 1797532663
+  },
+  {
+   "id": "h7d25ffe24d",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "La estrella de Belén no se puede explicar por ningún fenómeno astronómico, según un estudio",
+   "l": "Un nuevo estudio descarta que la estrella de Belén fuera un fenómeno astronómico natural. Según los autores, es incompatible con un objeto celeste natural.",
+   "x": "El País señala que el trabajo invalida las explicaciones sobre cometas, supernovas o conjunciones planetarias. La Vanguardia añade que el análisis de la mecánica orbital y de la lingüística aporta nuevas evidencias sobre el carácter legendario del relato bíblico.",
+   "e": [
+    "Descarta cometas, supernovas y conjunciones planetarias",
+    "Relato bíblico de la señal que guió a los Reyes Magos",
+    "Análisis de mecánica orbital y lingüística"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Un nuevo estudio descarta que la estrella de Belén tuviera una explicación astronómica natural.",
+   "o": [
+    "elpais",
+    "lavanguardia"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/ciencia/2026-12-17/la-ciencia-descarta-que-la-estrella-de-belen-fuera-un-fenomeno-astronomico-es-incompatible-con-un-objeto-celeste-natural.html",
+    "lavanguardia": "https://www.lavanguardia.com/ciencia/20261217/11709274/estrella-belen-guio-reyes-magos-explicarse-ningun-fenomeno-astronomico.html"
+   },
+   "ts": 1797523200
+  },
+  {
+   "id": "h24163371d7",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Ya son 18 las canciones del Benidorm Fest 2027, que se celebrará en enero",
+   "l": "El Benidorm Fest 2027 ha publicado las 18 canciones que competirán en su sexta edición. El certamen se celebrará del 26 al 30 de enero en el Palacio de Deportes L'Illa de Benidorm.",
+   "x": "Según El País, entre los artistas figuran Merche y Ladilla Rusa. Aitana y Estopa han enviado mensajes de apoyo a Gale y Sara Abad, según 20minutos. El festival es un certamen de RTVE que sirve de selección para Eurovisión, y ABC recoge que aún no se sabe si España regresará al festival.",
+   "e": [
+    "18 canciones participantes",
+    "Sexta edición del certamen",
+    "Del 26 al 30 de enero en Benidorm",
+    "Palacio de Deportes L'Illa de Benidorm"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "El Benidorm Fest 2027 publica sus 18 canciones y se celebrará del 26 al 30 de enero en Benidorm.",
    "o": [
     "elpais",
     "20minutos",
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "marca",
-    "as"
+    "abc"
    ],
    "links": {
-    "marca": "https://www.marca.com/motor/motogp/2026/12/17/oficial-raul-fernandez-ducati-marc-marquez.html",
-    "as": "https://as.com/motor/motociclismo/oficial-raul-fernandez-es-el-sustituto-de-marquez-f202612-n/",
-    "20minutos": "https://www.20minutos.es/deportes/deportes_motor/motogp/raul-fernandez-sustituto-marc-marquez-ducati_7074902_0.html",
-    "theobjective": "https://theobjective.com/deportes/2026-12-17/ducati-raul-fernande-sustituto-marc-marquez/",
-    "elpais": "https://elpais.com/deportes/motociclismo/2026-12-17/raul-fernandez-sustituye-a-marc-marquez-en-ducati.html",
-    "abc": "https://www.abc.es/deportes/motos/marc-marquez-sustituto-ducati-raul-fernandez-20261217174516-nt.html",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/motogp/2026-12-17/oficial-raul-fernandez-releva-a-marquez-en-ducati-7507080/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "20minutos": "https://www.20minutos.es/television/aitana-estopa-las-sorpresas-benidorm-fest-2027-se-cuelan-festival-con-un-mensaje-dos-participantes_7074914_0.html",
+    "abc": "https://www.abc.es/play/television/noticias/benidorm-fest-2027-suenan-canciones-participan-festival-20261217165606-nt.html",
+    "elpais": "https://elpais.com/television/2026-12-17/de-merche-a-ladilla-rusa-estas-son-las-18-canciones-del-benidorm-fest-2027.html"
    },
-   "ts": 1797529070
+   "ts": 1797528717
   },
   {
-   "id": "h69587f33b4",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Asencio se rompe de nuevo la tibia y será operado por el doctor Leyes",
-   "l": "El central del Real Madrid Asencio sufre una nueva fractura de estrés en la tibia y debe pasar por quirófano. Ya había sido operado en octubre de la misma lesión.",
-   "x": "La recaída obliga a una nueva intervención del doctor Leyes. AS indica que podría permanecer de baja hasta febrero. Libertad Digital recuerda que la lesión es la misma que la anterior.",
+   "id": "h355d42d167",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "El concejal del PP Eladio Muñiz queda en libertad con medidas cautelares en la operación contra Sito Miñanco",
+   "l": "El concejal del PP en Ribeira Eladio Muñiz ha quedado en libertad con medidas cautelares. Está investigado en la misma operación que el narcotraficante Sito Miñanco.",
+   "x": "Según elDiario.es, está investigado por tres delitos y deberá comparecer cada mes ante la jueza de Cambados. La Vanguardia añade que el PP lo ha suspendido de militancia y ha abierto un expediente de expulsión. ABC sostiene que habría participado en un alijo anterior con cinco toneladas de cocaína. Sito Miñanco fue detenido en la madrugada del 5 al 6 de diciembre, según El Español.",
    "e": [
-    "Nueva fractura de estrés en la tibia",
-    "Operado por el doctor Leyes",
-    "Podría estar de baja hasta febrero"
+    "Tres delitos investigados según elDiario.es",
+    "Comparecencias mensuales ante la jueza de Cambados",
+    "PP suspende de militancia al edil",
+    "Operación con cinco toneladas de cocaína"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Asencio vuelve a fracturarse la tibia y será operado de nuevo.",
+   "izq": "elDiario.es informa de las medidas cautelares y de las palabras del presidente de la Xunta sobre el edil.",
+   "der": "ABC y El Español ponen el foco en la vinculación con el núcleo duro del narcotraficante.",
+   "co": "El concejal del PP de Ribeira queda en libertad con medidas cautelares en la operación contra Sito Miñanco.",
    "o": [
-    "libertaddigital",
-    "marca",
-    "as"
+    "eldiario",
+    "lavanguardia",
+    "elespanol",
+    "abc"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/17/asencio-vuelve-fracturar-tibia.html",
-    "as": "https://as.com/futbol/primera/asencio-operado-de-una-nueva-fisura-en-la-tibia-f202612-n/",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/liga/2026-12-17/asencio-recae-de-su-lesion-y-debe-pasar-por-el-quirofano-7507071/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elespanol": "https://www.elespanol.com/treintayseis/actualidad/o-salnes/20261217/luz-movil-responsable-ultima-caida-historico-narco-gallego-sito-minanco/1003744498577_0.html",
+    "eldiario": "https://www.eldiario.es/galicia/libertad-medidas-cautelares-concejal-pp-ribeira-detenido-operacion-sito-minanco_1_13743687.html",
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261217/11711315/libertad-edil-pp-hijastro-oubina-relacionan-sito-minanco.html",
+    "abc": "https://www.abc.es/espana/galicia/policia-situa-concejal-ribeira-recogida-tierra-alijo-20261217124636-nt.html"
    },
-   "ts": 1797528371
-  },
-  {
-   "id": "h5e64f95a93",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Real Ávila-Real Madrid, partido de dieciseisavos de la Copa del Rey",
-   "l": "El Real Ávila de Segunda RFEF recibe al Real Madrid en dieciseisavos de final de la Copa del Rey. Los medios siguen el partido en directo.",
-   "x": "El partido enfrenta a un equipo de 2ª RFEF con el conjunto madrileño. Un jugador del Ávila prometió a su hermana una acción especial si eliminaban al Real Madrid, según AS. MARCA ofrece el minuto a minuto con los goles y estadísticas.",
-   "e": [
-    "Dieciseisavos de final de la Copa del Rey",
-    "Real Ávila de 2ª RFEF contra Real Madrid",
-    "Seguimiento en directo en MARCA y AS"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "El Real Ávila se enfrenta al Real Madrid en dieciseisavos de la Copa del Rey.",
-   "o": [
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/copa-rey/2026/12/17/01-0105-20261217-7101-186-directo.html",
-    "as": "https://as.com/futbol/videos/la-promesa-de-un-jugador-del-avila-a-su-hermana-si-ganan-al-real-madrid-no-te-lo-esperas-de-un-jugador-2-rfef-f202612-v/"
-   },
-   "ts": 1797532608
+   "ts": 1797531113
   }
  ]
 }
