@@ -1,25 +1,24 @@
 {
- "actualizado": "2026-12-17T05:41:27+00:00",
+ "actualizado": "2026-12-17T05:56:13+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h10ef8fa09d",
    "c": "Política",
    "min": 2,
-   "t": "Condenan a 12 años de prisión a Jorge Fernández Díaz en el caso Kitchen",
-   "l": "La Audiencia Nacional ha condenado al exministro del Interior Jorge Fernández Díaz a 12 años de cárcel por el caso Kitchen. La sentencia describe una operación ilegal diseñada en el Ministerio del Interior.",
+   "t": "Condenado Fernández Díaz en el caso Kitchen y debate sobre responsabilidades de Rajoy",
+   "l": "La sentencia del caso Kitchen condena a 12 años de cárcel al exministro del Interior Jorge Fernández Díaz. Su alcance sobre el expresidente Rajoy centra el debate político.",
    "e": [
-    "Fernández Díaz recibe una condena de 12 años de prisión",
-    "La sentencia habla de una operación ilegal diseñada desde el Ministerio del Interior",
-    "El PP y el PSOE discuten sobre las responsabilidades políticas del caso"
+    "Fernández Díaz condenado a 12 años de prisión",
+    "La sentencia no imputa directamente a Rajoy según varios medios",
+    "El PP y el PSOE interpretan de forma opuesta el papel de Rajoy"
    ],
-   "izq": "infoLibre y El País destacan que la sentencia describe el uso del Estado para tapar la corrupción de un Gobierno y un partido.",
-   "der": "El Mundo y The Objective destacan que el PP cierra filas con Rajoy y no le exige pedir perdón.",
-   "co": "Todos coinciden en que Fernández Díaz ha sido condenado a 12 años de prisión por el caso Kitchen.",
+   "izq": "Los medios de izquierda se centran en la operación ilegal diseñada desde el Ministerio del Interior y en si la condena deja impune al entorno político.",
+   "der": "Los medios de derecha se centran en la petición al PP de contundencia, en la defensa de Rajoy y en las dudas sobre el momento de la sentencia.",
+   "co": "Todos coinciden en que el exministro del Interior Jorge Fernández Díaz ha sido condenado en el caso Kitchen.",
    "o": [
     "infolibre",
     "elpais",
-    "lavanguardia",
     "elmundo",
     "theobjective",
     "abc"
@@ -27,29 +26,27 @@
    "links": {
     "infolibre": "https://www.infolibre.es/opinion/columnas/segunda-vuelta/rajoy-sombra-kitchen-feijoo_129_2242883.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22e07b21efa09c1e8b459a.html",
-    "lavanguardia": "https://www.lavanguardia.com/opinion/20261217/11710435/contundente-sentencia-caso-kitchen.html",
     "theobjective": "https://theobjective.com/elsubjetivo/opinion/2026-12-17/sentencia-kitchen-articulo-guadalupe-sanchez/",
-    "elpais": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
+    "elpais": "https://elpais.com/espana/2026-12-17/de-gurtel-a-kitchen-mariano-rajoy-declaro-tres-veces-por-la-corrupcion-de-su-gobierno-y-de-su-partido-eludiendo-la-imputacion.html",
     "abc": "https://www.abc.es/espana/dirigentes-pp-piden-critica-dura-tras-condena-20261217015328-nt.html"
    },
-   "ts": 1797484827
+   "ts": 1797486620
   },
   {
    "id": "h24bb452bca",
    "c": "Economía",
    "min": 1,
-   "t": "Los líderes de la UE ratifican a Hernández de Cos como presidente del BCE",
-   "l": "Los líderes de la Unión Europea han dado luz verde definitiva al nombramiento de Pablo Hernández de Cos como presidente del Banco Central Europeo. Sustituirá a Christine Lagarde el 8 de febrero de 2027 para un mandato de ocho años no renovables.",
+   "t": "Pablo Hernández de Cos ratificado como presidente del Banco Central Europeo",
+   "l": "Los líderes de la UE completan el nombramiento de Pablo Hernández de Cos como presidente del BCE. Sustituirá a Christine Lagarde el 8 de febrero de 2027 por un mandato de ocho años no renovables.",
    "e": [
-    "Hernández de Cos sustituirá a Christine Lagarde al frente del BCE",
-    "La toma de posesión será el 8 de febrero de 2027",
-    "El mandato será de ocho años no renovables"
+    "Ratificado por el Consejo Europeo",
+    "Sustituirá a Christine Lagarde",
+    "Toma de posesión el 8 de febrero de 2027"
    ],
    "izq": "",
-   "der": "El Mundo destaca la ratificación oficial y la frase de que el euro está en buenas manos.",
-   "co": "Todos coinciden en que los líderes europeos han aprobado el nombramiento de Hernández de Cos para el BCE.",
+   "der": "",
+   "co": "Todos coinciden en que Hernández de Cos será el próximo presidente del BCE y relevará a Lagarde en febrero.",
    "o": [
-    "20minutos",
     "elconfidencial",
     "elmundo",
     "europapress"
@@ -57,149 +54,24 @@
    "links": {
     "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-16/pablo-hernandez-de-cos-presidente-banco-central-europeo-bce_4486189/",
     "elmundo": "https://www.elmundo.es/economia/2026/12/16/6b230735fc6c8312718b457c.html",
-    "europapress": "https://www.europapress.es/internacional/noticia-lideres-ue-completan-nombramiento-cos-relevara-febrero-lagarde-frente-bce-20261216225910.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-lideres-ue-dan-visto-bueno-definitivo-para-que-hernandez-cos-presida-bce-euro-esta-buenas-manos_7074547_0.html"
+    "europapress": "https://www.europapress.es/internacional/noticia-lideres-ue-completan-nombramiento-cos-relevara-febrero-lagarde-frente-bce-20261216225910.html"
    },
-   "ts": 1797461079
-  },
-  {
-   "id": "h313333eb28",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Lluvias, nevadas y avisos en varias comunidades para este jueves",
-   "l": "Varios frentes dejarán precipitaciones generalizadas en gran parte de España este jueves. La Aemet activa avisos en tres comunidades y se esperan nevadas y rachas de viento fuertes.",
-   "e": [
-    "La Aemet activa avisos en tres comunidades",
-    "Habrá lluvias generalizadas y nevadas en zonas de montaña",
-    "Las temperaturas máximas bajarán de forma notable en el este"
-   ],
-   "izq": "elDiario.es se centra en la lluvia en Madrid y en los avisos de la Aemet en tres comunidades.",
-   "der": "La Razón y Libertad Digital destacan las nevadas, las rachas de viento y la alerta en media España.",
-   "co": "Todos coinciden en que un frente traerá lluvias y descenso de temperaturas este jueves.",
-   "o": [
-    "eldiario",
-    "larazon",
-    "libertaddigital"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-17/media-espana-en-alerta-por-lluvias-viento-y-nevadas-con-un-descenso-de-temperaturas-7506395/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/lluvias-extienden-jueves-aemet-activa-avisos-tres-comunidades-pm_1_13741200.html",
-    "larazon": "https://www.larazon.es/el-tiempo/aemet-advierte-jueves-marcado-lluvias-nevadas-rachas-viento-muy-fuertes-practicamente-toda-espana-peninsular-b50m_202612176b22ab635ea92e27763f0632.html"
-   },
-   "ts": 1797485419
-  },
-  {
-   "id": "h370e87dc9a",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "El AVE Andalucía-Madrid reabre tras el accidente de Urda con servicio parcial",
-   "l": "El primer tren AVE desde Andalucía a Madrid ha salido tras el accidente de Urda, en Toledo. El servicio reabre al 60% de su capacidad tras casi 50 días de cierre.",
-   "e": [
-    "El primer tren partió a las 6:05 horas",
-    "El servicio opera al 60% de su capacidad",
-    "El billete tiene un precio de 7 euros en la reapertura"
-   ],
-   "izq": "",
-   "der": "El Español pone el foco en los billetes a 7 euros y las vías deformadas, mientras El Confidencial informa de la salida del primer tren.",
-   "co": "Todos coinciden en que el AVE a Andalucía vuelve a circular tras el accidente de Urda.",
-   "o": [
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/reportajes/20261217/ave-andalucia-reabre-urda-billetes-eur-vias-deformadas-juanma-moreno-exige-garantias-seguridad/1003744497577_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/"
-   },
-   "ts": 1797484620
-  },
-  {
-   "id": "h3cf211cfbf",
-   "c": "Política",
-   "min": 1,
-   "t": "Armengol irá a la ronda de consultas del Rey mientras el PSOE busca portavoces",
-   "l": "La presidenta del Congreso, Francina Armengol, acudirá a la ronda de consultas del Rey para tratar la investidura. El PSOE reunirá a sus barones para designar portavoces en las Cortes.",
-   "e": [
-    "Armengol acudirá a la ronda de consultas del Rey",
-    "El PSOE reunirá a sus barones el lunes",
-    "Patxi López seguiría en el Congreso según El Español"
-   ],
-   "izq": "",
-   "der": "El Español destaca el liderazgo de Armengol, mientras Libertad Digital subraya la crisis en Ferraz.",
-   "co": "Todos coinciden en que Armengol asistirá a la ronda de consultas del Rey.",
-   "o": [
-    "20minutos",
-    "elespanol",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261217/armengol-afianza-liderazgo-actual-psoe-transicion-ira-ronda-consultas-rey-tratar-investidura/1003744497496_0.html",
-    "20minutos": "https://www.20minutos.es/nacional/armengol-asistira-ronda-consultas-rey-reunira-los-barones-psoe-lunes-para-designar-sus-portavoces-las-cortes_7074386_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-17/armengol-asistira-a-la-ronda-de-consultas-del-rey-mientras-trata-de-contener-la-crisis-en-ferraz-7506558/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797485748
-  },
-  {
-   "id": "hcacb9a1446",
-   "c": "Economía",
-   "min": 1,
-   "t": "La compraventa de viviendas se desploma un 22,4% en octubre",
-   "l": "El mercado inmobiliario se frena con una caída del 22,4% en el volumen de transacciones en octubre. Los precios récord y la subida de tipos aparecen como causas principales.",
-   "e": [
-    "El volumen de transacciones cae un 22,4% en octubre",
-    "Los precios de la vivienda siguen en máximos",
-    "La subida de tipos de interés frena a los compradores"
-   ],
-   "izq": "",
-   "der": "El Mundo destaca que los tipos al alza y los precios altos expulsan a los compradores.",
-   "co": "Todos coinciden en que la compra de viviendas se ha frenado con fuerza en octubre.",
-   "o": [
-    "20minutos",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/vivienda/2026/12/17/6b2292b6e9cf4a473c8b458b.html",
-    "20minutos": "https://www.20minutos.es/nacional/los-precios-record-las-subidas-tipos-incertidumbre-por-coyuntura-politica-detras-caida-compra-viviendas_7074272_0.html"
-   },
-   "ts": 1797480000
-  },
-  {
-   "id": "h2a33b913d9",
-   "c": "Economía",
-   "min": 1,
-   "t": "El BCE prevé subir los tipos hasta el 2,75% en su reunión de este jueves",
-   "l": "Los mercados dan por hecho que el Banco Central Europeo elevará su tasa de referencia en su reunión de este jueves. Sería el tercer incremento del año.",
-   "e": [
-    "La tasa de referencia subiría hasta el 2,75%",
-    "Sería el tercer incremento en lo que va de año",
-    "Los bancos españoles mejoran sus ofertas antes de la reunión"
-   ],
-   "izq": "",
-   "der": "ABC se pregunta si conviene comprar ya una casa para evitar que suba más la hipoteca.",
-   "co": "Todos coinciden en que el BCE subirá los tipos de interés en su reunión de este jueves.",
-   "o": [
-    "20minutos",
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/economia/cuentas-corrientes/espero-comprar-casa-2027-hago-evitar-suba-20261217012801-nt.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-se-calma-diciembre-avanza-una-pausa-subida-tipos-bce-tras-prevista-para-hoy_7074457_0.html"
-   },
-   "ts": 1797480059
+   "ts": 1797458350
   },
   {
    "id": "h0e6bdfed06",
    "c": "Internacional",
    "min": 1,
-   "t": "La ONU sigue sin secretario general tras otro fracaso del Consejo de Seguridad",
-   "l": "El Consejo de Seguridad de la ONU vuelve a fracasar en la elección de un sucesor de Guterres. La organización se acerca a iniciar el año sin secretario general.",
+   "t": "El Consejo de Seguridad de la ONU no logra elegir sucesor de Guterres",
+   "l": "El Consejo de Seguridad vuelve a fracasar en la elección del sucesor de Guterres. La ONU se encamina a un líder interino por primera vez en su historia.",
    "e": [
-    "El Consejo de Seguridad no logra elegir sucesor de Guterres",
+    "Nueva votación fallida en el Consejo de Seguridad",
     "Reino Unido mantiene su veto a Lana Nusseibeh",
     "Guterres deja el cargo el 31 de diciembre"
    ],
    "izq": "",
-   "der": "El Mundo destaca el veto británico a Nusseibeh, mientras ABC subraya el riesgo de empezar el año sin secretario.",
-   "co": "Todos coinciden en que el Consejo de Seguridad no ha logrado elegir sucesor de Guterres.",
+   "der": "",
+   "co": "Todos coinciden en que el Consejo de Seguridad no ha elegido sucesor de Guterres y la ONU tendrá un interino.",
    "o": [
     "elconfidencial",
     "elmundo",
@@ -213,78 +85,208 @@
    "ts": 1797469545
   },
   {
-   "id": "h0ae65745d4",
-   "c": "Deportes",
+   "id": "h10f3da1e9f",
+   "c": "Política",
    "min": 1,
-   "t": "El Real Ávila, que eliminó al Getafe, recibirá al Real Madrid en la Copa",
-   "l": "El Real Ávila jugará contra el Real Madrid en el debut copero del equipo blanco en el Estadio Adolfo Suárez. El club abulense llega tras eliminar al Getafe en la Copa.",
+   "t": "Negociación del traspaso de poderes entre PP, Vox y PSOE en Moncloa",
+   "l": "Los equipos negociadores del PP y del Gobierno en funciones se reúnen de forma presencial para el traspaso de poderes. Vox envía a su secretaria general adjunta.",
    "e": [
-    "El Real Ávila eliminó al Getafe en la Copa",
-    "El Real Madrid debutará en la Copa 2026-27 en Ávila",
-    "Parte de la grada del estadio llegó desde el Bernabéu"
+    "Reunión presencial de los equipos negociadores",
+    "Vox confirma la asistencia de Montserrat Lluís",
+    "El PP pide información sobre las cuentas públicas"
    ],
    "izq": "",
    "der": "",
-   "co": "MARCA y AS coinciden en que el Real Ávila recibirá al Real Madrid en la Copa tras su triunfo sobre el Getafe.",
+   "co": "Todos coinciden en que los equipos del PP, Vox y el Gobierno se reúnen para el traspaso de poderes.",
    "o": [
-    "as",
-    "marca"
+    "elespanol",
+    "libertaddigital",
+    "europapress"
    ],
    "links": {
-    "as": "https://as.com/futbol/primera/el-plan-navideno-de-mou-rotaciones-en-avila-paron-de-9-dias-puertas-abiertas-f202612-n/",
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/17/siempre-hemos-pedido-ayuda-real-madrid-correspondido-club-senor.html"
+    "europapress": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261217/montse-lluis-primera-dirigente-vox-pisa-moncloa-feijoo-logra-numero-abascal-participe-traspaso/1003744497716_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-17/los-escuderos-de-feijoo-sanchez-y-abascal-para-el-traspaso-de-poderes-mas-convulso-7506535/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797484590
+   "ts": 1797485748
   },
   {
-   "id": "h5e6f3703f0",
-   "c": "Deportes",
+   "id": "h3cf211cfbf",
+   "c": "Política",
    "min": 1,
-   "t": "El Valencia se clasifica a octavos de Copa tras vencer al Sant Andreu",
-   "l": "El Valencia logra el pase a octavos de final de la Copa del Rey tras imponerse al Sant Andreu. Hugo Duro fue el protagonista del partido.",
+   "t": "Armengol acudirá a la ronda de consultas del Rey y el PSOE elegirá portavoces",
+   "l": "La presidenta del Congreso Francina Armengol asistirá a la ronda de consultas del Rey. El PSOE reunirá a sus barones el lunes para designar portavoces en las Cortes.",
    "e": [
-    "El Valencia se clasifica para octavos de final",
-    "Hugo Duro decidió el partido",
-    "Javi Rey, técnico del Sant Andreu, se queja del arbitraje"
+    "Armengol asistirá a la ronda de consultas del Rey",
+    "Reunión de barones del PSOE el lunes",
+    "Designación de portavoces en Congreso y Senado"
    ],
    "izq": "",
    "der": "",
-   "co": "AS y MARCA coinciden en que el Valencia pasa a octavos de la Copa tras vencer al Sant Andreu.",
+   "co": "Todos coinciden en que Armengol acudirá a la ronda de consultas y el PSOE fijará sus portavoces antes de la nueva legislatura.",
    "o": [
-    "as",
-    "marca"
+    "20minutos",
+    "elespanol",
+    "libertaddigital"
    ],
    "links": {
-    "as": "https://as.com/futbol/copa_del_rey/el-santo-fue-hugo-duro-f202612-n/",
-    "marca": "https://www.marca.com/futbol/copa-rey/2026/12/17/javi-rey-entrenador-sant-andreu-dormire-pocas-horas-hablo-arbitro-me-sancionan.html"
+    "elespanol": "https://www.elespanol.com/espana/politica/20261217/armengol-afianza-liderazgo-actual-psoe-transicion-ira-ronda-consultas-rey-tratar-investidura/1003744497496_0.html",
+    "20minutos": "https://www.20minutos.es/nacional/armengol-asistira-ronda-consultas-rey-reunira-los-barones-psoe-lunes-para-designar-sus-portavoces-las-cortes_7074386_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-17/armengol-asistira-a-la-ronda-de-consultas-del-rey-mientras-trata-de-contener-la-crisis-en-ferraz-7506558/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797464909
+   "ts": 1797485748
   },
   {
-   "id": "h70f94148cb",
-   "c": "Cultura",
-   "min": 2,
-   "t": "Homenaje a Pasqual Maragall con tres días de despedida en Barcelona",
-   "l": "Barcelona ha despedido a Pasqual Maragall con tres días de homenaje por su paso por la alcaldía y la presidencia de la Generalitat. El protocolo recibe el elogio unánime de los medios.",
+   "id": "h1cc4e85a93",
+   "c": "Política",
+   "min": 1,
+   "t": "Muere Maragall y Barcelona despide al expresidente con un acto funerario",
+   "l": "Los actos funerarios por Pasqual Maragall concluyen con una ceremonia en Barcelona. Varios medios recuerdan su trayectoria política e intelectual.",
    "e": [
-    "El homenaje duró tres días",
-    "Maragall fue alcalde de Barcelona y president de la Generalitat",
-    "El protocolo recibió elogios de distintos sectores"
+    "Actos funerarios por Maragall en Barcelona",
+    "Ceremonia de cierre con glosa del historiador Muñoz i Lloret",
+    "Recuerdos de su trayectoria política"
    ],
    "izq": "",
-   "der": "The Objective recuerda a Maragall desde una anécdota personal sobre su etapa como alcalde.",
-   "co": "Todos coinciden en que Maragall ha sido despedido con un homenaje de tres días en Barcelona.",
+   "der": "",
+   "co": "Todos coinciden en el homenaje y los actos funerarios por Maragall.",
    "o": [
     "20minutos",
     "lavanguardia",
     "theobjective"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11710421/sobrio-solemne-protocolo-despedida-pasqual-maragall-recibe-elogio-unanime.html",
     "20minutos": "https://www.20minutos.es/cataluna/barcelona/adios-maragall-gran-iconoclasta_7074545_3.html",
-    "theobjective": "https://theobjective.com/elsubjetivo/opinion/2026-12-17/maragall-esplendor-articulo-francesc-de-carreras/"
+    "theobjective": "https://theobjective.com/elsubjetivo/opinion/2026-12-17/maragall-esplendor-articulo-francesc-de-carreras/",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11710406/ceremonia-llena-detalles-simbolicos-cierra-hoy-actos-funerarios-maragall.html"
    },
-   "ts": 1797481500
+   "ts": 1797483600
+  },
+  {
+   "id": "h013d0510c5",
+   "c": "Política",
+   "min": 1,
+   "t": "Pedro Sánchez se despide de la cumbre de líderes de la UE en Bruselas",
+   "l": "Sánchez participa en su último Consejo Europeo tras ocho años acudiendo a Bruselas. Europa pide a Rusia un alto el fuego energético como primer paso hacia la paz.",
+   "e": [
+    "Última cumbre de Sánchez en el Consejo Europeo",
+    "Europa pide a Rusia un alto el fuego energético",
+    "Zelenski asistió como invitado"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Sánchez acude a su última cumbre europea como presidente en funciones.",
+   "o": [
+    "lavanguardia",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-sanchez-despide-lideres-ue-ultima-cumbre-bruselas-20261217000921.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261217/11710646/lideres-ue-celebraran-cumbre-sobre-proximo-presupuesto-europeo-21-enero.html"
+   },
+   "ts": 1797466993
+  },
+  {
+   "id": "h63bef068b8",
+   "c": "Economía",
+   "min": 1,
+   "t": "Madrid y el mercado inmobiliario: caída de compraventas y subida de tipos del BCE",
+   "l": "Las compraventas de vivienda caen un 22,4% en octubre. El BCE sube sus tipos de interés y los precios altos frenan a los compradores.",
+   "e": [
+    "Caída del 22,4% en el volumen de transacciones en octubre",
+    "Subida de tipos del BCE hasta el 2,75%",
+    "Precios altos y dudas políticas frenan la compra"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que la compra de vivienda se frena por la caída de transacciones y la subida de tipos.",
+   "o": [
+    "20minutos",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/vivienda/2026/12/17/6b2292b6e9cf4a473c8b458b.html",
+    "abc": "https://www.abc.es/economia/cuentas-corrientes/espero-comprar-casa-2027-hago-evitar-suba-20261217012801-nt.html",
+    "20minutos": "https://www.20minutos.es/nacional/los-precios-record-las-subidas-tipos-incertidumbre-por-coyuntura-politica-detras-caida-compra-viviendas_7074272_0.html"
+   },
+   "ts": 1797480000
+  },
+  {
+   "id": "h370e87dc9a",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Sale el primer AVE de Andalucía a Madrid tras el accidente de Urda",
+   "l": "Sale el primer AVE desde Andalucía hacia Madrid tras casi mes y medio de interrupción por el accidente de Urda. El servicio reabre con capacidad limitada.",
+   "e": [
+    "Primer AVE desde Andalucía tras el accidente de Urda",
+    "Reapertura al 60% de capacidad",
+    "Interrupción de casi mes y medio"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el AVE Andalucía-Madrid vuelve a circular tras el accidente de Urda.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "libertaddigital"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/reportajes/20261217/ave-andalucia-reabre-urda-billetes-eur-vias-deformadas-juanma-moreno-exige-garantias-seguridad/1003744497577_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-17/sale-el-primer-ave-entre-andalucia-y-madrid-tras-el-accidente-de-urda-7506684/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797486821
+  },
+  {
+   "id": "h0ae65745d4",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Un bombardeo y accidentes del Barça y el Madrid dominan la Copa",
+   "l": "El Real Madrid debuta en la Copa en Ávila, un rival de Segunda RFEF que ha generado gran expectación. Mourinho prepara rotaciones para el partido.",
+   "e": [
+    "Real Madrid debuta en Copa en el Ávila",
+    "Mourinho anuncia rotaciones",
+    "Estadio Adolfo Suárez como escenario"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en el debut del Madrid en Copa en Ávila con rotaciones.",
+   "o": [
+    "abc",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "as": "https://as.com/futbol/primera/el-plan-navideno-de-mou-rotaciones-en-avila-paron-de-9-dias-puertas-abiertas-f202612-n/",
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/17/siempre-hemos-pedido-ayuda-real-madrid-correspondido-club-senor.html",
+    "abc": "https://www.abc.es/deportes/real-madrid/polemico-post-agente-caras-feas-sombra-pedro-20261217012259-nt.html"
+   },
+   "ts": 1797486109
+  },
+  {
+   "id": "h148d0a70f9",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Caso Endrick: el Real Madrid mantiene la puerta cerrada a una salida en enero",
+   "l": "El club y Mourinho mantienen cerrada la puerta a una salida de Endrick en el mercado de invierno. El agente del jugador critica su falta de minutos ante el interés del Milan.",
+   "e": [
+    "Agente de Endrick critica su falta de minutos",
+    "Interés del Milan por el jugador",
+    "Club y Mourinho frenan cualquier negociación en enero"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Endrick tiene interés del Milan y el club mantiene su postura.",
+   "o": [
+    "elespanol",
+    "abc"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261217/estalla-caso-endrick-club-mourinho-mantienen-puerta-cerrada-enero-dan-tiron-orejas-entorno/1003744497594_0.html",
+    "abc": "https://www.abc.es/deportes/real-madrid/polemico-post-agente-caras-feas-sombra-pedro-20261217012259-nt.html"
+   },
+   "ts": 1797486109
   }
  ]
 }
