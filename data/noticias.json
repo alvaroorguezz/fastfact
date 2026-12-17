@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-17T03:10:35+00:00",
+ "actualizado": "2026-12-17T04:10:18+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h08c23a4e10",
-   "c": "Economía",
+   "c": "Internacional",
    "min": 1,
-   "t": "La UE ratifica a Hernández de Cos como próximo presidente del BCE desde febrero",
-   "l": "Los líderes de la UE han dado luz verde definitiva al nombramiento del economista español Pablo Hernández de Cos como presidente del Banco Central Europeo. Sustituirá a Christine Lagarde a partir del 8 de febrero de 2027 para un mandato de ocho años.",
+   "t": "Hernández de Cos es ratificado como presidente del BCE y sustituirá a Lagarde en febrero",
+   "l": "Los líderes de la UE han dado luz verde definitiva al nombramiento del economista español Pablo Hernández de Cos como presidente del Banco Central Europeo. Sustituirá a Christine Lagarde a partir del 8 de febrero de 2027 para un mandato de ocho años no renovables.",
    "e": [
     "Sustituirá a Christine Lagarde al frente del BCE",
     "Toma posesión el 8 de febrero de 2027",
     "Mandato de ocho años no renovables"
    ],
-   "izq": "El País se limita a informar de la ratificación, sin subrayar otros aspectos.",
-   "der": "El Confidencial, El Mundo y The Objective destacan la ratificación y la frase del Gobierno sobre el euro en buenas manos.",
-   "co": "Todos informan de que los líderes de la UE ratifican a Hernández de Cos como relevo de Lagarde en el BCE.",
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de que el Consejo Europeo ratifica a Hernández de Cos como presidente del BCE a partir de febrero.",
    "o": [
     "elpais",
     "20minutos",
@@ -35,28 +35,58 @@
    "ts": 1797461079
   },
   {
-   "id": "h8def7a9470",
+   "id": "h163d3f83b0",
    "c": "Política",
    "min": 2,
-   "t": "Los líderes europeos despiden a Pedro Sánchez en su última cumbre del Consejo Europeo",
-   "l": "Pedro Sánchez ha participado en su último Consejo Europeo tras ocho años acudiendo a Bruselas. Los líderes le han despedido con un vídeo y una foto firmada por António Costa.",
+   "t": "El Supremo confirma la condena de 12 años a Fernández Díaz en el caso Kitchen",
+   "l": "El exministro del Interior Jorge Fernández Díaz recurrirá la condena de 12 años impuesta en el caso Kitchen. El PSOE pide su ingreso en prisión ante un posible riesgo de fuga, mientras el PP descarta un indulto.",
    "e": [
-    "Última cumbre de Sánchez como presidente del Gobierno en funciones",
-    "Ocho años acudiendo a Bruselas",
-    "Despedida con un vídeo y una foto firmada por Costa"
+    "Condena de 12 años para Jorge Fernández Díaz",
+    "El exministro recurrirá la sentencia",
+    "El PSOE pide su ingreso en prisión por riesgo de fuga"
    ],
-   "izq": "El País centra la cumbre en el apoyo a Ucrania y en la despedida cariñosa a Sánchez.",
-   "der": "El Español subraya los reproches y el aislamiento de Sánchez en Bruselas; La Razón habla de una UE que le ha dado la espalda.",
-   "co": "Todos coinciden en que es la última cumbre europea de Sánchez y en que los líderes le despiden.",
+   "izq": "",
+   "der": "Destacan el cierre de filas del PP con Rajoy y el descarte de un indulto por parte de Cuca Gamarra.",
+   "co": "Todos informan de la condena de 12 años a Jorge Fernández Díaz en el caso Kitchen.",
    "o": [
-    "elpais",
-    "20minutos",
-    "elespanol",
+    "lavanguardia",
+    "elmundo",
+    "theobjective",
+    "abc",
     "larazon",
     "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261216/sanchez-despide-colegas-europeos-etapa-final-marcada-aislamiento-bruselas/1003744497774_0.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/gamarra-descarta-feijoo-indulte-fernandez-diaz-kitchen/",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22dcdce85eceec538b4588.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11710413/exministro-interior-jorge-fernandez-diaz-recurrira-condena-12-anos-operacion-kitchen.html",
+    "abc": "https://www.abc.es/espana/dirigentes-pp-piden-critica-dura-tras-condena-20261217015328-nt.html",
+    "larazon": "https://www.larazon.es/espana/kitchen-sushi-99-guerra-secreta-soraya-cospedal-amor-politico_202612176b234bc8a7447d0a78c45f6d.html"
+   },
+   "ts": 1797475272
+  },
+  {
+   "id": "hbc57b698db",
+   "c": "Política",
+   "min": 1,
+   "t": "Sánchez se despide de los líderes europeos en su último Consejo Europeo como presidente",
+   "l": "Pedro Sánchez ha participado en su último Consejo Europeo tras ocho años acudiendo a Bruselas. Los líderes de la UE le han despedido con un vídeo y una foto firmada por António Costa.",
+   "e": [
+    "Último Consejo Europeo de Pedro Sánchez tras ocho años",
+    "Los líderes de la UE le despiden con un vídeo y una foto",
+    "Sánchez es presidente en funciones"
+   ],
+   "izq": "Recoge el apoyo de la UE a Ucrania y la despedida cariñosa de los líderes europeos a Sánchez.",
+   "der": "Subraya que Sánchez se despide de una UE que le ha dado la espalda.",
+   "co": "Todos informan de que Sánchez asiste a su última cumbre europea en Bruselas como presidente en funciones.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "larazon",
+    "europapress"
+   ],
+   "links": {
     "europapress": "https://www.europapress.es/nacional/noticia-sanchez-despide-lideres-ue-ultima-cumbre-bruselas-20261217000921.html",
     "elpais": "https://elpais.com/internacional/2026-12-16/el-consejo-europeo-despliega-su-apoyo-total-a-ucrania-tras-el-desplante-de-trump-en-miami.html",
     "20minutos": "https://www.20minutos.es/internacional/los-lideres-europeos-despiden-sanchez-con-un-video-que-repasa-sus-ocho-anos-mandato-una-foto-suya-firmada-por-costa_7074551_0.html",
@@ -65,127 +95,19 @@
    "ts": 1797469218
   },
   {
-   "id": "h163d3f83b0",
-   "c": "Política",
-   "min": 2,
-   "t": "El Supremo y la Audiencia avalan la condena de 12 años a Fernández Díaz por Kitchen",
-   "l": "La sentencia del caso Kitchen condena al exministro del Interior Jorge Fernández Díaz a 12 años de prisión. El exministro anuncia que recurrirá y el PSOE pide su ingreso en prisión por riesgo de fuga.",
-   "e": [
-    "Condena de 12 años para Jorge Fernández Díaz",
-    "El exministro recurrirá la sentencia",
-    "El PSOE pide el ingreso en prisión por riesgo de fuga"
-   ],
-   "izq": "",
-   "der": "ABC y The Objective recogen la petición del PP de contundencia y el descarte de un indulto; El Mundo recoge la respuesta del PSOE sobre Rajoy.",
-   "co": "Todos informan de la condena a Fernández Díaz en el caso Kitchen y de la repercusión política de la sentencia.",
-   "o": [
-    "lavanguardia",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-rajoy-respeta-condena-fernandez-diaz-responsabilidades-politicas-sustanciaron-hace-cuantos-anos-20261216122106.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/gamarra-descarta-feijoo-indulte-fernandez-diaz-kitchen/",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/16/6b22dcdce85eceec538b4588.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11710413/exministro-interior-jorge-fernandez-diaz-recurrira-condena-12-anos-operacion-kitchen.html",
-    "abc": "https://www.abc.es/espana/dirigentes-pp-piden-critica-dura-tras-condena-20261217015328-nt.html"
-   },
-   "ts": 1797468969
-  },
-  {
-   "id": "h169b4cf9b1",
-   "c": "Política",
-   "min": 2,
-   "t": "PP y Vox acuden a Moncloa a la reunión de equipos negociadores para el traspaso de poderes",
-   "l": "Los equipos negociadores del PP y del Gobierno en funciones se reúnen en Moncloa para el traspaso de poderes, a la que acude también Vox. El PP pide conocer las cuentas públicas y Vox envía a Montse Lluis.",
-   "e": [
-    "Reunión presencial en Moncloa el jueves",
-    "Vox envía a Montse Lluis",
-    "El PP exige información sobre las cuentas públicas"
-   ],
-   "izq": "",
-   "der": "La Razón y The Objective destacan las exigencias del PP sobre las cuentas y la negociación de Montse Lluis.",
-   "co": "Todos informan de que el PP y Vox acudirán a la reunión de traspaso de poderes en Moncloa.",
-   "o": [
-    "elespanol",
-    "theobjective",
-    "larazon",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-vox-confirma-asistencia-reunion-equipos-negociadores-pp-gobierno-avanzar-traspaso-20261216163819.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261216/vox-confirma-acudira-jueves-reunion-moncloa-traspaso-poderes-envia-montse-lluis/1003744497388_0.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-16/tellado-conocer-cuentas-traspaso-poderes-eficaz/",
-    "larazon": "https://www.larazon.es/espana/sanchez-censura-papeles-sumar-que-piden-vox-traspaso_202612176b23422fca3ee244ee062771.html"
-   },
-   "ts": 1797475321
-  },
-  {
-   "id": "h6a17da5f70",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un ciberataque a Aena roba datos sin que se conozca el alcance",
-   "l": "Aena ha sufrido un acceso no autorizado externo con robo de datos. La investigación sigue abierta para determinar el volumen de información comprometida y los colectivos afectados.",
-   "e": [
-    "Acceso no autorizado externo en Aena",
-    "Robo de datos todavía sin cuantificar",
-    "Informado a la Policía Nacional y a la Agencia de Protección de Datos"
-   ],
-   "izq": "elDiario.es solo recoge el ciberataque y la investigación abierta, sin otros matices.",
-   "der": "El Español pone el foco en que no se puede determinar el volumen de datos ni de colectivos afectados.",
-   "co": "Ambos medios coinciden en que Aena ha sufrido un ciberataque con robo de datos y que el alcance sigue sin determinarse.",
-   "o": [
-    "eldiario",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html",
-    "eldiario": "https://www.eldiario.es/economia/aena-sufre-acceso-no-autorizado-externo-filtracion-datos_1_13742312.html"
-   },
-   "ts": 1797449667
-  },
-  {
-   "id": "h8042d3ddc5",
-   "c": "Economía",
-   "min": 1,
-   "t": "Repsol firma un contrato en Venezuela para explotar el yacimiento de Petrocarabobo",
-   "l": "Repsol ha firmado con dos energéticas indias un contrato tripartito en Venezuela para explotar el yacimiento de Petrocarabobo. El acuerdo aspira a una producción de hasta 210.000 barriles diarios.",
-   "e": [
-    "Contrato tripartito con dos energéticas indias",
-    "Yacimiento de Petrocarabobo",
-    "Producción objetivo de hasta 210.000 barriles diarios"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de que Repsol firma con las indias ONGC y Reliance un contrato para producir crudo en Venezuela.",
-   "o": [
-    "20minutos",
-    "elespanol",
-    "abc"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/empresas/energia/20261216/venezuela-firma-nuevo-acuerdo-petrolero-repsol/1003744497670_0.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/repsol-dos-energeticas-indias-firman-un-contrato-venezuela-para-explotar-yacimiento-petrocarabobo_7074522_0.html",
-    "abc": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html"
-   },
-   "ts": 1797468595
-  },
-  {
    "id": "h3471427c91",
    "c": "Economía",
    "min": 1,
-   "t": "Telefónica cierra la venta de su filial en México a Melissa por unos 420 millones",
-   "l": "Telefónica ha cerrado la venta de su filial en México al comprador Melissa. La operadora ingresará 93 millones en efectivo y financiará el resto mediante un crédito.",
+   "t": "Telefónica cierra la venta de su filial en México por unos 420 millones de euros",
+   "l": "La operadora española vende su filial en México al comprador Melissa. Telefónica ingresará 93 millones en efectivo y financiará el resto mediante un crédito.",
    "e": [
     "Venta de la filial mexicana a Melissa",
-    "Ingreso de 93 millones en efectivo",
-    "Resto de la cantidad financiado con un crédito al comprador"
+    "Importe de unos 420 millones de euros",
+    "93 millones en efectivo y el resto mediante crédito"
    ],
-   "izq": "",
+   "izq": "Destaca los 93 millones en efectivo y la financiación del resto con un crédito al comprador.",
    "der": "",
-   "co": "Ambos medios coinciden en que Telefónica cierra la venta de su filial en México por una cifra cercana a 420 millones de euros.",
+   "co": "Todos informan del cierre de la venta de la filial de Telefónica en México a Melissa por unos 420 millones.",
    "o": [
     "elpais",
     "20minutos"
@@ -197,97 +119,73 @@
    "ts": 1797458685
   },
   {
-   "id": "h0e1ab08a2e",
-   "c": "Internacional",
+   "id": "hb9c9bd63fd",
+   "c": "Política",
    "min": 1,
-   "t": "Un bombardeo israelí mata a cuatro cascos azules de la ONU en Siria",
-   "l": "El Ejército israelí reconoce que ha impactado accidentalmente con un proyectil en la base de la misión de la ONU en Siria y mata a cuatro cascos azules. Anuncia una investigación exhaustiva.",
+   "t": "Ada Colau será portavoz de Frente Amplio en el Congreso",
+   "l": "Ada Colau será la portavoz del Grupo Plurinacional Frente Amplio en el Congreso de los Diputados, según lo acordado en la primera reunión organizativa del grupo. En su intervención prometió no dar ni un minuto de tregua a Feijóo.",
    "e": [
-    "Mueren cuatro cascos azules nepalíes",
-    "Israel reconoce el impacto accidental",
-    "Anuncia una investigación exhaustiva"
+    "Colau será portavoz del Grupo Frente Amplio en el Congreso",
+    "Acuerdo en la primera reunión organizativa",
+    "Señala al PP por la sentencia de Kitchen"
    ],
-   "izq": "",
-   "der": "El Español y The Objective recogen la investigación anunciada por Israel y la petición de la UE de investigar.",
-   "co": "Todos informan de que un bombardeo israelí en Siria mata a cuatro militares de la ONU y de que Israel abre una investigación.",
-   "o": [
-    "elespanol",
-    "theobjective",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/internacional/noticia-ejercito-israeli-confirma-bombardeo-accidente-instalacion-onu-siria-20261216160326.html",
-    "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261216/israel-mata-cascos-azules-mision-onu-siria-impactar-accidentalmente-proyectil-base/1003744497428_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-16/ue-israel-investigar-bombardeo-mato-cascos-azules/"
-   },
-   "ts": 1797460417
-  },
-  {
-   "id": "h0e6bdfed06",
-   "c": "Internacional",
-   "min": 1,
-   "t": "El Consejo de Seguridad de la ONU fracasa de nuevo en elegir sucesor de Guterres",
-   "l": "La votación del Consejo de Seguridad no logra elegir al sucesor de Antonio Guterres, que deja el cargo el 31 de diciembre. Rebeca Grynspan lidera la votación, pero el rechazo de dos miembros permanentes la frena.",
-   "e": [
-    "Nueva votación fallida en el Consejo de Seguridad",
-    "Rebeca Grynspan lidera la votación",
-    "Guterres deja el cargo el 31 de diciembre"
-   ],
-   "izq": "",
+   "izq": "Subraya la promesa de Colau de no dar ni un minuto de tregua a Feijóo.",
    "der": "",
-   "co": "Todos coinciden en que el Consejo de Seguridad no consigue elegir sucesor de Guterres y que Grynspan lidera la votación.",
+   "co": "Ambos informan de que Ada Colau será la portavoz de Frente Amplio en el Congreso.",
    "o": [
-    "20minutos",
-    "elconfidencial",
-    "elmundo",
-    "abc"
+    "infolibre",
+    "eldiario"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/consejo-de-seguridad-guterres-sucesor-onu-fracasa_4486160/",
-    "20minutos": "https://www.20minutos.es/internacional/consejo-seguridad-onu-vuelve-fracasar-eleccion-sucesor-guterres-dos-semanas-su-marcha_7074532_0.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/16/6b230d54fc6c83f3518b45a1.html",
-    "abc": "https://www.abc.es/internacional/consejo-seguridad-onu-vota-desbloquear-nombramiento-nuevo-20261216225450-nt.html"
+    "eldiario": "https://www.eldiario.es/politica/colau-promete-no-dara-minuto-tregua-feijoo-pies-barro-frente-psoe-descabezado_1_13741562.html",
+    "infolibre": "https://www.infolibre.es/politica/ada-colau-sera-portavoz-frente-amplio-congreso_1_2242879.html"
    },
-   "ts": 1797469545
-  },
-  {
-   "id": "hc0914ffa28",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Hallan en California un camión robado con chips de Nvidia valorados en 200 millones",
-   "l": "La Policía de Los Ángeles ha encontrado en California un camión robado hace un mes con chips de Nvidia valorados en 200 millones de dólares. Dos personas han sido detenidas.",
-   "e": [
-    "Camión robado hace un mes",
-    "Chips de Nvidia valorados en 200 millones de dólares",
-    "Dos detenidos, uno de ellos el conductor"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en el hallazgo del camión con chips de Nvidia y en la detención de dos sospechosos.",
-   "o": [
-    "20minutos",
-    "elconfidencial"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-16/nvidia-camion-chips-recuperados-california-1tps_4486027/",
-    "20minutos": "https://www.20minutos.es/internacional/hallan-california-un-camion-robado-hace-un-mes-con-chips-nvidia-valorados-200-millones-dolares_7074538_0.html"
-   },
-   "ts": 1797455782
+   "ts": 1797445893
   },
   {
    "id": "h1860f098af",
    "c": "Deportes",
    "min": 1,
-   "t": "El Arosa cae 0-5 ante el Atlético en la Copa del Rey con cuatro goles de Arnau Ortiz",
-   "l": "El Atlético de Madrid gana 0-5 al Arosa en la Copa del Rey con cuatro goles de Arnau Ortiz. Cuti Romero abrió el marcador.",
+   "t": "El Atlético gana 0-5 al Arosa en Copa con cuatro goles de Arnau Ortiz",
+   "l": "El Atlético de Madrid goleó 0-5 al Arosa en la Copa del Rey. Arnau Ortiz marcó cuatro goles y Cuti Romero abrió el marcador.",
    "e": [
-    "Arosa 0-5 Atlético de Madrid en la Copa del Rey",
+    "Atlético 5-0 Arosa en Copa del Rey",
     "Cuatro goles de Arnau Ortiz",
     "Cuti Romero abrió el marcador"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la victoria del Atlético por 0-5 y de los cuatro goles de Arnau Ortiz.",
+   "co": "Todos informan de la victoria del Atlético por 0-5 con cuatro goles de Arnau Ortiz.",
+   "o": [
+    "elpais",
+    "theobjective",
+    "libertaddigital",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-16/rayo-majadahonda-osasuna-copa-atletico-arosa/",
+    "as": "https://as.com/futbol/videos/cholo-por-que-vean-a-arnau-haciendo-en-23-minutos-lo-mismo-que-julian-en-cinco-meses-que-locura-f202612-v/",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/arnau-le-ensena-a-los-delanteros-del-atletico-como-marcar-goles-0-5-7506670/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/arnau-ortiz-destroza-al-arosa-con-cuatro-goles-y-alivia-la-tension-en-el-atletico.html",
+    "marca": "https://www.marca.com/futbol/2026/12/17/arosa-0-5-atletico-madrid-copa-rey-video.html"
+   },
+   "ts": 1797463079
+  },
+  {
+   "id": "h1b6003f34a",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Rayo Majadahonda elimina al Osasuna de la Copa del Rey y pasa a octavos",
+   "l": "El Rayo Majadahonda ganó 2-1 al Osasuna en la Copa del Rey y se mete en octavos de final. El equipo navarro queda eliminado de la competición.",
+   "e": [
+    "Majadahonda 2-1 Osasuna en Copa del Rey",
+    "El Rayo se clasifica para octavos de final",
+    "Osasuna queda eliminado de la competición"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de que el Rayo Majadahonda elimina al Osasuna de la Copa del Rey.",
    "o": [
     "elpais",
     "libertaddigital",
@@ -295,36 +193,60 @@
     "marca"
    ],
    "links": {
-    "as": "https://as.com/futbol/videos/cholo-por-que-vean-a-arnau-haciendo-en-23-minutos-lo-mismo-que-julian-en-cinco-meses-que-locura-f202612-v/",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/arnau-le-ensena-a-los-delanteros-del-atletico-como-marcar-goles-0-5-7506670/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/arnau-ortiz-destroza-al-arosa-con-cuatro-goles-y-alivia-la-tension-en-el-atletico.html",
-    "marca": "https://www.marca.com/futbol/2026/12/17/arosa-0-5-atletico-madrid-copa-rey-video.html"
+    "as": "https://as.com/futbol/el-rayo-majadahonda-elimina-a-osasuna-y-hace-historia-f202612-n/",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-16/fiesta-en-majadahonda-el-rayo-se-carga-a-osasuna-y-sigue-sonando-con-la-copa-7506672/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "marca": "https://www.marca.com/futbol/2026/12/16/majadahonda-2-1-osasuna-copa-rey-video.html",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/el-rayo-majadahonda-no-perdona-a-la-segunda-unidad-de-osasuna.html"
    },
-   "ts": 1797463187
+   "ts": 1797462323
   },
   {
-   "id": "h1a9bbcbb58",
-   "c": "Deportes",
+   "id": "h57b170a9c5",
+   "c": "Política",
    "min": 1,
-   "t": "El Bayern gana al Barça con dos goles de Bühl en la primera parte en Múnich",
-   "l": "El Bayern de Múnich vence al Barça en la Champions con una gran primera parte y dos goles de Bühl. Las azulgranas mejoran en la segunda mitad, pero acaban perdiendo su imbatibilidad europea.",
+   "t": "Multitudinarias colas para despedir a Pasqual Maragall en el Palau de la Generalitat",
+   "l": "Más de 8.000 personas han pasado por el Palau de la Generalitat para despedir a Pasqual Maragall durante 13 horas. El Govern ha alargado el horario de la capilla ardiente por la alta afluencia.",
    "e": [
-    "Bayern 3-0 Barça según El País, con tres goles en 18 minutos",
-    "Dos goles de Bühl en la primera parte",
-    "Fin de la imbatibilidad europea del Barça"
+    "Más de 8.000 personas en la capilla ardiente",
+    "Trece horas de homenaje en el Palau de la Generalitat",
+    "El Govern amplía el horario por la afluencia"
    ],
-   "izq": "",
+   "izq": "Recoge las colas y el mensaje de que no todos los políticos son iguales.",
    "der": "",
-   "co": "Ambos medios coinciden en que el Bayern domina en Múnich y acaba con la imbatibilidad europea del Barça.",
+   "co": "Ambos informan de los homenajes a Pasqual Maragall en el Palau de la Generalitat.",
    "o": [
     "elpais",
-    "as"
+    "lavanguardia"
    ],
    "links": {
-    "as": "https://as.com/futbol/el-barca-naufraga-en-munich-f202612-n/",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-16/el-bayern-acaba-con-la-imbatibilidad-europea-del-barca.html"
+    "elpais": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11710421/sobrio-solemne-protocolo-despedida-pasqual-maragall-recibe-elogio-unanime.html"
    },
-   "ts": 1797461196
+   "ts": 1797463800
+  },
+  {
+   "id": "h5b0a47a34e",
+   "c": "Economía",
+   "min": 2,
+   "t": "Las cuotas de los autónomos y las pensiones se actualizan para 2027",
+   "l": "El Gobierno ha prorrogado las tablas de cotización de 2026 para los autónomos en 2027, con solo una subida de la base máxima. Las pensiones contributivas se revalorizarán un 3,5% desde el 1 de enero.",
+   "e": [
+    "Tablas de cotización de autónomos prorrogadas en 2027",
+    "Subida de la base máxima de cotización",
+    "Pensiones contributivas revalorizadas un 3,5%"
+   ],
+   "izq": "Se centra en las cuotas de autónomos y en la prórroga de las tablas de 2026.",
+   "der": "",
+   "co": "Ambos informan de los cambios en las cotizaciones y pensiones para 2027.",
+   "o": [
+    "eldiario",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/economia/laboral-00346/noticia-subida-pensiones-2027-tablas-nuevas-cuantias-minimas-tipo-pension-situacion-familiar-20261216123532.html",
+    "eldiario": "https://www.eldiario.es/economia/quedan-cuotas-autonomos-seguridad-social-2027_1_13740169.html"
+   },
+   "ts": 1797446736
   }
  ]
 }
