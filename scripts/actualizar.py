@@ -224,17 +224,20 @@ def pedir_a_la_ia(noticias: list[dict], medios: dict) -> dict:
     cliente = anthropic.Anthropic(default_headers={"anthropic-workspace-id": espacio} if espacio else None)
     peticion = dict(
         model=MODELO,
-        max_tokens=16000,
+        max_tokens=32000,
         system=INSTRUCCIONES,
         output_config={"effort": ESFUERZO, "format": {"type": "json_schema", "schema": ESQUEMA}},
         messages=[{"role": "user", "content": "Noticias de las últimas horas:\n" + "\n".join(lineas)}],
     )
     if MODELO.startswith("claude-haiku"):
         # Haiku no tiene modelo de respaldo en el servidor: si rechaza, se mantiene la versión anterior.
-        respuesta = cliente.messages.create(**peticion)
+        # Con respuestas largas el SDK pide usar streaming para no agotar el tiempo de espera.
+        with cliente.messages.stream(**peticion) as flujo:
+            respuesta = flujo.get_final_message()
     else:
-        respuesta = cliente.beta.messages.create(
-            **peticion, betas=["server-side-fallback-2026-07-01"], fallbacks="default")
+        with cliente.beta.messages.stream(
+                **peticion, betas=["server-side-fallback-2026-07-01"], fallbacks="default") as flujo:
+            respuesta = flujo.get_final_message()
     if respuesta.stop_reason == "refusal":
         raise RuntimeError(f"La IA rechazó la petición: {respuesta.stop_details}")
     if respuesta.stop_reason == "max_tokens":
