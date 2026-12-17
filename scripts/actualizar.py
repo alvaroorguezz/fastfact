@@ -39,9 +39,12 @@ MIN_NUEVAS = int(os.environ.get("FASTFACT_MIN_NUEVAS") or 10)
 FORZAR = os.environ.get("FASTFACT_FORZAR") == "1"
 
 VENTANA_HORAS = 18          # solo noticias de las últimas 18 horas
-MAX_POR_MEDIO = 15          # para acotar el tamaño de la petición a la IA
+MAX_POR_MEDIO = 25          # para acotar el tamaño de la petición a la IA
 MAX_ESPERA_S = 2 * 3600     # aunque haya pocas novedades, refrescar cada 2 h
-MAX_HISTORIAS = 12
+MAX_HISTORIAS = 15
+MAX_POR_CATEGORIA = 4
+# En estas basta un medio: si no, casi nunca salen porque las portadas van de política.
+UN_MEDIO_BASTA = {"Ciencia", "Cultura", "Mundo online"}
 MIN_DEPORTES, MAX_DEPORTES = 2, 3
 AGENTE = "FastFactBot/1.0 (+lector de RSS)"
 
@@ -188,9 +191,9 @@ Recibirás titulares y entradillas de varios medios. Cada línea lleva un identi
 Tu trabajo:
 1. Agrupa las noticias que hablan del mismo hecho.
 2. Rellena dos listas:
-   - historias: como máximo {MAX_HISTORIAS} hechos de actualidad general (sin deportes), los más relevantes de hoy para un lector en España. Da prioridad a los que cubren más medios distintos y a los de mayor impacto.
+   - historias: como máximo {MAX_HISTORIAS} hechos de actualidad general (sin deportes). El objetivo de FastFact es que quien la lea salga con una idea general de lo que pasa a su alrededor en todos los ámbitos, no solo en política. Reparte: como máximo {MAX_POR_CATEGORIA} hechos por categoría, y al menos uno de cada categoría (Política, Economía, Internacional, Sociedad, Mundo online, Ciencia, Cultura) para la que haya material. Dentro de cada categoría, elige lo más relevante para un lector en España y lo que cubren más medios.
    - deportes: de {MIN_DEPORTES} a {MAX_DEPORTES} hechos deportivos, los más importantes del día (partidos, fichajes, lesiones, competiciones), con categoria "Deportes". MARCA y AS son medios distintos: un hecho que cuentan los dos ya vale. Déjala vacía solo si no hay ningún hecho deportivo contado por dos medios.
-   Cada hecho, de cualquiera de las dos listas, debe venir de al menos dos medios distintos.
+   Cada hecho debe venir de al menos dos medios distintos, salvo los de Ciencia, Cultura y Mundo online, donde basta uno si no hay nada mejor.
 3. Para cada hecho escribe, en español neutro y sin adjetivos valorativos:
    - titulo: titular propio, informativo y neutral, de 90 caracteres como máximo. Escríbelo de una vez y en limpio, sin puntos suspensivos ni rectificaciones.
    - categoria: una de las categorías permitidas. "Mundo online" es lo que pasa en internet y redes (plataformas, creadores, virales, bulos).
@@ -201,7 +204,7 @@ Tu trabajo:
    - coincidencias: una frase con lo que cuentan todos igual.
    - minutos: 1 si se entiende en un minuto, 2 si necesita más.
    - noticias: los identificadores de todas las noticias del grupo.
-Usa solo la información de los textos recibidos: no añadas datos que no aparezcan. Ordena los hechos de más a menos relevante."""
+Usa solo la información de los textos recibidos: no añadas datos que no aparezcan. Ordena los hechos de más a menos relevante, alternando ámbitos para que no vayan seguidos muchos de la misma categoría."""
 
 
 def pedir_a_la_ia(noticias: list[dict], medios: dict) -> dict:
@@ -251,14 +254,17 @@ def construir(historias_ia: list[dict], noticias: list[dict], medios: dict) -> l
         enlaces = {}
         for n in sorted(grupo, key=lambda n: n["ts"]):
             enlaces.setdefault(n["medio"], n["enlace"])
-        if len(enlaces) < 2:
+        cat = h["categoria"] if h["categoria"] in CATEGORIAS else "Sociedad"
+        if len(enlaces) < (1 if cat in UN_MEDIO_BASTA else 2):
+            continue
+        if sum(1 for x in salida if x["c"] == cat) >= MAX_POR_CATEGORIA:
             continue
         if re.search(r"\.\.\.|…", h.get("titulo", "")):
             continue  # titular con rectificaciones o cortado: mejor no publicarlo
         clave = min(n["id"] for n in grupo)
         salida.append({
             "id": "h" + clave,
-            "c": h["categoria"] if h["categoria"] in CATEGORIAS else "Sociedad",
+            "c": cat,
             "min": 2 if h.get("minutos", 1) >= 2 else 1,
             "t": h["titulo"].strip(),
             "l": h["entradilla"].strip(),
