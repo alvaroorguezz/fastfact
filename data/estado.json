@@ -1,6 +1,6 @@
 {
- "ultima_lectura": 1797560003,
- "noticias_leidas": 351,
+ "ultima_lectura": 1797561805,
+ "noticias_leidas": 350,
  "medios_con_noticias": [
   "20minutos",
   "abc",
@@ -23,10 +23,9 @@
   "https://www.publico.es/rss/portada": "HTTP Error 404: Not Found",
   "https://www.elperiodico.com/es/rss/rss_portada.xml": "HTTP Error 403: WAF Forbidden",
   "https://www.elperiodico.com": "HTTP Error 403: WAF Forbidden",
-  "https://efe.com/feed/": "HTTP Error 403: Forbidden",
-  "https://efe.com": "HTTP Error 403: Forbidden"
+  "https://efe.com/feed/": "HTTP Error 500: Internal Server Error"
  },
- "ultima_ia": 1797560003,
+ "ultima_ia": 1797561805,
  "ids": [
   "aefbcdff00",
   "e060a3da11",
@@ -158,7 +157,6 @@
   "34474c6da4",
   "c8c5de4854",
   "507c493a73",
-  "07ccfb33ff",
   "ba9353c12d",
   "f468269bf6",
   "8f92da0658",
@@ -250,31 +248,31 @@
   "fcc2a2e894",
   "15c9f33965",
   "6b1f702ae3",
+  "3852fbf12a",
+  "67af6f0304",
+  "858541cfb8",
+  "eb8b5bf473",
   "c6af649b6a",
   "6334679b84",
   "a26d8f6720",
   "ff3b92201c",
+  "3f67e869f6",
+  "a3e4093f79",
   "4ac416267c",
+  "60ae9672be",
+  "dbec709cbe",
+  "5ce51de6d0",
   "9fe4adf67a",
   "9e5e575975",
+  "cc9fd6104d",
   "492a59b7c1",
   "1cd5813ce8",
   "cdc7228976",
   "2353ddb756",
   "a4206b8a3d",
+  "1b49bcbd68",
   "8bd58f7dff",
   "8ef45a79e0",
-  "83f5c67660",
-  "040b798152",
-  "61637a8d43",
-  "e21eb64e9f",
-  "bd2e288cfa",
-  "5908a588a4",
-  "2ed7918a05",
-  "b26d34dead",
-  "6cc0fa43fb",
-  "ea6f7da8c6",
-  "5ebf4ad489",
   "2a5e7d0503",
   "65027bf840",
   "dc82a2220a",
@@ -381,8 +379,8 @@
   "dc0d058e32"
  ],
  "uso_ultima_ia": {
-  "entrada": 47576,
-  "salida": 11192
+  "entrada": 47365,
+  "salida": 11762
  },
  "ultimo_error": null
 }
