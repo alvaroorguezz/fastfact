@@ -1,29 +1,67 @@
 {
- "actualizado": "2026-12-18T13:02:14+00:00",
+ "actualizado": "2026-12-18T13:16:56+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
+   "id": "h21918967b3",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Prisión para Óscar Freire tras agredir a su exmujer y a otro hombre",
+   "l": "El exciclista Óscar Freire ha sido enviado a prisión sin fianza tras ser detenido por la presunta agresión a su exmujer y a la pareja de esta. La medida se acordó el viernes tras la declaración de los tres implicados.",
+   "x": "Según los medios, el juez de Torrelavega, a cargo de la Sección de Violencia sobre la Mujer, ha acordado el ingreso en prisión del triple campeón del mundo. El Español describe heridas graves, con 50 puntos en la yugular de la pareja de la exmujer, y AS señala que la víctima necesitó cirugía y 40 puntos. El Español recuerda que Freire fue condenado en abril por un delito leve de vejaciones contra su exesposa, y la abogada de la mujer confirma que presentarán otra denuncia.",
+   "e": [
+    "Detenido tras una agresión a su exmujer y a la pareja de esta",
+    "Juez de Torrelavega: prisión sin fianza",
+    "Condenado en abril por un delito leve de vejaciones contra su exesposa"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la prisión de Freire tras la agresión a su exmujer y a otro hombre.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/reportajes/20261218/freire-apunalo-exmujer-amigo-jarron-dado-puntos-yugular/1003744499101_0.html",
+    "20minutos": "https://www.20minutos.es/deportes/prision-para-oscar-freire-tras-ser-detenido-por-agredir-su-mujer-otro-hombre_7075348_0.html",
+    "elmundo": "https://www.elmundo.es/deportes/ciclismo/2026/12/18/6b252b37e9cf4a30158b458c.html",
+    "marca": "https://www.marca.com/juegos-olimpicos/ciclismo/2026/12/18/prision-oscar-freire-detenido-agredir-ex-mujer-actual-pareja.html",
+    "abc": "https://www.abc.es/deportes/ciclismo/prision-oscar-freire-tras-detenido-agredir-mujer-20261218135202-nt.html",
+    "as": "https://as.com/actualidad/sociedad/oscar-freire-a-prision-f202612-n/",
+    "elpais": "https://elpais.com/sociedad/2026-12-18/prision-para-el-exciclista-oscar-freire-tras-ser-detenido-por-agredir-a-su-mujer-y-a-otro-hombre.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-18/oscar-freire-prision-agresion-exmujer/"
+   },
+   "ts": 1797599129
+  },
+  {
    "id": "h090cab0122",
    "c": "Política",
-   "min": 1,
-   "t": "Detienen a tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
-   "l": "La Policía Nacional ha detenido a tres empresarios en una operación sobre la presunta financiación irregular de la campaña de Se Acabó La Fiesta (SALF) a las elecciones europeas. La investigación continúa bajo secreto en el Tribunal Supremo.",
-   "x": "Los arrestados habrían hecho transferencias, donaciones o pagado gastos de la campaña que llevó a Alvise Pérez al Parlamento Europeo. Un informe policial enviado al Supremo cifra en 180.713 euros la cantidad bajo sospecha. Uno de los detenidos, según ABC, sería empresario de un empresario ya encarcelado por otros procesos. Los medios señalan que la policía no descarta nuevas detenciones.",
+   "min": 2,
+   "t": "La Policía detiene a tres empresarios por la financiación ilegal del partido de Alvise Pérez",
+   "l": "La Policía Nacional ha detenido a tres empresarios en una operación por la presunta financiación ilegal de Se Acabó La Fiesta. La investigación, que sigue abierta, se centra en la campaña de las elecciones europeas.",
+   "x": "Los arrestados figuran en un informe policial enviado al Supremo, según El País, que cifra en 180.713 euros la cantidad bajo sospecha. El Confidencial sitúa el caso en una entrega de 100.000 euros del empresario Álvaro Romillo, ya encarcelado por otros procesos. El Español indica que los tres quedaron en libertad y que no se descartan nuevas detenciones. La causa instruida en el Supremo afecta al eurodiputado de Se Acabó La Fiesta.",
    "e": [
-    "Tres detenidos, todos empresarios según las fuentes",
+    "Tres empresarios detenidos",
+    "Campaña de las elecciones europeas",
     "Cantidad bajo sospecha: 180.713 euros",
-    "Causa instruida en el Tribunal Supremo",
-    "Los arrestados quedaron en libertad este jueves"
+    "La investigación continúa bajo secreto"
    ],
-   "izq": "elDiario.es y El País lo presentan como una operación contra la financiación del partido de Alvise.",
-   "der": "El Confidencial, El Mundo, ABC y Libertad Digital destacan el origen de los fondos y las detenciones.",
-   "co": "Tres empresarios detenidos por presunta financiación ilegal de la campaña de SALF a las europeas.",
+   "izq": "El PSOE y los medios de izquierda destacan la financiación ilegal, con elDiario.es subrayando que la Policía eleva la cifra a 180.000 euros.",
+   "der": "Los medios de derecha centran la noticia en los detenidos y la causa del Supremo contra Alvise.",
+   "co": "Tres empresarios detenidos por presunta financiación ilegal del partido de Alvise Pérez.",
    "o": [
     "eldiario",
     "elpais",
     "20minutos",
     "lavanguardia",
     "elconfidencial",
+    "elespanol",
     "elmundo",
     "theobjective",
     "abc",
@@ -34,6 +72,7 @@
     "eldiario": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
     "elpais": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261218/11711991/policia-nacional-detiene-tres-personas-financiacion-ilegal-partido-alvise-perez.html",
+    "elespanol": "https://www.elespanol.com/espana/20261218/policia-detiene-empresarios-operacion-financiacion-ilegal-partido-alvise/1003744499792_0.html",
     "theobjective": "https://theobjective.com/espana/tribunales/2026-12-18/policia-empresarios-alvise/",
     "europapress": "https://www.europapress.es/nacional/noticia-policia-detiene-tres-personas-operacion-presunta-financiacion-ilegal-alvise-20261218124515.html",
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-18/policia-detiene-financiacion-salf-1tps_4487586/",
@@ -48,18 +87,17 @@
    "id": "h44149be615",
    "c": "Política",
    "min": 2,
-   "t": "Aina Calvo declara ante la jueza por la crisis de Ceuta y dice que informó a Marlaska",
-   "l": "La secretaria de Estado de Seguridad, Aina Calvo, ha declarado como investigada ante la Audiencia Nacional por la entrada masiva en Ceuta. Asegura que informó al ministro del Interior de la situación en los días previos.",
-   "x": "Calvo declara como investigada por la entrada masiva de migrantes en Ceuta los días 30 y 31 de julio. Según su declaración, las decisiones se compartieron con el ministro y consideró la situación como gestionable antes de la avalancha. Los medios recuerdan que el ministro se centró en los incendios de esos días. Calvo también negó que el CNI le alertara del asalto.",
+   "t": "La Audiencia Nacional toma declaración a Aina Calvo sobre la crisis de Ceuta",
+   "l": "La secretaria de Estado de Seguridad, Aina Calvo, ha declarado como investigada ante la Audiencia Nacional por la entrada masiva en Ceuta. Afirma que informó al ministro del Interior de la situación en los días previos.",
+   "x": "Según 20minutos, Calvo declaró que sus decisiones las compartió con Marlaska, quien respaldó agradecer a Marruecos su colaboración. El Mundo indica que los días previos consideraron la situación gestionable. Europa Press recoge que Calvo niega avisos del CNI antes de la crisis. La Vanguardia añade que ella niega que el CNI le alertara de un asalto. La entrada masiva se produjo los días 30 y 31 de julio y la declaración se enmarca en la investigación judicial de la gestión de la crisis.",
    "e": [
-    "Declaración como investigada en la Audiencia Nacional",
+    "Declaración como investigada ante la jueza de la Audiencia Nacional",
     "Entrada masiva en Ceuta los días 30 y 31 de julio",
-    "Calvo afirma que informó a Marlaska",
-    "La jueza es María Tardón"
+    "Calvo niega avisos del CNI"
    ],
-   "izq": "El País subraya la comparecencia y la información que recibió sobre la entrada masiva.",
-   "der": "El Español, El Mundo y ABC resaltan que el ministro conocía las decisiones y que se centró en los incendios.",
-   "co": "Aina Calvo declara como investigada y sostiene que informó a Marlaska sobre Ceuta.",
+   "izq": "",
+   "der": "El Español, Libertad Digital y El Mundo destacan que el ministro conocía las decisiones y que Calvo lo sitúa en el centro de la gestión.",
+   "co": "Aina Calvo declara como investigada sobre la gestión de la entrada masiva en Ceuta.",
    "o": [
     "elpais",
     "20minutos",
@@ -68,7 +106,8 @@
     "elmundo",
     "theobjective",
     "abc",
-    "libertaddigital"
+    "libertaddigital",
+    "europapress"
    ],
    "links": {
     "elespanol": "https://www.elespanol.com/espana/tribunales/20261218/marlaska-declara-informo-ministro-situacion-ceuta-dias-previos-invasion/1003744499883_0.html",
@@ -78,218 +117,26 @@
     "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b25216bfdddff522b8b4582.html",
     "theobjective": "https://theobjective.com/espana/tribunales/2026-12-18/dos-marlaska-ceuta/",
     "20minutos": "https://www.20minutos.es/nacional/numero-dos-marlaska-dice-jueza-que-sus-decisiones-gestion-crisis-ceuta-fueron-compartidas-con-ministro_7075340_0.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-numero-dos-interior-niega-avisos-cni-antes-crisis-ceuta-dice-preveia-riesgo-gestionable-20261218134043.html",
     "abc": "https://www.abc.es/espana/numero-dos-marlaska-dice-informo-sobre-invasion-20261218132857-nt.html"
    },
-   "ts": 1797598066
-  },
-  {
-   "id": "h0b0b0858a0",
-   "c": "Política",
-   "min": 1,
-   "t": "El Gobierno de Ayuso aprueba sus últimos presupuestos con mayoría absoluta",
-   "l": "La Comunidad de Madrid aprueba sus cuentas de la legislatura con la mayoría absoluta del PP. Las cuentas superan los 33.000 millones de euros y aumentan el gasto en natalidad y en educación concertada.",
-   "x": "Las cuentas crecen un 7,3% respecto al año anterior, con un refuerzo para las políticas de natalidad y los conciertos con centros privados. Según El País, destinan un 22% menos a vivienda. La oposición acusa al PP de usar su mayoría para tumbar las enmiendas. Libertad Digital recuerda que España sigue con los presupuestos prorrogados desde 2023.",
-   "e": [
-    "Presupuesto cercano a los 33.000 millones de euros",
-    "Concertada con 1.526 millones de euros",
-    "Subida del 7,3% respecto al año anterior",
-    "Aprobados con mayoría absoluta"
-   ],
-   "izq": "elDiario.es y El País se fijan en el dinero para la educación privada y el recorte en vivienda.",
-   "der": "El Mundo y Libertad Digital destacan la mayoría absoluta y el gasto en Sanidad y Educación.",
-   "co": "El Gobierno de Ayuso aprueba sus presupuestos con mayoría absoluta y un gasto que ronda los 33.000 millones.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elmundo",
-    "libertaddigital"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/madrid/ayuso-aprueba-presupuestos-refuerzan-educacion-privada-concertada-pleno-conflicto-publica_1_13744974.html",
-    "elmundo": "https://www.elmundo.es/madrid/2026/12/18/6b250eca21efa0422e8b457e.html",
-    "libertaddigital": "https://www.libertaddigital.com/madrid/2026-12-18/ayuso-pone-el-broche-a-su-legislatura-de-mayoria-absoluta-con-la-aprobacion-de-sus-cuartos-presupuestos-7507356/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elpais": "https://elpais.com/espana/madrid/2026-12-18/ayuso-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-tras-ausentarse-del-debate-para-firmar-ejemplares-de-su-libro.html"
-   },
-   "ts": 1797595292
-  },
-  {
-   "id": "h0b15417f39",
-   "c": "Política",
-   "min": 1,
-   "t": "Puigdemont renuncia a su escaño en el Parlament de Cataluña",
-   "l": "El expresidente de la Generalitat Carles Puigdemont ha anunciado que renuncia a su escaño en el Parlament. Dice que se ha cerrado el ciclo que le llevó al exilio.",
-   "x": "Puigdemont ocupó su escaño este viernes por primera vez desde 2017 y lo deja en el mismo pleno. Según El Confidencial, la decisión reordena el liderazgo de Junts. El Mundo y ABC la presentan como una etapa de reflexión para reconstruir el proyecto independentista. Albert Batet también deja su escaño en el mismo pleno.",
-   "e": [
-    "Renuncia al escaño en el Parlament",
-    "Ocupó el escaño por primera vez desde 2017",
-    "Frase: 'Se ha cerrado el ciclo que me llevó al exilio'",
-    "Albert Batet también renuncia al acta"
-   ],
-   "izq": "",
-   "der": "El Mundo y ABC citan su objetivo de reconstruir el proyecto independentista.",
-   "co": "Puigdemont deja su escaño en el Parlament y dice que cierra una etapa.",
-   "o": [
-    "lavanguardia",
-    "elconfidencial",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-18/puigdemont-renuncia-a-su-escano-en-el-parlamento-de-cataluna_4487317/",
-    "europapress": "https://www.europapress.es/catalunya/noticia-puigdemont-renuncia-escano-parlament-cerrado-ciclo-me-llevo-exilio-20261218092614.html",
-    "elmundo": "https://www.elmundo.es/cataluna/2026/12/18/6b24edcce85ece5e618b4590.html",
-    "abc": "https://www.abc.es/espana/cataluna/puigdemont-renuncia-escano-diputado-parlament-20261218091851-nt.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261218/11711929/albert-batet-deja-escano-parlament.html",
-    "theobjective": "https://theobjective.com/videos/espana/2026-12-18/puigdemont-renuncia-escano-parlament/"
-   },
-   "ts": 1797596415
-  },
-  {
-   "id": "h123b24ee08",
-   "c": "Economía",
-   "min": 1,
-   "t": "Mercadona sube los sueldos de su plantilla un 6,5% más el IPC con 1.300 millones",
-   "l": "El Comité de Dirección de Mercadona destina 1.300 millones de euros a subir los sueldos de sus 115.000 trabajadores en España y Portugal. Incluye IPC más un 6,5% y primas.",
-   "x": "La cadena valenciana aplicará la subida en 2027 y pagará además una retribución variable según antigüedad y otra por resultados desde marzo de 2027. Según elDiario.es, Defensa le ha vendido un antiguo parque militar del barrio de Salamanca. La medida busca garantizar el poder adquisitivo de la plantilla.",
-   "e": [
-    "1.300 millones de euros destinados a la subida",
-    "Subida del IPC más 6,5%",
-    "115.000 trabajadores en España y Portugal",
-    "Primas variables desde marzo de 2027"
-   ],
-   "izq": "elDiario.es y El País centran la noticia en el dinero para la plantilla.",
-   "der": "",
-   "co": "Mercadona destina 1.300 millones a subir los sueldos de su plantilla.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "as"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/economia/mercadona-subira-sueldo-plantilla-6-5-ipc-equivalente-1-300-millones-euros_1_13745941.html",
-    "elpais": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
-    "as": "https://as.com/actualidad/sociedad/el-sueldo-que-cobraran-los-trabajadores-de-mercadona-en-2027-anunciada-una-subida-del-65-f202612-n/",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-cobran-trabajadores-mercadona-queda-tabla-salarial_7075275_0.html"
-   },
-   "ts": 1797593687
-  },
-  {
-   "id": "h12c5102d85",
-   "c": "Economía",
-   "min": 2,
-   "t": "El Banco de España rebaja su previsión de inflación para 2027 y mantiene el crecimiento",
-   "l": "El Banco de España prevé que la inflación se modere en 2027, aunque seguirá por encima del 3%. Mantiene la previsión de crecimiento del PIB en el 2,2% para ese año.",
-   "x": "El supervisor mantiene el 2,6% de crecimiento para 2026 y el 2,2% para 2027. Atribuye la moderación de precios a la caída del petróleo. El Confidencial y ABC advierten de que el paro no bajará del 10%. El Mundo revisa al alza el déficit público de 2026 al 2,7% del PIB por las medidas del Gobierno.",
-   "e": [
-    "Inflación prevista por encima del 3% en 2027",
-    "Crecimiento del PIB del 2,2% en 2027",
-    "Paro que no bajaría del 10% según ABC y El Confidencial",
-    "Déficit de 2026 revisado al 2,7% del PIB"
-   ],
-   "izq": "elDiario.es y El País se centran en la moderación de la inflación.",
-   "der": "El Confidencial, El Mundo y ABC hacen hincapié en el paro y el déficit.",
-   "co": "El Banco de España prevé que la inflación se modere en 2027 y mantiene el crecimiento en 2,2%.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-18/banco-espana-desinflacion-mas-rapida-teme-paro-estanque-10_4487363/",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261218/11711761/inflacion-moderara-3-1-2027-banco-espana.html",
-    "eldiario": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html",
-    "elpais": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
-    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/banco-espana-rebaja-impacto-combustible-inflacion-recorta-medio-punto-prevision/1003744499345_0.html",
-    "theobjective": "https://theobjective.com/economia/2026-12-18/banco-espana-rebaja-inflacion-2027/",
-    "abc": "https://www.abc.es/economia/banco-espana-cambia-opinion-ultimos-dos-anos-20261218115906-nt.html"
-   },
-   "ts": 1797594427
-  },
-  {
-   "id": "ha471384bc5",
-   "c": "Economía",
-   "min": 1,
-   "t": "Acciona compra los suelos del estadio de Mestalla por 150 millones para hacer vivienda",
-   "l": "Acciona firma la compra de los suelos del estadio de Mestalla al Valencia CF por 150 millones de euros. El proyecto prevé vivienda, zonas comerciales y usos terciarios.",
-   "x": "La operación supone el derribo del estadio, con 104 años de antigüedad. El Español recuerda que la FIFA visita Valencia para evaluar su candidatura al Mundial 2030. El proyecto es para vivienda, con zonas comerciales y usos terciarios.",
-   "e": [
-    "Venta de suelos por 150 millones de euros",
-    "Compra realizada por Acciona",
-    "Estadio con 104 años de antigüedad",
-    "Proyecto de vivienda y usos terciarios"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Acciona compra los suelos de Mestalla por 150 millones para construir vivienda.",
-   "o": [
-    "elpais",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/valencia/deportes/20261218/acciona-firma-compra-solar-mestalla-pagara-millones-valencia-cf-hara-cargo-derribar-estadio/1003744499805_0.html",
-    "elpais": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html"
-   },
-   "ts": 1797595383
-  },
-  {
-   "id": "h08254a8f70",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Un nuevo ataque ucraniano daña el puente de Crimea e interrumpe el paso de trenes",
-   "l": "Rusia denuncia un nuevo ataque ucraniano contra el puente de Crimea que interrumpe durante unas horas el paso de trenes. Ucrania no ha reivindicado la acción.",
-   "x": "El ataque se produce un mes después de otra ofensiva que provocó el desplome de parte de la estructura. Según El Español, el último arco en pie del tramo ferroviario no ha caído. El Kremlin garantiza que los daños se repararán lo antes posible. Las autoridades rusas no han informado de víctimas.",
-   "e": [
-    "Ataque contra el puente de Crimea",
-    "Interrupción de los trenes durante unas horas",
-    "Ataque anterior hace un mes",
-    "Sin víctimas informadas por Rusia"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Nuevo ataque contra el puente de Crimea que interrumpe el tráfico ferroviario.",
-   "o": [
-    "elpais",
-    "20minutos",
-    "elespanol",
-    "theobjective",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/internacional/noticia-rusia-denuncia-nuevo-ataque-ucrania-contra-puente-crimea-corta-trafico-infraestructura-20261218085800.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261218/ucrania-vuelve-bombardear-puente-crimea-no-logra-derribar-ultimo-arco-pie-tramo-ferroviario/1003744499694_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-18/rusia-ataque-ucrania-puente-crimea-2/",
-    "20minutos": "https://www.20minutos.es/internacional/rusia-denuncia-una-nueva-ofensiva-ucrania-sobre-puente-crimea-enemigo-ha-atacado-nuevo_7075164_0.html",
-    "elpais": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html"
-   },
-   "ts": 1797595318
+   "ts": 1797599158
   },
   {
    "id": "h37429139d1",
    "c": "Internacional",
    "min": 1,
-   "t": "El Bundesrat aprueba estudiar la posible ilegalización de la AfD",
-   "l": "La cámara alta alemana aprueba crear un grupo de expertos que estudie la posibilidad de ilegalizar a Alternativa para Alemania. La iniciativa fue presentada por diez estados federados.",
-   "x": "El Bundesrat ha aprobado la creación de un grupo de trabajo junto al Gobierno. El Confidencial recuerda que solo el Tribunal Constitucional podrá decidir sobre la prohibición. El País señala que la AfD gobierna un Estado por primera vez desde 1945.",
+   "t": "Alemania: la Cámara Alta estudiará la posible ilegalización de AfD",
+   "l": "El Bundesrat ha aprobado una iniciativa de diez estados federados para crear un grupo de expertos que examine la posible ilegalización de Alternativa para Alemania. Solo el Tribunal Constitucional podría decidir sobre una prohibición.",
+   "x": "Según El País, el partido gobierna un Estado por primera vez desde 1945. El Confidencial y elDiario.es coinciden en el grupo de trabajo junto al Gobierno federal. El Mundo subraya que la iniciativa abre una brecha en el federalismo alemán. La Vanguardia y Libertad Digital citan que doce länder impulsan la medida, mientras que otros medios hablan de diez estados.",
    "e": [
-    "Iniciativa de diez estados federados",
-    "Grupo de expertos con el Gobierno",
-    "Solo el Tribunal Constitucional puede prohibir el partido",
-    "La AfD gobierna un Estado por primera vez desde 1945"
+    "Iniciativa de diez estados federados aprobada en el Bundesrat",
+    "Grupo de expertos junto al Gobierno",
+    "Solo el Tribunal Constitucional puede prohibir el partido"
    ],
    "izq": "",
    "der": "",
-   "co": "El Bundesrat aprueba crear un grupo de expertos para estudiar la ilegalización de la AfD.",
+   "co": "El Bundesrat aprueba crear un grupo de trabajo para estudiar la ilegalización de AfD.",
    "o": [
     "eldiario",
     "elpais",
@@ -306,174 +153,153 @@
     "elpais": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
     "eldiario": "https://www.eldiario.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-ultraderechista-afd_1_13746330.html",
     "theobjective": "https://theobjective.com/internacional/2026-12-18/camara-alta-alemania-ilegalizacion-afd/",
-    "abc": "https://www.abc.es/internacional/camara-alta-alemania-crea-comision-examinar-ilegalizacion-20261218124948-nt.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/alemania-ilegalizar-afd-bundesrat-1tps_4487616/",
     "20minutos": "https://www.20minutos.es/internacional/camara-alta-alemana-abre-puerta-estudiar-ilegalizacion-alternativa-para-alemania_7075320_0.html",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/18/6b2524cae9cf4ac5538b4581.html",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-18/doce-lander-alemanes-piden-estudiar-la-ilegalizacion-de-afd-7507384/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-18/doce-lander-alemanes-piden-estudiar-la-ilegalizacion-de-afd-7507384/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/internacional/camara-alta-alemania-crea-comision-examinar-ilegalizacion-20261218124948-nt.html"
    },
-   "ts": 1797598507
+   "ts": 1797599153
   },
   {
-   "id": "h19b7c868d8",
-   "c": "Sociedad",
+   "id": "h2b57fa1d28",
+   "c": "Internacional",
    "min": 1,
-   "t": "Mueren 14 migrantes al naufragar su barcaza frente a la isla italiana de Lampedusa",
-   "l": "Al menos 14 migrantes, seis de ellos niños, han muerto al chocar su embarcación neumática contra unas rocas cerca de Lampedusa. Hay 32 supervivientes rescatados.",
-   "x": "La embarcación chocó contra unas rocas al acercarse a la orilla sur de la isla italiana, situada cerca de Túnez. Según los supervivientes, otros dos o tres migrantes siguen desaparecidos. La Cruz Roja italiana mantiene activas las labores de búsqueda.",
+   "t": "Un ataque de Ucrania interrumpe el tráfico ferroviario en el puente de Crimea",
+   "l": "Rusia ha denunciado un nuevo ataque contra el puente de Crimea, que ha interrumpido durante unas horas el paso de trenes. El ataque no ha sido reivindicado por Ucrania.",
+   "x": "El País señala que el ataque se produce justo un mes después de otra ofensiva que provocó el desplome de parte de la estructura. El Español informa de que el Kremlin garantiza que los daños se repararán lo antes posible. Europa Press indica que el tráfico ha sido suspendido sin víctimas conocidas. El puente conecta la península anexionada en 2014 con la Rusia continental.",
    "e": [
-    "14 muertos, seis de ellos niños",
-    "32 supervivientes rescatados",
-    "Choque contra unas rocas",
-    "Búsqueda de desaparecidos activa"
+    "Interrupción del tráfico de trenes durante unas horas",
+    "Ataque ocurrido un mes después de otro que dañó la estructura",
+    "Ataque no reivindicado por Ucrania"
    ],
    "izq": "",
    "der": "",
-   "co": "Catorce migrantes mueren al naufragar una barcaza cerca de Lampedusa.",
+   "co": "Un nuevo ataque contra el puente de Crimea interrumpe el tránsito durante unas horas.",
    "o": [
-    "20minutos",
-    "lavanguardia",
-    "elconfidencial",
-    "abc",
-    "larazon"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/migrantes-muertos-lampedusa-naufragio-1tps_4487388/",
-    "abc": "https://www.abc.es/internacional/mueren-ahogados-migrantes-naufragio-frente-isla-italiana-20261218112701-nt.html",
-    "lavanguardia": "https://www.lavanguardia.com/sucesos/20261218/11711975/migrantes-fallecidos-lampedusa-ninos.html",
-    "larazon": "https://www.larazon.es/internacional/mueren-menos-14-migrantes-6-ellos-ninos-encallar-barcaza-frente-lampedusa_202612186b2522b2ca3ee244ee073655.html",
-    "20minutos": "https://www.20minutos.es/internacional/mueren-menos-14-migrantes-entre-ellos-seis-ninos-naufragar-una-embarcacion-cerca-lampedusa_7075330_0.html"
-   },
-   "ts": 1797596666
-  },
-  {
-   "id": "h21918967b3",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Óscar Freire queda en prisión tras ser detenido por agredir a su expareja y a otro hombre",
-   "l": "El exciclista Óscar Freire ha quedado en prisión tras su detención por agredir a su expareja y a la actual pareja de esta. La medida se ha acordado tras la declaración de los tres implicados.",
-   "x": "Freire había sido condenado en abril por un delito leve de vejaciones contra su exesposa, según El Español. El Ayuntamiento de Torrelavega inicia la retirada de todos los honores municipales concedidos al ciclista. La abogada de la mujer confirma que presentará otra denuncia.",
-   "e": [
-    "Prisión provisional para Óscar Freire",
-    "Agresión a expareja y a otro hombre",
-    "Condena previa de abril por vejaciones",
-    "Torrelavega retira sus honores"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Óscar Freire queda en prisión por agredir a su expareja y a otro hombre.",
-   "o": [
-    "20minutos",
+    "elpais",
     "elespanol",
-    "elmundo",
-    "abc",
-    "marca"
+    "theobjective",
+    "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/reportajes/20261218/freire-apunalo-exmujer-amigo-jarron-dado-puntos-yugular/1003744499101_0.html",
-    "abc": "https://www.abc.es/deportes/ciclismo/torrelavega-iniciara-expediente-retirar-honores-distinciones-oscar-20261218104657-nt.html",
-    "20minutos": "https://www.20minutos.es/deportes/prision-para-oscar-freire-tras-ser-detenido-por-agredir-su-mujer-otro-hombre_7075348_0.html",
-    "elmundo": "https://www.elmundo.es/deportes/ciclismo/2026/12/18/6b252b37e9cf4a30158b458c.html",
-    "marca": "https://www.marca.com/juegos-olimpicos/ciclismo/2026/12/18/prision-oscar-freire-detenido-agredir-ex-mujer-actual-pareja.html"
+    "europapress": "https://www.europapress.es/internacional/noticia-rusia-denuncia-nuevo-ataque-ucrania-contra-puente-crimea-corta-trafico-infraestructura-20261218085800.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261218/ucrania-vuelve-bombardear-puente-crimea-no-logra-derribar-ultimo-arco-pie-tramo-ferroviario/1003744499694_0.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-18/rusia-ataque-ucrania-puente-crimea-2/",
+    "elpais": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html"
    },
-   "ts": 1797598336
+   "ts": 1797595318
   },
   {
-   "id": "h561ac25558",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "El tramo Madrid-Sevilla de alta velocidad reabre con el 60% de servicios habituales",
-   "l": "La línea de alta velocidad Madrid-Sevilla vuelve a funcionar tras 50 días de interrupción por el accidente de Urda. Abre con el 60% de los servicios ferroviarios habituales.",
-   "x": "Adif asegura que la reapertura se hizo con todas las garantías de seguridad y que es una decisión técnica. El presidente de Adif, Joaquim Hortalà, traslada los detalles a los gobiernos de Madrid y Andalucía. La Junta de Andalucía, según La Razón, mantiene inquietud porque el sistema de seguridad no se renovará hasta casi 2028.",
+   "id": "h12c5102d85",
+   "c": "Economía",
+   "min": 2,
+   "t": "El Banco de España prevé una inflación del 3,1% a 3,2% en 2027",
+   "l": "El Banco de España mantiene su previsión de crecimiento del PIB en el 2,2% para 2027 y rebaja la estimación de inflación de ese año. Espera un descenso de precios tras la caída del petróleo.",
+   "x": "Según El Confidencial, el organismo prevé una desinflación más rápida en 2027, pero teme que el paro se estanque en el 10%. El Español señala que cuenta con el descuento al transporte público todo el año y eleva el déficit al 2,3%. El Mundo revisa al alza el déficit de 2026 hasta el 2,7% del PIB. ABC indica que el banco corrige al alza su previsión de paro. Europa Press y La Vanguardia recogen que el IPC del 2027 se moderará al 3,1%.",
    "e": [
-    "50 días de interrupción",
-    "Reapertura con el 60% de servicios",
-    "Accidente de Urda (Toledo)",
-    "Sistema de seguridad sin renovar hasta casi 2028"
+    "Inflación prevista en torno al 3,1-3,2% en 2027",
+    "PIB estimado en el 2,2% para 2027",
+    "Déficit de 2026 revisado al 2,7% del PIB según El Mundo"
    ],
-   "izq": "",
-   "der": "",
-   "co": "La línea Madrid-Sevilla reabre tras 50 días con el 60% de los servicios.",
+   "izq": "elDiario.es destaca que el IPC seguirá por encima del 3% en 2027.",
+   "der": "El Mundo y El Español ponen el foco en el aumento del déficit público.",
+   "co": "El Banco de España prevé que la inflación se modere en 2027 manteniendo el crecimiento del PIB.",
    "o": [
     "eldiario",
     "elpais",
-    "theobjective",
-    "larazon"
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "europapress"
    ],
    "links": {
-    "elpais": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
-    "eldiario": "https://www.eldiario.es/economia/adif-asegura-linea-madrid-sevilla-abierto-garantias-seguridad-decision-tecnica_1_13746441.html",
-    "theobjective": "https://theobjective.com/economia/transporte/2026-12-18/adif-linea-madrid-sevilla-seguridad/",
-    "larazon": "https://www.larazon.es/andalucia/moreno-mantiene-inquietud-porque-sistema-seguridad-ave-renovara-casi-2028_202612186b252a44ca3ee244ee073cff.html"
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261218/11711761/inflacion-moderara-3-1-2027-banco-espana.html",
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-18/banco-espana-desinflacion-mas-rapida-teme-paro-estanque-10_4487363/",
+    "eldiario": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html",
+    "elpais": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+    "elmundo": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
+    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/banco-espana-rebaja-impacto-combustible-inflacion-recorta-medio-punto-prevision/1003744499345_0.html",
+    "abc": "https://www.abc.es/economia/banco-espana-cambia-opinion-ultimos-dos-anos-20261218115906-nt.html"
    },
-   "ts": 1797597764
+   "ts": 1797594427
   },
   {
-   "id": "h176e20f82e",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Un ciberataque compromete documentos de identidad de usuarios de Booking y Hostelworld",
-   "l": "Un ciberataque deja al descubierto documentos de identidad y fotos personales de miles de usuarios de Booking y Hostelworld. Las filtraciones afectan también a Aena y Seur, según Libertad Digital.",
-   "x": "Libertad Digital informa de que la filtración ocurre en vísperas de las vacaciones navideñas. Las filtraciones afectan a varias plataformas, según la misma fuente.",
+   "id": "h0b0b0858a0",
+   "c": "Política",
+   "min": 2,
+   "t": "Ayuso aprueba sus cuartos presupuestos de la legislatura, cerca de 33.000 millones",
+   "l": "La Asamblea de Madrid ha aprobado los presupuestos regionales para 2027 con la mayoría absoluta del PP. Las cuentas superan los 32.900 millones de euros.",
+   "x": "Según El Mundo, las cuentas crecen un 7,3% y destinan nueve de cada diez euros a políticas sociales. El País y elDiario.es destacan el refuerzo de la educación concertada y privada, y un recorte del 22% en vivienda. La oposición acusa al PP de usar su rodillo sin aceptar enmiendas. ABC cita que el presupuesto es récord.",
    "e": [
-    "Afecta a Booking y Hostelworld",
-    "Documentos de identidad y fotos personales",
-    "También afecta a Aena y Seur según Libertad Digital",
-    "Ocurre en vísperas de la Navidad"
+    "Presupuesto de casi 33.000 millones de euros",
+    "Crecimiento del 7,3%",
+    "Mayoría absoluta del PP"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Un ciberataque filtra documentos de identidad de usuarios de Booking y Hostelworld.",
+   "izq": "elDiario.es y El País subrayan el refuerzo de la concertada y el recorte en vivienda.",
+   "der": "ABC y El Mundo destacan que el presupuesto es récord y que sus cuentas crecen.",
+   "co": "La Comunidad de Madrid aprueba sus presupuestos de 2027 con la mayoría absoluta del PP.",
    "o": [
+    "eldiario",
+    "elpais",
+    "elmundo",
+    "abc",
     "libertaddigital"
    ],
    "links": {
-    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-18/un-ciberataque-compromete-los-dni-y-fotos-de-miles-de-usuarios-de-booking-y-hostelworld-7507359/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "eldiario": "https://www.eldiario.es/rastreador/diputada-madrid-versiona-mecano-cargar-presupuestos-ayuso-madrilenitos-anuncios-bulos-hartitos_132_13745803.html",
+    "elmundo": "https://www.elmundo.es/madrid/2026/12/18/6b250eca21efa0422e8b457e.html",
+    "libertaddigital": "https://www.libertaddigital.com/madrid/2026-12-18/ayuso-pone-el-broche-a-su-legislatura-de-mayoria-absoluta-con-la-aprobacion-de-sus-cuartos-presupuestos-7507356/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elpais": "https://elpais.com/espana/madrid/2026-12-18/ayuso-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-tras-ausentarse-del-debate-para-firmar-ejemplares-de-su-libro.html",
+    "abc": "https://www.abc.es/espana/madrid/comunidad-madrid-corona-legislatura-presupuesto-record-32911-20261218135150-nt.html"
    },
-   "ts": 1797594232
+   "ts": 1797598525
   },
   {
-   "id": "h4b4710d3ea",
-   "c": "Cultura",
+   "id": "ha18737720f",
+   "c": "Economía",
    "min": 1,
-   "t": "Justin Timberlake revela que sufrió abusos sexuales cuando tenía tres años",
-   "l": "Justin Timberlake ha revelado en el tercer capítulo de su serie documental que sufrió abusos sexuales cuando era niño. Según el cantante, los hechos ocurrieron en una guardería en Tennessee.",
-   "x": "El cantante y actor lo cuenta junto a su familia en la serie documental de Apple TV. Según ABC, lo recuerda de forma borrosa. El relato se produce después de que el cantante hablara de su relación con Britney Spears y de su actuación con Janet Jackson en la Super Bowl.",
+   "t": "Mercadona sube un 6,5% más el IPC a su plantilla con 1.300 millones",
+   "l": "El Comité de Dirección de Mercadona ha acordado destinar 1.300 millones de euros a subir los sueldos de sus empleados en España y Portugal. La subida será el IPC más un 6,5%.",
+   "x": "Según El País, la cadena garantiza el poder adquisitivo de sus 115.000 trabajadores. elDiario.es y AS detallan que en marzo de 2027 los empleados recibirán además una retribución variable por antigüedad y otra por resultados. El Mundo y El País coinciden en la cifra total destinada.",
    "e": [
-    "Abusos sexuales a los tres años",
-    "Ocurrieron en una guardería en Tennessee",
-    "Lo revela en el tercer capítulo de su documental",
-    "Lo cuenta junto a su familia"
+    "1.300 millones de euros",
+    "IPC más 6,5% de subida",
+    "115.000 trabajadores en España y Portugal"
    ],
    "izq": "",
    "der": "",
-   "co": "Justin Timberlake revela en su documental que sufrió abusos sexuales de niño.",
+   "co": "Mercadona destina 1.300 millones a subir los sueldos de su plantilla.",
    "o": [
     "eldiario",
-    "abc"
+    "elpais",
+    "as"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/cultura/musica/justin-timberlake-revela-sufrio-abusos-sexuales-nino-tres-anos_1_13746148.html",
-    "abc": "https://www.abc.es/gente/justin-timberlake-revela-sufrio-abusos-sexuales-infancia-20261218131726-nt.html"
+    "eldiario": "https://www.eldiario.es/economia/mercadona-subira-sueldo-plantilla-6-5-ipc-equivalente-1-300-millones-euros_1_13745941.html",
+    "elpais": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
+    "as": "https://as.com/actualidad/sociedad/el-sueldo-que-cobraran-los-trabajadores-de-mercadona-en-2027-anunciada-una-subida-del-65-f202612-n/"
    },
-   "ts": 1797596246
+   "ts": 1797593581
   },
   {
    "id": "h1b8e127b59",
    "c": "Deportes",
    "min": 1,
-   "t": "Sorteo de octavos de la Copa del Rey: Real Madrid visita al Europa y Barça al Sporting",
-   "l": "Ya se conocen los cruces de octavos de la Copa del Rey. El Real Madrid visitará al Europa y el Barcelona al Sporting de Gijón, en partidos a un solo encuentro los días 5, 6 y 7 de enero.",
-   "x": "El sorteo deja al Rayo Majadahonda contra el Atlético de Madrid y al Antequera contra la Real Sociedad. Según MARCA, el Madrid evita al Barça hasta una hipotética final. El Europa se lleva el 'Gordo' en su duelo con el Real Madrid.",
+   "t": "Sorteo de octavos de la Copa del Rey: Europa-Real Madrid y Sporting-Barça",
+   "l": "El sorteo de octavos de la Copa del Rey ha dejado Europa-Real Madrid, Sporting-Barça y Rayo Majadahonda-Atlético. Los partidos se jugarán a partido único los días 5, 6 y 7 de enero.",
+   "x": "Según El País y El Español, los ocho cruces incluyen Antequera-Real Sociedad, Tenerife-Sevilla, Castellón-Betis, Valencia-Alavés y Athletic-Deportivo. MARCA y AS destacan las reacciones de los equipos, como la fiesta del Europa al saber de su rival. El Mundo indica que el Madrid visitará el barrio de Gracia en la semana de Reyes.",
    "e": [
-    "Real Madrid - Europa",
-    "Sporting de Gijón - Barcelona",
-    "Rayo Majadahonda - Atlético de Madrid",
-    "Partidos a un solo encuentro los días 5, 6 y 7 de enero"
+    "Partidos a partido único los días 5, 6 y 7 de enero",
+    "Europa-Real Madrid y Sporting-Barça",
+    "Rayo Majadahonda-Atlético de Madrid"
    ],
    "izq": "",
    "der": "",
-   "co": "Real Madrid jugará contra el Europa y el Barcelona contra el Sporting en octavos de la Copa.",
+   "co": "El sorteo de octavos de Copa deja Europa-Real Madrid, Sporting-Barça y Rayo Majadahonda-Atlético.",
    "o": [
     "elpais",
     "elespanol",
@@ -484,8 +310,8 @@
     "as"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/futbol-femenino/champions-league/2026/12/18/sorteo-champions-sonrie-real-madrid-evita-barcelona-ol-lyonnes.html",
     "theobjective": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-18/sorteo-copa-rey-octavos-final-2026/",
+    "marca": "https://www.marca.com/futbol/copa-rey/2026/12/18/asi-quedan-emparejamientos-sorteo-copa-rey-todos-cruces-octavos-final.html",
     "elespanol": "https://www.elespanol.com/deportes/futbol/20261218/europa-real-madrid-sporting-rayo-majadahonda-atletico-grandes-partidos-octavos-copa-rey/1003744499781_0.html",
     "as": "https://as.com/futbol/copa_del_rey/el-europa-se-lleva-el-gordo-f202612-n/",
     "abc": "https://www.abc.es/deportes/futbol/sorteo-copa-rey-hoy-directo-partidos-cruces-octavos-20261218172528-di.html",
@@ -495,34 +321,31 @@
    "ts": 1797598108
   },
   {
-   "id": "h094eb887f3",
+   "id": "ha471384bc5",
    "c": "Deportes",
    "min": 1,
-   "t": "Endrick pide salir del Real Madrid en el mercado de invierno y Mourinho cierra la puerta",
-   "l": "El delantero brasileño Endrick rompe su silencio tras el partido ante el Ávila y pide salir del Real Madrid en enero. Mourinho ha cerrado la puerta a su salida.",
-   "x": "Según El Mundo, Mourinho criticó a su agente, que también lo es de Vinicius. El Español y MARCA recogen que el jugador cree que mostró su valía en Lyon y ahora se le corta la progresión. AS informa de que Mou ha parado dos veces su salida. El Milan aparece como destino en la prensa.",
+   "t": "El Valencia cierra con Acciona la venta de los terrenos de Mestalla por 150 millones",
+   "l": "El Valencia CF ha acordado la venta de los suelos de Mestalla a Acciona por unos 150 millones de euros, más la demolición del estadio. La operación permitirá levantar más de 500 viviendas.",
+   "x": "El País señala que el proyecto incluye zonas comerciales y usos terciarios. El Español indica que el estadio, con 104 años, es el más antiguo de primera división que sigue en pie. MARCA destaca que la operación supone un paso en la financiación del Nou Mestalla.",
    "e": [
-    "Endrick pide salir en enero",
-    "Mourinho cierra la puerta a su salida",
-    "Partido de Copa ante el Real Ávila",
-    "El Milan aparece como posible destino"
+    "Venta por unos 150 millones de euros",
+    "Más de 500 viviendas previstas",
+    "Estadio de 104 años que se derribará"
    ],
    "izq": "",
    "der": "",
-   "co": "Endrick pide salir del Real Madrid y Mourinho se niega.",
+   "co": "El Valencia vende a Acciona los terrenos de Mestalla por 150 millones.",
    "o": [
+    "elpais",
     "elespanol",
-    "elmundo",
-    "as",
     "marca"
    ],
    "links": {
-    "as": "https://as.com/futbol/por-que-ha-pedido-endrick-salir-f202612-n/",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261218/endrick-tensa-cuerda-promesa-protagonismo-mourinho-acto-rebeldia-desafia-postura-club/1003744499456_0.html",
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/18/otros-endrick-pidieron-publicamente-salir-madrid-me-ire-me-quieran-verdad.html",
-    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b247f4fe4d4d88b2f8b459e.html"
+    "elespanol": "https://www.elespanol.com/valencia/deportes/20261218/acciona-firma-compra-solar-mestalla-pagara-millones-valencia-cf-hara-cargo-derribar-estadio/1003744499805_0.html",
+    "elpais": "https://cincodias.elpais.com/companias/2026-12-18/acciona-se-queda-con-los-suelos-del-estadio-de-mestalla-por-150-millones-para-hacer-vivienda.html",
+    "marca": "https://www.marca.com/futbol/valencia/2026/12/18/valencia-anuncia-acuerdo-acciona-venta-terrenos-mestalla.html"
    },
-   "ts": 1797593278
+   "ts": 1797598158
   }
  ]
 }
