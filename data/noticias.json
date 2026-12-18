@@ -1,36 +1,40 @@
 {
- "actualizado": "2026-12-18T04:14:08+00:00",
+ "actualizado": "2026-12-18T04:29:05+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h321822cfab",
    "c": "Política",
    "min": 2,
-   "t": "Vox entra en La Moncloa por primera vez para la reunión de traspaso de poderes",
-   "l": "Vox ha acudido a La Moncloa a una reunión institucional de traspaso de poderes entre el Gobierno saliente, PP y Vox. Su portavoz apenas intervino durante la cita.",
-   "x": "Vox negocia con el PP en medio de un fuerte secretismo y la reunión sirvió para acordar una primera ronda de reuniones técnicas sobre economía y política exterior. Según los medios, la representante de Vox evitó intervenir y la reunión duró unos 80 minutos. El PP insiste en pedir que el Gobierno no indulte al exfiscal general, algo que el Ejecutivo no descarta.",
+   "t": "Vox acude a Moncloa a una reunión de traspaso de poderes y apenas interviene",
+   "l": "Vox ha participado por primera vez en una reunión institucional en La Moncloa, en la mesa que coordina el traspaso de poderes. Su representante apenas intervino y las partes acordaron nuevas reuniones técnicas sobre economía y política exterior.",
+   "x": "La visita se produce mientras Vox negocia con el PP en medio de gran secretismo. Según los textos, el Gobierno en funciones, el PP y Vox se reunieron en Moncloa y acordaron una primera ronda técnica para el próximo martes. El PP volvió a pedir que no se indulte al exfiscal general del Estado, Álvaro García Ortiz, y el Gobierno dejó abierta esa posibilidad. Los medios describen la reunión de forma distinta: unos subrayan el silencio de Vox y otros la presencia de cinco personas y cuatro voces en la mesa.",
    "e": [
-    "Reunión de traspaso de poderes en La Moncloa con Gobierno en funciones, PP y Vox",
-    "Acuerdo para celebrar reuniones técnicas el próximo martes sobre economía y política exterior",
-    "Vox apenas intervino en la cita, según varios medios"
+    "Primera visita de Vox a La Moncloa para una reunión institucional",
+    "Acuerdo para una primera reunión técnica el próximo martes sobre economía y política exterior",
+    "El PP pide que no se indulte a García Ortiz; el Gobierno no se compromete"
    ],
-   "izq": "infoLibre y elDiario.es destacan que Vox se quedó callada y sin intervenir en la reunión.",
-   "der": "El Mundo y La Razón subrayan el 'ni una palabra' de Vox y la lectura de que el PSOE se sentó con Vox en Moncloa.",
-   "co": "Vox acudió a La Moncloa a la reunión de traspaso y apenas participó, con reuniones técnicas acordadas para el martes.",
+   "izq": "infoLibre y elDiario.es destacan la situación inédita y el silencio de Vox, que no intervino en la reunión.",
+   "der": "El Mundo ironiza con los 80 minutos de silencio de Vox y La Razón subraya las felicitaciones a Bolaños y el espíritu de la Transición.",
+   "co": "Vox estuvo presente en la reunión de traspaso en Moncloa y apenas habló; se acordaron reuniones técnicas sobre economía y política exterior.",
    "o": [
     "infolibre",
     "eldiario",
     "elpais",
+    "lavanguardia",
     "elmundo",
-    "theobjective",
-    "larazon"
+    "abc",
+    "larazon",
+    "europapress"
    ],
    "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-gobierno-pp-vox-pactan-celebrar-reunion-tecnica-economia-politica-exterior-proximo-martes-20261217183700.html",
     "elpais": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
     "infolibre": "https://www.infolibre.es/politica/vox-llega-moncloa-queda-mudo-portavoz-no-intervino-reunion-traspaso_1_2242934.html",
-    "theobjective": "https://theobjective.com/espana/2026-12-17/sumario-tarde-registro-udef-vox-moncloa/",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11711369/gobierno-funciones-evita-comprometerse-indultar-ex-fiscal-general.html",
     "eldiario": "https://www.eldiario.es/politica/cinco-sillas-cuatro-voces-moncloa-enviada-vox-evita-intervenir-reunion-traspaso-poderes_1_13745230.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html",
+    "abc": "https://www.abc.es/espana/dia-vox-entro-moncloa-20261218012031-nt.html",
     "larazon": "https://www.larazon.es/espana/felicitaciones-bolanos-espiritu-transicion-dia-que-vox-estreno-moncloa_202612186b2497ee187d0d4959ba840b.html"
    },
    "ts": 1797560302
@@ -39,90 +43,69 @@
    "id": "h05cbf2836c",
    "c": "Política",
    "min": 2,
-   "t": "La UDEF registra la sede de Vox por la investigación a Buxadé sobre fondos europeos",
-   "l": "La UDEF ha pasado diez horas en la sede de Vox en Madrid investigando la contratación de asistentes de Jorge Buxadé en la Eurocámara. La Fiscalía Europea investiga presunto fraude y malversación.",
-   "x": "Los agentes revisaron correos y documentación sobre la contratación de tres trabajadores y el posible desvío de fondos de la Eurocámara hacia la estructura nacional de Vox. Buxadé atribuye la investigación a una intención de perjudicarle y niega el registro, hablando de un requerimiento documental. El registro coincidió con la negociación entre PP y Vox para el nuevo Gobierno.",
+   "t": "La UDEF investiga a Vox y a Jorge Buxadé por contratos de asistentes en la Eurocámara",
+   "l": "La UDEF pasó diez horas en la sede de Vox en Madrid por una investigación de la Fiscalía Europea sobre presunto fraude en la contratación de asistentes de Jorge Buxadé. Buxadé niega irregularidades y dice que no hubo registro.",
+   "x": "Las diligencias buscan documentación sobre la contratación de asistentes locales pagados desde la Eurocámara, según recogen los textos, por presunto fraude, malversación y falsedad documental. Los agentes recogieron correos electrónicos de la formación. Buxadé asegura que la Policía solo hizo un requerimiento documental y atribuye la investigación a un intento de perjudicarle y de interferir en la negociación con el PP. Los medios no coinciden en la calificación de lo ocurrido.",
    "e": [
-    "Diez horas de diligencias de la UDEF en la sede de Vox",
-    "Investigación de la Fiscalía Europea por presunto fraude, malversación y falsedad documental",
-    "Investigados siete asistentes locales según algunos medios"
+    "La UDEF permaneció diez horas en la sede de Vox en la calle Bambú",
+    "La investigación es de la Fiscalía Europea por presunto fraude y malversación",
+    "Buxadé niega irregularidades y habla de requerimiento documental"
    ],
-   "izq": "El País destaca que Buxadé atribuye la investigación a una intención de perjudicarle.",
-   "der": "The Objective y Libertad Digital destacan que Buxadé habla de poderes europeos que no les gusta lo que dicen y de intentos de dañar la negociación.",
-   "co": "La UDEF actuó en la sede de Vox por la investigación de la Fiscalía Europea sobre los asistentes de Buxadé.",
+   "izq": "elDiario.es y El País se centran en la investigación y en la entrega de documentación por parte de Buxadé.",
+   "der": "El Español y ABC hablan de desvío de fondos de la Eurocámara y de investigación a asesores; La Razón pide al PP encapsular el caso en Buxadé.",
+   "co": "La UDEF entró en la sede de Vox por una investigación de la Fiscalía Europea sobre los contratos de asistentes de Buxadé, que niega irregularidades.",
    "o": [
     "elpais",
     "20minutos",
     "lavanguardia",
     "elespanol",
-    "theobjective",
+    "abc",
+    "larazon",
+    "libertaddigital",
     "europapress"
    ],
    "links": {
     "europapress": "https://www.europapress.es/nacional/noticia-udef-concluye-pesquisas-sede-vox-investigacion-presunto-fraude-20261217203522.html",
     "20minutos": "https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-17/la-udef-concluye-las-pesquisas-en-la-sede-de-vox-por-la-investigacion-por-presunto-fraude/",
     "elpais": "https://elpais.com/espana/2026-12-17/buxade-tras-el-registro-de-vox-si-me-hubiesen-avisado-hubiese-entregado-la-documentacion-y-ya-esta.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-17/buxade-confirma-que-la-negociacion-con-el-pp-va-como-tiene-que-ir-pese-a-la-investigacion-de-la-fiscalia-europea-7507189/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261218/11711634/buxade-cree-actuacion-fiscalia-intenta-afectar-negociaciones-pp.html",
-    "elespanol": "https://www.elespanol.com/reportajes/20261218/revisionista-holocausto-fotografos-abascal-asistentes-vox-fiscalia-investiga-buxade/1003744498938_0.html"
+    "abc": "https://www.abc.es/espana/udef-investiga-comunicaciones-internas-vox-asesores-20261218012008-nt.html",
+    "elespanol": "https://www.elespanol.com/reportajes/20261218/revisionista-holocausto-fotografos-abascal-asistentes-vox-fiscalia-investiga-buxade/1003744498938_0.html",
+    "larazon": "https://www.larazon.es/espana/marca-primera-linea-roja-vox-escandalo-fondos-europeos_202612186b24997f187d0d4959ba849c.html"
    },
-   "ts": 1797557123
+   "ts": 1797560703
   },
   {
-   "id": "h5875f65fe6",
-   "c": "Política",
+   "id": "h2a7e55bd36",
+   "c": "Internacional",
    "min": 1,
-   "t": "Sánchez mantiene la posibilidad de indultar al exfiscal general, pese a la exigencia del PP",
-   "l": "El Gobierno en funciones no se compromete a descartar el indulto al exfiscal general García Ortiz. El PP insiste en que no lo conceda y reclama respuesta.",
-   "x": "Bolaños dejó sin respuesta la petición expresa de PP y Vox sobre el indulto. Sánchez prometió a Feijóo un documento de 50 folios que, según el PP, no ha llegado. El PP ha preguntado por el indulto en tres ocasiones sin respuesta clara. La negociación entre PP y Vox avanza mientras tanto.",
+   "t": "El Congreso de EEUU anula el veto de Trump a la publicación de archivos de Epstein",
+   "l": "La Cámara de Representantes y el Senado revocaron el veto de Trump a una ley para divulgar nuevos documentos del caso Epstein. Es la primera vez que el Congreso anula un veto de Trump en su segundo mandato.",
+   "x": "El proyecto de ley obliga al Departamento de Justicia a publicar más documentos sobre la red de abusos de Jeffrey Epstein, fallecido en prisión. Trump justificó el veto para proteger la Constitución y atribuyó la rebelión de los legisladores republicanos al temor a un desgaste electoral. Los medios recuerdan que los republicanos se preparan para perder el control del Congreso cuando entren los nuevos congresistas elegidos en las legislativas de noviembre.",
    "e": [
-    "El PP pregunta por el indulto en tres ocasiones sin respuesta",
-    "Sánchez prometió un documento de 50 folios que no ha llegado",
-    "Bolaños deja en el aire la posibilidad del indulto"
+    "Primer veto de Trump en su segundo mandato anulado por el Congreso",
+    "Demócratas y republicanos votaron juntos contra el veto",
+    "Trump dice no tener nada que esconder"
    ],
-   "izq": "",
-   "der": "El Español y El Mundo destacan la indignación del PP y su rechazo al indulto.",
-   "co": "El Gobierno no se compromete a descartar el indulto al exfiscal general García Ortiz, y el PP insiste en que no lo conceda.",
+   "izq": "elDiario.es subraya la reprimenda política al presidente y el contexto de la pérdida de control del Congreso por los republicanos.",
+   "der": "El Confidencial y El Español destacan el fracaso del plan de Trump de ser Mr. Veto.",
+   "co": "El Congreso de EEUU anuló el veto de Trump sobre nuevos archivos del caso Epstein, en la primera vez en su segundo mandato.",
    "o": [
+    "eldiario",
     "elpais",
-    "lavanguardia",
+    "20minutos",
+    "elconfidencial",
     "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261217/11711369/gobierno-funciones-evita-comprometerse-indultar-ex-fiscal-general.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261218/reino-espana-va-vendido-consejo-europeo-equipo-feijoo-indignado-salir-moncloa-sin-solo-papel/1003744499136_0.html"
-   },
-   "ts": 1797566400
-  },
-  {
-   "id": "h68930c87a1",
-   "c": "Política",
-   "min": 2,
-   "t": "Investigan los movimientos de 38 personas vinculadas a Marruecos antes de la entrada en Ceuta",
-   "l": "La Fiscalía pide a la jueza investigar a 38 personas presuntamente vinculadas a los servicios de seguridad marroquíes. La petición se refiere a los días previos a las entradas masivas de julio.",
-   "x": "El ministerio público pide además que se indague la actuación de la Guardia Civil, sobre qué información tenía y qué decisiones se tomaron para movilizar refuerzos. La jueza del caso Ceuta ha interrogado a la número dos de Interior por las alertas que desoyó. Marlaska deja el ministerio con su cúpula investigada.",
-   "e": [
-    "38 personas presuntamente vinculadas a los servicios marroquíes",
-    "Entradas masivas de migrantes los días 30 y 31 de julio",
-    "La secretaria de Estado de Seguridad declara como investigada"
-   ],
-   "izq": "",
-   "der": "El Español y ABC destacan que la cúpula de Interior está investigada y que la número dos de Marlaska minimizó alertas.",
-   "co": "La Fiscalía pide investigar a 38 personas vinculadas a Marruecos por los movimientos previos a la entrada masiva en Ceuta.",
-   "o": [
-    "infolibre",
-    "elespanol",
-    "abc",
     "europapress"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-pide-investigar-movimientos-38-personas-vinculadas-marruecos-entrada-masiva-ceuta-20261217152916.html",
-    "infolibre": "https://www.infolibre.es/justicia/fiscalia-pide-investigar-movimientos-38-personas-seguridad-marroqui-ceuta_1_2242913.html",
-    "abc": "https://www.abc.es/espana/marlaska-deja-ministerio-interior-cupula-investigada-ceuta-20261218012039-nt.html",
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261218/juez-caso-ceuta-escala-interior-interroga-no-marlaska-alertas-desoyo-invasion/1003744498449_0.html"
+    "eldiario": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/camara-de-represerntantes-anula-veto-trump-a-ley-archivos-epstein_4486897/",
+    "elpais": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+    "europapress": "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html",
+    "20minutos": "https://www.20minutos.es/internacional/trump-asegura-que-no-tiene-nada-que-esconder-tras-varapalo-congreso-tumbar-su-veto-ley-epstein_7075051_0.html",
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261218/trump-fracasa-plan-mr-veto-no-logra-impedir-congreso-eeuu-publique-integros-archivos-epstein/1003744498808_0.html"
    },
    "ts": 1797566400
   },
@@ -131,16 +114,16 @@
    "c": "Economía",
    "min": 1,
    "t": "El BCE sube los tipos de interés 25 puntos básicos, hasta el 2,75%",
-   "l": "El Banco Central Europeo ha subido los tipos de interés en 25 puntos básicos, por tercera vez este año. La tasa de depósito queda en el 2,75%.",
-   "x": "El BCE reconoce que todavía no hay efectos indirectos sobre la inflación, pero opta por una posición prudente apoyada en una leve mejoría del crecimiento. La subida encarecerá en unos 1.400 euros anuales la hipoteca variable a partir de enero, según El Español. Los mercados descuentan otro incremento en marzo de 2027.",
+   "l": "El Banco Central Europeo ha subido el tipo de depósito al 2,75%, su tercera subida del año. Advierte de que la inflación podría tardar más en corregirse.",
+   "x": "El BCE sostiene que aún no hay efectos indirectos sobre la inflación, pero prefiere una posición prudente, apoyada en una leve mejoría del crecimiento. Según los textos, el tipo de operaciones de refinanciación sube al 2,90% y el de facilidad marginal al 3,15%. Las subidas encarecerán la hipoteca variable: El Español calcula 1.400 euros anuales a partir de enero, y los mercados descuentan otra subida en marzo de 2027.",
    "e": [
-    "Subida de 25 puntos básicos, tasa de depósito al 2,75%",
-    "Tercera subida de tipos en lo que va de año",
-    "Hipoteca variable: unos 1.400 euros más al año a partir de enero"
+    "Tipo de depósito en el 2,75%, tercera subida de 2026",
+    "Tipo de refinanciación al 2,90% y facilidad marginal al 3,15%",
+    "Hipoteca variable: 1.400 euros más al año según El Español"
    ],
    "izq": "",
    "der": "",
-   "co": "El BCE sube los tipos al 2,75% en su tercera subida del año y la hipoteca variable se encarecerá.",
+   "co": "El BCE sube los tipos 25 puntos básicos hasta el 2,75% y advierte de riesgos inflacionistas.",
    "o": [
     "elconfidencial",
     "elespanol",
@@ -155,19 +138,19 @@
   },
   {
    "id": "h2ef1a11be5",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "Hacienda detecta consultas masivas no autorizadas de datos de contribuyentes en su web",
-   "l": "La Agencia Tributaria reconoce consultas masivas no autorizadas en su web entre el 4 y el 9 de diciembre. Se accedió a nombres y apellidos a partir del NIF.",
-   "x": "Las consultas se hicieron mediante el sistema de ayuda a la presentación del modelo 289. Hacienda asegura que no se vieron declaraciones, cuentas ni contraseñas, pero alerta del posible uso de los datos para estafas por correo y SMS fraudulentos. Otras entidades como Aena, Redsys o SEUR han sufrido brechas similares.",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Hacienda confirma consultas masivas no autorizadas de datos de contribuyentes",
+   "l": "La Agencia Tributaria reconoce accesos masivos no autorizados a nombres y apellidos de contribuyentes desde su web, entre el 4 y el 9 de diciembre. Alerta de posibles estafas con correos y SMS.",
+   "x": "Las consultas se hicieron a partir del NIF mediante el sistema de ayuda a la presentación del modelo 289. Hacienda asegura que no se vieron declaraciones, cuentas ni contraseñas, según recogen los textos. Como el mismo caso aparece en otras brechas recientes, 20minutos recuerda que Aena, Redsys, SEUR, Milanuncios y LaLiga también han sufrido incidentes de seguridad.",
    "e": [
-    "Consultas entre el 4 y el 9 de diciembre",
-    "Datos expuestos: nombre, apellidos y NIF",
+    "Accesos del 4 al 9 de diciembre",
+    "Datos afectados: nombres, apellidos y NIF",
     "Hacienda alerta de posibles estafas por correo y SMS"
    ],
-   "izq": "infoLibre y elDiario.es destacan el acceso masivo y el riesgo de estafas.",
-   "der": "Libertad Digital destaca que se trata de un ciberataque y que no se vieron cuentas ni contraseñas.",
-   "co": "La Agencia Tributaria admite accesos masivos no autorizados a nombres y apellidos por NIF y alerta de posibles estafas.",
+   "izq": "infoLibre y elDiario.es informan del acceso masivo y del aviso de estafas sin cuestionar el alcance.",
+   "der": "",
+   "co": "La Agencia Tributaria admite consultas masivas no autorizadas de nombres y apellidos a partir del NIF y avisa de posibles estafas.",
    "o": [
     "infolibre",
     "eldiario",
@@ -190,25 +173,25 @@
    "id": "h31204f7939",
    "c": "Sociedad",
    "min": 2,
-   "t": "Adif reabre la alta velocidad Madrid-Andalucía al 60% de capacidad tras el accidente de Urda",
-   "l": "El corredor Madrid-Andalucía vuelve a circular 50 días después del accidente de Urda, con Renfe, Ouigo e Iryo. El servicio funciona al 60% de su capacidad.",
-   "x": "El primer AVE tras la reapertura se detuvo en Adamuz por una incidencia técnica. Transportes asegura que se ha superado todas las inspecciones y pruebas técnicas, y que se informó a los gobiernos de Madrid y Andalucía antes de hacerlo oficial. La puesta en marcha del sistema ERTMS podría retrasarse hasta 2028, según algunos medios. Andalucía critica el documento de siete folios que le entregó el Ministerio.",
+   "t": "Los trenes Madrid-Andalucía reanudan el servicio al 60 % tras el accidente de Urda",
+   "l": "La alta velocidad entre Madrid y Andalucía ha reabierto 50 días después del accidente de Urda, al 60 % de su capacidad y con el sistema LZB de 1992. El primer tren se detuvo por un problema técnico en Adamuz.",
+   "x": "Transportes informó a los gobiernos de Madrid y Andalucía antes de que Adif hiciera oficial la reapertura, y asegura que se han superado todas las inspecciones. Según El Confidencial, la puesta en marcha del sistema de seguridad ERTMS podría retrasarse hasta 2028. La Junta de Andalucía critica un documento de siete folios del Ministerio que, según 20minutos, no da tranquilidad, y ABC revela dudas previas del vicepresidente Cuerpo sobre la reapertura.",
    "e": [
-    "Reapertura tras 50 días cerrada por el accidente de Urda",
-    "Servicio al 60% de capacidad con el sistema LZB de 1992",
-    "ERTMS podría retrasarse hasta 2028"
+    "Reapertura tras 50 días de cierre por el accidente de Urda",
+    "Servicio al 60 % de capacidad con el sistema LZB de 1992",
+    "El ERTMS podría retrasarse hasta 2028"
    ],
-   "izq": "elDiario.es destaca que Transportes ha superado todas las inspecciones y pruebas técnicas.",
-   "der": "El Mundo y Libertad Digital destacan el miedo de los pasajeros y las críticas de la Junta andaluza.",
-   "co": "La alta velocidad Madrid-Andalucía reabre al 60% de capacidad tras el accidente de Urda, con un primer viaje detenido en Adamuz.",
+   "izq": "elDiario.es informa de la reapertura y de que se han superado todas las inspecciones, con la versión del Ministerio.",
+   "der": "El Confidencial y El Mundo subrayan el retraso del ERTMS y la incidencia técnica en Adamuz; ABC habla de dudas previas de Cuerpo.",
+   "co": "La línea Madrid-Andalucía vuelve a circular al 60 % de capacidad tras el accidente de Urda, con el sistema LZB de 1992.",
    "o": [
     "eldiario",
     "elpais",
     "20minutos",
     "elconfidencial",
     "elmundo",
-    "theobjective",
-    "abc"
+    "abc",
+    "libertaddigital"
    ],
    "links": {
     "elmundo": "https://www.elmundo.es/economia/2026/12/17/6b2407a7fdddff26688b459e.html",
@@ -216,134 +199,26 @@
     "20minutos": "https://www.20minutos.es/andalucia/junta-andalucia-denuncia-que-gobierno-retrasara-un-ano-mas-nuevo-sistema-seguridad-ave_7075036_0.html",
     "eldiario": "https://www.eldiario.es/economia/transportes-traslada-gobiernos-madrid-andalucia-detalles-reapertura-alta-velocidad_1_13745285.html",
     "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-17/sistema-seguridad-ertms-ave-madrid-andalucia-podria-retrasarse-2028_4487150/",
-    "theobjective": "https://theobjective.com/economia/transporte/2026-12-17/adif-transportes-medidas-tecnicas-madrid-sevilla/",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-17/munoz-atanet-acusa-al-gobierno-tras-urda-un-folio-sin-firma-y-un-argumento-surrealista-7507184/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "abc": "https://www.abc.es/espana/cuerpo-manifesto-dudas-sobre-reapertura-ave-reunion-20261217212946-nt.html"
    },
    "ts": 1797553260
   },
   {
-   "id": "h2e0ad3d555",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "TikTok recibe una multa récord de 1.910 millones de euros de la Comisión Europea",
-   "l": "La Comisión Europea multa a TikTok con 1.910 millones de euros por incumplir la Ley de Servicios Digitales. Se le acusa de no evaluar el impacto de su diseño adictivo.",
-   "x": "El Ejecutivo comunitario concluyó que funciones como el desplazamiento infinito afectan al bienestar físico y mental de los usuarios, en particular menores y adultos vulnerables. Es una sanción por incumplir la DSA, la ley europea de servicios digitales.",
-   "e": [
-    "Multa de 1.910 millones de euros",
-    "Incumplimiento de la Ley de Servicios Digitales (DSA)",
-    "Afecta especialmente a menores y adultos vulnerables"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Bruselas multa a TikTok con 1.910 millones por su diseño adictivo y el incumplimiento de la DSA.",
-   "o": [
-    "infolibre"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/economia-y-sociedad/bruselas-sanciona-tiktok-multa-record-1-910-millones-euros-diseno-adictivo_1_2242926.html"
-   },
-   "ts": 1797529010
-  },
-  {
-   "id": "h2a7e55bd36",
-   "c": "Internacional",
-   "min": 2,
-   "t": "El Congreso de EEUU anula el veto de Trump a la publicación de archivos sobre Epstein",
-   "l": "Cámara de Representantes y Senado han revocado por primera vez en el segundo mandato de Trump un veto presidencial. La ley obliga a publicar más documentos del caso Epstein.",
-   "x": "El proyecto busca obligar al Departamento de Justicia a publicar más documentos sobre la red de abusos del financiero fallecido. Trump justifica su veto por proteger la Constitución y atribuye la rebelión republicana al temor a un desgaste electoral. Los republicanos se preparan para perder el control del Congreso en enero.",
-   "e": [
-    "Primer veto de Trump anulado en su segundo mandato",
-    "Cámara de Representantes y Senado votan en contra del veto",
-    "Trump habla de proteger la Constitución"
-   ],
-   "izq": "elDiario.es y El País destacan la reprimenda política al presidente.",
-   "der": "El Español y The Objective destacan el fracaso de Trump en su plan de vetar.",
-   "co": "El Congreso de EEUU anula el veto de Trump y permite publicar más archivos del caso Epstein.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "elconfidencial",
-    "elespanol",
-    "theobjective",
-    "europapress"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13744596.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/camara-de-represerntantes-anula-veto-trump-a-ley-archivos-epstein_4486897/",
-    "elpais": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
-    "europapress": "https://www.europapress.es/internacional/noticia-congreso-eeuu-anula-veto-trump-contra-nuevas-desclasificaciones-caso-epstein-20261217195625.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-17/congreso-eeuu-anula-veto-trump-nuevas-desclasificaciones-caso-epstein/",
-    "20minutos": "https://www.20minutos.es/internacional/trump-asegura-que-no-tiene-nada-que-esconder-tras-varapalo-congreso-tumbar-su-veto-ley-epstein_7075051_0.html",
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261218/trump-fracasa-plan-mr-veto-no-logra-impedir-congreso-eeuu-publique-integros-archivos-epstein/1003744498808_0.html"
-   },
-   "ts": 1797566400
-  },
-  {
-   "id": "h88197857f4",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Estados Unidos levanta las sanciones a Daniella Cabello, ministra de Turismo de Venezuela",
-   "l": "El Departamento del Tesoro retira la sanción a la ministra de Turismo venezolana, hija de Diosdado Cabello. Llega en medio de la liberación de más de 200 presos políticos.",
-   "x": "La funcionaria había sido sancionada a finales de 2024 por la Administración de Joe Biden. La medida se produce después de la intervención militar estadounidense en Venezuela y mientras el Gobierno de Delcy Rodríguez conserva a dos jefes de inteligencia señalados por torturas.",
-   "e": [
-    "Sanciones retiradas por el Departamento del Tesoro",
-    "Sancionada a finales de 2024 durante la Administración Biden",
-    "Liberación de más de 200 presos políticos en Venezuela"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "EEUU levanta las sanciones a Daniella Cabello en medio de la liberación de presos políticos en Venezuela.",
-   "o": [
-    "elpais",
-    "theobjective"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/internacional/2026-12-17/eeuu-levanta-sanciones-hija-diosdado-cabello-ministra-turismo/",
-    "elpais": "https://elpais.com/america/2026-12-17/estados-unidos-levanta-las-sanciones-a-daniella-cabello-ministra-de-turismo-e-hija-de-diosdado-cabello.html"
-   },
-   "ts": 1797547598
-  },
-  {
-   "id": "h5133bd62ba",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Alemania acusa a un presunto agente ruso de espionaje contra una empresa de defensa",
-   "l": "La Fiscalía alemana acusa a un presunto agente ruso de tomar imágenes de una empresa bávara de defensa y transmitirlas a contactos vinculados a los servicios rusos.",
-   "x": "El detenido habría fotografiado las instalaciones para preparar sabotajes y atentados, según la acusación. Libertad Digital señala que Berlín busca cerrar el cerco sobre las redes de infiltración de Moscú contra la fabricación de material bélico europeo.",
-   "e": [
-    "Acusado de tomar imágenes de una empresa bávara de defensa",
-    "Transmisión a contactos de servicios secretos rusos",
-    "Preparación de posibles sabotajes"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Alemania acusa a un presunto agente ruso de espiar una empresa de defensa para preparar sabotajes.",
-   "o": [
-    "elconfidencial",
-    "libertaddigital"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-17/la-fiscalia-alemana-acusa-a-un-presunto-agente-ruso_4487024/",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-17/alemania-acusa-a-un-ucraniano-de-espiar-para-rusia-y-preparar-sabotajes-7507120/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797532714
-  },
-  {
    "id": "h3f5eb22ede",
    "c": "Ciencia",
-   "min": 2,
-   "t": "La revista Science elige la IA en matemáticas como avance científico del año",
-   "l": "La revista Science elige como avance científico del año la irrupción de la inteligencia artificial en las matemáticas. Los editores advierten de que los resultados superan la comprensión humana.",
-   "x": "Los editores recuerdan la importancia de que estos avances queden dentro de la comprensión humana. Entre otros avances de la lista figuran un fármaco contra el cáncer de páncreas, implantes cerebrales que devuelven la voz y los primeros relojes nucleares. ABC señala que modelos de IA han presentado demostraciones de problemas que la comunidad matemática llevaba décadas intentando resolver.",
+   "min": 1,
+   "t": "Ciencia elige como avance del año la irrupción de la IA en las matemáticas",
+   "l": "La revista Science ha elegido como avance científico del año la irrupción de la inteligencia artificial en las matemáticas. Sus editores advierten de que las respuestas avanzan más rápido que la comprensión humana.",
+   "x": "Según los textos, la revista destaca además un fármaco contra el cáncer de páncreas, implantes cerebrales que devuelven la voz y los primeros relojes nucleares. ABC describe modelos de IA que han presentado demostraciones de grandes problemas que la comunidad matemática llevaba décadas o cientos de años trabajando. Los editores piden que estos avances queden dentro de la comprensión humana.",
    "e": [
     "Science elige la IA en matemáticas como avance del año",
-    "Otros avances: fármaco contra cáncer de páncreas e implantes cerebrales",
-    "Modelos de IA han resuelto problemas abiertos desde hace décadas"
+    "Otros finalistas: fármaco contra el cáncer de páncreas e implantes cerebrales",
+    "Los editores piden que los avances se entiendan y sirvan al bien común"
    ],
-   "izq": "",
+   "izq": "elDiario.es pone el foco en el cuestionamiento del papel de la propia ciencia.",
    "der": "",
-   "co": "La revista Science destaca la irrupción de la IA en las matemáticas como avance científico del año.",
+   "co": "Science distingue la irrupción de la inteligencia artificial en las matemáticas como el gran avance científico del año.",
    "o": [
     "eldiario",
     "elpais",
@@ -359,47 +234,108 @@
    "ts": 1797553111
   },
   {
-   "id": "h40124c4baa",
-   "c": "Cultura",
+   "id": "h68930c87a1",
+   "c": "Política",
    "min": 1,
-   "t": "Calvo-Sotelo cumple cien años con un libro y un sello conmemorativo",
-   "l": "Se cumplen cien años del nacimiento de Leopoldo Calvo-Sotelo. Un libro destaca su faceta menos conocida y se presenta un sello conmemorativo.",
-   "x": "El libro que se presentó este jueves retrata al expresidente como ingeniero y escritor de sonetos a sus adversarios. Políticos y personalidades han recordado su figura en un homenaje del Colegio de Ingenieros de Caminos, Canales y Puertos.",
+   "t": "La Fiscalía pide investigar a 38 personas vinculadas a Marruecos por la entrada masiva en Ceuta",
+   "l": "La Fiscalía ha pedido a la jueza investigar los movimientos de 38 personas presuntamente vinculadas a los servicios de seguridad marroquíes en Ceuta, antes de las entradas masivas de los días 30 y 31 de julio. También quiere que se indague en la actuación de la Guardia Civil.",
+   "x": "La Fiscalía señala el incremento significativo de presencia de estas personas en los días anteriores a las entradas, según recogen los textos. Pide también conocer qué información tenía la Guardia Civil y qué decisiones se tomaron para movilizar refuerzos. El Español informa de que la jueza del caso Ceuta ha interrogado a la número dos de Interior por alertas desoídas antes de la invasión.",
    "e": [
-    "Cien años del nacimiento de Calvo-Sotelo",
-    "Presentación de un libro y un sello conmemorativo",
-    "Homenaje del Colegio de Ingenieros de Caminos"
+    "38 personas investigadas por presuntas vinculaciones con Marruecos",
+    "Entradas masivas en Ceuta los días 30 y 31 de julio",
+    "La Fiscalía también pide revisar la actuación de la Guardia Civil"
    ],
    "izq": "",
    "der": "",
-   "co": "Se conmemora el centenario de Calvo-Sotelo con un libro, un sello y homenajes de políticos.",
+   "co": "La Fiscalía pide investigar los movimientos de 38 personas vinculadas a Marruecos antes de la entrada masiva en Ceuta.",
    "o": [
+    "infolibre",
     "elespanol",
-    "theobjective"
+    "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/espana/20261217/espana-no-quiere-caudillos-rinde-presumia-ingeniero-presidente-calvo-sotelo/1003744499233_0.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-17/calvo-sotelo-legado-ingeniero-caminos/"
+    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-pide-investigar-movimientos-38-personas-vinculadas-marruecos-entrada-masiva-ceuta-20261217152916.html",
+    "infolibre": "https://www.infolibre.es/justicia/fiscalia-pide-investigar-movimientos-38-personas-seguridad-marroqui-ceuta_1_2242913.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261218/juez-caso-ceuta-escala-interior-interroga-no-marlaska-alertas-desoyo-invasion/1003744498449_0.html"
    },
-   "ts": 1797542687
+   "ts": 1797566400
   },
   {
-   "id": "h732255bba9",
-   "c": "Deportes",
-   "min": 2,
-   "t": "Endrick pide salir del Real Madrid para tener minutos tras la victoria en Ávila",
-   "l": "Endrick ha expresado su deseo de salir del Real Madrid en el mercado de invierno para tener más minutos. Mourinho había dicho antes que cuenta con él.",
-   "x": "El brasileño hizo la declaración tras el pase a octavos de Copa en Ávila, un día después de que Mourinho criticara a su representante y cerrara la puerta a su salida. El Madrid considera el gesto un pecado de juventud, según AS. El Real Madrid ganó 1-3 al Real Ávila con goles de Dumfries, Espí y Vinicius.",
+   "id": "h3bc500c535",
+   "c": "Política",
+   "min": 1,
+   "t": "La Junta Electoral remite a la Fiscalía la papeleta de Ester Muñoz y luego descarta la denuncia",
+   "l": "La Junta Electoral Central corrige a la de León y no denuncia a Ester Muñoz por mostrar su papeleta del PP el 29N, aunque abre la puerta a una sanción administrativa. La portavoz del PP no considera que haya relevancia penal.",
+   "x": "La Junta de León había llevado el caso a la Fiscalía por propaganda electoral en día de votación, a instancias de Frente Amplio. La Junta Electoral Central considera que no hay conducta con relevancia penal, pero la deriva a un expediente sancionador. Ester Muñoz ha exhibido la papeleta de su partido el día de las elecciones.",
    "e": [
-    "Endrick quiere salir en el mercado de invierno",
-    "Mourinho había cerrado la puerta a su salida",
-    "El Real Madrid gana 1-3 al Real Ávila"
+    "Mensaje de Ester Muñoz con su papeleta del PP el 29N",
+    "La JEC corrige a la Junta de León y descarta la denuncia a la Fiscalía",
+    "Queda abierto un expediente sancionador administrativo"
+   ],
+   "izq": "elDiario.es informa de la corrección a la Junta de León y del posible expediente.",
+   "der": "",
+   "co": "La Junta Electoral Central no lleva a Ester Muñoz a la Fiscalía y deja el caso en un expediente sancionador por exhibir su papeleta.",
+   "o": [
+    "eldiario",
+    "elconfidencial"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/politica/junta-electoral-central-corrige-leon-descarta-denunciar-ester-munoz-pedir-voto-29n_1_13744600.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-17/ester-munoz-jec-no-delito-1tps_4486895/"
+   },
+   "ts": 1797523020
+  },
+  {
+   "id": "h319bfda8db",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Madrid elimina al Ávila de la Copa con tres goles de Dumfries, Espí y Vinicius",
+   "l": "El Real Madrid ha ganado 1-3 al Real Ávila en Copa del Rey y pasa a octavos de final. Dumfries, Espí y Vinicius marcaron para el Madrid, y Fustos anotó de penalti para el Ávila.",
+   "x": "El Ávila, de Segunda RFEF, plantó cara durante la primera hora de partido. El Madrid de Mourinho jugó con su equipo B, según los textos, y se impuso con seriedad aunque sin brillo. Endrick dio una asistencia y después pidió salir del club.",
+   "e": [
+    "Resultado: Real Ávila 1-3 Real Madrid en Copa del Rey",
+    "Goles: Dumfries, Espí y Vinicius; penalti de Fustos para el Ávila",
+    "El Madrid se clasifica para octavos"
    ],
    "izq": "",
    "der": "",
-   "co": "Endrick quiere salir del Real Madrid para jugar más, tras la victoria copera en Ávila.",
+   "co": "El Madrid gana 1-3 al Ávila y se clasifica para octavos de Copa con goles de Dumfries, Espí y Vinicius.",
+   "o": [
+    "elpais",
+    "elespanol",
+    "elmundo",
+    "libertaddigital",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "as": "https://as.com/futbol/copa_del_rey/el-madrid-no-bromea-en-avila-f202612-n/",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261217/real-madrid-no-deja-sorprender-avila-sella-sin-apuros-pase-octavos-final-copa-rey/1003744499276_0.html",
+    "elmundo": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/17/6b2452f4e85ece19168b4572.html",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-17/el-madrid-hace-de-madrid-en-avila.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-17/el-real-madrid-se-toma-en-serio-la-copa-y-supera-al-avila-tirando-de-oficio-1-3-7507195/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "marca": "https://www.marca.com/futbol/copa-rey/2026/12/18/real-avila-1-3-real-madrid-copa-rey-video.html"
+   },
+   "ts": 1797548866
+  },
+  {
+   "id": "h08e3787199",
+   "c": "Deportes",
+   "min": 2,
+   "t": "Endrick pide salir del Real Madrid para tener más minutos",
+   "l": "El delantero brasileño ha expresado su deseo de abandonar el Real Madrid en el mercado de invierno tras el partido de Copa en Ávila. Quiere más minutos y continuidad.",
+   "x": "Endrick hizo sus declaraciones después del pase a octavos y poco después de que Mourinho criticara a su representante y le cerrara la puerta a irse, según recogen los textos. El club, según AS, considera el gesto un pecado de juventud y Mourinho cuenta con él. MARCA y ABC informan de que el jugador confirma el deseo de salir.",
+   "e": [
+    "Endrick confirma que quiere salir en el mercado de invierno",
+    "Mourinho había criticado a su representante",
+    "El Madrid considera el gesto un pecado de juventud"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Endrick quiere salir del Real Madrid en el mercado de invierno para jugar más, tras la Copa en Ávila.",
    "o": [
     "20minutos",
+    "abc",
     "libertaddigital",
     "marca",
     "as"
@@ -408,69 +344,39 @@
     "marca": "https://www.marca.com/futbol/real-madrid/2026/12/17/endrick-suelta-bomba-quiero-salir.html",
     "20minutos": "https://www.20minutos.es/deportes/futbol/endrick-pide-salir-real-madrid-tener-minutos-jugar-mas_7075070_0.html",
     "as": "https://as.com/futbol/copa_del_rey/endrick-quiero-salir-f202612-n/",
+    "abc": "https://www.abc.es/deportes/real-madrid/endrick-desafia-madrid-mourinho-quiero-salir-20261218012205-nt.html",
     "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-18/endrick-pide-salir-del-real-madrid-para-buscar-los-minutos-que-no-encuentra-con-mourinho-7507204/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
    "ts": 1797554455
   },
   {
-   "id": "h03d01c9a10",
+   "id": "h0b68bfdf18",
    "c": "Deportes",
    "min": 1,
-   "t": "El Getafe remonta al Ajax en Ámsterdam y se clasifica para el playoff de la Conference",
-   "l": "El Getafe remonta en los minutos finales al Ajax, que jugó con diez desde el minuto 4, y se clasifica para el playoff de la Conference League.",
-   "x": "Los goles de Zaid Romero llegaron en el minuto 83 y en el 87 tras una asistencia de Mayoral. El Ajax se quedó con diez por la expulsión de Tolu. El Getafe disputará el playoff contra el Nordsjaelland o el Copenhague en el sorteo de mediados de enero.",
+   "t": "El Getafe se clasifica para el playoff de la Conference tras remontar al Ajax",
+   "l": "El Getafe ha ganado 2-1 al Ajax en la última jornada de la fase liga de la Conference League y se mete en el playoff. Remontó con dos goles en el tramo final, con el Ajax jugando con diez desde el minuto 4.",
+   "x": "El Getafe necesitaba ganar para clasificarse. Zaid Romero marcó el tanto decisivo tras una asistencia de Mayoral, según AS. Tolu, delantero local, fue expulsado en el minuto 3, según el texto de AS. El rival del playoff se conocerá en el sorteo de mediados de enero.",
    "e": [
     "Ajax 1-2 Getafe en la última jornada de la fase liga",
-    "Goles en los minutos 83 y 87",
-    "Playoff contra Nordsjaelland o Copenhague"
+    "Dos goles en cuatro minutos para la remontada",
+    "El sorteo del playoff será a mediados de enero"
    ],
    "izq": "",
    "der": "",
-   "co": "El Getafe se clasifica para el playoff de la Conference tras remontar al Ajax en los minutos finales.",
+   "co": "El Getafe remonta al Ajax y se clasifica para el playoff de la Conference League.",
    "o": [
     "elpais",
-    "theobjective",
     "abc",
-    "as"
+    "as",
+    "marca"
    ],
    "links": {
-    "as": "https://as.com/futbol/bordalas-que-leyenda-f202612-n/",
-    "theobjective": "https://theobjective.com/deportes/futbol/conference-league/2026-12-17/getafe-remonta-ajax-conference/",
+    "as": "https://as.com/futbol/videos/el-historico-gol-del-getafe-cuando-ya-absolutamente-nadie-creia-gracias-ter-stegen-f202612-v/",
     "elpais": "https://elpais.com/deportes/futbol/2026-12-17/el-getafe-escapa-de-la-humillacion-con-dos-fogonazos-en-el-limite.html",
+    "marca": "https://www.marca.com/futbol/conference-league/2026/12/18/ajax-1-2-getafe-conference-leagu-video.html",
     "abc": "https://www.abc.es/deportes/futbol/getafe-ajax-conference-20261217222625-nt.html"
    },
    "ts": 1797553732
-  },
-  {
-   "id": "h319bfda8db",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Real Madrid se clasifica para octavos de la Copa del Rey tras ganar 1-3 al Ávila",
-   "l": "El Real Madrid de Mourinho se impone 1-3 al Real Ávila en el Adolfo Suárez y pasa a octavos de la Copa del Rey. Dumfries, Espí y Vinicius marcaron los goles.",
-   "x": "El equipo abulense, de Segunda RFEF, plantó cara la primera hora y Fustos marcó de penalti el gol del honor. El partido se jugó en una noche gélida con el equipo B del Madrid. Endrick dio una asistencia y expresó su deseo de salir.",
-   "e": [
-    "Real Madrid 3-1 Real Ávila en la Copa del Rey",
-    "Goles de Dumfries, Espí y Vinicius",
-    "Fustos marca el gol del Ávila de penalti"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "El Real Madrid pasa a octavos de la Copa del Rey tras vencer al Ávila con goles de Dumfries, Espí y Vinicius.",
-   "o": [
-    "elpais",
-    "elespanol",
-    "elmundo",
-    "libertaddigital",
-    "as"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/copa_del_rey/el-madrid-no-bromea-en-avila-f202612-n/",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261217/real-madrid-no-deja-sorprender-avila-sella-sin-apuros-pase-octavos-final-copa-rey/1003744499276_0.html",
-    "elmundo": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/17/6b2452f4e85ece19168b4572.html",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-17/el-madrid-hace-de-madrid-en-avila.html",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-17/el-real-madrid-se-toma-en-serio-la-copa-y-supera-al-avila-tirando-de-oficio-1-3-7507195/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797546286
   }
  ]
 }
