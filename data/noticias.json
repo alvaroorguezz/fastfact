@@ -1,23 +1,23 @@
 {
- "actualizado": "2026-12-18T14:32:20+00:00",
+ "actualizado": "2026-12-18T14:49:19+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h189da93d69",
    "c": "Política",
-   "min": 1,
-   "t": "Juanfran Serrano, mano derecha de Santos Cerdán, renuncia a su escaño y deja la política",
-   "l": "El diputado socialista Juan Francisco Serrano anuncia que deja la política y se incorpora al sector privado. Había sido mano derecha de Santos Cerdán en el PSOE.",
-   "x": "Serrano anuncia su marcha en una carta publicada en X, en la que habla de una nueva etapa profesional. Varios medios recuerdan que su nombre aparece en el informe de la UCO sobre el caso Leire y que el PSOE lo ha sacado de su Ejecutiva junto a Javier Alfonso Cendón. Algunos señalan que conserva su escaño en la Diputación Permanente. La noticia llega tras la crisis del partido por las acusaciones contra Cerdán.",
+   "min": 2,
+   "t": "Juanfran Serrano, mano derecha de Santos Cerdán, deja la política y renuncia al escaño",
+   "l": "El diputado socialista Juan Francisco Serrano anuncia que deja la política y se incorpora al sector privado. Renuncia al escaño por Jaén tras formar parte del círculo de confianza de Santos Cerdán.",
+   "x": "Serrano fue mano derecha de Cerdán, exsecretario de Organización del PSOE, y aparece en el último informe de la UCO vinculado al caso Leire. La Ejecutiva socialista le ha apartado de sus órganos junto a Javier Alfonso Cendón. Había recuperado el escaño en las elecciones generales del 29 de noviembre y explica en una carta en X que empieza una etapa en el sector privado. El Español recoge que Leire Díez le pidió colocar en una empresa municipal de limpieza a una mujer que denunciaba al fiscal Grinda. El País indica que seguirá vinculado al partido.",
    "e": [
-    "Juan Francisco Serrano, diputado por Jaén",
-    "Doce años de dedicación pública",
-    "Salida del PSOE Ejecutiva junto a Javier Alfonso Cendón",
-    "Aparece en el último informe de la UCO sobre el caso Leire"
+    "Renuncia al escaño por Jaén tras doce años de dedicación pública",
+    "Sale de la Ejecutiva del PSOE junto a Javier Alfonso Cendón",
+    "Aparece en el último informe de la UCO vinculado al caso Leire",
+    "Se incorpora al sector privado"
    ],
-   "izq": "elDiario.es y El País destacan su salida como un paso en la crisis del círculo de Cerdán.",
-   "der": "El Confidencial, El Español y La Razón subrayan su papel en el círculo de confianza de Cerdán y en el caso Leire.",
-   "co": "Todos coinciden en que Serrano deja la política y se va al sector privado.",
+   "izq": "elDiario.es y El País destacan la salida de la Ejecutiva del PSOE y su vínculo con Cerdán.",
+   "der": "El Confidencial, El Español, La Razón y Libertad Digital subrayan las acusaciones del caso Leire y la relación con Cerdán.",
+   "co": "Serrano, mano derecha de Santos Cerdán, deja la política y se incorpora al sector privado.",
    "o": [
     "eldiario",
     "elpais",
@@ -43,57 +43,116 @@
    "ts": 1797602794
   },
   {
-   "id": "h43a3909883",
-   "c": "Política",
-   "min": 2,
-   "t": "La Fiscalía Europea investiga a Vox por presuntos pagos a asesores de su delegación en Bruselas",
-   "l": "La Fiscalía Europea investiga posibles delitos de malversación, fraude y falsedad documental en Vox. La Policía acudió a la sede del partido por orden de este organismo.",
-   "x": "Según los textos, la investigación busca determinar si se usaron fondos públicos europeos para pagar a asesores que trabajaban para el partido en España. La UDEF permaneció varias horas en la sede de Vox. Vox defiende que es legal que sus asesores trabajen desde España para eurodiputados y califica el requerimiento de desproporcionado. Vox anuncia que pedirá la imputación de Marlaska y Albares en otra causa, la de Ceuta.",
+   "id": "h3695a4e420",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Carrefour retira el pollo a las cinco pimientas por sospecha de semillas tóxicas",
+   "l": "La AESAN recomienda no consumir el pollo a las cinco pimientas de Carrefour por sospecha de semillas tóxicas. La cadena ha retirado los productos afectados de sus establecimientos.",
+   "x": "La alerta afecta a envases refrigerados de 330 gramos con código L26345 o anterior, distribuidos en España, según El Confidencial. La Razón indica que las semillas sospechosas son de Abrus precatorius y que los productos proceden de Brasil, con distribución inicial en Andalucía, Aragón, Cataluña y País Vasco. Según La Razón, también hay alerta por ocho botes y bolsas de pimienta rosa y mezcla de pimientas de cuatro marcas.",
    "e": [
-    "Delitos investigados: malversación, fraude y falsedad documental",
-    "Pagos a asesores de la delegación en Bruselas",
-    "La UDEF estuvo más de ocho horas en la sede",
-    "Vox defiende la legalidad de los contratos"
+    "AESAN recomienda no consumir los productos afectados",
+    "Envases de 330 gramos con código L26345 o anterior",
+    "Semillas de Abrus precatorius",
+    "Productos procedentes de Brasil"
    ],
-   "izq": "infoLibre se pregunta si el dinero de Bruselas se usó para la estructura de Vox en España.",
-   "der": "El Confidencial, El Español y Libertad Digital destacan la defensa de Buxadé y de Vox frente a la investigación.",
-   "co": "Todos cuentan que la Fiscalía Europea investiga a Vox por pagos a asesores y que hubo un registro en su sede.",
+   "izq": "",
+   "der": "",
+   "co": "Se retira el pollo a las cinco pimientas de Carrefour por sospecha de semillas tóxicas y la AESAN pide no consumirlo.",
    "o": [
-    "infolibre",
+    "20minutos",
+    "elconfidencial",
+    "larazon"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-18/carrefour-retira-pollo-semillas-toxicas-1tps_4487693/",
+    "larazon": "https://www.larazon.es/salud/alerta-alimentaria-sospecha-semillas-altamente-toxicas-pollo-5-pimientas-venta-carrefour_202612186b253cc0187d0d4959bae324.html",
+    "20minutos": "https://www.20minutos.es/salud/consumo-alerta-presencia-semillas-toxicas-pollo-las-cinco-pimientas-que-vende-un-supermercado_7075413_0.html"
+   },
+   "ts": 1797604928
+  },
+  {
+   "id": "h60fcbb1b0a",
+   "c": "Economía",
+   "min": 2,
+   "t": "El Banco de España mantiene el crecimiento del PIB y prevé que el paro no baje del 10% en 2027",
+   "l": "El Banco de España mantiene su previsión de PIB en el 2,6% para 2026 y el 2,2% para 2027. ABC informa de que ahora prevé que el paro no bajará del 10% en 2027.",
+   "x": "La entidad mejora sus perspectivas de inflación, que cerrará 2026 con una media del 3,6% y en 2027 con un 3,1%, según Europa Press. El Confidencial recoge que la creación de empleo caerá desde el 2% y dificultará el ajuste del paro, por un frenazo del consumo privado. El Mundo eleva el déficit público de 2026 al 2,7% del PIB por las últimas medidas del Gobierno. El Español señala que el descuento al transporte público se mantendrá todo el año.",
+   "e": [
+    "PIB del 2,6% en 2026 y del 2,2% en 2027",
+    "Inflación media del 3,6% en 2026 y del 3,1% en 2027",
+    "Déficit público del 2,7% del PIB en 2026",
+    "Paro en torno al 10% en 2027"
+   ],
+   "izq": "",
+   "der": "El Confidencial, El Español, El Mundo y ABC insisten en el déficit y en el paro.",
+   "co": "El Banco de España mantiene sus previsiones de crecimiento del PIB para 2026 y 2027.",
+   "o": [
     "elconfidencial",
     "elespanol",
     "elmundo",
     "abc",
-    "libertaddigital",
     "europapress"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-18/fiscalia-europea-investiga-vox-buxade-1tna-1tps_4487221/",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261218/estigma-investigacion-fiscalia-europea-buxade-claro-ministrable-complica-feijoo-gobierno-vox/1003744499496_0.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-    "abc": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-vox-defiende-asesores-locales-pueden-trabajar-eurodiputados-ve-desproporcionado-requerimiento-20261218144732.html",
-    "infolibre": "https://www.infolibre.es/opinion/humor/tuitometro/gente-votado-elegir-diputados-imputados-redes-investigacion-vox_1_2242970.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-18/vox-anuncia-que-pedira-la-imputacion-de-marlaska-y-albares-en-la-causa-de-la-imputacion-de-ceuta-7507443/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-18/banco-espana-desinflacion-mas-rapida-teme-paro-estanque-10_4487363/",
+    "elmundo": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
+    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/banco-espana-rebaja-impacto-combustible-inflacion-recorta-medio-punto-prevision/1003744499345_0.html",
+    "abc": "https://www.abc.es/economia/banco-espana-cambia-opinion-ultimos-dos-anos-20261218115906-nt.html"
    },
-   "ts": 1797602895
+   "ts": 1797594427
+  },
+  {
+   "id": "h31d4b2780a",
+   "c": "Internacional",
+   "min": 1,
+   "t": "El Bundesrat aprueba estudiar la posible ilegalización de la ultraderechista AfD",
+   "l": "La Cámara Alta alemana aprueba una iniciativa de varios estados federados para crear un grupo de expertos que examine la posibilidad de ilegalizar a Alternativa para Alemania. El grupo trabajará junto al Gobierno federal.",
+   "x": "El examen buscará determinar si existen vías para iniciar un procedimiento de ilegalización. Alice Weidel, líder de la formación, acusa al resto de partidos de inventar procedimientos y de poner la democracia en riesgo, según El Español. ABC recoge que el recién elegido presidente de Sajonia-Anhalt, Ulrich Siegmund, calificó la medida de chiste. El Mundo destaca que la propuesta abre una brecha en el federalismo alemán.",
+   "e": [
+    "Iniciativa de varios estados federados aprobada en el Bundesrat",
+    "Grupo de expertos junto al Gobierno",
+    "Weidel acusa a los demás partidos de poner en riesgo la democracia"
+   ],
+   "izq": "elDiario.es destaca la apertura a estudiar la ilegalización de la ultraderecha.",
+   "der": "El Español, El Mundo y ABC subrayan las críticas de Weidel y la división que genera la propuesta.",
+   "co": "El Bundesrat aprueba crear un grupo de trabajo para estudiar la ilegalización de AfD.",
+   "o": [
+    "eldiario",
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261218/11711901/afd-extrema-derecha-alemania-bundesrat-laender-prohibir-partido.html",
+    "eldiario": "https://www.eldiario.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-ultraderechista-afd_1_13746330.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/alemania-ilegalizar-afd-bundesrat-1tps_4487616/",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/18/6b2524cae9cf4ac5538b4581.html",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-18/doce-lander-alemanes-piden-estudiar-la-ilegalizacion-de-afd-7507384/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261218/camara-alta-parlamento-aleman-aprueba-crear-grupo-trabajo-estudie-ilegalizar-ultras-afd/1003744500047_0.html",
+    "abc": "https://www.abc.es/internacional/camara-alta-alemania-crea-comision-examinar-ilegalizacion-20261218124948-nt.html"
+   },
+   "ts": 1797604469
   },
   {
    "id": "h1413589ae1",
    "c": "Política",
-   "min": 1,
-   "t": "La Policía detiene a tres empresarios por la presunta financiación ilegal de Alvise Pérez",
-   "l": "La Policía Nacional detiene a tres empresarios en una operación sobre la presunta financiación irregular del partido de Alvise Pérez, Se Acabó La Fiesta. La causa se instruye en el Tribunal Supremo.",
-   "x": "Los detenidos habrían hecho transferencias, donaciones o cubierto gastos de la campaña de las elecciones europeas, según los textos. Algunos medios cifran en 180.000 euros la financiación supuestamente ilegal. Un caso citado es una entrega de 100.000 euros a SALF por el empresario Álvaro Romillo. Los tres quedaron en libertad y la investigación continúa bajo secreto, sin descartar nuevas detenciones.",
+   "min": 2,
+   "t": "La Policía detiene a tres empresarios por la presunta financiación ilegal del partido de Alvise",
+   "l": "La Policía Nacional ha detenido a tres personas en una operación sobre la presunta financiación irregular de Se Acabó La Fiesta, el partido del eurodiputado Luis Alvise Pérez. La investigación continúa bajo secreto.",
+   "x": "La causa se instruye en el Tribunal Supremo, que retiró la inmunidad parlamentaria a Alvise. elDiario.es eleva a 180.000 euros la financiación supuestamente ilegal de la campaña a las elecciones europeas. El Confidencial sitúa el caso en una entrega de 100.000 euros a SALF por parte del empresario Álvaro Romillo, ya encarcelado por otros procesos. Según El Español, los empresarios quedaron en libertad y la Policía no descarta nuevas detenciones.",
    "e": [
-    "Tres empresarios detenidos",
-    "Financiación supuestamente ilegal de la campaña europea",
-    "Cifra mencionada: 180.000 euros",
+    "Tres detenidos, dos de ellos empresarios según ABC",
+    "Financiación supuestamente ilegal de 180.000 euros",
+    "Entrega de 100.000 euros a SALF, según El Confidencial",
     "Causa en el Tribunal Supremo"
    ],
-   "izq": "elDiario.es describe a Alvise como agitador ultra en la noticia.",
-   "der": "",
-   "co": "Todos informan de la detención de tres empresarios por la financiación del partido de Alvise.",
+   "izq": "elDiario.es pone el foco en la cifra de 180.000 euros de financiación supuestamente ilegal.",
+   "der": "El Confidencial, El Español y El Mundo destacan la entrega de 100.000 euros y el recorrido judicial del caso.",
+   "co": "La Policía detiene a tres personas en una operación por la financiación irregular del partido de Alvise.",
    "o": [
     "eldiario",
     "elconfidencial",
@@ -119,67 +178,24 @@
    "ts": 1797603340
   },
   {
-   "id": "h2bde790d70",
-   "c": "Política",
-   "min": 2,
-   "t": "Aina Calvo declara como investigada en Ceuta y dice que informó al ministro de la entrada masiva",
-   "l": "La secretaria de Estado de Seguridad, Aina Calvo, declara ante la Audiencia Nacional como investigada por la entrada masiva en Ceuta. Afirma que informó al ministro del Interior.",
-   "x": "Calvo declaró ante la jueza María Tardón por la entrada masiva en Ceuta los días 30 y 31 de julio. Según los textos, niega que el CNI le alertara de un asalto y dice que la situación se consideraba gestionable. Asegura que las decisiones fueron compartidas con Fernando Grande-Marlaska, que respaldó agradecer a Marruecos su colaboración. Vox pedirá que Marlaska y Albares sean imputados.",
-   "e": [
-    "Declaración como investigada en la Audiencia Nacional",
-    "Entrada masiva en Ceuta los días 30 y 31 de julio",
-    "Dice que informó al ministro",
-    "Niega avisos previos del CNI"
-   ],
-   "izq": "elDiario.es y El País se centran en la declaración de Calvo y su petición de imputación de Vox.",
-   "der": "El Español, El Mundo y ABC destacan que Calvo implica al ministro en las decisiones.",
-   "co": "Todos cuentan que Calvo declaró como investigada y que sostiene que informó al ministro sobre Ceuta.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261218/marlaska-declara-informo-ministro-situacion-ceuta-dias-previos-invasion/1003744499883_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261218/11712022/aina-calvo-numero-dos-marlaska-niega-cni-le-alertara-asalto-ceuta.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-18/aina-calvo-protege-a-marlaska-asegura-que-pidio-a-perez-triano-defender-a-marruecos-por-iniciativa-propia-7507233/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elpais": "https://elpais.com/espana/2026-12-18/la-numero-dos-de-interior-declara-que-la-situacion-de-ceuta-era-gestionable-y-que-informo-en-todo-momento-a-marlaska.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b25216bfdddff522b8b4582.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-18/dos-marlaska-ceuta/",
-    "20minutos": "https://www.20minutos.es/nacional/numero-dos-marlaska-dice-jueza-que-sus-decisiones-gestion-crisis-ceuta-fueron-compartidas-con-ministro_7075340_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-numero-dos-interior-niega-avisos-cni-antes-crisis-ceuta-dice-preveia-riesgo-gestionable-20261218134043.html",
-    "eldiario": "https://www.eldiario.es/politica/secretaria-seguridad-declara-audiencia-nacional-cni-no-le-alerto-entrada-masiva-ceuta_1_13746658.html",
-    "abc": "https://www.abc.es/espana/numero-dos-marlaska-dice-informo-sobre-invasion-20261218132857-nt.html"
-   },
-   "ts": 1797603255
-  },
-  {
-   "id": "h46faf2613e",
+   "id": "h21918967b3",
    "c": "Sociedad",
-   "min": 1,
-   "t": "Óscar Freire queda en prisión sin fianza por agredir a su exmujer y a otro hombre",
-   "l": "El juez de Torrelavega envía a prisión sin fianza al exciclista Óscar Freire, acusado de agredir a su exmujer y a la pareja de esta. La medida se adoptó tras la declaración de los tres implicados.",
-   "x": "Freire fue detenido el jueves de madrugada en Santillana del Mar por presuntas lesiones, amenazas, delitos contra la intimidad y allanamiento de morada. El juez de la Plaza número 5 del Tribunal de Instancia de Torrelavega, de la Sección de Violencia sobre la Mujer, justificó la medida por la protección de la víctima. Medios como AS citan que necesitó cirugía y 40 puntos. Freire ya había sido detenido por hechos similares y es triple campeón del mundo.",
+   "min": 2,
+   "t": "Prisión sin fianza para el exciclista Óscar Freire por agredir a su exmujer y a otro hombre",
+   "l": "El juez de Torrelavega ha decretado prisión provisional comunicada y sin fianza para el exciclista Óscar Freire. Fue detenido tras agredir a su exmujer y a la pareja de esta.",
+   "x": "El juez tomó declaración a los tres implicados y actuó a petición de la Fiscalía y de la acusación particular. Los hechos ocurrieron en Santillana del Mar, según El Español, que describe heridas graves al acompañante de la víctima. El Español recuerda que Freire había sido condenado en abril por un delito leve de vejaciones contra su exesposa. El País y elDiario.es destacan la prisión en un caso de violencia de género.",
    "e": [
-    "Prisión provisional comunicada y sin fianza",
-    "Juzgado de Torrelavega",
-    "Detenido el jueves de madrugada",
-    "Presuntos delitos de lesiones, amenazas y allanamiento"
+    "Detenido tras agredir a su exmujer y a otro hombre",
+    "Prisión provisional sin fianza",
+    "Juzgado de Torrelavega, Sección de Violencia sobre la Mujer",
+    "Condenado en abril por un delito leve de vejaciones"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de que Freire fue enviado a prisión sin fianza por agredir a su exmujer y a otro hombre.",
+   "izq": "elDiario.es y El País destacan la prisión en un caso de violencia de género.",
+   "der": "El Español, ABC y The Objective describen las heridas y los detalles del altercado.",
+   "co": "Óscar Freire queda en prisión sin fianza tras agredir a su exmujer y a otro hombre.",
    "o": [
     "eldiario",
     "elpais",
-    "20minutos",
     "lavanguardia",
     "elespanol",
     "elmundo",
@@ -190,36 +206,111 @@
     "as"
    ],
    "links": {
+    "elespanol": "https://www.elespanol.com/reportajes/20261218/freire-apunalo-exmujer-amigo-jarron-dado-puntos-yugular/1003744499101_0.html",
     "europapress": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html",
-    "20minutos": "https://www.20minutos.es/deportes/prision-para-oscar-freire-tras-ser-detenido-por-agredir-su-mujer-otro-hombre_7075348_0.html",
     "marca": "https://www.marca.com/juegos-olimpicos/ciclismo/2026/12/18/prision-oscar-freire-detenido-agredir-ex-mujer-actual-pareja.html",
     "as": "https://as.com/actualidad/sociedad/oscar-freire-a-prision-f202612-n/",
     "elpais": "https://elpais.com/sociedad/2026-12-18/prision-para-el-exciclista-oscar-freire-tras-ser-detenido-por-agredir-a-su-mujer-y-a-otro-hombre.html",
     "lavanguardia": "https://www.lavanguardia.com/deportes/ciclismo/20261218/11712102/prision-oscar-freire-violencia-machista.html",
     "theobjective": "https://theobjective.com/espana/tribunales/2026-12-18/oscar-freire-prision-agresion-exmujer/",
     "eldiario": "https://www.eldiario.es/cantabria/prision-provisional-exciclista-oscar-freire-presuntos-delitos-violencia-genero_1_13746715.html",
-    "elespanol": "https://www.elespanol.com/deportes/ciclismo/20261218/prision-exciclista-oscar-freire-detenido-agredir-exmujer-nueva-pareja/1003744500045_0.html",
     "elmundo": "https://www.elmundo.es/deportes/ciclismo/2026/12/18/6b252b37e9cf4a30158b458c.html",
     "abc": "https://www.abc.es/deportes/ciclismo/prision-oscar-freire-tras-detenido-agredir-mujer-20261218135202-nt.html"
    },
    "ts": 1797603065
   },
   {
+   "id": "h26f0dd3240",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Eduardo Mendoza gana el Premio Francisco Umbral a la mejor novela de 2026",
+   "l": "El escritor Eduardo Mendoza gana el Premio Francisco Umbral por su último libro. El galardón premia desde 2011 la mejor novela del año.",
+   "x": "El jurado encuentra en el autor una visión sarcástica y brillante. Según 20minutos, Mendoza dice estar más contento que unas pascuas. El Mundo recoge que la novela habla de corrupción, pero sin mensaje, y que el autor ya tiene el Cervantes y el Princesa de Asturias de las Letras.",
+   "e": [
+    "Premio Francisco Umbral a la mejor novela de 2026",
+    "Galardón desde 2011",
+    "El jurado destaca una visión sarcástica y brillante",
+    "Mendoza tiene también el Cervantes"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Eduardo Mendoza gana el Premio Francisco Umbral por su última novela.",
+   "o": [
+    "20minutos",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/cultura/literatura/2026/12/18/6b23ff68e85ece07578b458c.html",
+    "20minutos": "https://www.20minutos.es/libros/eduardo-mendoza-gana-francisco-umbral-por-intriga-funeral-inconveniente-estoy-mas-contento-que-unas-pascuas_7075380_0.html"
+   },
+   "ts": 1797600496
+  },
+  {
+   "id": "h0b46a8aa1d",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Japón: terremoto de magnitud 7,2 en el norte sin alerta de tsunami ni víctimas por ahora",
+   "l": "Un terremoto de magnitud 7,2 ha sacudido el norte de Japón, en la prefectura de Hokkaido. Las autoridades no han activado la alerta por tsunami.",
+   "x": "Según 20minutos, por el momento no se han registrado víctimas ni daños materiales. The Objective informa de que la Agencia Meteorológica de Japón ha dado la magnitud del seísmo, que ha sido sentido en la prefectura.",
+   "e": [
+    "Magnitud 7,2",
+    "Prefectura de Hokkaido, norte de Japón",
+    "Sin alerta de tsunami",
+    "Sin víctimas ni daños materiales por ahora"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Un terremoto de magnitud 7,2 sacude el norte de Japón sin alerta de tsunami.",
+   "o": [
+    "20minutos",
+    "theobjective"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/internacional/2026-12-18/terremoto-sacude-norte-japon/",
+    "20minutos": "https://www.20minutos.es/internacional/un-terremoto-magnitud-7-2-sacude-norte-japon_7075402_0.html"
+   },
+   "ts": 1797603292
+  },
+  {
+   "id": "h176e20f82e",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Un ciberataque expone DNI y fotos de usuarios de Booking y Hostelworld",
+   "l": "Un ciberataque ha dejado al descubierto documentos de identidad y fotos personales de miles de usuarios de Booking y Hostelworld. Las filtraciones afectan también a Aena y Seur.",
+   "x": "La noticia llega en vísperas de las vacaciones navideñas. Libertad Digital la recoge como una filtración de datos sensibles de usuarios de plataformas de viaje y servicios de envío.",
+   "e": [
+    "Miles de usuarios afectados",
+    "Booking y Hostelworld",
+    "Filtraciones también en Aena y Seur",
+    "Llega en vísperas de Navidad"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Se filtran documentos de identidad y fotos de usuarios de Booking y Hostelworld.",
+   "o": [
+    "libertaddigital"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-18/un-ciberataque-compromete-los-dni-y-fotos-de-miles-de-usuarios-de-booking-y-hostelworld-7507359/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797594232
+  },
+  {
    "id": "h36cec5f060",
    "c": "Sociedad",
    "min": 1,
-   "t": "Nacho Vidal, en prisión provisional por una presunta agresión sexual",
-   "l": "El actor porno Nacho Vidal, cuyo nombre real es Ignacio Jordà, ingresa en prisión provisional sin fianza por una presunta agresión sexual. La jueza le impone una orden de protección.",
-   "x": "Vidal fue detenido por la Guardia Civil en Enguera, Valencia, el miércoles anterior. La jueza ha acordado también la prohibición de comunicación con la víctima por cualquier vía. La Fiscalía había pedido el ingreso en prisión por riesgo de fuga, de destrucción de pruebas y para proteger a la víctima, según El Mundo. El Español recuerda una condena previa de tres años por tráfico de cocaína rosa en Valencia.",
+   "t": "Prisión provisional sin fianza para Nacho Vidal por presunta agresión sexual",
+   "l": "El actor porno Ignacio Jordà, Nacho Vidal, ha ingresado en prisión provisional sin fianza tras su detención. La jueza ha dictado una orden de protección y la prohibición de comunicación con la víctima.",
+   "x": "Fue detenido por la Guardia Civil en Enguera (Valencia). La Fiscalía pidió el ingreso en prisión por riesgo de fuga y de destrucción de pruebas, y también para proteger a la víctima, según El Mundo. La denuncia se presentó en Gavà (Barcelona), según ABC. El Español recuerda que Vidal fue condenado a tres años de prisión por traficar con cocaína rosa en Valencia.",
    "e": [
-    "Prisión provisional comunicada y sin fianza",
-    "Detenido en Enguera, Valencia",
+    "Detenido por la Guardia Civil en Enguera",
+    "Prisión provisional sin fianza",
     "Orden de protección y prohibición de comunicación",
-    "Presunta agresión sexual"
+    "La Fiscalía pidió el ingreso en prisión"
    ],
-   "izq": "elDiario.es informa de la prisión en su portada sin valoración adicional.",
-   "der": "El Mundo recoge la petición de la Fiscalía por riesgo de fuga y destrucción de pruebas.",
-   "co": "Todos cuentan que Nacho Vidal ingresa en prisión provisional por una presunta agresión sexual con orden de protección.",
+   "izq": "elDiario.es y El País se limitan a la detención y a la orden de protección.",
+   "der": "El Mundo, ABC y The Objective añaden la petición de la Fiscalía y el riesgo de fuga.",
+   "co": "Nacho Vidal ingresa en prisión sin fianza por una presunta agresión sexual.",
    "o": [
     "eldiario",
     "elpais",
@@ -228,6 +319,7 @@
     "elmundo",
     "theobjective",
     "abc",
+    "libertaddigital",
     "as"
    ],
    "links": {
@@ -238,92 +330,79 @@
     "as": "https://as.com/tikitakas/famosos/nacho-vidal-ingresa-en-prision-f202612-n/",
     "eldiario": "https://www.eldiario.es/comunitat-valenciana/prision-provisional-actor-porno-nacho-vidal-presunta-agresion-sexual_1_13746972.html",
     "abc": "https://www.abc.es/espana/cataluna/prision-nacho-vidal-agresion-sexual-revelacion-secretos-20261218142841-nt.html",
-    "elmundo": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b2539adfdddff8a788b458d.html"
+    "elmundo": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b2539adfdddff8a788b458d.html",
+    "libertaddigital": "https://www.libertaddigital.com/chic/corazon/2026-12-18/prision-provisional-y-sin-fianza-para-nacho-vidal-por-un-delito-de-agresion-sexual-7507456/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797603993
+   "ts": 1797604140
   },
   {
-   "id": "h77180d237b",
-   "c": "Sociedad",
+   "id": "h791454fa47",
+   "c": "Internacional",
    "min": 1,
-   "t": "Muere un hombre y otro resulta herido grave tras el ataque de un perro en O Corgo, Lugo",
-   "l": "Un hombre muere y otro resulta herido de gravedad tras ser atacados por un perro en la era de una vivienda de O Corgo, Lugo. Los dos estaban en el terreno anexo a la casa.",
-   "x": "El suceso ocurrió en la parroquia de Lapío, según La Vanguardia y El Mundo. El herido fue trasladado a un hospital, según The Objective. Los textos no aportan más detalles sobre el animal ni sobre las causas del ataque.",
+   "t": "Ucrania ataca de nuevo el puente de Crimea y corta el tránsito durante unas horas",
+   "l": "Ucrania ha bombardeado otra vez el puente de Crimea sin lograr derribar el último arco en pie del tramo ferroviario. El ataque interrumpe durante unas horas el tránsito de trenes y coches.",
+   "x": "Moscú confirma la operación nocturna contra esta infraestructura clave y asegura que la reparará parcialmente en breve, según El Mundo. El Español informa de que el Kremlin garantiza que los daños se repararán lo antes posible.",
    "e": [
-    "Un muerto y un herido grave",
-    "O Corgo, Lugo, parroquia de Lapío",
-    "Ataque en la era de una vivienda",
-    "Los dos estaban en el terreno anexo"
+    "Ataque nocturno al puente de Crimea",
+    "No se derriba el último arco del tramo ferroviario",
+    "Interrupción de trenes y coches durante unas horas",
+    "El Kremlin asegura una reparación rápida"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la muerte de un hombre y del herido grave por el ataque de un perro en Lugo.",
+   "co": "Ucrania vuelve a atacar el puente de Crimea y el Kremlin promete repararlo.",
    "o": [
-    "elpais",
-    "lavanguardia",
-    "elmundo",
+    "elespanol",
+    "elmundo"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261218/ucrania-vuelve-bombardear-puente-crimea-no-logra-derribar-ultimo-arco-pie-tramo-ferroviario/1003744499694_0.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html"
+   },
+   "ts": 1797597582
+  },
+  {
+   "id": "h561ac25558",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "La línea Madrid-Sevilla de alta velocidad reabre tras 50 días de interrupción",
+   "l": "La alta velocidad entre Madrid y Sevilla se ha restablecido tras 50 días de interrupción por el accidente de Urda (Toledo), con el 60% de los servicios habituales. Adif asegura que se ha hecho con todas las garantías de seguridad.",
+   "x": "El presidente de Adif, Joaquim Hortalà, sostiene que la reapertura es una decisión técnica, según elDiario.es. Transportes traslada a Madrid y Andalucía los detalles de la reapertura. The Objective recoge la inquietud del presidente andaluz, Juanma Moreno, por el retraso en el sistema de seguridad de la línea y pide información.",
+   "e": [
+    "50 días de interrupción tras el accidente de Urda",
+    "Servicio al 60% de lo habitual",
+    "Adif habla de garantías de seguridad",
+    "Moreno pide información por el retraso del sistema"
+   ],
+   "izq": "elDiario.es se centra en la explicación técnica de Adif.",
+   "der": "The Objective destaca la inquietud de Moreno por el sistema de seguridad.",
+   "co": "La línea Madrid-Sevilla reabre tras 50 días de interrupción por el accidente de Urda.",
+   "o": [
+    "eldiario",
     "theobjective"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/local/galicia/20261218/11712138/muerto-herido-grave-ataque-perro-corgo-lugo.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-18/muerto-herido-grave-ataque-perro-lugo/",
-    "elmundo": "https://www.elmundo.es/galicia/2026/12/18/6b253410e85ecebe6b8b457b.html",
-    "elpais": "https://elpais.com/espana/2026-12-18/muere-una-persona-y-otra-resulta-herida-de-gravedad-tras-el-ataque-de-un-perro-en-lugo.html"
+    "eldiario": "https://www.eldiario.es/economia/adif-asegura-linea-madrid-sevilla-abierto-garantias-seguridad-decision-tecnica_1_13746441.html",
+    "theobjective": "https://theobjective.com/economia/transporte/2026-12-18/adif-linea-madrid-sevilla-seguridad/"
    },
-   "ts": 1797603408
-  },
-  {
-   "id": "h31d4b2780a",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Alemania: el Bundesrat aprueba estudiar la posible ilegalización de la AfD",
-   "l": "La Cámara Alta alemana aprueba crear un grupo de expertos para examinar si puede iniciarse un procedimiento para ilegalizar a Alternativa para Alemania. La iniciativa parte de diez estados federados.",
-   "x": "El Bundesrat, que reúne a los estados alemanes, aprobó la propuesta junto al Gobierno federal. El grupo de trabajo examinará las posibilidades legales de iniciar ese procedimiento. Varios medios recuerdan que el partido ya gobierna en un land, Sajonia-Anhalt, donde su líder regional ha sido criticado por el nuevo gobierno. Alice Weidel acusó a los demás partidos de inventar procedimientos y poner la democracia en riesgo.",
-   "e": [
-    "Diez estados federados impulsan la iniciativa",
-    "Grupo de expertos junto al Gobierno",
-    "Objetivo: examinar la ilegalización de AfD",
-    "Weidel acusa a los demás partidos de inventar procedimientos"
-   ],
-   "izq": "elDiario.es destaca que la radicalización del partido obliga a estudiar los instrumentos de protección de la democracia.",
-   "der": "El Español recoge la respuesta de Weidel y El Confidencial habla de posibles vías legales contra la formación.",
-   "co": "Todos cuentan que el Bundesrat aprobó crear un grupo de expertos para estudiar la ilegalización de AfD.",
-   "o": [
-    "eldiario",
-    "lavanguardia",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261218/11711901/afd-extrema-derecha-alemania-bundesrat-laender-prohibir-partido.html",
-    "eldiario": "https://www.eldiario.es/internacional/camara-alta-alemana-abre-puerta-estudiar-posible-ilegalizacion-ultraderechista-afd_1_13746330.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/alemania-ilegalizar-afd-bundesrat-1tps_4487616/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/18/6b2524cae9cf4ac5538b4581.html",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-18/doce-lander-alemanes-piden-estudiar-la-ilegalizacion-de-afd-7507384/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261218/camara-alta-parlamento-aleman-aprueba-crear-grupo-trabajo-estudie-ilegalizar-ultras-afd/1003744500047_0.html",
-    "abc": "https://www.abc.es/internacional/camara-alta-alemania-crea-comision-examinar-ilegalizacion-20261218124948-nt.html"
-   },
-   "ts": 1797603225
+   "ts": 1797600787
   },
   {
    "id": "h19b7c868d8",
    "c": "Internacional",
    "min": 1,
-   "t": "Mueren 14 migrantes, seis de ellos niños, en el naufragio de una barca frente a Lampedusa",
-   "l": "Al menos catorce migrantes mueren al chocar su barca neumática con unas rocas cerca de la isla italiana de Lampedusa. Seis de los fallecidos son niños.",
-   "x": "Las personas trataban de llegar a la orilla sur de la isla, situada cerca de Túnez. Según ABC, 32 personas fueron rescatadas con vida. La Cruz Roja italiana mantiene las labores de búsqueda. Las ONG denuncian que en 2026 han muerto 1.180 personas en el Mediterráneo, la tasa más alta de los últimos cinco años, en medio de una política del Gobierno italiano contra las naves de rescate, según El País.",
+   "t": "Catorce migrantes mueren al chocar su barca hinchable contra las rocas de Lampedusa",
+   "l": "Catorce migrantes, seis de ellos niños, han muerto al chocar su barca hinchable contra unas rocas cuando se acercaba a la isla italiana de Lampedusa. Han sido rescatados 32 supervivientes.",
+   "x": "La embarcación chocó contra la orilla sur de la isla, cercana a Túnez, según ABC. La Cruz Roja italiana mantiene las labores de búsqueda. El Confidencial indica que dos o tres viajeros siguen desaparecidos. El País añade que las ONG denuncian que en 2026 han muerto 1.180 personas en el Mediterráneo, la tasa más alta de los últimos cinco años.",
    "e": [
-    "Al menos 14 muertos, seis niños",
-    "32 rescatados con vida, según ABC",
-    "Barca neumática contra rocas",
-    "Las ONG cifran en 1.180 los muertos en 2026"
+    "14 muertos, seis de ellos menores",
+    "Naufragio contra las rocas en la orilla sur",
+    "Dos o tres desaparecidos, según El Confidencial",
+    "1.180 muertos en el Mediterráneo en 2026, según las ONG"
    ],
-   "izq": "El País subraya la política del Gobierno italiano contra las naves de rescate.",
-   "der": "",
-   "co": "Todos informan de la muerte de al menos 14 migrantes en el naufragio frente a Lampedusa.",
+   "izq": "El País destaca la denuncia de las ONG y la política del Gobierno italiano contra las naves de rescate.",
+   "der": "El Confidencial y ABC se centran en el balance de víctimas y en los supervivientes.",
+   "co": "Catorce migrantes mueren en el naufragio de una barca hinchable frente a Lampedusa.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -339,201 +418,107 @@
    "ts": 1797602941
   },
   {
-   "id": "h2b57fa1d28",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Un nuevo bombardeo contra el puente de Crimea interrumpe el paso de trenes durante horas",
-   "l": "Un ataque contra el puente de Crimea interrumpe durante unas horas el tránsito de trenes. Ucrania no lo ha reivindicado y Moscú confirma la operación.",
-   "x": "El ataque se produce un mes después de otra ofensiva que provocó el desplome de parte de la estructura y obligó a suspender el tráfico de vehículos. El Kremlin asegura que los daños se repararán lo antes posible. El Español y El Mundo destacan que el último arco en pie del tramo ferroviario no cayó.",
-   "e": [
-    "Ataque no reivindicado por Ucrania",
-    "Interrumpe el tráfico ferroviario unas horas",
-    "Un mes después de otro ataque que tiró parte del puente",
-    "Moscú promete reparar los daños"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que un nuevo ataque contra el puente de Crimea interrumpió el paso de trenes unas horas.",
-   "o": [
-    "elpais",
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261218/ucrania-vuelve-bombardear-puente-crimea-no-logra-derribar-ultimo-arco-pie-tramo-ferroviario/1003744499694_0.html",
-    "elpais": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html"
-   },
-   "ts": 1797597582
-  },
-  {
-   "id": "h052a446788",
-   "c": "Internacional",
-   "min": 1,
-   "t": "La fragata española Santa María aborda otro petrolero de la flota fantasma rusa",
-   "l": "La fragata española Santa María aborda en el golfo de Adén un petrolero sin bandera sospechoso de formar parte de la flota fantasma rusa. Es el segundo buque inspeccionado por la fragata.",
-   "x": "El buque figura en la lista de sancionados por la UE y el Reino Unido por ayudar a Moscú a sortear el embargo petrolero. La inspección se hace en el marco de la operación Atalanta, de lucha contra la piratería. Según Libertad Digital, la inspección confirmó que el buque carecía de nacionalidad y abre la puerta a actuaciones de las autoridades de Omán.",
-   "e": [
-    "Fragata Santa María de la Armada",
-    "Petrolero sin bandera",
-    "Segundo buque abordado por la fragata",
-    "Buque sancionado por la UE y Reino Unido"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que la fragata Santa María abordó un petrolero sin bandera de la flota fantasma rusa.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-directo-puigdemont-vuelve-parlament-numero-dos-marlaska-declara-ceuta-20261218080139.html",
-    "libertaddigital": "https://www.libertaddigital.com/defensa/2026-12-18/golpe-de-la-armada-en-el-indico-aborda-en-el-golfo-de-aden-a-otro-petrolero-sin-bandera-de-la-flota-fantasma-rusa-7507335/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elespanol": "https://www.elespanol.com/observatorio-defensa/20261218/fragata-santa-maria-aborda-petrolero-flota-fantasma-rusa-navegaba-sin-bandera/1003744500220_0.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b251d29fc6c83fa2e8b457b.html"
-   },
-   "ts": 1797603518
-  },
-  {
-   "id": "h60fcbb1b0a",
-   "c": "Economía",
+   "id": "h43a3909883",
+   "c": "Política",
    "min": 2,
-   "t": "El Banco de España prevé una desinflación más rápida en 2027 pero teme que el paro no baje del 10%",
-   "l": "El Banco de España anticipa una desinflación más rápida en 2027 y revisa sus previsiones de déficit. Teme que el paro se estanque en el 10%.",
-   "x": "La entidad mantiene su previsión de desaceleración económica por el frenazo del consumo privado. Según El Confidencial, la creación de empleo caerá desde el 2% y dificultará el ajuste del paro. ABC señala que el organismo cambió su opinión y ya no prevé que el paro baje del 10% en 2027. El déficit público de 2026 se eleva al 2,7% del PIB según El Mundo, por las últimas medidas del Gobierno.",
+   "t": "La Fiscalía Europea investiga a Vox por presuntos pagos a asesores de Bruselas",
+   "l": "La Fiscalía Europea investiga los delitos de malversación, fraude y falsedad documental por presuntos pagos a asesores de la delegación de Vox en Bruselas. La Policía Nacional ha hecho un requerimiento en la sede del partido.",
+   "x": "Vox defiende que los asesores locales pueden trabajar para eurodiputados y califica de desproporcionado el requerimiento, según Europa Press. La Fiscalía pide a la Eurocámara autorización para investigar también a un diputado nacional de Vox, según El Mundo. Jorge Buxadé, eurodiputado, afirma que no se ha llevado nada a su bolsillo. infoLibre recoge que la UDEF permaneció más de ocho horas en la investigación.",
    "e": [
-    "Desinflación más rápida en 2027",
-    "Paro en torno al 10%",
-    "Déficit de 2026 previsto en el 2,7% del PIB",
-    "Creación de empleo que cae desde el 2%"
+    "Malversación, fraude y falsedad documental",
+    "Pagos a asesores de la delegación en Bruselas",
+    "Requerimiento policial en la sede de Vox",
+    "Petición de autorización para investigar a un diputado nacional"
    ],
-   "izq": "",
-   "der": "El Mundo y El Español destacan el aumento del déficit por las medidas del Gobierno.",
-   "co": "Todos recogen las previsiones del Banco de España para 2027 sobre inflación y desempleo.",
+   "izq": "infoLibre se centra en si se usaron recursos públicos europeos para la estructura de Vox en España.",
+   "der": "El Confidencial y El Español recogen la defensa de Buxadé y la acusación a los burócratas europeos.",
+   "co": "La Fiscalía Europea investiga presuntos pagos a asesores de Vox en Bruselas.",
    "o": [
+    "infolibre",
     "elconfidencial",
     "elespanol",
     "elmundo",
     "abc",
+    "libertaddigital",
     "europapress"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-18/banco-espana-desinflacion-mas-rapida-teme-paro-estanque-10_4487363/",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
-    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-banco-espana-mantiene-26-22-pib-2026-2027-mejora-estimacion-inflacion-20261218120052.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261218/banco-espana-rebaja-impacto-combustible-inflacion-recorta-medio-punto-prevision/1003744499345_0.html",
-    "abc": "https://www.abc.es/economia/banco-espana-cambia-opinion-ultimos-dos-anos-20261218115906-nt.html"
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-18/fiscalia-europea-investiga-vox-buxade-1tna-1tps_4487221/",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261218/estigma-investigacion-fiscalia-europea-buxade-claro-ministrable-complica-feijoo-gobierno-vox/1003744499496_0.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-vox-defiende-asesores-locales-pueden-trabajar-eurodiputados-ve-desproporcionado-requerimiento-20261218144732.html",
+    "infolibre": "https://www.infolibre.es/opinion/humor/tuitometro/gente-votado-elegir-diputados-imputados-redes-investigacion-vox_1_2242970.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-18/vox-anuncia-que-pedira-la-imputacion-de-marlaska-y-albares-en-la-causa-de-la-imputacion-de-ceuta-7507443/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html"
    },
-   "ts": 1797594427
-  },
-  {
-   "id": "h82de999336",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Sanidad investiga una web que receta fármacos para adelgazar a pacientes que no lo necesitan",
-   "l": "Sanidad investiga si una plataforma web receta fármacos adelgazantes como Mounjaro a pacientes que no están indicados. Se ha abierto un expediente a un médico.",
-   "x": "La plataforma niega las acusaciones y asegura que comprueba la identidad y la situación de las personas que solicitan el tratamiento. Según La Vanguardia, la investigación se centra en si el servicio prescribe sin que exista indicación médica. Los textos no aportan más datos sobre el número de pacientes afectados.",
-   "e": [
-    "Investigación de Sanidad sobre una web",
-    "Fármacos adelgazantes como Mounjaro",
-    "Expediente abierto a un médico",
-    "La plataforma niega las acusaciones"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios cuentan que Sanidad investiga una web que receta fármacos adelgazantes sin indicación.",
-   "o": [
-    "20minutos",
-    "lavanguardia"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261218/11711992/mounjaro-25-euros-sanidad-investiga-web-receta-farmacos-adelgazantes-pacientes-indicados.html",
-    "20minutos": "https://www.20minutos.es/nacional/sanidad-investiga-si-una-web-receta-farmacos-adelgazantes-pacientes-que-no-necesitan-se-ha-abierto-un-expediente-un-medico_7075355_0.html"
-   },
-   "ts": 1797599678
-  },
-  {
-   "id": "h26f0dd3240",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Eduardo Mendoza gana el Premio Francisco Umbral a la mejor novela de 2026",
-   "l": "El escritor Eduardo Mendoza gana el Premio Francisco Umbral por su última novela. El jurado destaca una visión sarcástica y brillante.",
-   "x": "Mendoza, Premio Cervantes y Princesa de Asturias de las Letras, es el último premiado de un galardón que se concede desde 2011. Según El Mundo, la novela trata sobre la corrupción sin dar un mensaje. El autor declaró sentirse muy contento por el premio. La entrega del galardón recuerda a Umbral, según el autor.",
-   "e": [
-    "Premio Francisco Umbral a la mejor novela de 2026",
-    "Mendoza, Premio Cervantes y Princesa de Asturias",
-    "El premio se concede desde 2011",
-    "La novela trata sobre la corrupción"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios cuentan que Eduardo Mendoza gana el Premio Francisco Umbral por su última novela.",
-   "o": [
-    "20minutos",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/cultura/literatura/2026/12/18/6b23ff68e85ece07578b458c.html",
-    "20minutos": "https://www.20minutos.es/libros/eduardo-mendoza-gana-francisco-umbral-por-intriga-funeral-inconveniente-estoy-mas-contento-que-unas-pascuas_7075380_0.html"
-   },
-   "ts": 1797600496
+   "ts": 1797603791
   },
   {
    "id": "h1b8e127b59",
    "c": "Deportes",
-   "min": 1,
-   "t": "Sorteo de octavos de Copa: el Europa recibirá al Real Madrid y el Barça visitará al Sporting",
-   "l": "Ya están definidos los octavos de final de la Copa del Rey. El Real Madrid visitará al CE Europa, el Barça irá a Gijón y el Atlético jugará en Majadahonda.",
-   "x": "Los ocho partidos se disputarán a partido único los días 5, 6 y 7 de enero de 2027. Según los textos, el Europa juega en césped artificial y el Real Madrid lamenta esa circunstancia, según MARCA. Libertad Digital recuerda que el sorteo ha sido favorable a los clubes capitalinos. El sorteo también evita un Clásico en los cuartos de la Champions femenina.",
+   "min": 2,
+   "t": "El Real Madrid visitará al CE Europa en octavos de la Copa del Rey; el Barça, al Sporting",
+   "l": "Los octavos de final de la Copa del Rey se jugarán a partido único los días 5, 6 y 7 de enero. El Real Madrid visitará al CE Europa, el Barcelona al Sporting de Gijón y el Atlético al Rayo Majadahonda.",
+   "x": "El sorteo dirigido empareja a los cuatro equipos de la Supercopa con rivales de inferior categoría. El Madrid lamenta jugar en el césped artificial del Europa, según MARCA. El Antequera se medirá a la Real Sociedad y el Tenerife al Sevilla, según El País. La afición del Europa celebra el sorteo, según MARCA.",
    "e": [
-    "Octavos de Copa del Rey: 5, 6 y 7 de enero de 2027",
-    "Europa-Real Madrid",
-    "Sporting-Barça",
-    "Rayo Majadahonda-Atlético"
+    "Partido único los días 5, 6 y 7 de enero",
+    "CE Europa-Real Madrid, Sporting-Barcelona y Rayo Majadahonda-Atlético",
+    "Diez equipos de Primera en la ronda",
+    "El Madrid lamenta el césped artificial del Europa"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan los cruces de octavos de Copa del Rey y las fechas de los partidos.",
+   "izq": "elDiario.es y El País se centran en la lista completa de partidos.",
+   "der": "El Español y El Mundo destacan los duelos de los grandes equipos.",
+   "co": "Los octavos de la Copa del Rey se jugarán los días 5, 6 y 7 de enero con el Real Madrid visitando al Europa.",
    "o": [
     "eldiario",
     "elpais",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
     "theobjective",
-    "marca",
-    "as"
+    "abc",
+    "libertaddigital",
+    "as",
+    "marca"
    ],
    "links": {
+    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261218/11712016/europa.html",
     "theobjective": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-18/sorteo-copa-rey-octavos-final-2026/",
-    "marca": "https://www.marca.com/futbol/copa-rey/2026/12/18/asi-quedan-emparejamientos-sorteo-copa-rey-todos-cruces-octavos-final.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261218/europa-real-madrid-sporting-rayo-majadahonda-atletico-grandes-partidos-octavos-copa-rey/1003744499781_0.html",
     "as": "https://as.com/futbol/copa_del_rey/el-europa-se-lleva-el-gordo-f202612-n/",
     "elpais": "https://elpais.com/deportes/futbol/2026-12-18/el-sorteo-de-los-octavos-de-la-copa-del-rey-en-directo.html",
-    "eldiario": "https://www.eldiario.es/spin/deportes/real-madrid-mide-ilusion-europa-barcelona-visita-gijon-partidos-octavos-copa-rey-pm_1_13746768.html"
+    "elmundo": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/18/6b2529a3fc6c83994e8b45ba.html",
+    "marca": "https://www.marca.com/apuestas-deportivas/predicciones/2026/12/18/real-madrid-le-cae-coco-copa.html",
+    "abc": "https://www.abc.es/deportes/futbol/copa-teledirigida-sonrie-atletico-real-madrid-real-20261218140943-nt.html",
+    "eldiario": "https://www.eldiario.es/spin/deportes/real-madrid-mide-ilusion-europa-barcelona-visita-gijon-partidos-octavos-copa-rey-pm_1_13746768.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-18/sorteo-de-copa-el-real-madrid-visitara-al-europa-y-el-atletico-al-rayo-majadahonda-7507417/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797599710
+   "ts": 1797599935
   },
   {
    "id": "h094eb887f3",
    "c": "Deportes",
-   "min": 1,
-   "t": "Endrick pide salir del Real Madrid en invierno y Mourinho cierra la puerta a su marcha",
-   "l": "El delantero brasileño Endrick pide salir del Real Madrid en el mercado de invierno y quiere fichar por el Milán. Mourinho ha rechazado su salida.",
-   "x": "Endrick rompió la tranquilidad del Madrid tras el partido de Copa ante el Ávila y afirmó: quiero salir. Según AS, el técnico ha parado dos veces su salida. El Mundo recuerda que Mourinho criticó a su agente, que también es el de Vinicius. El Milán habría puesto 80 millones por el jugador, según MARCA.",
+   "min": 2,
+   "t": "Endrick pide salir del Real Madrid en el mercado de invierno y Mourinho le responde",
+   "l": "Endrick pide salir del Real Madrid en el mercado de invierno tras el partido de Copa ante el Real Ávila: 'Quiero salir'. Según AS, Mourinho ha parado dos veces su salida.",
+   "x": "El Mundo recoge que el brasileño pide irse al Milán y que Mourinho, que criticó a su agente, responderá el sábado. AS recoge la reflexión de Álvaro Benito, que pone como ejemplo a otro jugador del Madrid que vivió una situación parecida. MARCA recuerda que no es la primera vez que un jugador del club reclama su salida ante los medios.",
    "e": [
-    "Endrick quiere salir en el mercado de invierno",
-    "Mourinho ha parado dos veces su salida",
-    "Interés del Milán",
-    "Crítica de Mourinho a su agente"
+    "Quiero salir tras el partido ante el Ávila",
+    "Pide irse al Milán en el mercado de invierno",
+    "Mourinho ha parado dos veces su salida, según AS",
+    "Mourinho criticó a su agente"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que Endrick quiere salir del Madrid y que Mourinho se opone a su marcha.",
+   "co": "Endrick pide salir del Real Madrid en el mercado de invierno.",
    "o": [
     "elmundo",
-    "as"
+    "as",
+    "marca"
    ],
    "links": {
-    "as": "https://as.com/futbol/copa_del_rey/las-razones-de-mou-para-cerrar-la-puerta-a-endrick-f202612-n/",
+    "as": "https://as.com/futbol/videos/alvaro-benito-senala-el-ejemplo-para-endrick-tras-soltar-la-bomba-vivio-una-situacion-parecida-y-hoy-es-fundamental-en-el-madrid-f202612-v/",
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/18/otros-endrick-pidieron-publicamente-salir-madrid-me-ire-me-quieran-verdad.html",
     "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b247f4fe4d4d88b2f8b459e.html"
    },
    "ts": 1797593278
@@ -542,18 +527,18 @@
    "id": "h7b49ad6de3",
    "c": "Deportes",
    "min": 1,
-   "t": "Raúl Fernández ficha por Ducati para sustituir a Marc Márquez y compartirá box con Pedro Acosta",
-   "l": "Ducati ficha al piloto madrileño Raúl Fernández para ocupar la plaza que deja Marc Márquez. Compartirá box con Pedro Acosta en 2027 y 2028.",
-   "x": "La retirada de Márquez al final de la temporada 2026 obligó a Ducati a buscar un relevo con rapidez. Fernández deja el equipo Trackhouse para incorporarse a la marca italiana. Según MARCA, Ducati responde a los rivales de Aprilia que cuestionan la elección.",
+   "t": "Raúl Fernández ficha por Ducati para sustituir a Marc Márquez y compartirá box con Acosta",
+   "l": "Ducati ficha a Raúl Fernández para ocupar el lugar de Marc Márquez, que se retira al final de la temporada 2026. El piloto madrileño deja el equipo Trackhouse.",
+   "x": "elDiario.es explica que la retirada de Márquez obligó a Ducati a buscar con rapidez un relevo. El piloto compartirá box con Pedro Acosta durante las temporadas 2027 y 2028. MARCA recoge la réplica de Tardozzi a la selección italiana de Aprilia, a la que responde con datos.",
    "e": [
-    "Raúl Fernández, piloto madrileño",
-    "Sustituye a Marc Márquez",
+    "Sustituye a Marc Márquez en Ducati",
     "Compartirá box con Pedro Acosta en 2027 y 2028",
-    "Deja el equipo Trackhouse"
+    "Deja el equipo Trackhouse",
+    "Tardozzi responde a Aprilia con datos"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios cuentan el fichaje de Raúl Fernández por Ducati para sustituir a Marc Márquez.",
+   "co": "Raúl Fernández ficha por Ducati para sustituir a Marc Márquez.",
    "o": [
     "eldiario",
     "marca"
