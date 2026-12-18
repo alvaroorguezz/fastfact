@@ -1,23 +1,48 @@
 {
- "actualizado": "2026-12-18T10:47:02+00:00",
+ "actualizado": "2026-12-18T11:02:13+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h0b15417f39",
+   "id": "h0b0b0858a0",
    "c": "Política",
    "min": 1,
-   "t": "Puigdemont renuncia a su escaño en el Parlament",
-   "l": "Carles Puigdemont ha dejado su acta de diputado en el Parlament tras ocuparla por primera vez desde 2017. Ha dicho que necesita «más calle que escaño» y que no ejercerá como jefe de la oposición.",
-   "x": "El líder de Junts asistió a un pleno de forma presencial, el primero desde que se marchó a Bélgica en 2017, y anunció la renuncia en ese mismo día. Varios medios señalan que la decisión reordena el liderazgo y la estrategia de su formación. Puigdemont habla de cerrar el ciclo que le llevó al exilio y de reconstruir la alternativa independentista. El Mundo y ABC coinciden en que busca centrarse en esa reconstrucción fuera de la cámara.",
+   "t": "El PP aprueba en solitario los presupuestos de Ayuso para 2027 por 32.911 millones",
+   "l": "La Comunidad de Madrid aprueba sus últimos presupuestos de la legislatura con los votos del PP. Las cuentas ascienden a 32.911 millones de euros.",
+   "x": "Las cuentas incluyen 1.942 millones para infraestructuras, como ampliaciones de metro y la Ciudad de la Justicia de la capital. El País destaca el aumento en natalidad y conciertos educativos con centros privados, y un 22% menos para vivienda. 20minutos recoge la aprobación en solitario del PP. Son las últimas cuentas antes de las elecciones de mayo.",
    "e": [
-    "Renuncia al acta de diputado en el Parlament de Cataluña",
-    "Primera intervención en un pleno desde 2017",
-    "Declara: «Necesito más calle que escaño»",
-    "No asumirá la jefatura de la oposición"
+    "32.911 millones de euros en total",
+    "1.942 millones para infraestructuras",
+    "Un 22% menos destinado a vivienda",
+    "Aprobadas solo con votos del PP"
    ],
-   "izq": "elDiario.es y El País destacan la frase de Puigdemont sobre cerrar el ciclo de la represión y su decisión de no ocupar el escaño.",
-   "der": "El Mundo y ABC destacan su plan de reconstruir el proyecto independentista y su declaración de que ha cerrado el ciclo del exilio.",
-   "co": "Todos informan de que Puigdemont renuncia a su escaño en el Parlament y de que no ejercerá como jefe de la oposición.",
+   "izq": "El País subraya el recorte del 22% en vivienda y el aumento para conciertos con centros privados.",
+   "der": "",
+   "co": "Ambos medios coinciden en que el PP aprueba los presupuestos de 2027 y en la cifra total.",
+   "o": [
+    "elpais",
+    "20minutos"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/madrid/pp-aprueba-solitario-los-ultimos-presupuestos-ayuso-para-esta-legislatura_7075236_0.html",
+    "elpais": "https://elpais.com/espana/madrid/2026-12-18/ayuso-aprueba-sus-ultimos-presupuestos-antes-de-las-elecciones-tras-ausentarse-del-debate-para-firmar-ejemplares-de-su-libro.html"
+   },
+   "ts": 1797591203
+  },
+  {
+   "id": "h0b15417f39",
+   "c": "Política",
+   "min": 2,
+   "t": "Puigdemont renuncia a su escaño en el Parlament: \"Necesito más calle que escaño\"",
+   "l": "Carles Puigdemont deja su acta de diputado en el Parlament tras ocuparla por primera vez desde 2017. Anuncia que no ejercerá como jefe de la oposición.",
+   "x": "Puigdemont intervino en un pleno del Parlament por primera vez desde que se fue a Bélgica en 2017. Según los medios, dice que se cierra el ciclo que le llevó al exilio y que busca reconstruir el proyecto independentista. El Confidencial señala que la decisión reordena el liderazgo de Junts.",
+   "e": [
+    "Renuncia al acta en el Parlament",
+    "Primera intervención en un pleno desde 2017",
+    "No ejercerá como jefe de la oposición"
+   ],
+   "izq": "elDiario.es destaca que Puigdemont da por cerrada la \"represión\" y que vuelve tras nueve años.",
+   "der": "El Mundo destaca su \"etapa de reflexión\" para gestar una alternativa independentista.",
+   "co": "Todos recogen que Puigdemont renuncia a su escaño y la frase \"Necesito más calle que escaño\".",
    "o": [
     "eldiario",
     "elpais",
@@ -39,31 +64,89 @@
    "ts": 1797587384
   },
   {
+   "id": "h5d8048e3b4",
+   "c": "Política",
+   "min": 2,
+   "t": "La Fiscalía Europea investiga a Buxadé y registra la sede de Vox",
+   "l": "La Policía entra en la sede de Vox por una investigación de la Fiscalía Europea por un presunto fraude con fondos comunitarios. Buxadé niega haberse beneficiado.",
+   "x": "La Unidad de Delincuencia Económica y Fiscal (UDEF) recaba documentación en la sede del partido. El Confidencial recoge que Buxadé defiende la legalidad de los contratos investigados. Europa Press señala que el registro coincidió con una reunión entre el Gobierno en funciones y el PP con Vox. El Español relaciona la investigación con las negociaciones para formar gobierno.",
+   "e": [
+    "Investigación de la Fiscalía Europea por presunto fraude",
+    "Registro de la UDEF en la sede de Vox",
+    "Buxadé niega haberse llevado dinero"
+   ],
+   "izq": "",
+   "der": "El Español y El Mundo sugieren que la investigación busca interferir en la negociación con el PP.",
+   "co": "Todos informan del registro en la sede de Vox y de la investigación por presunto fraude con fondos europeos.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-buxade-insinua-investigacion-contra-presunto-fraude-busca-interferir-negociaciones-pp-vox-20261217221040.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-18/fiscalia-europea-investiga-vox-buxade-1tna-1tps_4487221/",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261218/estigma-investigacion-fiscalia-europea-buxade-claro-ministrable-complica-feijoo-gobierno-vox/1003744499496_0.html"
+   },
+   "ts": 1797586724
+  },
+  {
+   "id": "h1b007d57f5",
+   "c": "Política",
+   "min": 1,
+   "t": "La Audiencia Nacional investiga irregularidades con la 'ley de nietos' en México",
+   "l": "El magistrado Santiago Pedraz abre causa por presuntas irregularidades en la concesión de nacionalidad española en el Consulado de México. La Fiscalía aprecia indicios de delito.",
+   "x": "La investigación parte de denuncias de Vox, Iustitia Europa y otra asociación. Los medios citan posibles delitos de falsedad, prevaricación administrativa e infidelidad en la custodia de documentos. Libertad Digital señala que la cónsul es investigada y que se pide a las acusaciones populares que se agrupen.",
+   "e": [
+    "Investigación del juez Pedraz",
+    "Consulado de España en Ciudad de México",
+    "Delitos de falsedad y prevaricación"
+   ],
+   "izq": "",
+   "der": "El Mundo y Libertad Digital destacan el posible fraude en las concesiones.",
+   "co": "Todos recogen que la Audiencia Nacional investiga la concesión de nacionalidad por la ley de nietos en México.",
+   "o": [
+    "20minutos",
+    "elmundo",
+    "abc",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-nietos-20261218100124.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html",
+    "20minutos": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-18/el-juez-pedraz-abre-una-investigacion-contra-la-consul-de-mexico-por-nacionalidades-fraudulentas-con-la-ley-de-nietos-7507273/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-20261218101609-nt.html"
+   },
+   "ts": 1797591041
+  },
+  {
    "id": "h5ea4d9e7e3",
    "c": "Economía",
    "min": 1,
-   "t": "Mercadona subirá un 6,5% los sueldos de su plantilla en 2027 y pagará primas",
-   "l": "Mercadona destinará 1.300 millones de euros a mejorar el poder adquisitivo de sus más de 115.000 empleados en España y Portugal. La subida es del 6,5% más el IPC, y habrá retribución variable según antigüedad y resultados.",
-   "x": "El Comité de Dirección de la cadena valenciana ha acordado la medida, que se aplicará a partir de 2027. Los medios detallan que habrá una retribución variable en marzo de ese año, vinculada a la antigüedad y otra a los resultados. La cadena, presidida por Juan Roig, presenta el acuerdo como garantía del poder adquisitivo de la plantilla. Los textos no informan de impacto sobre precios ni de reacciones sindicales.",
+   "t": "Mercadona subirá un 6,5% el sueldo de su plantilla en 2027 con 1.300 millones",
+   "l": "El Comité de Dirección de Mercadona acuerda destinar 1.300 millones de euros a mejorar el poder adquisitivo de sus empleados. La subida se suma al IPC.",
+   "x": "La medida afecta a más de 115.000 trabajadores en España y Portugal, según ABC y El País. Elegir cifras de elDiario.es, la plantilla recibirá además una retribución variable según antigüedad y otra por resultados. La subida se aplicará en 2027 y se suma al IPC de cierre de año.",
    "e": [
-    "1.300 millones de euros destinados a salarios y primas",
-    "Subida del 6,5% más el IPC",
-    "Afecta a más de 115.000 empleados en España y Portugal",
-    "Retribución variable en marzo de 2027"
+    "1.300 millones de euros",
+    "Subida del 6,5% más IPC",
+    "Más de 115.000 empleados",
+    "Efectiva en 2027"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que Mercadona destinará 1.300 millones a subir el sueldo un 6,5% más el IPC a su plantilla.",
+   "co": "Todos recogen la subida del 6,5% más IPC y la cifra de 1.300 millones de euros.",
    "o": [
     "eldiario",
     "elpais",
     "lavanguardia",
-    "theobjective",
     "abc",
     "libertaddigital"
    ],
    "links": {
-    "theobjective": "https://theobjective.com/economia/2026-12-18/mercadona-salarios-ipc-mensualidades/",
     "libertaddigital": "https://www.libertaddigital.com/libremercado/negocios/2026-12-18/mercadona-destina-1-300-millones-a-mejorar-el-poder-adquisitivo-de-su-plantilla-7507272/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261218/11711841/mercadona-acuerda-subir-salario-6-5-empleados-2027-margen-ipc.html",
     "elpais": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
@@ -73,20 +156,100 @@
    "ts": 1797589294
   },
   {
+   "id": "h57d17eb168",
+   "c": "Economía",
+   "min": 1,
+   "t": "La firma de hipotecas cae casi un 20% en octubre, hasta 41.626 operaciones",
+   "l": "Las hipotecas sobre viviendas caen un 19,6% en octubre respecto al año anterior. El importe medio sube hasta 177.000 euros.",
+   "x": "Según elDiario.es, casi la mitad de las ejecuciones hipotecarias corresponden a firmas previas a la burbuja. El País señala que el tipo medio fue del 3,03%. La Razón detalla que en la Comunidad Valenciana cayeron un 25%, hasta 4.960 operaciones.",
+   "e": [
+    "41.626 hipotecas en octubre",
+    "Caída del 19,6% interanual",
+    "Importe medio de 177.000 euros",
+    "Tipo medio del 3,03%"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la caída de las hipotecas en octubre hasta 41.626 operaciones.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "larazon"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
+    "eldiario": "https://www.eldiario.es/economia/firma-hipotecas-cae-20-octubre-41-626-operaciones_1_13745829.html",
+    "larazon": "https://www.larazon.es/comunidad-valenciana/firma-hipotecas-cae-25-octubre-comunidad-valenciana-4960-operaciones_202612186b250b36ca3ee244ee0722a4.html"
+   },
+   "ts": 1797589814
+  },
+  {
+   "id": "h75ee58732a",
+   "c": "Economía",
+   "min": 1,
+   "t": "El Banco de Japón eleva los tipos de interés al 1,5%, máximo en 31 años",
+   "l": "El Banco de Japón sube 25 puntos básicos su tipo de interés principal, hasta el 1,5%. Es el nivel más alto en 31 años.",
+   "x": "La subida llega después de las de junio, que llevó el tipo al 1%, y septiembre, al 1,25%. La Vanguardia indica que la caída del yen obliga a plantearse más subidas.",
+   "e": [
+    "Subida de 25 puntos básicos",
+    "Tipo principal al 1,5%",
+    "Máximo en 31 años"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan de la subida de tipos al 1,5%, el nivel más alto en 31 años.",
+   "o": [
+    "elpais",
+    "lavanguardia"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261218/11711702/banco-japon-eleva-tipos-interes-maximos.html"
+   },
+   "ts": 1797581826
+  },
+  {
+   "id": "h4aa5039fd4",
+   "c": "Economía",
+   "min": 1,
+   "t": "Barcelona suspende un año las licencias para instalar centros de datos",
+   "l": "El Ayuntamiento de Barcelona aprueba una moratoria de un año para conceder licencias a centros de datos. Durante ese periodo redactará un plan especial.",
+   "x": "La moratoria no incluye el Barcelona Supercomputing Center ni universidades o centros de investigación. 20minutos explica que el consistorio elaborará un plan para regular la implantación de estos centros en la ciudad.",
+   "e": [
+    "Moratoria de un año",
+    "No afecta al Barcelona Supercomputing Center",
+    "Se redactará un plan especial"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la suspensión de licencias durante un año para centros de datos en Barcelona.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "lavanguardia"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/cataluna/barcelona/barcelona-suspende-durante-un-ano-concesion-licencias-para-instalacion-centros-procesamiento-datos_7075185_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/local/barcelona/20261218/11711788/barcelona-suspende-concesion-licencias-instalar-centros-procesamiento-datos.html",
+    "elpais": "https://elpais.com/espana/catalunya/2026-12-18/barcelona-suspende-la-concesion-de-licencias-para-instalar-centros-de-datos.html"
+   },
+   "ts": 1797586334
+  },
+  {
    "id": "h4ad41542f8",
    "c": "Internacional",
    "min": 1,
    "t": "Ucrania vuelve a atacar el puente de Crimea y suspende el tráfico",
-   "l": "Las fuerzas ucranianas han atacado de nuevo el puente que une Crimea con Rusia, lo que ha obligado a suspender temporalmente el tráfico. Es la cuarta ocasión desde noviembre en que la infraestructura es golpeada.",
-   "x": "El ataque se produjo de madrugada sobre el estrecho de Kerch. Según los textos, el tráfico ferroviario que conecta la península anexionada con la Rusia continental queda suspendido. elDiario.es recuerda que los ataques se repiten desde noviembre. Los textos no detallan daños ni la respuesta de Moscú.",
+   "l": "Las fuerzas ucranianas atacan de nuevo el puente que une Crimea con Rusia. El tráfico ferroviario queda suspendido temporalmente.",
+   "x": "Es la cuarta vez desde noviembre que las fuerzas ucranianas golpean esta infraestructura, según elDiario.es. La Vanguardia recoge que el tráfico ferroviario sobre el estrecho de Kerch queda suspendido.",
    "e": [
-    "Cuarto ataque contra el puente desde noviembre",
+    "Cuarto ataque desde noviembre",
     "Suspensión temporal del tráfico ferroviario",
     "Puente sobre el estrecho de Kerch"
    ],
-   "izq": "elDiario.es subraya que las fuerzas ucranianas han destruido parte del puente.",
+   "izq": "",
    "der": "",
-   "co": "Ambos medios informan de que Ucrania ataca de nuevo el puente de Crimea y de que el tráfico queda suspendido.",
+   "co": "Ambos informan de un nuevo ataque ucraniano al puente de Crimea y de la suspensión del tráfico.",
    "o": [
     "eldiario",
     "lavanguardia"
@@ -98,21 +261,96 @@
    "ts": 1797584207
   },
   {
+   "id": "h19b7c868d8",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Al menos 14 migrantes mueren al encallar una barcaza frente a Lampedusa",
+   "l": "Al menos 14 personas mueren y tres sobreviven con atención sanitaria tras el naufragio de una barcaza frente a la isla italiana de Lampedusa. Hay dos o tres desaparecidos.",
+   "x": "ABC detalla que 32 personas fueron rescatadas con vida y que seis de los fallecidos eran niños. La embarcación chocó contra unas rocas al acercarse a la orilla sur de la isla, situada cerca de Túnez.",
+   "e": [
+    "14 muertos",
+    "Dos o tres desaparecidos",
+    "32 rescatados según ABC",
+    "Seis fallecidos eran niños"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan de al menos 14 muertos tras el naufragio frente a Lampedusa.",
+   "o": [
+    "elconfidencial",
+    "abc"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/migrantes-muertos-lampedusa-naufragio-1tps_4487388/",
+    "abc": "https://www.abc.es/internacional/mueren-ahogados-migrantes-naufragio-frente-isla-italiana-20261218112701-nt.html"
+   },
+   "ts": 1797589677
+  },
+  {
+   "id": "h13a6111293",
+   "c": "Internacional",
+   "min": 1,
+   "t": "El Bundestag aprueba ejercicios militares obligatorios para los reservistas",
+   "l": "El Parlamento alemán aprueba una ley que impone ejercicios militares obligatorios a los reservistas. Elimina así la voluntariedad.",
+   "x": "La norma contempla un aumento de las retribuciones económicas para los reservistas. Según 20minutos, la ley responde a las preocupaciones de seguridad en el país.",
+   "e": [
+    "Ejercicios militares obligatorios",
+    "Fin de la voluntariedad",
+    "Aumento de retribuciones"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan de la aprobación de la ley que obliga a los reservistas a hacer ejercicios militares.",
+   "o": [
+    "20minutos",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/internacional/noticia-bundestag-aprueba-ley-impone-ejercicios-militares-obligatorios-reservistas-alemanes-20261218020419.html",
+    "20minutos": "https://www.20minutos.es/internacional/parlamento-aleman-aprueba-una-ley-que-impone-ejercicios-militares-obligatorios-los-reservistas_7075182_0.html"
+   },
+   "ts": 1797585875
+  },
+  {
+   "id": "h7b4d3272b2",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Casi un millón de personas han fallecido en las listas de espera de la dependencia",
+   "l": "Casi un millón de personas han muerto en listas de espera de la dependencia en 20 años. Más de cuatro millones han recibido atención desde la ley.",
+   "x": "La Vanguardia señala que la reforma aprobada este año garantiza la inversión, aunque el sistema sigue limitado por la falta de recursos. ABC recoge la advertencia de la Asociación Estatal de Directoras y Gerentes de Servicios Sociales.",
+   "e": [
+    "900.000 o casi un millón de fallecidos en listas de espera",
+    "Cuatro millones de personas atendidas",
+    "Ley aprobada hace 20 años"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan de las cifras de atendidos y de fallecidos sin atención en la dependencia.",
+   "o": [
+    "lavanguardia",
+    "abc"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261218/11711700/ley-dependencia-4-millones-personas-atendidas-900-000-fallecidos-atencion.html",
+    "abc": "https://www.abc.es/sociedad/millon-personas-fallecido-listas-espera-dependencia-anos-20261218095643-nt.html"
+   },
+   "ts": 1797587872
+  },
+  {
    "id": "h25d5565c25",
    "c": "Sociedad",
    "min": 1,
    "t": "Muere un hombre de 73 años atropellado por un camión de la basura en Madrid",
-   "l": "Un hombre de 73 años ha muerto tras ser atropellado por un camión de la basura en el distrito de Latina, en Madrid. Cuando llegó el equipo del Samur-PC, presentaba una parada cardiorrespiratoria.",
-   "x": "El accidente ocurrió a las 8.30 de la mañana del viernes en un área alejada del paso de peatones, según 20minutos. Los equipos sanitarios trataron de reanimarle sin éxito, según Libertad Digital. El País señala que sufría lesiones irreversibles cuando llegó la ayuda médica. Los textos no indican las causas del atropello.",
+   "l": "Un hombre de 73 años muere tras ser atropellado por un camión de la basura en el distrito de Latina. Llegó al lugar en parada cardiorrespiratoria.",
+   "x": "El País señala que el equipo de Samur-PC encontró lesiones irreversibles. 20minutos indica que el hecho ocurrió a las 8.30 de la mañana en un área alejada del paso de peatones.",
    "e": [
-    "Víctima: hombre de 73 años",
-    "Lugar: distrito de Latina, Madrid",
-    "Hora: sobre las 8.30 del viernes",
-    "Intentos de reanimación sin éxito"
+    "Víctima de 73 años",
+    "Atropello por camión de la basura",
+    "Ocurrido a las 8.30 en Latina"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que un hombre de 73 años murió atropellado por un camión de la basura en Latina.",
+   "co": "Todos informan de la muerte de un hombre de 73 años atropellado por un camión de la basura en Madrid.",
    "o": [
     "elpais",
     "20minutos",
@@ -126,20 +364,43 @@
    "ts": 1797589283
   },
   {
-   "id": "h26f0dd3240",
-   "c": "Cultura",
+   "id": "h2a6c237843",
+   "c": "Ciencia",
    "min": 1,
-   "t": "Eduardo Mendoza gana el premio Francisco Umbral 2026 con su última novela",
-   "l": "El escritor barcelonés Eduardo Mendoza ha ganado el premio Francisco Umbral 2026 a la mejor novela del año con La intriga del funeral inconveniente. El jurado destaca una visión sarcástica y brillante.",
-   "x": "El galardón distingue el mejor libro del año. El Mundo recoge que el jurado valora en la novela una mirada sarcástica sobre la corrupción, sin mensaje explícito. El autor, en declaraciones citadas por El Mundo, dijo que Umbral animaba a los escritores. El País cubre el fallo con el mismo dato del premio.",
+   "t": "La NASA da por finalizada la misión del satélite Terra tras 27 años",
+   "l": "El satélite Terra de la NASA termina su misión tras más de dos décadas recopilando datos sobre el clima y el medio ambiente.",
+   "x": "20minutos recoge que el satélite fue la imagen de 2026 al mostrar las islas Canarias. Su misión consistió en recopilar datos clave sobre el clima terrestre.",
    "e": [
-    "Premio Francisco Umbral 2026 a la mejor novela",
-    "Obra premiada: La intriga del funeral inconveniente",
-    "Autor: Eduardo Mendoza"
+    "27 años de misión",
+    "Datos sobre clima y medio ambiente",
+    "Imagen de las Canarias en 2026"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios informan de que Eduardo Mendoza gana el premio Francisco Umbral 2026 con La intriga del funeral inconveniente.",
+   "co": "El texto informa del fin de la misión de Terra tras 27 años.",
+   "o": [
+    "20minutos"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/nasa-despide-tras-27-anos-terra-satelite-convirtio-islas-canarias-imagen-ano_7075175_0.html"
+   },
+   "ts": 1797585824
+  },
+  {
+   "id": "h26f0dd3240",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Eduardo Mendoza gana el premio Francisco Umbral 2026 con 'La intriga del funeral inconveniente'",
+   "l": "El escritor barcelonés Eduardo Mendoza gana el premio Francisco Umbral a la mejor novela de 2026 con 'La intriga del funeral inconveniente'.",
+   "x": "El jurado destaca en el autor catalán una visión sarcástica y brillante. El Mundo recoge que la novela habla de corrupción sin dar un mensaje y que Mendoza dice que la mayoría de escritores son unos muermos.",
+   "e": [
+    "Premio Francisco Umbral 2026",
+    "Novela 'La intriga del funeral inconveniente'",
+    "Mejor novela del año según el jurado"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan de que Eduardo Mendoza gana el premio Umbral con su última novela.",
    "o": [
     "elpais",
     "elmundo"
@@ -151,61 +412,58 @@
    "ts": 1797586371
   },
   {
-   "id": "h29351caa10",
-   "c": "Política",
+   "id": "h24b22d9158",
+   "c": "Deportes",
    "min": 2,
-   "t": "La Fiscalía Europea investiga a Vox y se registra su sede",
-   "l": "La Policía Nacional, a petición de la Fiscalía Europea, ha entrado en la sede de Vox por un presunto fraude con fondos comunitarios. La investigación afecta a contratos de Jorge Buxadé y de José María Sánchez.",
-   "x": "La Unidad de Delincuencia Económica y Fiscal (UDEF) ha entrado en la sede del partido. El Confidencial recoge que la policía busca documentación sobre contratos investigados. El Mundo informa de que la Fiscalía Europea pedirá al Congreso autorización para investigar a José María Sánchez García. Buxadé ha defendido la legalidad de los contratos y ha dicho que no se ha llevado nada a su bolsillo.",
+   "t": "Endrick pide salir del Real Madrid en el mercado de invierno tras el partido ante el Ávila",
+   "l": "El delantero brasileño rompe su silencio tras el partido de Copa ante el Ávila y pide salir en enero. Mourinho ha cerrado la puerta a su salida.",
+   "x": "MARCA recoge que el jugador reclamó su salida pese al cierre de Mourinho. El Mundo señala que el brasileño quiere ir al Milán. AS apunta que Endrick cree que se le está cortando la progresión. El Español recuerda que el técnico ya ha parado dos veces su salida.",
    "e": [
-    "Registro de la sede de Vox por la UDEF",
-    "Investigación de la Fiscalía Europea por presunto fraude",
-    "Afecta a Jorge Buxadé y José María Sánchez",
-    "Buxadé niega haberse llevado dinero"
+    "Endrick pide salir en el mercado de invierno",
+    "Mourinho cierra la puerta",
+    "Posible destino: Milán según El Mundo"
    ],
    "izq": "",
-   "der": "El Mundo y El Español enfatizan la presunta interferencia de la investigación en la negociación con el PP y la persecución de la derecha.",
-   "co": "Todos coinciden en que la Fiscalía Europea investiga un presunto fraude con fondos de la UE en contratos vinculados a Vox.",
+   "der": "",
+   "co": "Todos coinciden en que Endrick quiere salir del Real Madrid y que Mourinho se opone.",
    "o": [
-    "elconfidencial",
     "elespanol",
     "elmundo",
-    "europapress"
+    "as",
+    "marca"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-buxade-insinua-investigacion-contra-presunto-fraude-busca-interferir-negociaciones-pp-vox-20261217221040.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-18/fiscalia-europea-investiga-vox-buxade-1tna-1tps_4487221/",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261218/estigma-investigacion-fiscalia-europea-buxade-claro-ministrable-complica-feijoo-gobierno-vox/1003744499496_0.html"
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b247f4fe4d4d88b2f8b459e.html",
+    "as": "https://as.com/futbol/por-que-ha-pedido-endrick-salir-f202612-n/",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261218/endrick-tensa-cuerda-promesa-protagonismo-mourinho-acto-rebeldia-desafia-postura-club/1003744499456_0.html",
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/18/otros-endrick-pidieron-publicamente-salir-madrid-me-ire-me-quieran-verdad.html"
    },
-   "ts": 1797586724
+   "ts": 1797587384
   },
   {
-   "id": "h29d4b378e4",
-   "c": "Política",
-   "min": 2,
-   "t": "El PP y Vox negocian el Gobierno y Vox visita La Moncloa para el traspaso",
-   "l": "El PP y Vox negocian las bases de un futuro Gobierno de Feijóo antes de un pleno de investidura previsto tras las fiestas. Vox ha participado por primera vez en una reunión de traspaso de poderes en La Moncloa.",
-   "x": "Las dos formaciones negocian en medio de polémicas sobre sus propios escándalos. infoLibre señala que el debate se produce con un supuesto impulso de regeneración democrática. Según El Mundo, la negociación avanza con temas como remigración y prioridad nacional, y aún quedan los ministerios. Vox ha asistido a una reunión de 80 minutos en la que, según El Mundo, su portavoz no intervino, y ambas partes acordaron reuniones técnicas sobre economía y política exterior.",
+   "id": "ha54925df58",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Real Madrid se clasifica para octavos de la Copa del Rey y se conoce el sorteo",
+   "l": "El Real Madrid pasa a octavos de la Copa del Rey tras su partido ante el Ávila. Se celebra el sorteo de los emparejamientos.",
+   "x": "MARCA detalla los condicionantes del sorteo, en el que Europa, Majadahonda y Antequera se enfrentarán a equipos de la Supercopa. AS sigue el sorteo en directo, celebrado en el Salón Luis Aragonés de la RFEF.",
    "e": [
-    "Investidura de Feijóo prevista tras las fiestas",
-    "Reunión de traspaso de poderes en La Moncloa de unos 80 minutos",
-    "Acuerdo de reuniones técnicas sobre economía y política exterior"
+    "Real Madrid pasa a octavos",
+    "Sorteo celebrado el 18 de diciembre",
+    "Europa, Majadahonda y Antequera en el sorteo"
    ],
-   "izq": "infoLibre destaca que el PP y Vox negocian en medio de escándalos y que su portavoz no intervino en el traspaso.",
-   "der": "El Mundo destaca que la negociación avanza con temas como remigración y prioridad nacional.",
-   "co": "Todos informan de que PP y Vox negocian el futuro Gobierno y de que Vox ha asistido a la reunión de traspaso en La Moncloa.",
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan del sorteo de octavos de la Copa del Rey.",
    "o": [
-    "infolibre",
-    "elmundo",
+    "marca",
     "as"
    ],
    "links": {
-    "infolibre": "https://www.infolibre.es/politica/vox-llega-moncloa-queda-mudo-portavoz-no-intervino-reunion-traspaso_1_2242934.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/17/6b244556fdddff0d728b45aa.html",
-    "as": "https://as.com/actualidad/politica/ultima-hora-de-la-actualidad-politica-en-directo-negociaciones-pp-vox-posibles-ministros-de-feijoo-f202612-d-4/"
+    "marca": "https://www.marca.com/futbol/copa-rey/2026/12/18/6b250696b93452d840cc1c36-directo.html",
+    "as": "https://as.com/futbol/sorteo-de-copa-del-rey-hoy-en-directo-cruces-y-emparejamientos-de-octavos-de-final-en-vivo-f202612-d/"
    },
-   "ts": 1797587638
+   "ts": 1797590725
   }
  ]
 }
