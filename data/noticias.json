@@ -1,22 +1,53 @@
 {
- "actualizado": "2026-12-19T07:22:02+00:00",
+ "actualizado": "2026-12-19T07:37:09+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
+  {
+   "id": "h0dd5df4bae",
+   "c": "Política",
+   "min": 2,
+   "t": "La Fiscalía Europea investiga a Vox por presunto uso de fondos europeos; la UDEF registra su sede",
+   "l": "La UDEF ha registrado la sede nacional de Vox en el marco de una investigación de la Fiscalía Europea por presunto fraude al presupuesto de la UE. La Fiscalía investiga malversación, fraude y falsedad documental por pagos a asesores de la delegación en Bruselas.",
+   "x": "La investigación parte de la Fiscalía Europea contra el Fraude y analiza cómo se contrataron asesores de la delegación de Vox en Bruselas. Según los textos, la UDEF registró la sede de la calle Bambú el 17 de diciembre para contrastar correos de la investigación. Vox ha calificado de desproporcionado el requerimiento y defiende que sus asesores locales pueden trabajar para eurodiputados. Un cargo de la Oficina Técnica, Alfonso Carreto, figura entre las contrataciones estudiadas. ABC señala que la investigación puede prolongarse al menos tres meses.",
+   "e": [
+    "Registro de la sede de Vox por la UDEF el 17 de diciembre",
+    "Investigación de la Fiscalía Europea por malversación, fraude y falsedad documental",
+    "Pagos a asesores de la delegación de Vox en Bruselas",
+    "Vox sostiene que la contratación es legal"
+   ],
+   "izq": "infoLibre y elDiario.es destacan el sistema opaco de contratación de asesores y el uso de recursos europeos por parte de Vox.",
+   "der": "El Mundo y ABC se centran en el cargo de la Oficina Técnica de Vox y en la duración prevista de la investigación; Libertad Digital no cubre el hecho.",
+   "co": "Todos coinciden en que la UDEF registró la sede de Vox por una investigación de la Fiscalía Europea sobre fondos de la UE.",
+   "o": [
+    "infolibre",
+    "elmundo",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-vox-defiende-asesores-locales-pueden-trabajar-eurodiputados-ve-desproporcionado-requerimiento-20261218144732.html",
+    "infolibre": "https://www.infolibre.es/opinion/humor/tuitometro/gente-votado-elegir-diputados-imputados-redes-investigacion-vox_1_2242970.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html"
+   },
+   "ts": 1797656466
+  },
   {
    "id": "h118cb4b72c",
    "c": "Internacional",
    "min": 1,
-   "t": "Luigi Mangione es condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthCare",
-   "l": "Un tribunal federal de Estados Unidos ha condenado a Luigi Mangione a 35 años y cuatro meses de prisión por el asesinato de Brian Thompson en 2024. El juicio por asesinato en el tribunal estatal de Nueva York se celebrará en febrero.",
-   "x": "La jueza Margaret Garnett impuso una pena superior al máximo que marcan las directrices federales y advirtió de que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo. Mangione, de 28 años, ya había reconocido su culpabilidad por cargos federales de acoso. La familia de la víctima pedía la pena máxima, mientras los allegados del acusado pedían clemencia. El juez rechazó el argumento de la doble incriminación, por lo que el proceso estatal por asesinato sigue adelante.",
+   "t": "Luigi Mangione es condenado a 35 años de cárcel por cargos federales",
+   "l": "Un tribunal federal de Nueva York condena a Luigi Mangione a unos 35 años de prisión por el asesinato de Brian Thompson, CEO de UnitedHealthCare. El juicio estatal por el mismo crimen se celebrará en febrero.",
+   "x": "Mangione, de 28 años, había reconocido previamente su culpabilidad por acoso y por el asesinato del ejecutivo en 2024. La jueza Margaret Garnett impuso una pena que supera el máximo de las directrices federales. Según El Confidencial, la jueza advirtió de que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo. El juez también rechazó el argumento de la doble incriminación, por lo que el proceso estatal sigue adelante.",
    "e": [
-    "Condena de 425 meses, unos 35 años y medio, según elDiario.es",
-    "Asesinato de Brian Thompson, CEO de UnitedHealthCare, en 2024",
-    "Juicio estatal en Nueva York previsto para el 9 de febrero"
+    "Condena de 425 meses, unos 35 años y medio de prisión",
+    "Juicio estatal por asesinato previsto para el 9 de febrero",
+    "La jueza supera el máximo de las directrices federales",
+    "El caso afecta a un CEO de la aseguradora UnitedHealthCare"
    ],
-   "izq": "elDiario.es destaca la condena federal y la fecha del juicio estatal, sin valoraciones adicionales.",
-   "der": "El Confidencial y El Español subrayan la crítica de la jueza a celebrar la muerte de alguien por su trabajo, y El Mundo recuerda la culpabilidad admitida por acoso.",
-   "co": "Todos informan de la condena a 35 años y del asesinato del CEO de UnitedHealthCare.",
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la condena federal a 35 años de cárcel a Luigi Mangione por el asesinato del CEO de UnitedHealthCare y de que el juicio estatal continúa.",
    "o": [
     "eldiario",
     "elconfidencial",
@@ -37,17 +68,18 @@
    "id": "h87d2067ef2",
    "c": "Sociedad",
    "min": 1,
-   "t": "La borrasca Diane deja olas de más de 10 metros, viento, lluvias y nieve en España",
-   "l": "La borrasca Diane azota España este fin de semana con olas de gran altura, fuertes vientos, lluvias generalizadas y nevadas. Meteorología activa la máxima alerta en Galicia y el Cantábrico.",
-   "x": "Las precipitaciones más intensas se esperan el sábado en las horas centrales, y la cota de nieve bajará hasta los 1.300 metros en la Sierra madrileña al final del día. La Aemet prevé que la situación mejore el lunes y que Nochebuena y Navidad sean de tiempo estable, sin grandes adversidades meteorológicas. En Castilla y León también se avisa por nieve y rachas fuertes de viento.",
+   "t": "La borrasca Diane deja olas de hasta 10 metros, viento, lluvia y nieve en España",
+   "l": "La borrasca Diane azota España este fin de semana con olas de gran altura, fuertes vientos, precipitaciones y nevadas. Meteorología activa la máxima alerta en Galicia y el Cantábrico.",
+   "x": "Según los textos, el sábado se esperan precipitaciones más intensas en Madrid y la cota de nieve bajará hasta los 1.300 metros en la Sierra al final del día. La situación empezará a mejorar el lunes y las previsiones apuntan a una Nochebuena y una Navidad de tiempo estable. La Aemet prevé también estabilidad en Castilla y León para esas fechas. La borrasca ya ha puesto sobre aviso a varias zonas por nieve y rachas de viento.",
    "e": [
     "Olas de más de 10 metros en Galicia y el Cantábrico",
-    "Cota de nieve bajando hasta 1.300 metros en la Sierra de Madrid",
-    "Mejora prevista el lunes y tiempo estable en Navidad"
+    "Máxima alerta de Meteorología en Galicia y el Cantábrico",
+    "Cota de nieve bajando hasta 1.300 metros en la Sierra madrileña",
+    "Mejora prevista desde el lunes"
    ],
-   "izq": "elDiario.es se centra en el tiempo previsto en Madrid y el aviso de olas y nieve para el fin de semana.",
-   "der": "La Razón destaca los avisos de nieve y viento en Castilla y León.",
-   "co": "Todos coinciden en que la borrasca Diane traerá viento, lluvia, nieve y olas altas este fin de semana, con mejoría prevista para Navidad.",
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que la borrasca Diane trae viento, lluvia, nieve y olas altas este fin de semana, con mejora prevista para Navidad.",
    "o": [
     "eldiario",
     "larazon",
@@ -61,132 +93,101 @@
    "ts": 1797663620
   },
   {
-   "id": "h0dd5df4bae",
-   "c": "Política",
-   "min": 2,
-   "t": "Vox, bajo investigación de la Fiscalía Europea por posible uso de fondos de la UE",
-   "l": "La Policía Nacional registró este jueves la sede nacional de Vox por una investigación de la Fiscalía Europea sobre presuntos fraude, malversación y falsedad documental. El caso gira en torno a pagos a asesores de la delegación en Bruselas.",
-   "x": "La Fiscalía Europea investiga si Vox usó recursos públicos europeos para sufragar parte de su estructura en España. La UDEF permaneció más de ocho horas en la sede, según infoLibre. Vox ha calificado de desproporcionado el requerimiento y defiende que sus asesores pueden trabajar desde España para eurodiputados. Medios como ABC prevén que la investigación se prolongue al menos tres meses. El caso se suma a la polémica por la contratación de un diputado con dinero del Parlamento Europeo.",
+   "id": "h78e21ad629",
+   "c": "Economía",
+   "min": 1,
+   "t": "Mercadona destina 1.300 millones a salarios mientras el convenio de grandes superficies se atasca",
+   "l": "Mercadona destinará 1.300 millones de euros a mejorar y consolidar el poder adquisitivo de sus trabajadores. El convenio de las grandes superficies sigue sin cerrarse.",
+   "x": "El Comité de Dirección de la compañía ha acordado la subida, que afecta a unos 115.000 trabajadores según El Mundo. 20minutos publica la tabla salarial para 2027 tras la subida. El Mundo señala que la negociación del convenio de las grandes superficies sigue atascada, lo que sitúa a Mercadona por encima de sus rivales en salarios.",
    "e": [
-    "Registro de la sede de Vox por la UDEF el 17 de diciembre",
-    "Delitos investigados: fraude, malversación y falsedad documental",
-    "Pagos a asesores de la delegación de Vox en Bruselas"
+    "1.300 millones de euros para salarios",
+    "Unos 115.000 trabajadores afectados",
+    "Tabla salarial publicada para 2027",
+    "Convenio de grandes superficies atascado"
    ],
-   "izq": "infoLibre y elDiario.es ponen el foco en el registro, la contratación de asesores y la defensa de Vox por la contratación con dinero europeo.",
-   "der": "ABC y El Español destacan la duración prevista de la investigación y las similitudes con el caso Le Pen, mientras El Mundo señala a un cargo de la oficina técnica.",
-   "co": "Todos coinciden en que la Fiscalía Europea investiga posibles irregularidades con fondos de la UE en Vox y que la sede fue registrada.",
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan de que Mercadona destinará 1.300 millones a mejorar los salarios de sus trabajadores.",
    "o": [
-    "infolibre",
-    "eldiario",
-    "20minutos",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-vox-defiende-asesores-locales-pueden-trabajar-eurodiputados-ve-desproporcionado-requerimiento-20261218144732.html",
-    "infolibre": "https://www.infolibre.es/opinion/humor/tuitometro/gente-votado-elegir-diputados-imputados-redes-investigacion-vox_1_2242970.html",
-    "eldiario": "https://www.eldiario.es/opinion/casa_131_13747894.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
-    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/sombra-condena-pen-desvio-fondos-ue-cae-vox-similitudes-caso-gran-diferencia/1003744500105_0.html",
-    "20minutos": "https://www.20minutos.es/internacional/los-matices-caso-buxade-no-habra-influencia-espanola-decision-sobre-su-inmunidad-podria-demorarse-seis-meses_7075427_0.html"
-   },
-   "ts": 1797662760
-  },
-  {
-   "id": "h6c14bb7c24",
-   "c": "Política",
-   "min": 2,
-   "t": "Las hijas de Zapatero entregan al juez facturas y contratos de sus consultoras",
-   "l": "Las hijas del expresidente Zapatero han entregado al juez 127 facturas y contratos de su actividad de marketing. Según los datos publicados, las dos empresas les pagaron cerca de 1,08 millones de euros entre 2020 y 2026.",
-   "x": "Las consultoras bajo sospecha son Análisis Relevante, que tenía una iguala de 3.000 euros mensuales, y Inteligencia Prospectiva, de la familia Amaro Chacón. Según elDiario.es, la primera abonó 239.580 euros y la segunda 842.160 euros entre 2021 y 2026. Las facturas se enmarcan en el caso Plus Ultra, en el que el juez de la Audiencia Nacional José Calama investiga los pagos. Una de las hijas defiende ante el juez sus trabajos para las consultoras.",
-   "e": [
-    "127 facturas y contratos entregados al juez",
-    "239.580 euros pagados por Análisis Relevante",
-    "842.160 euros pagados por Inteligencia Prospectiva entre 2021 y 2026"
-   ],
-   "izq": "elDiario.es informa de las cifras y de la defensa de una de las hijas ante el juez.",
-   "der": "El Mundo habla de facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del expresidente.",
-   "co": "Todos informan de que las hijas de Zapatero han entregado facturas al juez de la Audiencia Nacional sobre sus trabajos para consultoras.",
-   "o": [
-    "eldiario",
     "20minutos",
     "elmundo"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
-    "20minutos": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/19/6b257e1ae4d4d85d408b45a7.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-cobran-trabajadores-mercadona-tabla-salarial_7075275_0.html"
    },
-   "ts": 1797630839
+   "ts": 1797662878
   },
   {
-   "id": "h45df5afb4a",
+   "id": "h0bf86692e9",
    "c": "Política",
    "min": 1,
-   "t": "El PSOE entrega al juez del caso Leire Díez contratos con 200 despachos de abogados",
-   "l": "El PSOE ha entregado al juez Santiago Pedraz contratos con 200 despachos de abogados firmados entre 2021 y 2025. La entrega llega dos días antes de que venciera el ultimátum dado por el instructor.",
-   "x": "Según infoLibre, los contratos suman unos 3,6 millones de euros e incluyen la trazabilidad de los pagos, firmados por la dirección federal y por federaciones autonómicas. Europa Press indica que el partido entregó un listado con los abogados contratados en ese periodo. La documentación forma parte de la investigación del caso Leire Díez.",
+   "t": "Puigdemont deja el Parlament y apuesta por volcarse en el movimiento independentista",
+   "l": "Carles Puigdemont da un paso atrás en el Parlament, pero deja abierta la puerta a repetir como candidato. Ha sido recibido en el Ayuntamiento de Girona tras nueve años.",
+   "x": "El líder de Junts recalca que su último pleno es en la actual legislatura y dice que le conviene más la calle que el escaño. Según El Mundo, se propone reivindicar su figura de expresidente, confrontar al Gobierno de PP y Vox y desgastar a Illa y Orriols. En Girona ha dicho desde el balcón del consistorio: no nos han doblegado.",
    "e": [
-    "Contratos con 200 despachos de abogados",
-    "Unos 3,6 millones de euros en total",
-    "Periodo entre 2021 y 2025"
-   ],
-   "izq": "infoLibre destaca el volumen de contratos y la trazabilidad de los pagos.",
-   "der": "",
-   "co": "Todos coinciden en que el PSOE ha entregado al juez Pedraz la lista de abogados contratados entre 2021 y 2025.",
-   "o": [
-    "infolibre",
-    "europapress"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/justicia/psoe-entrega-pedraz-contratos-centenares-abogados-trazabilidad-pagos_1_2242974.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-psoe-entrega-juez-caso-leire-diez-listado-abogados-contratado-2021-2025-20261218184548.html"
-   },
-   "ts": 1797615948
-  },
-  {
-   "id": "hcca223b152",
-   "c": "Política",
-   "min": 1,
-   "t": "El Gobierno entrega 28 documentos a PP y Vox para el traspaso de poderes",
-   "l": "El Gobierno en funciones ha remitido a PP y Vox 28 documentos con 2.200 páginas, con los que dice responder a todas sus peticiones de información. Quedan fuera los informes del CNI.",
-   "x": "El equipo de Feijóo había planteado 93 solicitudes de información durante el proceso de traspaso de poder. Según El Español, PP y Vox salen de Moncloa sin información suficiente para preparar el Consejo Europeo ni garantías de que no haya indulto al fiscal. El traspaso se produce antes de la investidura prevista a mediados de enero.",
-   "e": [
-    "28 documentos con 2.200 páginas",
-    "93 solicitudes planteadas por el PP",
-    "Excluidos los informes del CNI"
+    "Último pleno de Puigdemont en la legislatura actual",
+    "Recibido en el Ayuntamiento de Girona tras nueve años",
+    "Deja abierta la puerta a repetir como candidato",
+    "Regresó de Bélgica"
    ],
    "izq": "",
-   "der": "El Español subraya que PP y Vox salen sin información suficiente para preparar el Consejo Europeo.",
-   "co": "Ambos medios coinciden en que el Gobierno ha enviado 28 documentos y en que no incluye los informes del CNI.",
+   "der": "El Mundo destaca la estrategia de Puigdemont para desgastar a Illa y Orriols y recuperar protagonismo.",
+   "co": "Todos coinciden en que Puigdemont deja el Parlament y que ha sido recibido en Girona tras su regreso de Bélgica.",
    "o": [
-    "elespanol",
+    "lavanguardia",
+    "elmundo",
     "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html"
+    "europapress": "https://www.europapress.es/catalunya/noticia-puigdemont-vuelve-ayuntamiento-girona-anos-despues-no-nos-doblegado-20261218202423.html",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/19/6b257b7421efa04b4f8b45ee.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261219/11712456/puigdemont-da-paso-parlament-abre-puerta-repetir-candidato.html"
    },
-   "ts": 1797617418
+   "ts": 1797656400
+  },
+  {
+   "id": "h3af3aed490",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Francia despliega 70.000 policías ante el temor a protestas violentas este sábado",
+   "l": "El Gobierno francés despliega 70.000 policías ante el riesgo de violencia urbana. Denuncia llamadas a la insurrección en redes sociales y avisa de que será inflexible.",
+   "x": "Las protestas han sido anunciadas en redes sociales, y el Gobierno advierte de un elevado riesgo para el orden público. El Español señala el temor a saqueos y destrozos. El despliegue se produce en un momento en que, según La Vanguardia, los expertos alertan de tensiones en el país.",
+   "e": [
+    "70.000 policías desplegados",
+    "Protestas anunciadas en redes sociales",
+    "El Gobierno denuncia llamadas a la insurrección",
+    "Movilizaciones previstas para este sábado"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan del despliegue de 70.000 policías en Francia ante el temor a protestas violentas este sábado.",
+   "o": [
+    "lavanguardia",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/alarma-francia-amenaza-manifestaciones-violentas-macron-saca-calle-policias-pais/1003744500715_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html"
+   },
+   "ts": 1797656400
   },
   {
    "id": "h16b795007d",
    "c": "Sociedad",
    "min": 2,
-   "t": "La ola de ciberataques en España alerta a empresas, organismos y usuarios",
-   "l": "En una sola semana se han sucedido varios ciberataques que afectan a pagos con tarjeta, transporte, sanidad y plataformas digitales en plena campaña navideña. Expertos temen una oleada de ciberestafas.",
-   "x": "Entre las entidades afectadas figuran Renfe, Grifols, Aena y la DGT, según El Español y Libertad Digital. El Mundo señala que los atacantes entraron en el Ministerio de Interior con el objetivo de atacar el Centro Nacional de Protección de Infraestructuras Críticas. Los expertos advierten de que los ciberdelincuentes cruzan datos robados para crear fraudes a medida. ABC atribuye la ola al uso de la IA por parte de los hackers.",
+   "t": "Una ola de ciberataques golpea a empresas y organismos españoles en una semana",
+   "l": "Una sucesión de incidentes de seguridad ha afectado en una semana al sector de pagos con tarjeta, el transporte, la sanidad y varias plataformas digitales en plena campaña navideña.",
+   "x": "Según El Mundo, los atacantes entraron en el Ministerio de Interior con el objetivo de atacar la sede del Centro Nacional de Protección de Infraestructuras Críticas. El Español cita el ciberataque a Grifols, que expone datos de forma limitada. Libertad Digital recoge advertencias de expertos sobre cruces de datos robados para crear fraudes. ABC atribuye la oleada al uso de IA por parte de los hackers.",
    "e": [
-    "Incidentes en pagos, transporte, sanidad y plataformas digitales",
-    "Grifols reconoce una exposición limitada de datos",
-    "Entrada en el Ministerio de Interior según El Mundo"
+    "Incidentes en pagos con tarjeta, transporte, sanidad y plataformas digitales",
+    "Ataque a Grifols con exposición limitada de datos",
+    "Intento de entrada en el Ministerio de Interior",
+    "Ley de Ciberseguridad pendiente, según El Mundo"
    ],
    "izq": "",
-   "der": "El Mundo critica que el Gobierno tenga una Ley de Ciberseguridad parada en un cajón y un expediente de la Comisión Europea.",
-   "co": "Todos coinciden en que se ha producido una ola de ciberataques en España que afecta a varios sectores.",
+   "der": "El Mundo y El Español ponen el foco en la falta de una Ley de Ciberseguridad y en las brechas abiertas.",
+   "co": "Todos coinciden en que se ha producido una ola de ciberataques en España en pocos días que afecta a empresas y organismos.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -206,91 +207,94 @@
    "ts": 1797662989
   },
   {
-   "id": "h3af3aed490",
-   "c": "Internacional",
+   "id": "h0ac44b6694",
+   "c": "Cultura",
    "min": 1,
-   "t": "Francia despliega 70.000 policías ante el temor a protestas violentas este sábado",
-   "l": "Francia despliega 70.000 policías ante el riesgo de violencia urbana este sábado. El Gobierno denuncia llamadas a la insurrección en redes sociales y avisa de que será inflexible.",
-   "x": "Según El Español, el riesgo incluye saqueos y destrozos en protestas anunciadas en redes sociales, y el Ejecutivo habla de un elevado riesgo para el orden público. La Vanguardia recoge las palabras del Gobierno sobre las llamadas a la insurrección. Ambos medios sitúan el despliegue en el contexto de movilizaciones anunciadas para ese día en todo el país.",
+   "t": "Nathan Fielder y su documental sobre Elizabeth Holmes, en la temporada de premios",
+   "l": "El documental 'You Can See Everything' de Nathan Fielder, sobre Elizabeth Holmes, se lanza a la campaña de premios y podría optar al Oscar.",
+   "x": "El Mundo recoge que los espectadores se dividen entre quienes no esperaban el giro de la obra y quienes llevan años siguiendo a Fielder. El País describe la película como un documental que explora los límites entre realidad y ficción, y cuenta que Fielder se declara fan de conocer gente rara.",
    "e": [
-    "70.000 policías desplegados",
-    "Protestas anunciadas en redes sociales",
-    "Despliegue previsto para este sábado"
+    "Documental sobre Elizabeth Holmes, condenada por fraude",
+    "Explora los límites entre realidad y ficción",
+    "Campaña de premios para el Oscar"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en el despliegue de 70.000 policías por el temor a protestas violentas en Francia este sábado.",
+   "co": "Ambos presentan el documental de Nathan Fielder sobre Elizabeth Holmes como candidato a premios.",
+   "o": [
+    "elpais",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/cultura/2026/12/19/6b255b13e9cf4ab4098b4584.html",
+    "elpais": "https://elpais.com/cultura/cine/2026-12-19/nathan-fielder-el-mago-de-la-incomodidad-detras-de-you-can-see-everything-me-encanta-conocer-gente-rara.html"
+   },
+   "ts": 1797654601
+  },
+  {
+   "id": "h90d8ffa108",
+   "c": "Política",
+   "min": 2,
+   "t": "El Gobierno de Sánchez y las hijas de Zapatero entregan facturas al juez",
+   "l": "Las hijas de Zapatero han entregado al juez 127 facturas y contratos para justificar su actividad de marketing. Las consultoras pagaron cantidades que los medios sitúan entre 239.580 y 842.160 euros.",
+   "x": "elDiario.es informa de que la consultora Análisis Relevante tenía una iguala de 3.000 euros mensuales, mientras que la empresa de los Amaro Chacón pagó 842.160 euros entre 2021 y 2026. El Mundo señala que envían al juez facturas por 1.081.740 euros entre 2020 y 2026, de firmas que habrían pagado comisiones por el rescate de Plus Ultra.",
+   "e": [
+    "127 facturas y contratos entregados al juez",
+    "Análisis Relevante: 239.580 euros",
+    "Inteligencia Prospectiva: 842.160 euros entre 2021 y 2026",
+    "Facturas por 1.081.740 euros, según El Mundo"
+   ],
+   "izq": "elDiario.es se centra en las cifras de cobros y en la justificación de la actividad de las hijas.",
+   "der": "El Mundo destaca que cobraron facturas de empresas que habrían pagado comisiones por el rescate de Plus Ultra.",
+   "co": "Ambos informan de que las hijas de Zapatero han entregado facturas y contratos al juez para justificar su actividad profesional.",
+   "o": [
+    "eldiario",
+    "elmundo"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+   },
+   "ts": 1797630839
+  },
+  {
+   "id": "h9dd5b5ab4a",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Delcy Rodríguez obtiene inmunidad en EE.UU. y se desestima una demanda por torturas",
+   "l": "Un tribunal federal de Miami reconoce la inmunidad soberana de Delcy Rodríguez y desestima una demanda presentada por tres ciudadanos estadounidenses.",
+   "x": "La demanda denunciaba que los ciudadanos habían sido secuestrados y mantenidos como rehenes durante casi dos años por el Gobierno de Nicolás Maduro. The Objective precisa que Delcy Rodríguez es presidenta encargada de Venezuela, y La Vanguardia señala que el tribunal considera que está amparada por inmunidad.",
+   "e": [
+    "Tribunal federal de Miami",
+    "Demanda por secuestro y tortura de tres estadounidenses",
+    "Casi dos años como rehenes según la demanda",
+    "Delcy Rodríguez es presidenta encargada de Venezuela"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan de que un juez de EE.UU. reconoce la inmunidad de Delcy Rodríguez y desestima la demanda.",
    "o": [
     "lavanguardia",
-    "elespanol"
+    "theobjective"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/alarma-francia-amenaza-manifestaciones-violentas-macron-saca-calle-policias-pais/1003744500715_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html"
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261219/11712684/juez-ee-uu-reconoce-inmunidad-delcy-rodriguez-desestima-demanda-torturas.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-19/tribunal-eeuu-demandas-delcy-inmunidad/"
    },
-   "ts": 1797656400
-  },
-  {
-   "id": "h78e21ad629",
-   "c": "Economía",
-   "min": 1,
-   "t": "Mercadona destinará 1.300 millones a subir salarios a sus trabajadores",
-   "l": "El Comité de Dirección de Mercadona ha acordado destinar 1.300 millones de euros a mejorar y consolidar el poder adquisitivo de sus trabajadores. La cadena publica una nueva tabla salarial para 2027.",
-   "x": "El Mundo señala que la subida afecta a sus 115.000 trabajadores y la sitúa en un momento en que el convenio de las grandes superficies sigue atascado, con planteamientos de recortes. Así, la cadena se distancia de sus rivales. La tabla salarial de 2027 se publicó tras la decisión.",
-   "e": [
-    "1.300 millones de euros destinados a salarios",
-    "115.000 trabajadores afectados",
-    "Tabla salarial para 2027"
-   ],
-   "izq": "",
-   "der": "El Mundo destaca que Mercadona se distancia de sus rivales mientras el convenio de grandes superficies sigue atascado.",
-   "co": "Ambos medios coinciden en la cifra de 1.300 millones de euros para mejorar los salarios.",
-   "o": [
-    "20minutos",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/19/6b257e1ae4d4d85d408b45a7.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-cobran-trabajadores-mercadona-tabla-salarial_7075275_0.html"
-   },
-   "ts": 1797662878
-  },
-  {
-   "id": "h1093c9a0b1",
-   "c": "Economía",
-   "min": 2,
-   "t": "El Gobierno en funciones deja una factura oculta de 3.300 millones según el Banco de España",
-   "l": "El Banco de España calcula una factura oculta de 3.300 millones de euros por los últimos decretos del Gobierno. La AIReF proyecta además un incumplimiento amplio de la regla de gasto.",
-   "x": "El Español atribuye la factura a cuatro decretos sobre vivienda, deducción por SMI, transporte público y autónomos. Según El Mundo, el Banco de España ha revisado tres veces al alza la estimación de déficit público este año, lo que podría llevar a España a un expediente de Bruselas en 2027. El nuevo Gobierno podrá modificar ese cálculo con sus cambios legislativos.",
-   "e": [
-    "Factura oculta de 3.300 millones de euros",
-    "Cuatro decretos señalados por El Español",
-    "Posible expediente de Bruselas en 2027"
-   ],
-   "izq": "",
-   "der": "El Español y El Mundo atribuyen al Gobierno de Sánchez el aumento del gasto y del déficit.",
-   "co": "Ambos medios coinciden en que el Banco de España y la AIReF prevén un incremento del déficit y del gasto público.",
-   "o": [
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261219/banco-espana-aflora-factura-oculta-ultimos-decretos-sanchez-dejan-feijoo/1003744500434_0.html"
-   },
-   "ts": 1797652800
+   "ts": 1797665325
   },
   {
    "id": "ha3c4d5df4a",
    "c": "Ciencia",
    "min": 1,
-   "t": "Un estudio de un esqueleto de dinosaurio aporta pistas sobre el origen de las aves",
-   "l": "El esqueleto de un depredador del tamaño de un caballo, con brazos diminutos, vivió hace entre 85 y 100 millones de años. Revela que la evolución de los dinosaurios hacia las aves no siguió un camino lineal.",
-   "x": "Según elDiario.es, el hallazgo permite entender mejor cómo los dinosaurios que dieron origen a las aves se diversificaron. La noticia también explica qué limitó que los dinosaurios se hicieran mucho más pequeños. El texto no aporta más datos sobre el lugar del hallazgo.",
+   "t": "Un estudio de fósiles de un dinosaurio cercano a las aves cuestiona la evolución lineal",
+   "l": "El esqueleto de un depredador del tamaño de un caballo, con brazos diminutos, vivió hace entre 85 y 100 millones de años. Revela que la evolución hacia las aves no siguió un camino lineal.",
+   "x": "Según elDiario.es, el hallazgo aporta pistas sobre el origen de las aves. El texto explica que los dinosaurios que dieron origen a las aves evolucionaron a lo largo de millones de años con rutas diversas.",
    "e": [
     "Depredador del tamaño de un caballo",
     "Vivió hace entre 85 y 100 millones de años",
-    "La evolución hacia las aves no fue lineal"
+    "Brazos diminutos",
+    "Evolución hacia las aves no lineal"
    ],
    "izq": "",
    "der": "",
@@ -304,16 +308,93 @@
    "ts": 1797663589
   },
   {
-   "id": "h4585097b49",
+   "id": "h2450499135",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "El precio de la Lotería de Navidad y los premios del sorteo del 22 de diciembre",
+   "l": "El Sorteo Extraordinario de Navidad del 22 de diciembre reparte 2.870 millones de euros en premios. El Gordo mantiene sus 400.000 euros por décimo, de los que Hacienda retiene el 20% a partir de 40.000.",
+   "x": "La Razón indica que el sorteo reparte 98 millones más que el año pasado. Libertad Digital explica cómo se reparte el dinero por décimo y el neto que cobra el afortunado. Dani Domínguez, en La Razón, advierte de que de cada 100 décimos, 86 no cobran nada.",
+   "e": [
+    "2.870 millones de euros en premios",
+    "El Gordo: 400.000 euros por décimo",
+    "Retención del 20% a partir de 40.000 euros",
+    "Sorteo el 22 de diciembre"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la fecha del sorteo del 22 de diciembre y en el volumen de premios.",
+   "o": [
+    "theobjective",
+    "abc",
+    "larazon",
+    "libertaddigital"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/loterias/loteria-navidad/2026-12-19/cuando-es-la-loteria-de-navidad-2026-a-que-hora-y-donde-ver-en-tv-el-sorteo-extraordinario/",
+    "libertaddigital": "https://www.libertaddigital.com/sociedad/2026-12-19/todos-los-premios-de-la-loteria-de-navidad-2026-que-reparte-exactamente-el-bombo-y-cuanto-toca-por-decimo-7495974/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-horario-donde-ver-gratis-television-online-sorteo-gordo-20261221050000-nt.html",
+    "larazon": "https://www.larazon.es/loteria/loteria-de-navidad/casa-que-podrias-comprarte-valencia-toca-gordo-loteria-navidad_202612196b25132aca3ee244ee072974.html"
+   },
+   "ts": 1797665415
+  },
+  {
+   "id": "h1605321477",
+   "c": "Política",
+   "min": 2,
+   "t": "Marlaska queda implicado en el caos de Ceuta tras la declaración de su número dos",
+   "l": "La jueza Tardón ha reprochado a la número dos de Marlaska no haber informado de la situación en Ceuta. La juez ha proyectado vídeos sobre la invasión durante la declaración.",
+   "x": "El Español recoge que Tardón cuestionó que el ministro no telefonease al presidente de Ceuta tras sus llamadas. El Mundo señala que la jueza deberá valorar citar al ministro tras decir Calvo que las decisiones se compartían. Libertad Digital indica que Tardón desmontó la versión de que la crisis era gestionable.",
+   "e": [
+    "Declaración de la número dos de Marlaska ante la jueza Tardón",
+    "La jueza proyectó vídeos de Ceuta",
+    "Posible citación al ministro Marlaska",
+    "Calvo dice que las decisiones se compartían"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que la declaración de la número dos de Marlaska ha dejado al ministro en el foco por la crisis de Ceuta.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "libertaddigital"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261219/video-juez-mostro-marlaska-recordarle-alertas-vivas-ministro-no-minutos/1003744500685_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-19/la-juez-tardon-proyecto-los-videos-de-ceuta-cuando-la-no-2-de-marlaska-minimizaba-la-invasion-durante-su-declaracion-7507605/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797658617
+  },
+  {
+   "id": "h39c043ec86",
    "c": "Mundo online",
    "min": 1,
-   "t": "ChatGPT y su consumo eléctrico: qué dice OpenAI sobre cada consulta",
-   "l": "Según las últimas estimaciones de OpenAI, nueve de cada diez consultas a ChatGPT necesitaron un máximo de 2,7 vatios hora de electricidad. Se trata de una cifra casi igual a la de un televisor de 80 vatios encendido dos minutos.",
-   "x": "20minutos recoge que el consumo eléctrico de la herramienta puede duplicarse aunque no aumenten las consultas de los usuarios. La noticia plantea si esto puede acabar encareciendo el servicio para los consumidores. No se aportan más datos sobre el cálculo de la empresa.",
+   "t": "Mundial 2030: Marruecos plantea su propio plan de sedes y ventajas fiscales para la FIFA",
+   "l": "Según la prensa, Marruecos propone final en Casablanca y ventajas fiscales a la FIFA para el Mundial 2030. La prensa española coincide en que la decisión técnica sigue igualada.",
+   "x": "",
+   "e": [],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/final-atada-hassan-ii-plazo-bazas-espana-relato-marruecos-pulso-mundial/1003744499766_0.html"
+   },
+   "ts": 1797652800
+  },
+  {
+   "id": "ha0ca48a998",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Twitch: el futuro CEO no descarta revisar algunos vetos a streamers",
+   "l": "Stephen Gillett, futuro CEO de Twitch, habla sobre los vetos a streamers y dice que puede revisar algunos casos individuales. Dan Clancy anunció su marcha en diciembre.",
+   "x": "Dan Clancy anunció su salida en diciembre, pero no será efectiva hasta enero, según 20minutos.",
    "e": [
-    "Nueve de cada diez consultas: máximo 2,7 vatios hora",
-    "Equivale a un televisor de 80 vatios durante dos minutos",
-    "El consumo puede duplicarse sin más consultas"
+    "Stephen Gillett, futuro CEO de Twitch",
+    "Puede revisar algunos casos individuales de veto",
+    "Dan Clancy deja el cargo en enero"
    ],
    "izq": "",
    "der": "",
@@ -322,50 +403,25 @@
     "20minutos"
    ],
    "links": {
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/chatgpt-puede-gastar-doble-electricidad-aunque-no-aumenten-tus-consultas-te-costara-mas-dinero_7075460_0.html"
+    "20minutos": "https://www.20minutos.es/gente/stephen-gillett-futuro-ceo-twitch-habla-sobre-los-vetos-streamers-puede-que-revise-algunos-casos-individuales_7075364_0.html"
    },
-   "ts": 1797652800
-  },
-  {
-   "id": "h0ac44b6694",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Nathan Fielder y su documental sobre Elizabeth Holmes llega a la campaña de premios",
-   "l": "El canadiense Nathan Fielder se lanza a la campaña de premios con 'You Can See Everything', un documental sobre Elizabeth Holmes. La obra puede ganar el Oscar.",
-   "x": "El Holmes del documental fue condenada tras fundar una startup sanitaria fraudulenta, y el filme explora los límites entre realidad y ficción. El Mundo también recoge la obra en su crítica, donde señala que los espectadores se dividen entre quienes no lo esperaban y quienes seguían su obra desde hace años.",
-   "e": [
-    "Documental sobre Elizabeth Holmes",
-    "Explora los límites entre realidad y ficción",
-    "Puede competir por el Oscar"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "",
-   "o": [
-    "elpais",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/cultura/2026/12/19/6b255b13e9cf4ab4098b4584.html",
-    "elpais": "https://elpais.com/cultura/cine/2026-12-19/nathan-fielder-el-mago-de-la-incomodidad-detras-de-you-can-see-everything-me-encanta-conocer-gente-rara.html"
-   },
-   "ts": 1797654601
+   "ts": 1797664760
   },
   {
    "id": "h1e8db833e6",
    "c": "Deportes",
    "min": 1,
-   "t": "El Barça sufre su peor racha europea y es despedido con pitos y pañolada en el Palau",
-   "l": "El Barça pierde en el Palau ante la Virtus y encadena su séptima derrota consecutiva en la Euroliga. La afición despide al equipo con pitos y pañolada.",
-   "x": "Según AS, el equipo sigue en caída libre y el entrenador Sekulic está en el alambre. La Razón y MARCA destacan que es la peor racha europea de la historia del club. Sekulic valoró el estado del equipo tras la séptima derrota.",
+   "t": "El Barça sufre su peor racha europea: derrota y pitos del Palau ante la Virtus",
+   "l": "El Barça pierde su séptimo partido consecutivo en la Euroliga y es despedido con pitos y pañolada en el Palau. La Virtus gana en el Palau.",
+   "x": "La Razón y MARCA destacan que el equipo encadena su peor racha europea. AS señala que el Barça pierde su séptimo partido seguido y que el Palau muestra su enfado con el devenir del equipo.",
    "e": [
     "Séptima derrota consecutiva en la Euroliga",
-    "Pitos y pañolada de la afición del Palau",
-    "Sekulic bajo presión según AS"
+    "Pitos y pañolada en el Palau",
+    "La Virtus gana el partido"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en la derrota del Barça ante la Virtus y en la pañolada final de la afición.",
+   "co": "Todos coinciden en que el Barça pierde ante la Virtus y es despedido con pitos en el Palau.",
    "o": [
     "larazon",
     "as",
@@ -379,54 +435,58 @@
    "ts": 1797660758
   },
   {
-   "id": "h6167ded04e",
+   "id": "h2f9e547a7f",
    "c": "Deportes",
    "min": 2,
-   "t": "Las aristas del caso Endrick: el Milan y el Madrid mantienen sus posturas",
-   "l": "El Milan no entrará en guerra con el Real Madrid por Endrick y deja el asunto en manos de la capacidad de forzar del jugador. El club blanco sigue firme en su postura.",
-   "x": "El Mundo informa de que Fred Pena, representante de Endrick y Vinicius, propuso una salida del delantero a la Roma en verano y recomendó a Vinicius no renovar. Mourinho publicó en redes el mensaje 'RM Nation'. AS recoge la misma negociación y la postura del club blanco.",
+   "t": "Carlos Freire: la acusación pide tentativa de homicidio mientras él alega retención",
+   "l": "El tricampeón del mundo Óscar Freire ingresó en prisión tras agredir a su mujer. Asegura que fue retenido contra su voluntad, mientras la acusación particular contempla tentativa de homicidio.",
+   "x": "20minutos recoge que el exciclista ingresó en prisión sin fianza tras atacar con un arma a su mujer. MARCA cuenta su versión ante el juez, las amenazas y el tratamiento psiquiátrico, y que la acusación particular contempla un posible delito de tentativa de homicidio.",
    "e": [
-    "Fred Pena propuso una salida de Endrick a la Roma",
-    "El Milan no entrará en guerra con el Madrid",
-    "Mourinho publicó 'RM Nation' en redes"
+    "Ingreso en prisión sin fianza",
+    "Agresión a su mujer con un arma",
+    "Versión de retención contra su voluntad",
+    "Posible tentativa de homicidio"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en que el futuro de Endrick sigue abierto y que el Real Madrid mantiene su postura.",
+   "co": "Ambos informan de la prisión de Óscar Freire tras la agresión a su mujer.",
    "o": [
-    "elmundo",
-    "as"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
-    "as": "https://as.com/futbol/las-aristas-del-caso-endrick-f202612-n/"
-   },
-   "ts": 1797660464
-  },
-  {
-   "id": "h605a02db9f",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Baskonia arrasa al París Basketball en el Buesa con 63 puntos en la primera parte",
-   "l": "El Baskonia de Perasovic firma una primera parte soberana y endosa 63 puntos al París Basketball. Suma su quinto triunfo seguido en la Euroliga.",
-   "x": "MARCA destaca el acierto del equipo, con 11 de 12 triples en la primera mitad. AS recoge el mismo resultado y subraya el dominio del conjunto vitoriano en el Buesa. La victoria supone la continuidad de la mejor racha del equipo.",
-   "e": [
-    "63 puntos en la primera parte",
-    "11 de 12 triples en la primera mitad",
-    "Quinto triunfo seguido"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en el dominio del Baskonia en la primera parte y en su quinto triunfo consecutivo.",
-   "o": [
-    "as",
+    "20minutos",
     "marca"
    ],
    "links": {
-    "as": "https://as.com/baloncesto/euroliga/el-torbellino-baskonista-arrasa-al-paris-en-el-buesa-f202612-n/",
-    "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/18/mutacion-kosner-baskonia-detiene.html"
+    "marca": "https://www.marca.com/ciclismo/2026/12/18/ultimas-claves-caso-oscar-freire-version-juez-amenazas-tratamiento-psiquiatrico.html",
+    "20minutos": "https://www.20minutos.es/deportes/que-es-que-se-sabe-agresion-oscar-freire-su-mujer-su-ingreso-carcel-ataco-con-un-arma-prision-sin-fianza_7075479_0.html"
    },
-   "ts": 1797630586
+   "ts": 1797663722
+  },
+  {
+   "id": "h00aa0f00e4",
+   "c": "Deportes",
+   "min": 2,
+   "t": "Marruecos plantea su Mundial 2030 con final en Casablanca y ventajas fiscales para la FIFA",
+   "l": "Marruecos propone final en Casablanca y semifinal en Rabat o Tánger para el Mundial 2030. Ha aprobado decretos que dan beneficios fiscales a la FIFA.",
+   "x": "El Español informa de que la igualdad en la evaluación técnica de la FIFA mantiene abiertas las opciones de España. La Razón recoge los dos decretos marroquíes que otorgan beneficios financieros a la FIFA. AS indica que Marruecos enreda con la sede de la gala del sorteo y propone el Gran Teatro de Rabat.",
+   "e": [
+    "Final propuesta en Casablanca",
+    "Semifinal en Rabat o Tánger",
+    "Dos decretos con beneficios fiscales a la FIFA",
+    "Igualdad técnica con España según la FIFA"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Marruecos busca reforzar su candidatura al Mundial 2030 frente a la de España.",
+   "o": [
+    "elespanol",
+    "larazon",
+    "as"
+   ],
+   "links": {
+    "as": "https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/final-atada-hassan-ii-plazo-bazas-espana-relato-marruecos-pulso-mundial/1003744499766_0.html",
+    "larazon": "https://www.larazon.es/deportes/futbol/nueva-maniobra-marruecos-llevarse-final-mundial-aprueba-exenciones-fiscales-fifa_202612196b262a27182d56027db4aaf1.html"
+   },
+   "ts": 1797663272
   }
  ]
 }
