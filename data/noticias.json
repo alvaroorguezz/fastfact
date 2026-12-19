@@ -1,23 +1,22 @@
 {
- "actualizado": "2026-12-19T19:26:49+00:00",
+ "actualizado": "2026-12-19T19:41:39+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "ha0415bc7ba",
-   "c": "Internacional",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Un naufragio frente a Lampedusa deja al menos 19 muertos, entre ellos nueve niños",
-   "l": "El naufragio frente a la isla italiana de Lampedusa ha causado al menos 19 muertos, entre ellos nueve niños, según los medios. Hay 32 supervivientes y varias personas siguen en paradero desconocido.",
-   "x": "Los equipos de búsqueda han recuperado los cuerpos de otros cuatro migrantes, entre ellos dos niños, mientras continúa la búsqueda de posibles desaparecidos. Los supervivientes están siendo atendidos por la Cruz Roja en la isla. El Gobierno italiano defiende que su política migratoria 'va por buen camino', mientras ONG y asociaciones piden vías de migración seguras y legales. Los medios citan también la ruta canaria, por la que han llegado migrantes que han muerto en el trayecto.",
+   "t": "Un naufragio frente a Lampedusa deja 19 muertos, entre ellos nueve niños",
+   "l": "El número de muertos en el naufragio frente a Lampedusa asciende a 19, entre ellos nueve niños. Los equipos de rescate siguen buscando posibles desaparecidos.",
+   "x": "Los equipos de rescate recuperaron otros cuatro cuerpos, entre ellos los de dos niños, y 32 personas sobrevivieron. Según los medios italianos, podría haber al menos cinco personas en paradero desconocido. El Gobierno italiano defiende que su política migratoria 'va por buen camino', mientras ONG y asociaciones piden vías de migración seguras y legales.",
    "e": [
-    "Al menos 19 muertos, entre ellos nueve niños, según 20minutos",
-    "32 supervivientes atendidos por la Cruz Roja",
-    "Otros cuatro cuerpos recuperados, entre ellos dos niños",
-    "Las ONG piden vías de migración seguras y legales"
+    "19 muertos, entre ellos nueve niños",
+    "32 supervivientes atendidos por la Cruz Roja en la isla",
+    "Al menos cinco personas podrían estar desaparecidas"
    ],
-   "izq": "elDiario.es y El País destacan la cifra de muertos, la búsqueda de desaparecidos y las críticas de ONG a la política migratoria italiana.",
+   "izq": "elDiario.es destaca la cifra de muertos y el número de niños, y vincula la tragedia con la ruta canaria.",
    "der": "",
-   "co": "Todos informan de un naufragio frente a Lampedusa con al menos 19 muertos y supervivientes atendidos.",
+   "co": "Todos informan de al menos 19 muertos, entre ellos niños, y de la continuación de la búsqueda.",
    "o": [
     "eldiario",
     "elpais",
@@ -31,26 +30,129 @@
    "ts": 1797707375
   },
   {
-   "id": "h1c394186d8",
+   "id": "h1ce9899884",
+   "c": "Internacional",
+   "min": 1,
+   "t": "EEUU atribuye al espionaje militar ruso la explosión mortal en una fábrica de Serbia",
+   "l": "Según 'The New York Times', Washington apunta al espionaje militar ruso como autor de la cadena de explosiones en una fábrica de municiones en Serbia. Las explosiones causaron al menos 14 muertos.",
+   "x": "Funcionarios estadounidenses concluyen que detrás del incidente está el GRU, la agencia de espionaje militar rusa. Rusia rechaza las especulaciones que la vinculan con la tragedia y Serbia ha abierto una investigación, sin descartar un sabotaje. Las explosiones en la fábrica Prva Iskra dejaron además más de 1.700 heridos, según informa El Español.",
+   "e": [
+    "Al menos 14 muertos en la fábrica de Prva Iskra",
+    "Más de 1.700 heridos",
+    "Rusia rechaza las acusaciones"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos señalan a Rusia según la información de Estados Unidos y que Serbia investiga la causa, incluido un posible sabotaje.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261219/servicios-inteligencia-eeuu-consideran-rusia-detras-explosion-fabrica-armas-serbia/1003744501136_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html",
+    "elpais": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/serbia-explosion-belgrado-rusia-sabotaje_4488523/"
+   },
+   "ts": 1797706560
+  },
+  {
+   "id": "h09f6f2d20a",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Rumanía derriba un dron y acusa a Rusia de atacar tres buques en el mar Negro",
+   "l": "Rumanía ha derribado un dron que había violado su espacio aéreo sobre el mar Negro, un día después de ataques contra tres buques mercantes. El Gobierno rumano atribuye los ataques a Rusia.",
+   "x": "Las Fuerzas Aéreas rumanas derribaron el dron con cazas F-16, según informan The Objective y Libertad Digital. El presidente rumano, Nicusor Dan, asegura que los drones salieron de Crimea y pide a la OTAN y a la UE una respuesta conjunta. Polonia informa de que dos misiles rusos y un dron que se dirigían contra Ucrania cayeron en su territorio sin causar víctimas.",
+   "e": [
+    "Dron derribado sobre el mar Negro",
+    "Tres buques mercantes atacados el día anterior",
+    "El presidente rumano atribuye los drones a Rusia y pide respuesta conjunta"
+   ],
+   "izq": "",
+   "der": "El Español y La Razón destacan la 'guerra híbrida' rusa contra Europa y la cita del presidente rumano.",
+   "co": "Todos informan del derribo de un dron y de los ataques a buques, y atribuyen los drones a Rusia.",
+   "o": [
+    "eldiario",
+    "20minutos",
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "theobjective",
+    "larazon",
+    "libertaddigital"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/rumania-culpa-rusia-ataques-buques-mercantes-mar-negro-no-duda-drones-rusos/1003744500891_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-19/rumania-derriba-un-dron-con-cazas-f-16-sobre-el-mar-negro-tras-el-ataque-a-tres-mercantes-que-atribuye-a-rusia-7507694/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/internacional/rumania-derriba-dron-habia-violado-espacio-aereo-mar-negro_1_13748687.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/rumania-derriba-dron-habia-violado-su-espacio-aereo-sobre-el-mar-negro_4488402/",
+    "theobjective": "https://theobjective.com/internacional/2026-12-19/cazas-rumanos-dron-ataque-mercantes/",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html",
+    "20minutos": "https://www.20minutos.es/internacional/rumania-ue-senalan-rusia-su-guerra-hibrida-tras-los-ataques-contra-buques-mar-negro-moscu-no-piensa-parar_7075747_0.html",
+    "larazon": "https://www.larazon.es/internacional/presidente-rumania-senala-rusia-guerra-hibrida-europa-ataques-buques-mar-negro_202612196b26db83ca3ee244ee0801c9.html"
+   },
+   "ts": 1797708675
+  },
+  {
+   "id": "h140c0b2789",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Interrumpido y restablecido el AVE entre Madrid y Andalucía por el temporal",
+   "l": "La alta velocidad entre Madrid y Andalucía ha estado interrumpida unas tres horas por una incidencia eléctrica provocada por el viento. El servicio se ha restablecido por la tarde.",
+   "x": "La incidencia afectó a la electrificación en Toledo, en el tramo entre La Sagra y Mora y Orgaz, por la caída de un árbol y los fuertes vientos de la borrasca Diane. Afectó a trenes hacia Puertollano y Andalucía, dos días después de reanudarse el servicio. Adif indicó que el servicio seguiría suspendido unas horas, y Andalucía exigió una fecha para recuperar el AVE con la temporada alta turística.",
+   "e": [
+    "Corte de unas tres horas",
+    "Causa: viento de la borrasca Diane y caída de un árbol sobre la catenaria",
+    "Afecta a trenes hacia Puertollano y Andalucía"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la interrupción de la alta velocidad por el viento y su restablecimiento posterior.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "larazon",
+    "libertaddigital"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/alta-velocidad-madrid-andalucia-interrumpida-1tna-1tps_4488404/",
+    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261219/interrumpida-linea-alta-velocidad-madrid-andalucia-horas-despues-reabrir-accidente-urda/1003744501092_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-19/interrumpida-la-alta-velocidad-entre-madrid-y-andalucia-por-una-incidencia-en-toledo-7507704/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261219/11712872/interrumpida-alta-velocidad-madrid-andalucia-incidencia-toledo.html",
+    "elpais": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+    "abc": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html",
+    "theobjective": "https://theobjective.com/economia/transporte/2026-12-19/restablecida-circulacion-trenes-madrid-andalucia-demoras/",
+    "larazon": "https://www.larazon.es/andalucia/reestablecida-circulacion-trenes-madrid-andalucia-despues-tres-horas-cortadas-incidencias-provocadas-viento_202612196b26db19ca3ee244ee08018c.html",
+    "elmundo": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html"
+   },
+   "ts": 1797708877
+  },
+  {
+   "id": "h1fcddab852",
    "c": "Mundo online",
    "min": 2,
-   "t": "Un ciberataque tras otro: Red.es, GLS y Renfe confirman accesos a datos de usuarios",
-   "l": "Red.es, la empresa de paquetería GLS y Renfe han confirmado incidentes de seguridad en los últimos días, en plena oleada de ciberataques. Las entidades aseguran que no se ha confirmado el alcance completo.",
-   "x": "Red.es, dependiente del Ministerio para la Transformación Digital, ha detectado un acceso no autorizado a sistemas y dice que no hay filtración de datos personales. GLS informa de que se han extraído nombres, direcciones, teléfonos y correos de algunos destinatarios y proveedores, en plena campaña de Navidad. La compañía ha avisado a Protección de Datos y pide desconfiar de mensajes que pidan dinero o datos. Las notificaciones de brechas de datos se han triplicado en el último año, según elDiario.es, que atribuye parte del aumento al uso de la IA.",
+   "t": "Una oleada de ciberataques alcanza a Red.es, GLS y otras entidades en España",
+   "l": "Red.es y la empresa de paquetería GLS han sufrido accesos no autorizados en plena oleada de ciberataques. Ambas aseguran que han actuado para contener el incidente.",
+   "x": "Red.es, entidad dependiente del Ministerio para la Transformación Digital, detectó un acceso no autorizado a algunos sistemas y afirma que no hay filtración de datos personales. GLS informó de que se extrajeron nombres, direcciones, correos y teléfonos de destinatarios de envíos y ha avisado a Protección de Datos. Según El Español, el ataque también ha afectado a LaLiga y Renfe, y en EEUU los bancos activaron su alerta 'DEFCON 1' por la ola de ciberataques.",
    "e": [
+    "GLS: nombres, direcciones, correos y teléfonos de destinatarios extraídos",
     "Red.es asegura que no hay filtración de datos personales",
-    "GLS confirma la extracción de nombres, direcciones y teléfonos",
-    "Las notificaciones de brechas de datos se triplican en el último año",
-    "GLS ha comunicado la brecha a Protección de Datos"
+    "Protección de Datos informada por GLS"
    ],
-   "izq": "elDiario.es y El País centran el foco en la opacidad de las entidades y en la ola de brechas de seguridad.",
-   "der": "El Español, El Mundo y Libertad Digital subrayan que el ataque alcanza al sector público y a empresas como Renfe.",
-   "co": "Red.es y GLS han sufrido ciberataques que afectan a datos de contacto de usuarios o destinatarios.",
+   "izq": "elDiario.es habla de opacidad y eufemismos al informar de la ola de ciberataques.",
+   "der": "",
+   "co": "Todos informan de los ataques a Red.es y GLS y de la advertencia a los clientes sobre posibles fraudes.",
    "o": [
     "eldiario",
     "elpais",
     "20minutos",
-    "lavanguardia",
     "elespanol",
     "elmundo",
     "theobjective",
@@ -59,7 +161,6 @@
    ],
    "links": {
     "eldiario": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html",
     "elpais": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
     "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/gls-ciberataque-datos-personales-clientes-proveedores/",
     "elespanol": "https://www.elespanol.com/invertia/20261219/empresa-mensajeria-gls-denuncia-ciberataque-expone-datos-destinatarios-plena-campana-navidad/1003744500996_0.html",
@@ -68,60 +169,54 @@
     "20minutos": "https://www.20minutos.es/tecnologia/actualidad/red-es-sufre-ciberataque-aunque-asegura-no-detectado-filtracion-datos-personales_7075743_0.html",
     "abc": "https://www.abc.es/economia/empresa-mensajeria-gls-sufre-ciberataque-expone-datos-20261219143043-nt.html"
    },
-   "ts": 1797706509
+   "ts": 1797706079
   },
   {
-   "id": "h09f6f2d20a",
+   "id": "h78e6b21291",
    "c": "Internacional",
-   "min": 2,
-   "t": "Rumanía derriba un dron que violó su espacio aéreo y acusa a Rusia de atacar buques",
-   "l": "Rumanía ha derribado un dron que había violado su espacio aéreo sobre el mar Negro, un día después de que tres buques mercantes fueran alcanzados por drones. Bucarest atribuye los ataques a Rusia.",
-   "x": "Cazas F-16 de la Fuerza Aérea rumana derribaron el dron, según los medios, en una jornada en la que también se movilizaron aviones turcos estacionados en Rumanía tras detectar otros objetos cerca de Ucrania. El presidente rumano asegura que los drones salieron de Crimea y pide a la OTAN y a la UE una respuesta conjunta. Polonia, por su parte, dice que misiles y un dron rusos cayeron en su territorio sin causar víctimas. Los medios hablan de una nueva frente de guerra híbrida en el mar Negro.",
+   "min": 1,
+   "t": "Trump no descarta una acción militar contra Cuba y asegura que algo ocurrirá pronto",
+   "l": "Donald Trump insiste en sus amenazas contra Cuba y asegura que algo 'muy dramático' ocurrirá en menos de dos años. La Casa Blanca no descarta una intervención militar.",
+   "x": "Las declaraciones se producen en medio de reportes de la prensa estadounidense, como CNN, sobre planes de una operación militar para cambiar la cúpula dirigente de la isla. Según ABC, se han celebrado reuniones militares de alto nivel para una operación en Cuba. El Gobierno de Miguel Díaz-Canel no tendrá, según Trump, más remedio que caer. Trump dice que todavía no contempla una acción militar, aunque añade que algo ocurrirá 'en un futuro no muy lejano'.",
    "e": [
-    "Un dron derribado por cazas F-16 en el espacio aéreo rumano",
-    "Tres buques mercantes alcanzados por drones el día anterior",
-    "El presidente rumano atribuye los ataques a drones rusos desde Crimea",
-    "Rumanía pide una respuesta conjunta a la OTAN y la UE"
+    "Trump habla de algo 'muy dramático' en menos de dos años",
+    "CNN informa de la planificación de una operación militar",
+    "El Gobierno cubano responde con refuerzo de sus defensas"
    ],
    "izq": "",
-   "der": "El Confidencial, El Español y Libertad Digital destacan la acusación directa a Rusia y la petición de respuesta conjunta.",
-   "co": "Rumanía ha derribado un dron tras los ataques con drones contra buques mercantes en el mar Negro y atribuye la agresión a Rusia.",
+   "der": "",
+   "co": "Todos recogen las amenazas de Trump contra Cuba y los reportes sobre una posible acción militar.",
    "o": [
     "eldiario",
-    "20minutos",
-    "lavanguardia",
-    "elconfidencial",
+    "elpais",
     "elespanol",
-    "theobjective",
-    "libertaddigital"
+    "abc",
+    "larazon"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/rumania-culpa-rusia-ataques-buques-mercantes-mar-negro-no-duda-drones-rusos/1003744500891_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-19/rumania-derriba-un-dron-con-cazas-f-16-sobre-el-mar-negro-tras-el-ataque-a-tres-mercantes-que-atribuye-a-rusia-7507694/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/internacional/rumania-derriba-dron-habia-violado-espacio-aereo-mar-negro_1_13748687.html",
-    "20minutos": "https://www.20minutos.es/internacional/rumania-derriba-un-dron-que-habia-violado-su-espacio-aereo-sobre-mar-negro_7075717_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/rumania-derriba-dron-habia-violado-su-espacio-aereo-sobre-el-mar-negro_4488402/",
-    "theobjective": "https://theobjective.com/internacional/2026-12-19/cazas-rumanos-dron-ataque-mercantes/",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html"
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261219/trump-vuelve-senalar-gobierno-cubano-apunta-trascendental-sucedera-anos/1003744500803_0.html",
+    "eldiario": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
+    "abc": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+    "elpais": "https://elpais.com/us/2026-12-19/la-casa-blanca-agita-la-idea-de-una-intervencion-militar-en-cuba-y-afirma-que-los-cubanos-estarian-mejor.html",
+    "larazon": "https://www.larazon.es/internacional/donald-trump-presiona-cuba-planes-intervencion_202612196b26cf0e187d0d4959bb9d35.html"
    },
-   "ts": 1797707265
+   "ts": 1797705486
   },
   {
    "id": "h3df2cd56d1",
    "c": "Política",
    "min": 1,
-   "t": "Juan Carlos I se reúne con el papa León XIV en una audiencia privada en el Vaticano",
-   "l": "El rey emérito Juan Carlos I ha sido recibido en audiencia privada por el papa León XIV en el Vaticano. Es su primer encuentro con un pontífice desde su abdicación en 2014.",
-   "x": "La audiencia, que no figuraba en la agenda pública del pontífice, se celebró a petición del propio Juan Carlos I y duró más de una hora. El Vaticano no ha difundido imágenes del encuentro. La visita coincide con el debate sobre un posible regreso del emérito a España, según La Vanguardia. Los medios recuerdan que el rey emérito no se reunía con un papa desde su abdicación.",
+   "t": "El papa León XIV recibe en audiencia privada al rey emérito Juan Carlos I",
+   "l": "El papa León XIV ha recibido en el Vaticano al rey emérito Juan Carlos I en una audiencia privada, sin difusión de imágenes. Es su primer encuentro con un papa desde su abdicación en 2014.",
+   "x": "La visita, a petición del propio emérito según varios medios, se incluyó fuera de la agenda oficial del pontífice y duró algo más de una hora. El Vaticano no distribuyó imágenes. La Vanguardia la vincula con el debate sobre un posible regreso del rey emérito a España.",
    "e": [
-    "Audiencia privada de más de una hora en el Vaticano",
-    "Primer encuentro con un papa desde la abdicación en junio de 2014",
-    "Sin imágenes oficiales ni inclusión en la agenda del pontífice",
-    "Coincide con el debate sobre su posible regreso a España"
+    "Audiencia privada de más de una hora",
+    "Primer encuentro con un papa desde la abdicación de 2014",
+    "Sin imágenes oficiales"
    ],
-   "izq": "elDiario.es y El País destacan que el encuentro no estaba en la agenda del pontífice y que no hay fotos oficiales.",
-   "der": "El Mundo, The Objective y El Español hablan de un encuentro a petición del emérito y de la ausencia de imágenes.",
-   "co": "León XIV recibió en audiencia privada a Juan Carlos I, en su primer encuentro con un papa desde su abdicación en 2014.",
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la audiencia privada, sin fotos oficiales, y de que es el primer encuentro desde 2014.",
    "o": [
     "eldiario",
     "elpais",
@@ -148,18 +243,17 @@
    "id": "h43e8973cda",
    "c": "Política",
    "min": 1,
-   "t": "Illa condiciona su colaboración con el futuro Gobierno de Feijóo al respeto a Cataluña",
-   "l": "El president de la Generalitat, Salvador Illa, se ha mostrado dispuesto a colaborar con el futuro Gobierno de Feijóo si respeta a Cataluña. Advierte de que, si no lo hace, actuará con firmeza para defender el autogobierno.",
-   "x": "Illa, también primer secretario del PSC, ha hecho estas declaraciones en un contexto de negociaciones entre PP y Vox para formar Gobierno. Según The Objective, Illa ha recibido en el Palau de la Generalitat al expresidente Carles Puigdemont. Libertad Digital critica además las negociaciones con Vox. El Mundo recoge que Illa amaga con movilizar a la sociedad civil catalana contra un eventual Gobierno de PP y Vox.",
+   "t": "Illa se ofrece a colaborar con el futuro Gobierno si 'respeta a Catalunya'",
+   "l": "El president de la Generalitat, Salvador Illa, se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si respeta a Cataluña. Advierte de que, si no lo hace, actuará con firmeza.",
+   "x": "Illa advierte de que su Ejecutivo defenderá el autogobierno si no se cumple esa condición. Los medios recogen que el president ha recibido a Carles Puigdemont en el Palau de la Generalitat y que ha hablado de 'normalización plena'. El Gobierno de PP y Vox aún está en negociación.",
    "e": [
-    "Illa se muestra dispuesto a colaborar si el Gobierno 'respeta a Cataluña'",
-    "Advierte de que actuará con firmeza para defender el autogobierno",
-    "Las negociaciones entre PP y Vox se encuentran en curso",
-    "Ha recibido a Puigdemont en el Palau de la Generalitat"
+    "Condición: que el Gobierno 'respete a Catalunya'",
+    "Advertencia de actuar 'con firmeza' si no lo hace",
+    "Illa ha recibido a Puigdemont"
    ],
-   "izq": "elDiario.es y La Vanguardia recogen la disposición de Illa a colaborar y su advertencia sobre el autogobierno.",
-   "der": "El Mundo y Libertad Digital se centran en la amenaza de Illa y en las críticas a la negociación con Vox.",
-   "co": "Illa dice que colaborará con el nuevo Gobierno si respeta a Cataluña y advierte de que actuará con firmeza si no lo hace.",
+   "izq": "elDiario.es y La Vanguardia recogen la disposición a colaborar y la advertencia en tono condicional.",
+   "der": "El Mundo titula con la amenaza de Illa y Libertad Digital critica las negociaciones con Vox.",
+   "co": "Todos recogen que Illa colaborará si el Gobierno respeta a Cataluña y que, si no, actuará para defender el autogobierno.",
    "o": [
     "eldiario",
     "lavanguardia",
@@ -177,59 +271,51 @@
    "ts": 1797707209
   },
   {
-   "id": "h140c0b2789",
+   "id": "h5194746d51",
    "c": "Sociedad",
    "min": 1,
-   "t": "Corte de alta velocidad entre Madrid y Andalucía por el viento y una incidencia en Toledo",
-   "l": "La circulación de alta velocidad entre Madrid y Andalucía se ha interrumpido durante hasta cuatro horas por una incidencia en la electrificación en Toledo, provocada por los fuertes vientos. El servicio se ha restablecido después.",
-   "x": "El corte afectó a trenes de larga y media distancia entre Madrid, Puertollano y Andalucía en ambas vías, según ABC. La incidencia se debe a la caída de un árbol y a problemas en la catenaria, que provocaron una falta de tensión entre La Sagra y Mora y Orgaz. Ocurre dos días después de que se reanudase el servicio, y Andalucía exige fecha para recuperar el AVE con la temporada turística. Adif ha dado el problema por resuelto en torno a las 20.00.",
+   "t": "La Fiscalía brasileña denuncia al futbolista Antony por agresiones a su exnovia",
+   "l": "La Fiscalía brasileña ha presentado una denuncia contra el jugador del Betis Antony por presuntas agresiones y abusos psicológicos a su exnovia. Los hechos se habrían producido entre 2021 y 2023.",
+   "x": "La denuncia sitúa los episodios en la época en que Antony jugaba en el Manchester United. Según El Español, un juzgado especializado en violencia doméstica deberá decidir si admite el caso, mientras el jugador niega todo. La denuncia habla de dos agresiones físicas y de violencia psicológica.",
    "e": [
-    "Interrupción de hasta cuatro horas en la línea Madrid-Andalucía",
-    "Causa: falta de tensión en la catenaria por los fuertes vientos",
-    "Ocurre dos días después de reanudarse el servicio",
-    "Adif da el problema por resuelto en torno a las 20.00"
+    "Hechos entre 2021 y 2023",
+    "Dos agresiones físicas y violencia psicológica, según la denuncia",
+    "El jugador niega los hechos"
    ],
    "izq": "",
-   "der": "El Español y El Mundo señalan la reclamación andaluza de una fecha para recuperar el servicio.",
-   "co": "Hubo una interrupción de la alta velocidad entre Madrid y Andalucía por una incidencia eléctrica provocada por el viento en Toledo.",
+   "der": "",
+   "co": "Todos informan de la denuncia de la Fiscalía brasileña por agresiones y abusos psicológicos, y de los años de los hechos.",
    "o": [
     "elpais",
     "lavanguardia",
-    "elconfidencial",
     "elespanol",
-    "elmundo",
     "theobjective",
-    "abc",
-    "libertaddigital"
+    "abc"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/alta-velocidad-madrid-andalucia-interrumpida-1tna-1tps_4488404/",
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261219/interrumpida-linea-alta-velocidad-madrid-andalucia-horas-despues-reabrir-accidente-urda/1003744501092_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-19/interrumpida-la-alta-velocidad-entre-madrid-y-andalucia-por-una-incidencia-en-toledo-7507704/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
-    "theobjective": "https://theobjective.com/economia/transporte/2026-12-19/cortado-trafico-madrid-andalucia-fallo/",
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261219/11712872/interrumpida-alta-velocidad-madrid-andalucia-incidencia-toledo.html",
-    "elpais": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
-    "abc": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html"
+    "elpais": "https://elpais.com/sociedad/2026-12-19/la-fiscalia-brasilena-denuncia-al-jugador-del-betis-antony-por-agresiones-y-abusos-psicologicos-a-su-exnovia.html",
+    "abc": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/fiscalia-brasilena-denuncia-antony-agresiones-abusos-psicologicos-20261219151513-nts.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261219/11712846/fiscalia-brasilena-denuncia-antony-agresiones-abusos-psicologicos-exnovia.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-19/fiscalia-brasilena-denuncia-antony-exnovia/",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/fiscalia-brasilena-denuncia-antony-futbolista-betis-agresiones-violencia-psicologica-exnovia/1003744501078_0.html"
    },
-   "ts": 1797708225
+   "ts": 1797696069
   },
   {
-   "id": "h05ca0970ab",
+   "id": "h13bd4245ba",
    "c": "Internacional",
    "min": 1,
-   "t": "Francia moviliza a 70.000 agentes ante una jornada de protestas con cientos de detenidos",
-   "l": "Francia ha desplegado 70.000 agentes en una jornada de protestas contra el alto coste de la vida y la falta de futuro para la juventud. Más de 70.000 personas se han manifestado y al menos 370 han sido detenidas.",
-   "x": "Las movilizaciones, convocadas en toda Francia, se han producido pese a la prohibición de concentraciones en algunas ciudades. El Gobierno había calificado la jornada de 'alto riesgo' por mensajes en redes sociales que llamaban al saqueo de comercios y al asalto de edificios públicos. Según El Mundo, se han registrado más de 500 manifestaciones, mayormente dispersas. La Razón recoge que el número de detenidos supera ya los 650 en otra jornada posterior, mientras los comerciantes temen por el impacto en sus negocios.",
+   "t": "Protestas en Francia: más de 70.000 personas y cientos de detenidos",
+   "l": "Unas 73.000 personas se han manifestado en Francia contra el alto coste de la vida, en una jornada con al menos 370 detenidos. El dispositivo incluía unos 70.000 agentes.",
+   "x": "Las movilizaciones, convocadas en toda Francia, se han producido pese a la prohibición de concentraciones en algunos lugares. Según La Razón, el dispositivo policial frenó la violencia, aunque el temor de los clientes afectó a los comerciantes. El Ministerio del Interior francés cifró las detenciones y el Gobierno había calificado la jornada de 'alto riesgo'.",
    "e": [
-    "Unas 73.000 personas se manifiestan en Francia",
-    "Al menos 370 detenidos por altercados, según el Ministerio del Interior",
-    "Despliegue de 70.000 agentes de policía",
-    "Más de 500 manifestaciones en todo el país"
+    "Unas 73.000 manifestantes",
+    "Al menos 370 detenidos",
+    "70.000 agentes desplegados"
    ],
    "izq": "",
-   "der": "El Español y El Confidencial destacan la 'Francia blindada' y el alto riesgo de la jornada.",
-   "co": "Francia ha vivido una jornada de protestas con un gran despliegue policial y cientos de detenidos.",
+   "der": "El Mundo y El Español se centran en el dispositivo policial y en la jornada de 'alto riesgo'.",
+   "co": "Todos informan de las manifestaciones en Francia, del gran despliegue policial y de los detenidos.",
    "o": [
     "lavanguardia",
     "elconfidencial",
@@ -249,81 +335,20 @@
    "ts": 1797706116
   },
   {
-   "id": "h420f146a9f",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un temporal marítimo activa el aviso rojo en Galicia, Asturias, Cantabria y Euskadi",
-   "l": "La Aemet ha activado el aviso rojo por el temporal marítimo en Galicia, Asturias, Cantabria y Euskadi. Las autoridades piden prudencia y alejarse del litoral.",
-   "x": "El Confidencial informa de olas de hasta 12 metros y vientos de hasta 110 km/h, como preludio de la borrasca Diane. Emergencias de Asturias ha enviado un mensaje ES-Alert a los municipios costeros, y en Euskadi la alerta se activa a partir de medianoche. El presidente del Gobierno en funciones, Pedro Sánchez, ha pedido prudencia. El elDiario.es recoge también que el Gobierno vasco ha activado la fase de alerta de LABI.",
-   "e": [
-    "Aviso rojo en Galicia, Asturias, Cantabria y Euskadi",
-    "Olas de hasta 12 metros y vientos de 110 km/h",
-    "Mensajes ES-Alert en municipios costeros de Asturias",
-    "Sánchez pide prudencia"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "La Aemet ha activado el aviso rojo por temporal marítimo en Galicia, Asturias, Cantabria y Euskadi y pide prudencia.",
-   "o": [
-    "eldiario",
-    "elconfidencial",
-    "europapress"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/asturias-alerta-roja-fenomenos-costeros-1tna-1tps_4488261/",
-    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/aemet-activa-aviso-rojo-asturias-cantabria-galicia-fuerte-temporal-maritimo_1_13748359.html",
-    "europapress": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-sanchez-pide-prudencia-temporal-maritimo-aviso-rojo-galicia-asturias-cantabria-euskadi-20261219124426.html"
-   },
-   "ts": 1797695040
-  },
-  {
-   "id": "h78e6b21291",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Estados Unidos prepara una posible operación militar en Cuba, según varios medios",
-   "l": "Trump insiste en sus amenazas a Cuba y asegura que algo 'muy trascendental' ocurrirá en menos de dos años. Según CNN, Washington prepara una operación militar para cambiar la cúpula dirigente de la isla.",
-   "x": "El Gobierno cubano, encabezado por Miguel Díaz-Canel, no tendrá más remedio que caer, según Trump. Trump dice que 'todavía' no contempla una acción militar, pero que 'en un futuro no muy lejano' algo ocurrirá. La Casa Blanca afirma que cualquier medida cumpliría la ley estadounidense. ABC cita reuniones militares de alto nivel, presididas por un responsable del Pentágono, y La Razón habla de ejercicios militares en Guantánamo mientras La Habana refuerza sus defensas.",
-   "e": [
-    "Trump asegura que algo 'trascendental' ocurrirá en menos de dos años",
-    "CNN informa de la preparación de una operación militar",
-    "La Casa Blanca dice que cualquier medida cumple la ley",
-    "La Habana refuerza sus defensas, según La Razón"
-   ],
-   "izq": "elDiario.es y El País subrayan la posibilidad de intervención militar y las declaraciones de la Casa Blanca.",
-   "der": "El Español y La Razón recogen las palabras de Trump y los ejercicios militares en Guantánamo.",
-   "co": "Trump mantiene sus amenazas contra Cuba y los medios informan de planes de presión o de una posible acción militar.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elespanol",
-    "abc",
-    "larazon"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261219/trump-vuelve-senalar-gobierno-cubano-apunta-trascendental-sucedera-anos/1003744500803_0.html",
-    "eldiario": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
-    "abc": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
-    "elpais": "https://elpais.com/us/2026-12-19/la-casa-blanca-agita-la-idea-de-una-intervencion-militar-en-cuba-y-afirma-que-los-cubanos-estarian-mejor.html",
-    "larazon": "https://www.larazon.es/internacional/donald-trump-presiona-cuba-planes-intervencion_202612196b26cf0e187d0d4959bb9d35.html"
-   },
-   "ts": 1797705486
-  },
-  {
    "id": "h6cbd2eb5e8",
    "c": "Sociedad",
    "min": 1,
-   "t": "Vecinos del edificio de Campanar recuperan sus casas tres años después del incendio",
-   "l": "Los vecinos del edificio de Campanar, en Valencia, han recibido las llaves de sus viviendas casi tres años después del incendio que causó la muerte de diez personas en 2024. Vuelven a casa tras la reconstrucción.",
-   "x": "El acto, de carácter simbólico, se celebró en el edificio de la calle Poeta Rafael Alberti. Según The Objective, los vecinos combinan la ilusión de futuro con el recuerdo de las víctimas. El Mundo recoge el testimonio de un vecino que lleva 16 años en la finca y la frase 'no sólo recordamos la tragedia, sino la capacidad para levantarnos'. La Vanguardia y ABC coinciden en el carácter simbólico de la entrega.",
+   "t": "El Campanar recupera sus casas casi tres años después del incendio de 2024",
+   "l": "Los vecinos del edificio de Campanar en Valencia, devorado por el fuego en 2024, han recibido las llaves de sus casas tras la reconstrucción. El incendio causó la muerte de diez personas.",
+   "x": "En un acto simbólico, los afectados recibieron las llaves antes de volver a sus viviendas. Según The Objective, la jornada combinó la ilusión de futuro con el recuerdo de las víctimas. El Mundo recoge el testimonio de vecinos que llevaban años viviendo en la finca.",
    "e": [
-    "Entrega simbólica de llaves a los afectados",
-    "Incendio de febrero de 2024 con diez muertos",
-    "Casi tres años después del incendio",
-    "Los vecinos regresan tras la reconstrucción"
+    "Incendio de febrero de 2024",
+    "Diez muertos en el incendio",
+    "Entrega simbólica de llaves"
    ],
    "izq": "",
    "der": "",
-   "co": "Los afectados por el incendio de Campanar recuperan sus viviendas tras la reconstrucción, en un acto simbólico.",
+   "co": "Todos informan de la entrega de llaves a los vecinos y del recuerdo de las diez víctimas.",
    "o": [
     "lavanguardia",
     "elmundo",
@@ -339,20 +364,47 @@
    "ts": 1797699722
   },
   {
+   "id": "h345dd4e505",
+   "c": "Política",
+   "min": 2,
+   "t": "Negociaciones PP-Vox para formar Gobierno y el traspaso de poderes",
+   "l": "Las negociaciones entre PP y Vox avanzan para formar el nuevo Gobierno de Alberto Núñez Feijóo. Se perfilan los nombres de posibles ministros y el traspaso de poderes ya está en marcha.",
+   "x": "Según El Español, el PP mide a sus posibles ministros por la confianza de Feijóo y Vox pugna por Exteriores, Agricultura y una cartera de Familia y Trabajo. El AS recoge que el proceso sigue en directo tras los resultados de las elecciones generales del 29 de noviembre y la dimisión de Pedro Sánchez como líder del PSOE. Libertad Digital destaca los avances en las negociaciones.",
+   "e": [
+    "Elecciones generales del 29 de noviembre",
+    "Vox pugna por Exteriores, Agricultura y una cartera de Familia y Trabajo",
+    "Traspaso de poderes en curso"
+   ],
+   "izq": "",
+   "der": "El Español se fija en el reparto de carteras y Libertad Digital en los avances de la negociación.",
+   "co": "Todos recogen que PP y Vox negocian el nuevo Gobierno y que hay un traspaso de poderes en marcha.",
+   "o": [
+    "elespanol",
+    "libertaddigital",
+    "as"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/politica/20261219/sudoku-nuevo-gobierno-pp-vox-empieza-despejar-mesa-reuniones-traspaso-poderes/1003744500246_0.html",
+    "libertaddigital": "https://esradio.libertaddigital.com/la-trinchera-de-llamas/2026-12-19/del-19-12-2026-la-fiscalia-europea-se-entromete-en-la-buena-sintonia-entre-pp-y-vox-7507679/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-n/"
+   },
+   "ts": 1797708650
+  },
+  {
    "id": "h2328096687",
    "c": "Ciencia",
    "min": 1,
-   "t": "Un antiguo especialista de Google alerta de un 'Chernóbil de la IA' y dimite de DeepMind",
-   "l": "Neel Nanda, uno de los principales investigadores de inteligencia artificial de Google, ha dejado DeepMind y advierte del riesgo de 'un Chernóbil de la IA' si no se establece un control.",
-   "x": "Según El Mundo, Nanda advierte de la extrema competencia entre las compañías del sector, que desarrollan la tecnología sin terminar de entenderla. La Vanguardia recoge que su trabajo consistía en descifrar cómo opera la IA de forma autónoma, y reflexiona sobre incidentes o ataques inesperados sin aparente intervención humana.",
+   "t": "Un estudio de Google alerta de un 'Chernóbil de la IA' si no hay control",
+   "l": "Un investigador de Google dimite y advierte del riesgo de 'un Chernóbil de la IA' si no se pone control. Neel Nanda alerta de la competencia en el sector por desarrollar la tecnología sin entenderla del todo.",
+   "x": "Neel Nanda, uno de los investigadores principales de la unidad de inteligencia artificial de Google DeepMind, deja la compañía. Trata de descifrar cómo opera autónomamente la IA, y reflexiona sobre incidentes o ataques inesperados sin aparente intervención humana. El Mundo y La Vanguardia recogen sus palabras.",
    "e": [
-    "Neel Nanda deja DeepMind, la unidad de IA de Google",
-    "Advierte de un 'Chernóbil de la IA' sin control",
-    "Las compañías desarrollan la IA sin entenderla del todo"
+    "Neel Nanda deja DeepMind",
+    "Advierte de 'un Chernóbil de IA'",
+    "Critica la competencia entre empresas del sector"
    ],
    "izq": "",
    "der": "",
-   "co": "Un investigador de Google advierte del riesgo de la IA sin control y de que las empresas la desarrollan sin entenderla del todo.",
+   "co": "Ambos medios informan de la advertencia sobre el riesgo de la IA y de la salida del investigador.",
    "o": [
     "lavanguardia",
     "elmundo"
@@ -367,101 +419,42 @@
    "id": "h17186cafb7",
    "c": "Cultura",
    "min": 1,
-   "t": "El Forqué 2026 reúne a la alfombra roja del cine español en Madrid",
-   "l": "Los Premios Forqué 2026 han reunido en Madrid a actrices y actores del cine español en la alfombra roja. La Razón y El Español repasan los looks más destacados de la gala.",
-   "x": "La gala se celebró en la capital a pocos días de la Navidad. La película 'La bola negra' llegaba a la temporada de premios con cinco nominaciones en los Forqué, según elDiario.es, lo que la convierte en favorita para los galardones de los productores españoles. Los medios destacan los estilismos de Ariadne Artiles, Lucía de la Fuente, Teresa Riott y Marta Belmonte.",
+   "t": "Los looks de la alfombra roja de los Premios Forqué 2026 en Madrid",
+   "l": "Madrid ha acogido una nueva entrega de los Premios Forqué, con los looks de Ariadne Artiles, Lucía de la Fuente y Teresa Riott entre los más comentados. El evento reúne a la industria audiovisual española.",
+   "x": "Los Premios Forqué, que otorgan los productores españoles, han reunido a la industria del cine y la televisión en la capital. La Razón repasa los mejores estilismos y El Español destaca las transparencias de Lucía de la Fuente y Teresa Riott. La película 'La bola negra' llega a la temporada de premios con cinco nominaciones, según infoLibre.",
    "e": [
-    "Gala de los Premios Forqué 2026 en Madrid",
-    "'La bola negra' con cinco nominaciones",
-    "Looks destacados de Ariadne Artiles, Lucía de la Fuente y Teresa Riott"
+    "Premios Forqué 2026 en Madrid",
+    "Looks destacados de Ariadne Artiles, Lucía de la Fuente y Teresa Riott",
+    "La bola negra tiene cinco nominaciones"
    ],
    "izq": "",
-   "der": "El Español y La Razón se centran en los estilismos y la moda de la alfombra roja.",
-   "co": "Los Premios Forqué 2026 se han celebrado en Madrid con un desfile de looks en la alfombra roja.",
+   "der": "",
+   "co": "Ambos medios recogen la alfombra roja de los Premios Forqué y los estilismos de Ariadne Artiles y Teresa Riott.",
    "o": [
-    "infolibre",
     "elespanol",
     "larazon"
    ],
    "links": {
-    "infolibre": "https://www.infolibre.es/cultura/cine/bola-negra-llega-temporada-premios-inercia-arrolladora-oscar-globos-oro_1_2242952.html",
     "larazon": "https://www.larazon.es/lifestyle/moda/mejores-looks-premios-forque-2026_202612196b26c748ca3ee244ee07f822.html",
     "elespanol": "https://www.elespanol.com/mujer/moda/20261219/looks-premios-forque-romanticismo-ariadne-artiles-triunfo-transparencias-lucia-fuente-teresa-riott/1003744501119_3.html"
    },
    "ts": 1797705515
   },
   {
-   "id": "h5194746d51",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La Fiscalía brasileña denuncia al futbolista Antony por agresiones a su exnovia",
-   "l": "La Fiscalía brasileña ha denunciado al futbolista del Betis Antony por agresiones y abusos psicológicos contra su exnovia. Los hechos se habrían producido entre 2021 y 2023, cuando jugaba en el Manchester United.",
-   "x": "Según El Español, un juzgado especializado en violencia doméstica deberá decidir si admite el caso, mientras el jugador lo niega todo. La denuncia recoge dos agresiones físicas y violencia psicológica, según The Objective. La Vanguardia y El País coinciden en los hechos y en las fechas. El Español enlaza esta información con la querella de la Fiscalía contra el Barça por un presunto delito fiscal.",
-   "e": [
-    "Denuncia de la Fiscalía brasileña contra Antony",
-    "Hechos entre 2021 y 2023, cuando jugaba en el Manchester United",
-    "Dos agresiones físicas y violencia psicológica, según The Objective",
-    "El jugador niega los hechos"
-   ],
-   "izq": "El País y elDiario.es presentan la denuncia como un caso de agresiones y abusos psicológicos.",
-   "der": "",
-   "co": "La Fiscalía brasileña denuncia a Antony por agresiones y abusos psicológicos a su exnovia entre 2021 y 2023.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "elespanol",
-    "theobjective",
-    "abc"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/sociedad/2026-12-19/la-fiscalia-brasilena-denuncia-al-jugador-del-betis-antony-por-agresiones-y-abusos-psicologicos-a-su-exnovia.html",
-    "abc": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/fiscalia-brasilena-denuncia-antony-agresiones-abusos-psicologicos-20261219151513-nts.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261219/11712846/fiscalia-brasilena-denuncia-antony-agresiones-abusos-psicologicos-exnovia.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-19/fiscalia-brasilena-denuncia-antony-exnovia/",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/fiscalia-brasilena-denuncia-antony-futbolista-betis-agresiones-violencia-psicologica-exnovia/1003744501078_0.html"
-   },
-   "ts": 1797696069
-  },
-  {
-   "id": "h348913754a",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Mario Gila sufre una grave lesión de rodilla en el Milan-Como y deja en vilo al Milan",
-   "l": "El central español Mario Gila tuvo que ser retirado en camilla y entre lágrimas tras una entrada en el Milan-Como. La lesión de rodilla tiene en vilo al club milanista.",
-   "x": "Según AS, la lesión se produjo durante el partido de San Siro, donde Nico Paz había conseguido el empate para el Como. Gila fue jugador de la cantera del Real Madrid y estaba en Italia mostrando su mejor versión. MARCA recoge que el club milanista vive pendiente de la evolución del jugador.",
-   "e": [
-    "Lesión de rodilla de Mario Gila en el Milan-Como",
-    "El central fue retirado en camilla y entre lágrimas",
-    "Nico Paz había igualado el marcador para el Como"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Mario Gila sufre una lesión grave de rodilla en el Milan-Como y es retirado en camilla.",
-   "o": [
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/liga-italiana/2026/12/19/escalofriante-lesion-mario-gila-vilo-milan.html",
-    "as": "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n/"
-   },
-   "ts": 1797707263
-  },
-  {
    "id": "h43582d1145",
    "c": "Deportes",
    "min": 1,
    "t": "Endrick pide salir del Real Madrid y Mourinho responde que la puerta está cerrada",
-   "l": "El delantero brasileño Endrick ha pedido salir del Real Madrid en enero. José Mourinho responde que 'si la puerta estaba cerrada, ahora más todavía' y que 'no hay caso'.",
-   "x": "Según ABC, las declaraciones del técnico se produjeron antes del duelo ante el Deportivo. Libertad Digital destaca que Mourinho no quiere que su tercer delantero salga del club. MARCA informa de un supuesto acuerdo verbal con el Milan por 80 millones, según Matteo Moretto, aunque no hay confirmación oficial en los textos.",
+   "l": "Endrick ha pedido salir del Real Madrid en enero. Mourinho responde que 'si la puerta estaba cerrada, ahora más todavía' y que no hay caso.",
+   "x": "Las declaraciones del entrenador se producen antes del duelo del Real Madrid ante el Deportivo. Según MARCA, el Milan tendría un acuerdo verbal con el jugador y estaría dispuesto a pagar 80 millones. El Madrid insiste en que el delantero no saldrá.",
    "e": [
-    "Endrick quiere irse del Real Madrid en enero",
-    "Mourinho: 'si la puerta estaba cerrada, ahora más todavía'",
-    "MARCA cita un acuerdo verbal con el Milan por 80 millones"
+    "Endrick quiere salir del Real Madrid en enero",
+    "Mourinho: 'no hay caso'",
+    "MARCA sitúa al Milan con un acuerdo verbal y 80 millones"
    ],
    "izq": "",
    "der": "",
-   "co": "Endrick ha pedido salir del Real Madrid y Mourinho rechaza su salida.",
+   "co": "Todos recogen la petición de salida de Endrick y la respuesta firme de Mourinho.",
    "o": [
     "elpais",
     "abc",
@@ -477,33 +470,60 @@
    "ts": 1797705314
   },
   {
+   "id": "h348913754a",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Mario Gila sufre una grave lesión de rodilla en el Como-Milan",
+   "l": "El defensa español Mario Gila ha sufrido una aparatosa lesión de rodilla durante el partido entre el Milan y el Como, y ha tenido que ser retirado en camilla.",
+   "x": "Gila, que se formó en la cantera del Real Madrid, tuvo que ser retirado entre lágrimas tras una entrada. Según MARCA, la lesión tiene en vilo al Milan. AS recoge las imágenes de la jugada y señala que el partido terminó con empate tras un gol de Nico Paz.",
+   "e": [
+    "Lesión de rodilla en el Milan-Como",
+    "Retirado en camilla y entre lágrimas",
+    "Nico Paz marcó el empate"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios informan de la lesión de rodilla de Gila y de su retirada en camilla.",
+   "o": [
+    "marca",
+    "as"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/liga-italiana/2026/12/19/escalofriante-lesion-mario-gila-vilo-milan.html",
+    "as": "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n/"
+   },
+   "ts": 1797707263
+  },
+  {
    "id": "h0b229c3742",
    "c": "Deportes",
    "min": 1,
-   "t": "El Espanyol vence 2-0 al Valencia en Mestalla con goles de Roberto y Copete",
-   "l": "El Espanyol ha ganado 2-0 al Valencia en Mestalla con goles de Roberto y Copete en propia puerta. Es la primera victoria del equipo blanquiazul con su nuevo técnico.",
-   "x": "Según MARCA, Javier Aguirre reconoce la superioridad táctica y técnica del Espanyol y se muestra preocupado porque su equipo sigue 'dando tumbos' en casa. El Valencia encadena nueve partidos sin ganar en su campo, según AS y MARCA. La Vanguardia y El País recogen la racha del equipo visitante y el papel de Sarabia.",
+   "t": "El Espanyol gana 0-2 al Valencia en Mestalla con goles de Roberto y Copete",
+   "l": "El Espanyol ha ganado 0-2 al Valencia en Mestalla, con goles de Roberto y un gol en propia puerta de Copete. Es la novena jornada seguida en la que el Valencia no gana en casa.",
+   "x": "El equipo blanquiazul, dirigido por el nuevo técnico, Sarabia, se impuso con solvencia en un partido en el que el Valencia encadena nueve partidos sin ganar en su campo. MARCA destaca el tono táctico del triunfo y el técnico del Valencia, Javier Aguirre, reconoce la superioridad rival.",
    "e": [
-    "Espanyol 2-0 Valencia en Mestalla",
-    "Goles de Roberto y Copete en propia puerta",
+    "Resultado: Valencia 0-2 Espanyol",
+    "Goles de Roberto y gol en propia puerta de Copete",
     "El Valencia encadena nueve partidos sin ganar en casa"
    ],
    "izq": "",
    "der": "",
-   "co": "El Espanyol gana 2-0 al Valencia en Mestalla con goles de Roberto y Copete en propia puerta.",
+   "co": "Todos informan de la victoria del Espanyol en Mestalla y de los goles de Roberto y Copete.",
    "o": [
     "elpais",
     "lavanguardia",
     "as",
-    "marca"
+    "marca",
+    "europapress"
    ],
    "links": {
     "as": "https://as.com/futbol/primera/sarabia-da-un-repaso-en-mestalla-f202612-n/",
     "marca": "https://www.marca.com/futbol/primera-division/cronica/2026/12/19/espanyol-da-paseo-triunfal-mestalla.html",
     "elpais": "https://elpais.com/deportes/futbol/2026-12-19/el-espanyol-con-roberto-y-sarabia-se-lo-cree-y-descompone-al-valencia.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/rcde-espanyol/20261219/11712895/sarabia-ronerto-desean-feliz-navidad-a-pericos-espanyol-mestalla.html"
+    "lavanguardia": "https://www.lavanguardia.com/deportes/rcde-espanyol/20261219/11712895/sarabia-ronerto-desean-feliz-navidad-a-pericos-espanyol-mestalla.html",
+    "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-sevilla-villarreal-espanyol-aumentan-puja-puestos-europa-20261219203408.html"
    },
-   "ts": 1797703209
+   "ts": 1797708848
   }
  ]
 }
