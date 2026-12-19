@@ -1,113 +1,53 @@
 {
- "actualizado": "2026-12-19T06:37:04+00:00",
+ "actualizado": "2026-12-19T07:06:52+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
-  {
-   "id": "h118cb4b72c",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Luigi Mangione es condenado a 35 años de cárcel por el caso federal del asesinato del CEO de UnitedHealthcare",
-   "l": "Un tribunal federal de Nueva York ha condenado a Luigi Mangione a unos 35 años de prisión por el asesinato de Brian Thompson en 2024. Está pendiente un juicio estatal por el mismo crimen, previsto para febrero.",
-   "x": "Mangione, de 28 años, se declaró culpable de matar a tiros a Thompson frente a un hotel de Manhattan el 4 de diciembre de 2024. La jueza Margaret Garnett impuso 425 meses de prisión, por encima del mínimo que marcan las directrices federales, y advirtió de que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo. Los medios recogen que la familia de la víctima pedía la pena máxima y que los allegados de Mangione pedían clemencia. El juez rechazó el argumento de la doble incriminación, por lo que el proceso en el estado de Nueva York seguirá adelante.",
-   "e": [
-    "Condena: unos 35 años y medio (425 meses) en tribunal federal",
-    "Crimen: 4 de diciembre de 2024, frente al hotel Hilton Midtown de Manhattan",
-    "Juicio estatal por asesinato previsto para el 9 de febrero"
-   ],
-   "izq": "elDiario.es subraya que la jueza rechaza la doble incriminación y que el juicio estatal continúa.",
-   "der": "El Confidencial y El Mundo destacan la advertencia de la jueza sobre celebrar la muerte de alguien por su trabajo.",
-   "co": "Todos coinciden en la condena de unos 35 años y en que el juicio por asesinato en Nueva York sigue pendiente.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
-    "europapress": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261218/condenado-luigi-mangione-anos-carcel-asesinato-brian-thompson-ceo-unitedhealthcare/1003744500379_0.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
-    "20minutos": "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html"
-   },
-   "ts": 1797629838
-  },
   {
    "id": "h0dd5df4bae",
    "c": "Política",
    "min": 2,
-   "t": "La Policía registra la sede de Vox en una investigación de la Fiscalía Europea por presunto fraude",
-   "l": "La UDEF ha registrado la sede nacional de Vox por orden de la Fiscalía Europea, que investiga presuntos delitos de fraude al presupuesto de la UE, malversación y falsedad documental. El partido denuncia un requerimiento desproporcionado.",
-   "x": "La investigación gira en torno a los pagos a asesores de la delegación de Vox en Bruselas, que la Fiscalía Europea analiza para determinar si se usaron fondos comunitarios en la estructura del partido en España. Vox sostiene que es legal que sus asesores locales trabajen para eurodiputados. Los medios vinculan el caso con la investigación al eurodiputado Jorge Buxadé por contratar a un asesor con dinero del Parlamento Europeo. Según ABC, la investigación podría prolongarse al menos tres meses.",
+   "t": "La Policía registra la sede nacional de Vox en una investigación de la Fiscalía Europea por fondos de la UE",
+   "l": "La UDEF registró la sede de Vox en la calle Bambú por una investigación de la Fiscalía Europea sobre presunto fraude al presupuesto comunitario. Vox denuncia un requerimiento desproporcionado.",
+   "x": "La Fiscalía Europea investiga si Vox utilizó fondos del Parlamento Europeo para pagar la estructura del partido en España, por presuntos delitos de fraude, malversación y falsedad documental en pagos a asesores de su delegación en Bruselas. Según los textos, el registro se hizo el 17 de diciembre por orden de la Fiscalía Europea. La coordinadora jurídica de Vox, Marta Castro, sostiene que es legal que asesores del partido trabajen desde España para eurodiputados. Un cargo de la Oficina Técnica de Vox, Alfonso Carreto, figura entre las personas cuya contratación se estudia. ABC calcula que la investigación podría mantener a Vox bajo foco al menos tres meses.",
    "e": [
     "Registro de la sede nacional de Vox por la UDEF el 17 de diciembre",
-    "Delitos investigados: fraude, malversación y falsedad documental",
-    "El partido califica el requerimiento de desproporcionado"
+    "Investigación de la Fiscalía Europea por malversación, fraude y falsedad documental",
+    "Vox califica de desproporcionado el requerimiento",
+    "Alfonso Carreto, exasesor en Europa, es una de las personas investigadas"
    ],
-   "izq": "infoLibre y elDiario.es ponen el foco en la sospecha de uso de dinero europeo y en la figura de Vox como escudo frente a la corrupción.",
-   "der": "Libertad Digital y El Mundo destacan que el PP negocia al margen del caso y que el cargo investigado fue elegido diputado.",
-   "co": "Todos coinciden en que la Fiscalía Europea investiga posibles pagos irregulares a asesores de Vox en Bruselas.",
+   "izq": "infoLibre y elDiario.es ponen el foco en la sospecha de uso de fondos europeos y en la contradicción del partido con su discurso sobre la corrupción.",
+   "der": "El Español, La Razón y Libertad Digital enmarcan el caso dentro de la negociación de traspaso de poderes y el pulso con el Gobierno en funciones.",
+   "co": "Todos coinciden en que la UDEF registró la sede de Vox por una investigación de la Fiscalía Europea sobre posible uso de fondos de la UE.",
    "o": [
     "infolibre",
     "elmundo",
     "abc",
-    "libertaddigital",
     "europapress"
    ],
    "links": {
     "europapress": "https://www.europapress.es/nacional/noticia-vox-defiende-asesores-locales-pueden-trabajar-eurodiputados-ve-desproporcionado-requerimiento-20261218144732.html",
     "infolibre": "https://www.infolibre.es/opinion/humor/tuitometro/gente-votado-elegir-diputados-imputados-redes-investigacion-vox_1_2242970.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
-    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-19/pp-y-vox-negocian-contrarreloj-al-margen-de-la-investigacion-a-jorge-buxade-7507426/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html"
    },
    "ts": 1797656466
-  },
-  {
-   "id": "h6c14bb7c24",
-   "c": "Política",
-   "min": 2,
-   "t": "Las hijas de Zapatero entregan al juez facturas y contratos de su actividad de marketing",
-   "l": "Las hijas del expresidente Zapatero han entregado al juez 127 facturas y contratos de sus trabajos para consultoras bajo sospecha. Las cantidades cobradas suman cientos de miles de euros.",
-   "x": "Según los medios, la consultora Análisis Relevante pagó 239.580 euros con una iguala de 3.000 euros mensuales, y la empresa Inteligencia Prospectiva abonó 842.160 euros entre 2021 y 2026. Una de las hijas defiende ante el juez sus trabajos para estas consultoras. El Mundo señala que las facturas proceden de firmas que habrían pagado comisiones por el rescate de Plus Ultra y que los pagos continuaron hasta días antes de la imputación del expresidente.",
-   "e": [
-    "127 facturas y contratos entregados al juez",
-    "Análisis Relevante: 239.580 euros",
-    "Inteligencia Prospectiva: 842.160 euros entre 2021 y 2026"
-   ],
-   "izq": "elDiario.es informa de las cifras y de la defensa de una de las hijas ante el juez.",
-   "der": "El Mundo añade que los pagos siguieron hasta días antes de la imputación de Zapatero y los vincula al caso Plus Ultra.",
-   "co": "Todos recogen que las hijas de Zapatero entregaron al juez facturas y contratos de empresas investigadas.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "elmundo"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
-    "20minutos": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
-   },
-   "ts": 1797630839
   },
   {
    "id": "h4057953d84",
    "c": "Política",
    "min": 1,
-   "t": "El PSOE entrega al juez Pedraz contratos con 200 despachos de abogados por 3,6 millones",
-   "l": "El PSOE ha entregado al juez Santiago Pedraz los contratos con 200 despachos de abogados firmados entre 2021 y 2025. El envío llega antes de que venciera el plazo dado por el instructor del caso Leire Díez.",
-   "x": "El instructor exigió las hojas de encargo a abogados del partido, y el PSOE remitió documentación de su dirección federal y de sus federaciones autonómicas. Según los medios, el gasto total asciende a 3,6 millones de euros en cinco años. MARCA recoge que el envío se hizo tras un aviso de desobediencia grave. La documentación incluye la trazabilidad de los pagos.",
+   "t": "El PSOE entrega al juez Pedraz contratos y listados de 200 despachos de abogados",
+   "l": "El PSOE ha entregado al juez Santiago Pedraz contratos con 200 despachos de abogados entre 2021 y 2025 en el marco del caso Leire Díez. La entrega llega antes de vencer el ultimátum dado por el instructor.",
+   "x": "El juez Santiago Pedraz, que instruye el caso Leire Díez en la Audiencia Nacional, había dado un ultimátum al PSOE para entregar las hojas de encargo a abogados del partido. Según los textos, la documentación suma 3,6 millones de euros en cinco años e incluye la trazabilidad de los pagos. Los medios de izquierda hablan de contratos firmados también por federaciones autonómicas. MARCA recoge que el envío se produjo ante un aviso de desobediencia grave.",
    "e": [
-    "200 despachos de abogados",
-    "3,6 millones de euros entre 2021 y 2025",
-    "Plazo previo: aviso de desobediencia grave"
+    "Contratos con 200 despachos de abogados entre 2021 y 2025",
+    "Importe de 3,6 millones de euros",
+    "Entrega antes del vencimiento del ultimátum del juez Pedraz",
+    "La documentación incluye trazabilidad de pagos"
    ],
-   "izq": "infoLibre resalta que el PSOE entrega también la trazabilidad de los pagos.",
+   "izq": "elDiario.es y infoLibre destacan la entrega completa de la documentación al juez.",
    "der": "",
-   "co": "Todos coinciden en que el PSOE entregó a Pedraz contratos con 200 despachos de abogados entre 2021 y 2025.",
+   "co": "Todos informan de que el PSOE entregó a Pedraz la documentación sobre contratos con abogados.",
    "o": [
     "infolibre",
     "europapress",
@@ -121,45 +61,49 @@
    "ts": 1797621492
   },
   {
-   "id": "h87d2067ef2",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La borrasca Diane deja viento, nieve y fuerte oleaje en gran parte de España",
-   "l": "La borrasca Diane azota España este fin de semana con vientos fuertes, nevadas y olas de más de 10 metros. La AEMET ha emitido un aviso especial.",
-   "x": "Según elDiario.es, la cota de nieve bajará hasta 1.300 metros en la Sierra de Madrid al final del sábado. La Razón indica que la profunda borrasca, situada sobre el Reino Unido, enviará varios frentes a la Península con lluvias persistentes en Galicia y nevadas con cota de 1.000 metros en el norte. Las previsiones apuntan a una mejoría el lunes y a una Nochebuena y Navidad de tiempo estable.",
+   "id": "h6c14bb7c24",
+   "c": "Política",
+   "min": 2,
+   "t": "Las hijas de Zapatero entregan al juez facturas y contratos de su actividad de marketing",
+   "l": "Las hijas del expresidente Zapatero han entregado al juez 127 facturas y contratos para justificar su actividad para consultoras bajo sospecha. Los pagos superan el millón de euros.",
+   "x": "Las hijas de Zapatero han remitido al juez de la Audiencia Nacional José Calama las facturas emitidas entre junio de 2020 y abril de 2026. Según los textos, la consultora Análisis Relevante pagó 239.580 euros y la empresa Inteligencia Prospectiva abonó 842.160 euros entre 2021 y 2026. El Mundo afirma que las facturas suman 1.081.740 euros y que las hijas cobraron hasta días antes de la imputación del expresidente. Las empresas están relacionadas con el caso Plus Ultra.",
    "e": [
-    "Aviso especial de la AEMET por viento, lluvia, nieve y temporal marítimo",
-    "Olas de más de 10 metros",
-    "Cota de nieve hasta 1.000-1.300 metros"
+    "127 facturas y contratos entregados al juez",
+    "Análisis Relevante: 239.580 euros",
+    "Inteligencia Prospectiva: 842.160 euros entre 2021 y 2026",
+    "Facturas que suman más de un millón de euros"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos anuncian viento, lluvias y nevadas por la borrasca Diane este fin de semana, con mejora prevista el lunes.",
+   "izq": "elDiario.es subraya los pagos y la iguala mensual de 3.000 euros.",
+   "der": "El Mundo habla de facturas de empresas fantasma y de cobros hasta días antes de la imputación de Zapatero.",
+   "co": "Todos coinciden en que las hijas de Zapatero entregaron al juez facturas de sus empresas relacionadas con el caso Plus Ultra.",
    "o": [
     "eldiario",
-    "larazon"
+    "20minutos",
+    "elmundo"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/borrasca-diane-azota-espana-semana-olas-10-metros-fuertes-vientos-nevadas-pm_1_13747094.html",
-    "larazon": "https://www.larazon.es/el-tiempo/llega-dia-aviso-especial-aemet-viento-lluvia-nieve-temporal-maritimo-entrada-borrasca-diane-sabado-19-diciembre-espanab50m_202612196b26108ea7447d0a78c5e38a.html"
+    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
+    "20minutos": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
    },
-   "ts": 1797656718
+   "ts": 1797630839
   },
   {
    "id": "hcca223b152",
    "c": "Política",
    "min": 1,
-   "t": "El Gobierno en funciones remite 28 documentos a PP y Vox para el traspaso de poderes",
-   "l": "El Gobierno en funciones ha enviado a PP y Vox 28 documentos, con 2.200 páginas, con los que dice responder a sus peticiones para el traspaso de poderes. PP y Vox sostienen que no reciben la información necesaria.",
-   "x": "El equipo de Feijóo había planteado 93 solicitudes de información. El Gobierno afirma que cumple todas salvo los informes del CNI. Según El Español, PP y Vox salen de Moncloa sin información para preparar el Consejo Europeo ni garantías de que no habrá indulto al fiscal.",
+   "t": "El Gobierno en funciones entrega a PP y Vox 28 documentos para el traspaso de poderes",
+   "l": "El Gobierno en funciones ha remitido a PP y Vox 28 documentos de 2.200 páginas para responder a sus peticiones de información. Dice cumplir todas salvo los informes del CNI.",
+   "x": "El equipo de Feijóo había planteado 93 solicitudes de información en el proceso de traspaso de poderes. El Gobierno afirma que responde a todas excepto a los informes del CNI. Desde PP y Vox se lamenta que salen de Moncloa sin información suficiente para preparar el Consejo Europeo y sin garantías sobre un posible indulto al fiscal. Está previsto que el Gobierno agrupe además sus blindajes económicos en un decreto ley que el nuevo Congreso deberá convalidar.",
    "e": [
-    "28 documentos y 2.200 páginas",
-    "93 solicitudes planteadas por el equipo de Feijóo",
-    "Excepción: informes del CNI"
+    "28 documentos con 2.200 páginas",
+    "93 peticiones planteadas por el equipo de Feijóo",
+    "Excepción: informes del CNI",
+    "Investidura prevista a mediados de enero"
    ],
    "izq": "",
-   "der": "El Español destaca que PP y Vox salen sin información para preparar el Consejo Europeo.",
-   "co": "Ambos recogen que el Gobierno envió 28 documentos y que excluyó los informes del CNI.",
+   "der": "El Español subraya que PP y Vox salen sin información para preparar el Consejo Europeo.",
+   "co": "Todos recogen que el Gobierno entregó 28 documentos para el traspaso de poderes.",
    "o": [
     "elespanol",
     "europapress"
@@ -171,74 +115,21 @@
    "ts": 1797617418
   },
   {
-   "id": "h16b795007d",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "Ola de ciberataques en España: Renfe, Hacienda, DGT y Redsys entre los afectados",
-   "l": "Varias instituciones y empresas españolas han sufrido ciberataques en las últimas semanas, entre ellas Renfe, Hacienda, la DGT y Redsys. Los expertos advierten de un riesgo de fraudes a medida.",
-   "x": "El Español y Libertad Digital señalan que los ciberdelincuentes cruzan información robada de distintas empresas para preparar fraudes personalizados. El Mundo informa de que los atacantes entraron en el Ministerio de Interior con el objetivo de atacar el Centro Nacional de Protección de Infraestructuras Críticas, y que la Ley de Ciberseguridad lleva dos años sin aprobarse. ABC recoge que la IA está permitiendo a los hackers explotar todas las vulnerabilidades.",
-   "e": [
-    "Afectados citados: Renfe, Hacienda, AENA, DGT y Redsys",
-    "Ataque al Ministerio de Interior con objetivo en infraestructuras críticas",
-    "Ley de Ciberseguridad pendiente de aprobación"
-   ],
-   "izq": "",
-   "der": "El Mundo critica que la Ley de Ciberseguridad lleve dos años en un cajón y que la Comisión Europea haya abierto expediente.",
-   "co": "Todos coinciden en que hay una ola de ciberataques contra organismos y empresas españolas.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
-    "abc": "https://www.abc.es/espana/ola-ciberataques-espana-ia-hackers-explotando-vulnerabilidades-20261219011936-nt.html",
-    "elespanol": "https://www.elespanol.com/invertia/empresas/20261219/renfe-proxima-victima-hackeo-abierto-brechas-seguridad-importantes/1003744499977_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-19/estan-a-salvo-nuestros-datos-tras-el-hackeo-a-hacienda-aena-la-dgt-y-redsys-7507400/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797655927
-  },
-  {
-   "id": "h0501faa4f3",
-   "c": "Economía",
-   "min": 1,
-   "t": "El Gobierno agrupará los escudos económicos pendientes en un decreto que se aprobará el lunes",
-   "l": "El Gobierno en funciones prepara un decreto ley de medidas urgentes que agrupará las prórrogas de los escudos antiquiebra y antiopa. Las medidas vencen el 31 de diciembre.",
-   "x": "El País señala que el decreto tendrá que ser convalidado por el nuevo Congreso, donde PP y Vox tienen mayoría. 20minutos recoge que la incertidumbre sobre la prórroga del escudo social persiste y que las ayudas frente al encarecimiento de los carburantes también vencen el próximo 31 de diciembre.",
-   "e": [
-    "Decreto de medidas urgentes previsto para el lunes",
-    "Vencimiento de las medidas: 31 de diciembre",
-    "Convalidación necesaria en el nuevo Congreso"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos informan de que las prórrogas de los escudos vencen a final de año y de que el Gobierno aún no ha confirmado su aprobación.",
-   "o": [
-    "elpais",
-    "20minutos"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html",
-    "elpais": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html"
-   },
-   "ts": 1797655501
-  },
-  {
    "id": "h1093c9a0b1",
    "c": "Economía",
    "min": 2,
-   "t": "El Banco de España y la AIReF alertan de un posible expediente de Bruselas por el gasto público",
-   "l": "El Banco de España ha revisado al alza tres veces su estimación de déficit público y la AIReF prevé un incumplimiento amplio de la regla de gasto. España podría recibir un expediente de Bruselas en 2027.",
-   "x": "El Español habla de una factura oculta de 3.300 millones derivada de cuatro decretos sobre vivienda, deducción por SMI, transporte público y autónomos. El Mundo recoge que la UE pide recortar 15.000 millones por exceso de gasto. Ambos medios conectan los datos con el próximo Gobierno.",
+   "t": "El Banco de España y la AIReF alertan de un desvío del gasto público y riesgo de expediente en Bruselas",
+   "l": "El Banco de España revisa al alza tres veces su estimación de déficit y la AIReF prevé un incumplimiento de la regla de gasto. España podría recibir un expediente de Bruselas en 2027.",
+   "x": "Según El Mundo, el Banco de España ha revisado al alza tres veces en un año su estimación de déficit público, y la AIReF proyecta un incumplimiento amplio de la regla de gasto. El Español recoge que la UE pide recortar 15.000 millones por exceso de gasto y que, según su cálculo, existe una factura oculta de 3.300 millones que los decretos del Gobierno dejan para el próximo ejecutivo.",
    "e": [
-    "Factura oculta estimada en 3.300 millones",
-    "Cuatro decretos señalados: vivienda, SMI, transporte público y autónomos",
-    "Revisión al alza del déficit tres veces"
+    "Tres revisiones al alza del déficit por el Banco de España en un año",
+    "AIReF prevé incumplimiento de la regla de gasto",
+    "La UE pide recortar 15.000 millones según El Español",
+    "Riesgo de expediente de Bruselas en 2027"
    ],
    "izq": "",
-   "der": "El Mundo y El Español atribuyen el descontrol del gasto al Gobierno de Sánchez y lo presentan como un problema para el próximo Ejecutivo.",
-   "co": "Ambos señalan que el gasto público supera las previsiones y que el próximo Gobierno heredará el problema.",
+   "der": "El Mundo y El Español centran la noticia en el descontrol del gasto y la herencia para el nuevo Gobierno.",
+   "co": "Todos coinciden en que las previsiones de gasto y déficit públicos empeoran y pueden derivar en problemas con Bruselas.",
    "o": [
     "elespanol",
     "elmundo"
@@ -250,20 +141,114 @@
    "ts": 1797652800
   },
   {
-   "id": "h3af3aed490",
-   "c": "Internacional",
+   "id": "h67bff81d9f",
+   "c": "Economía",
    "min": 1,
-   "t": "Francia despliega 70.000 policías ante el riesgo de protestas violentas este sábado",
-   "l": "Francia despliega 70.000 policías ante el temor de violencia urbana este sábado. El Gobierno denuncia llamadas a la insurrección en redes sociales.",
-   "x": "El Español indica que el Gobierno francés teme saqueos y destrozos en las protestas anunciadas en redes. La Vanguardia añade que el Ejecutivo avisa de que será inflexible. Ambos medios vinculan la movilización con la convocatoria difundida en plataformas digitales.",
+   "t": "El alquiler supera el 40% del salario en nueve de cada diez convenios, según UGT",
+   "l": "Un estudio de UGT calcula que alquilar un piso de 60 metros supera el esfuerzo máximo recomendado en nueve de cada diez salarios de convenio. En algunas ciudades puede consumir toda la nómina.",
+   "x": "El estudio de UGT analiza el coste de arrendar un piso de 60 metros cuadrados frente a los salarios de convenio. BBVA Research, citado por El Español, prevé que el precio de la vivienda suba más de un 10% en los próximos dos años y que el déficit de casas llegue a 934.000 en 2028. Según El Español, siete de cada diez personas que buscan vivienda no logran comprar por precios o falta de oferta. Medios de derecha como La Razón recogen testimonios de jóvenes que se van a pueblos por el coste de la vida.",
    "e": [
-    "70.000 policías desplegados",
-    "Convocatoria de protestas en redes sociales",
-    "Gobierno denuncia llamadas a la insurrección"
+    "Alquiler de 60 m2 supera el 40% en nueve de cada diez salarios de convenio",
+    "BBVA Research prevé subida de más del 10% en dos años",
+    "Déficit de 934.000 viviendas en 2028",
+    "Siete de cada diez buscadores no logran comprar"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos coinciden en el despliegue de 70.000 policías y en el temor a violencia tras convocatorias en redes.",
+   "co": "Todos coinciden en que el acceso a la vivienda es cada vez más difícil para los jóvenes y los trabajadores.",
+   "o": [
+    "elpais",
+    "elespanol",
+    "larazon"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/invertia/observatorios/vivienda/20261219/personas-buscan-vivienda-no-logran-comprar-precios-falta-oferta/1003744499809_0.html",
+    "elpais": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
+    "larazon": "https://www.larazon.es/actualidad/mario-joven-23-anos-deja-ciudad-emprender-pueblo-96-habitantes-aqui-vida-mas-barata_202612196b25a932ca3ee244ee078739.html"
+   },
+   "ts": 1797663618
+  },
+  {
+   "id": "h16b795007d",
+   "c": "Mundo online",
+   "min": 2,
+   "t": "Ola de ciberataques en España: pagos, transporte, sanidad y plataformas afectadas",
+   "l": "Una sucesión de incidentes de seguridad ha afectado en una semana al sector de pagos con tarjeta, transporte, sanidad y plataformas digitales. Renfe, Grifols y Hacienda figuran entre los casos citados.",
+   "x": "Según los textos, la ola de ciberataques coincide con la campaña navideña. El Español recoge el caso de Renfe y el de Grifols, que habría sufrido una exposición limitada de datos sin afectar a sus operaciones. Libertad Digital cita hackeos a Hacienda, AENA, la DGT y Redsys. El Mundo señala que los atacantes entraron en el Ministerio de Interior con el objetivo de atacar el Centro Nacional de Protección de Infraestructuras Críticas, y que la Ley de Ciberseguridad lleva dos años sin aprobarse. Los expertos advierten de posibles ciberestafas a partir de datos robados.",
+   "e": [
+    "Afectados: pagos con tarjeta, transporte, sanidad y plataformas digitales",
+    "Casos citados: Renfe, Grifols, Hacienda, AENA, DGT y Redsys",
+    "Ataque al Ministerio de Interior según El Mundo",
+    "Expertos temen oleada de ciberestafas"
+   ],
+   "izq": "",
+   "der": "El Mundo critica que la Ley de Ciberseguridad lleve dos años en un cajón.",
+   "co": "Todos coinciden en que hay una ola de ciberataques en España y que existe el temor a nuevas estafas con los datos robados.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
+    "abc": "https://www.abc.es/espana/ola-ciberataques-espana-ia-hackers-explotando-vulnerabilidades-20261219011936-nt.html",
+    "elespanol": "https://www.elespanol.com/invertia/empresas/20261219/renfe-proxima-victima-hackeo-abierto-brechas-seguridad-importantes/1003744499977_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-19/estan-a-salvo-nuestros-datos-tras-el-hackeo-a-hacienda-aena-la-dgt-y-redsys-7507400/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261219/11712380/expertos-temen-oleada-ciberestafas-robo-masivo-datos.html",
+    "20minutos": "https://www.20minutos.es/nacional/redsys-renfe-aena-hacienda-ola-ciberataques-espana-solo-una-semana-pone-alerta-empresas-organismos_7075499_0.html"
+   },
+   "ts": 1797662989
+  },
+  {
+   "id": "h118cb4b72c",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Luigi Mangione condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthCare",
+   "l": "Un tribunal federal de Nueva York ha condenado a Luigi Mangione a 35 años y cuatro meses de cárcel por el asesinato de Brian Thompson en 2024. El juicio estatal por asesinato se celebrará en febrero.",
+   "x": "Según la agencia Europa Press, el tribunal federal condenó a Mangione por el asesinato de Brian Thompson, CEO de UnitedHealthCare, en 2024. El Confidencial señala que la jueza Margaret Garnett superó el máximo de las directrices federales y advirtió que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo. El Mundo añade que el juicio estatal, con acusaciones de asesinato y riesgo de perpetua, se celebrará en febrero. El Español recoge que la familia de la víctima pedía la pena máxima.",
+   "e": [
+    "Condena de 35 años y cuatro meses",
+    "Asesinato de Brian Thompson en 2024",
+    "Juicio estatal previsto para febrero",
+    "La jueza Margaret Garnett superó las directrices federales"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la condena de 35 años a Mangione por el asesinato del CEO de UnitedHealthCare y en que el juicio estatal continúa.",
+   "o": [
+    "eldiario",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
+    "europapress": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261218/condenado-luigi-mangione-anos-carcel-asesinato-brian-thompson-ceo-unitedhealthcare/1003744500379_0.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/"
+   },
+   "ts": 1797629460
+  },
+  {
+   "id": "h3af3aed490",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Francia despliega 70.000 policías ante el temor a protestas violentas este sábado",
+   "l": "El Gobierno francés moviliza a 70.000 policías por el riesgo de violencia urbana en las protestas convocadas en redes sociales. Denuncia llamadas a la insurrección.",
+   "x": "La Vanguardia y El Español informan de que Francia activa un fuerte dispositivo de seguridad por el riesgo de saqueos y destrozos en las protestas anunciadas en redes sociales. El Gobierno denuncia llamadas a la insurrección y avisa de que será inflexible. El Español señala que el riesgo para el orden público es elevado.",
+   "e": [
+    "70.000 policías desplegados",
+    "Protestas convocadas en redes sociales",
+    "El Gobierno denuncia llamadas a la insurrección"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en el despliegue de 70.000 policías ante el temor a violencia en las protestas del sábado.",
    "o": [
     "lavanguardia",
     "elespanol"
@@ -275,45 +260,72 @@
    "ts": 1797656400
   },
   {
-   "id": "h40e4b3341c",
-   "c": "Sociedad",
+   "id": "h4c14e47ce1",
+   "c": "Internacional",
    "min": 1,
-   "t": "El TS fija en 1,8 millones la indemnización de Mediaset a Cayetano Rivera por vulnerar su honor",
-   "l": "El Tribunal Supremo ha condenado a Mediaset España a pagar 1.835.662 euros a Cayetano Rivera por el lucro obtenido al vulnerar su honor e intimidad. La condena se refiere a programas emitidos en Telecinco y Divinity.",
-   "x": "Según Europa Press, la indemnización corresponde al lucro obtenido con programas emitidos durante algo más de un año. AS informa de que la publicación se refería a unas fotografías del extorero y que la cadena deberá indemnizarlo.",
+   "t": "Burnham propone sustituir la Cámara de los Lores por un Senado elegido por voto popular",
+   "l": "El primer ministro británico quiere convertir la Cámara de los Lores en un Senado de las Naciones y las Regiones elegido por votación. La propuesta ha provocado críticas de políticos y de la Casa Real.",
+   "x": "El Confidencial informa de que la propuesta de Burnham busca reemplazar la Cámara Alta, de 700 años de antigüedad, por un Senado elegido por voto popular. El Mundo señala que el rey Carlos III pide explicaciones al primer ministro sobre cuestiones concretas que afectan a una reforma de la Constitución no escrita. El Español recoge la propuesta como iniciativa de un Senado de países y regiones del Reino Unido.",
    "e": [
-    "Indemnización: 1.835.662 euros",
-    "Programas en Telecinco y Divinity",
-    "Condena del Tribunal Supremo"
+    "Propuesta de Burnham para la Cámara de los Lores",
+    "Senado de las Naciones y las Regiones elegido por voto popular",
+    "El rey Carlos III pide explicaciones"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos informan de la condena del Supremo a Mediaset a pagar 1,8 millones a Cayetano Rivera.",
+   "co": "Todos coinciden en que Burnham quiere abolir la Cámara de los Lores y crear un Senado elegido.",
    "o": [
-    "europapress",
-    "as"
+    "elconfidencial",
+    "elespanol",
+    "elmundo"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/sociedad/noticia-ts-fija-18-millones-indemnizacion-mediaset-cayetano-rivera-lucro-obtenido-vulnerar-honor-20261218163127.html",
-    "as": "https://as.com/tikitakas/television/duro-varapalo-para-mediaset-condenada-a-pagar-18-millones-de-euros-a-cayetano-rivera-f202612-n/"
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/los-nobles-tambien-lloran-la-propuesta-de-burnham_4487635/",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/reino-unido-da-golpe-mesa-onu-vetando-candidata-apoyada-rusia-eeuu-suceder-guterres/1003744500222_0.html"
    },
-   "ts": 1797619175
+   "ts": 1797652800
+  },
+  {
+   "id": "h2cd9c2df58",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Trump anuncia una reunión con Kim Jong-un en 2027",
+   "l": "El presidente de Estados Unidos ha anunciado un encuentro con el líder norcoreano en 2027. Trump se reunió tres veces con Kim durante su primer mandato.",
+   "x": "Según 20minutos, Trump expresó su deseo de que los mandatarios de Corea del Sur y del Norte se lleven bien. Corea del Norte, según La Razón, firmó un año récord en robos de criptomonedas por 7.400 millones de dólares en 2026, según TRM Labs.",
+   "e": [
+    "Reunión anunciada para 2027",
+    "Tres encuentros previos en el primer mandato de Trump",
+    "Corea del Norte: 7.400 millones robados en criptomonedas en 2026"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "20minutos",
+    "larazon"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/internacional/trump-anuncia-reunion-lider-norcoreano-kim-jong-un-proximo-ano_7075592_0.html",
+    "larazon": "https://www.larazon.es/tecnologia-consumo/corea-norte-firma-ano-record-robos-criptomonedas-sus-hackers-se-llevaron-7400-millones-dolares-2026-ultimo-informe-firma-trm-labs_202612196b259c8ea7447d0a78c5b85e.html"
+   },
+   "ts": 1797663601
   },
   {
    "id": "h1e8db833e6",
    "c": "Deportes",
    "min": 1,
-   "t": "El Barça cae ante la Virtus en la Euroliga y acumula su peor racha europea",
-   "l": "El Barça ha perdido ante la Virtus en el Palau, con pitos y pañolada de su afición. Es su séptima derrota consecutiva en la Euroliga.",
-   "x": "MARCA y AS destacan que la derrota prolonga la peor racha europea de la historia del club. Sekulic reconoce que el equipo no ha olvidado cómo jugar al baloncesto. La Razón también recoge la derrota y la pitada final.",
+   "t": "El Barça de Flick sufre su peor racha europea y es despedido con pitos en el Palau",
+   "l": "El Barça ha perdido su séptimo partido seguido en la Euroliga tras caer ante la Virtus en el Palau. La afición despidió al equipo con pitos y pañolada.",
+   "x": "MARCA y AS coinciden en que el Barça de baloncesto encadena su peor racha europea de la historia tras perder frente a la Virtus. El entrenador Sekulic reconoce que no han olvidado cómo jugar al baloncesto. La Razón califica el momento de caída libre del equipo.",
    "e": [
-    "Séptima derrota seguida en la Euroliga",
-    "Pitos y pañolada en el Palau",
-    "Peor racha europea de la historia del club"
+    "Séptima derrota consecutiva en la Euroliga",
+    "Partido disputado en el Palau contra la Virtus",
+    "Pañolada y pitos de la afición"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que el Barça pierde ante la Virtus, encadena siete derrotas y es despedido con pitos.",
+   "co": "Todos coinciden en la séptima derrota seguida del Barça en la Euroliga y en la pañolada del Palau.",
    "o": [
     "larazon",
     "as",
@@ -330,75 +342,26 @@
    "id": "h6167ded04e",
    "c": "Deportes",
    "min": 1,
-   "t": "Endrick y el Real Madrid: el Milan no entrará en guerra y el club mantiene su postura",
-   "l": "El Real Madrid da prioridad a la continuidad de Endrick frente a posibles ofertas como la del Milan. El representante del jugador propuso una salida a la Roma en verano.",
-   "x": "MARCA señala que el Madrid prioriza la continuidad del brasileño. AS indica que el Milan no entrará en guerra con el Madrid por el jugador. El Mundo recoge que el agente Fred Pena propuso una salida a la Roma y que era una de las voces que recomendaba a Vinicius no renovar.",
+   "t": "Fichaje de Endrick: la negociación del Milan con el Real Madrid en el centro del mercado",
+   "l": "El Milan no entrará en guerra con el Madrid por Endrick y deja la decisión en manos del jugador. Mourinho habría dado su negativa a una salida en verano, según El Mundo.",
+   "x": "AS y El Mundo informan del conflicto en torno a Endrick y su representante, Fred Pena, quien habría propuesto una salida a la Roma en verano. El Mundo cita mensajes cruzados y una publicación de Mourinho en redes. AS señala que el club blanco sigue firme en su postura.",
    "e": [
-    "Ofertas citadas: Milan y Roma",
-    "El Madrid prioriza la continuidad de Endrick",
-    "El Milan no entrará en guerra por el jugador"
+    "Milan no entrará en guerra con el Madrid por Endrick",
+    "Representante: Fred Pena",
+    "Propuesta de salida a la Roma en verano"
    ],
    "izq": "",
    "der": "",
-   "co": "Los tres medios coinciden en que el Madrid quiere retener a Endrick y que el Milan no presionará por su fichaje.",
+   "co": "Todos coinciden en que el futuro de Endrick está en discusión entre el Madrid y su entorno.",
    "o": [
     "elmundo",
-    "marca",
     "as"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-mejor-dinero.html",
     "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
     "as": "https://as.com/futbol/las-aristas-del-caso-endrick-f202612-n/"
    },
    "ts": 1797660464
-  },
-  {
-   "id": "hc15e78c5e4",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El caso Óscar Freire: prisión provisional sin fianza por agredir a su mujer y a otro hombre",
-   "l": "El juez de Torrelavega ha ordenado el ingreso en prisión sin fianza del exciclista Óscar Freire, detenido por presuntamente agredir a su mujer y a otro hombre. Están en proceso de divorcio.",
-   "x": "Europa Press recoge que la Sección de Violencia sobre la Mujer ha acordado la prisión comunicada y sin fianza. MARCA informa de que el tricampeón del mundo asegura que fue retenido contra su voluntad, mientras la acusación particular contempla un posible delito de tentativa de homicidio.",
-   "e": [
-    "Prisión provisional sin fianza",
-    "Agresión a su mujer y a otro hombre",
-    "Proceso de divorcio en curso"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos informan de la prisión provisional sin fianza de Óscar Freire por agredir a su mujer y a otro hombre.",
-   "o": [
-    "europapress",
-    "marca"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html",
-    "marca": "https://www.marca.com/ciclismo/2026/12/18/ultimas-claves-caso-oscar-freire-version-juez-amenazas-tratamiento-psiquiatrico.html"
-   },
-   "ts": 1797619543
-  },
-  {
-   "id": "h90d8ffa108",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Las hijas de Zapatero y el caso Plus Ultra: los pagos a empresas bajo investigación",
-   "l": "Una de las hijas del expresidente defiende ante el juez sus trabajos para consultoras investigadas.",
-   "x": "elDiario.es recoge las declaraciones de una hija de Zapatero ante el juez.",
-   "e": [
-    "Declaración ante el juez",
-    "Consultoras bajo sospecha"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "",
-   "o": [
-    "eldiario"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html"
-   },
-   "ts": 1797626637
   }
  ]
 }
