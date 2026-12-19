@@ -1,23 +1,117 @@
 {
- "actualizado": "2026-12-19T04:21:34+00:00",
+ "actualizado": "2026-12-19T04:36:43+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h4057953d84",
+   "id": "h6c14bb7c24",
    "c": "Política",
    "min": 2,
-   "t": "El PSOE entrega al juez Pedraz contratos con unos 200 despachos de abogados",
-   "l": "El PSOE ha entregado al juez Santiago Pedraz, que instruye el caso Leire Díez, la documentación de unos 200 despachos de abogados contratados entre 2021 y 2025. Los contratos suman 3,6 millones de euros.",
-   "x": "El juez había dado un ultimátum al partido para entregar las hojas de encargo a abogados. infoLibre señala que los contratos están firmados no solo por la dirección federal sino también por federaciones autonómicas. El PSOE destaca en un comunicado la completa regularidad y trazabilidad de cada encomienda. MARCA indica que la entrega llega tras un aviso de desobediencia grave. Las defensas del caso recurren para intentar apartar al juez de la causa.",
+   "t": "Las hijas de Zapatero entregan al juez 127 facturas y contratos por su actividad de marketing",
+   "l": "Alba y Laura Rodríguez Espinosa han entregado al juez 127 facturas y contratos para justificar su actividad de marketing. Análisis Relevante les pagó 239.580 euros y Inteligencia Prospectiva 842.160 entre 2021 y 2026.",
+   "x": "La documentación se presenta en el marco del caso Plus Ultra, en el que las consultoras están bajo sospecha. Según los textos, las facturas de Análisis Relevante eran de una iguala de 3.000 euros mensuales. El Mundo indica que se cobraron facturas por más de un millón de euros hasta días antes de la imputación del expresidente.",
+   "e": [
+    "127 facturas y contratos entregados al juez",
+    "Análisis Relevante: 239.580 euros",
+    "Inteligencia Prospectiva: 842.160 euros entre 2021 y 2026"
+   ],
+   "izq": "Se centra en las cantidades cobradas por las hijas y en la entrega de documentos al juez.",
+   "der": "Subraya que los pagos continuaron hasta días antes de la imputación de Zapatero y habla de empresa fantasma.",
+   "co": "Las hijas de Zapatero han entregado facturas y contratos al juez para justificar sus ingresos de las consultoras.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "elmundo"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/espana/2026-12-18/las-hijas-de-zapatero-entregan-al-juez-127-facturas-para-justificar-ingresos-por-un-millon-de-euros.html",
+    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
+    "20minutos": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+   },
+   "ts": 1797630839
+  },
+  {
+   "id": "h1c9da6a485",
+   "c": "Política",
+   "min": 2,
+   "t": "La Fiscalía Europea investiga a Vox por posible uso de fondos europeos y la UDEF registra su sede",
+   "l": "La Fiscalía Europea investiga si Vox usó fondos de la UE para pagar su estructura en España. La UDEF permaneció horas en la sede nacional del partido, en la calle Bambú.",
+   "x": "La investigación se centra en presuntos pagos a asesores de la delegación de Vox en Bruselas, por posibles delitos de malversación, fraude y falsedad documental. Vox defiende que sus asesores locales pueden trabajar para eurodiputados y califica de desproporcionado el requerimiento. El caso afecta también al diputado José María Sánchez, según los textos.",
+   "e": [
+    "Delitos investigados: malversación, fraude y falsedad documental",
+    "La UDEF estuvo más de ocho horas en la sede de Vox",
+    "Vox califica el requerimiento de desproporcionado"
+   ],
+   "izq": "Destaca el registro de la UDEF y las dudas sobre el uso de dinero público por parte de Vox.",
+   "der": "Recoge la defensa de Vox, que sostiene que sus asesores actúan legalmente y que el requerimiento es desproporcionado.",
+   "co": "La Fiscalía Europea investiga posibles pagos irregulares a asesores de Vox con fondos europeos.",
+   "o": [
+    "infolibre",
+    "elpais",
+    "elmundo",
+    "abc",
+    "larazon",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-vox-defiende-asesores-locales-pueden-trabajar-eurodiputados-ve-desproporcionado-requerimiento-20261218144732.html",
+    "infolibre": "https://www.infolibre.es/opinion/humor/tuitometro/gente-votado-elegir-diputados-imputados-redes-investigacion-vox_1_2242970.html",
+    "elpais": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+    "larazon": "https://www.larazon.es/espana/bruselas-pone-foco-asistentes-vox-espana_202612196b25e52fca3ee244ee079d1d.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-19/pp-y-vox-negocian-contrarreloj-al-margen-de-la-investigacion-a-jorge-buxade-7507426/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797652819
+  },
+  {
+   "id": "h00cf22d3bc",
+   "c": "Política",
+   "min": 2,
+   "t": "Puigdemont regresa al Ayuntamiento de Girona nueve años después y deja su escaño en el Parlament",
+   "l": "Carles Puigdemont ha sido recibido en el Ayuntamiento de Girona, donde fue alcalde, tras nueve años de ausencia. Ha dicho desde el balcón: No nos han doblegado.",
+   "x": "Entre 1.800 y 2.000 personas se congregaron en la plaza del Vi, según La Vanguardia. Puigdemont recibió la insignia de oro en un pleno extraordinario. Según El Mundo, el expresidente deja el Parlament para reforzar el movimiento independentista y confrontar al Gobierno de PP y Vox.",
+   "e": [
+    "Recibido en el Ayuntamiento de Girona, donde fue alcalde entre 2011 y 2016",
+    "Entre 1.800 y 2.000 personas en la plaza del Vi",
+    "Deja su escaño en el Parlament"
+   ],
+   "izq": "Destaca la emoción de Puigdemont y el baño de masas en la recepción.",
+   "der": "Subraya la reivindicación del procés y la decisión de dejar el escaño para rearmar el independentismo.",
+   "co": "Puigdemont ha vuelto a Girona nueve años después y ha dejado su escaño en el Parlament.",
+   "o": [
+    "eldiario",
+    "lavanguardia",
+    "elmundo",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/catalunya/noticia-puigdemont-vuelve-ayuntamiento-girona-anos-despues-no-nos-doblegado-20261218202423.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261218/11712387/carles-puigdemont-emociona-regreso-girona.html",
+    "libertaddigital": "https://www.libertaddigital.com/cataluna/2026-12-18/puigdemont-regresa-al-ayuntamiento-de-gerona-tras-nueve-anos-y-proclama-no-nos-han-doblegado-7507600/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/catalunya/puigdemont-lagrimas-regreso-girona-dia-especial-dificil-olvidar_1_13747890.html",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/19/6b257b7421efa04b4f8b45ee.html"
+   },
+   "ts": 1797642453
+  },
+  {
+   "id": "h4057953d84",
+   "c": "Política",
+   "min": 1,
+   "t": "El PSOE entrega al juez Pedraz los contratos con unos 200 despachos de abogados",
+   "l": "El PSOE ha entregado al juez Santiago Pedraz contratos con alrededor de 200 despachos de abogados entre 2021 y 2025. Según MARCA, suman 3,6 millones de euros en cinco años.",
+   "x": "La entrega responde al requerimiento del instructor del caso Leire Díez, que había dado un ultimátum al partido. El PSOE sostiene que la documentación muestra la completa regularidad y trazabilidad de cada encomienda profesional. Las defensas del caso recurren para intentar apartar al juez de la causa.",
    "e": [
     "Unos 200 despachos de abogados",
     "3,6 millones de euros en cinco años",
-    "Documentación entre 2021 y 2025",
-    "Juez Santiago Pedraz, caso Leire Díez"
+    "Periodo entregado: 2021 a 2025"
    ],
-   "izq": "infoLibre y elDiario.es destacan la completa regularidad y la trazabilidad de los pagos que defiende el partido.",
+   "izq": "Resalta que el PSOE entrega los contratos y los pagos al juez, con trazabilidad de los pagos.",
    "der": "",
-   "co": "Todos coinciden en que el PSOE entregó al juez la documentación de unos 200 despachos de abogados.",
+   "co": "El PSOE ha entregado al juez Pedraz contratos con unos 200 despachos de abogados entre 2021 y 2025.",
    "o": [
     "infolibre",
     "eldiario",
@@ -36,18 +130,17 @@
    "id": "h06399a7633",
    "c": "Internacional",
    "min": 2,
-   "t": "Mangione es condenado a unos 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthcare",
-   "l": "Un tribunal federal de Nueva York ha condenado a Luigi Mangione a 35 años de prisión por el asesinato de Brian Thompson. El juicio por el caso estatal está previsto para febrero.",
-   "x": "Mangione se había declarado culpable de matar a tiros a Thompson frente a un hotel de Manhattan en diciembre de 2024. La jueza Margaret Garnett superó el máximo de las directrices federales, según El Confidencial. La familia de la víctima pedía la pena máxima y los allegados de Mangione pedían clemencia. El juez también rechazó el argumento de la doble incriminación, por lo que el juicio estatal seguirá adelante.",
+   "t": "Luigi Mangione es condenado a 35 años de prisión en el caso federal por el asesinato de Brian Thompson",
+   "l": "Un tribunal federal de Nueva York ha condenado a Luigi Mangione a unos 35 años de prisión por el asesinato del CEO de UnitedHealthcare. El juicio estatal por asesinato se celebrará en febrero.",
+   "x": "Mangione, de 28 años, se declaró culpable de matar a tiros a Brian Thompson frente a un hotel de Manhattan en diciembre de 2024. La jueza Margaret Garnett superó el máximo de las directrices federales, según El Confidencial. La familia de la víctima pedía la pena máxima y los allegados de Mangione pedían clemencia.",
    "e": [
-    "Condena de 425 meses, unos 35 años",
-    "Asesinato de Brian Thompson en 2024",
-    "Juicio estatal previsto para el 9 de febrero",
-    "Hechos frente al hotel Hilton Midtown"
+    "Condena: 425 meses, unos 35 años",
+    "Asesinato ocurrido el 4 de diciembre de 2024",
+    "Juicio estatal previsto para el 9 de febrero"
    ],
-   "izq": "elDiario.es y El País se centran en la sentencia y en las palabras de Mangione en la audiencia.",
-   "der": "El Confidencial y The Objective destacan la dureza de la jueza y la pena por encima de las directrices.",
-   "co": "Todos coinciden en que Mangione fue condenado a unos 35 años de prisión en el caso federal.",
+   "izq": "Recoge las palabras de Mangione en la audiencia sobre la idea de ser un héroe.",
+   "der": "Destaca la advertencia de la jueza de que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo.",
+   "co": "Mangione ha sido condenado a unos 35 años de prisión en el caso federal por el asesinato de Thompson.",
    "o": [
     "eldiario",
     "elpais",
@@ -56,7 +149,6 @@
     "elconfidencial",
     "elespanol",
     "elmundo",
-    "theobjective",
     "europapress"
    ],
    "links": {
@@ -67,218 +159,25 @@
     "elmundo": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
     "lavanguardia": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html",
-    "20minutos": "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-18/luigi-mangione-condenado-carcel-asesinar-ceo-unitedhealthcare/"
+    "20minutos": "https://www.20minutos.es/internacional/luigi-mangione-condenado-anos-prision-matar-ejecutivo-unitedhealthcare_7075587_0.html"
    },
-   "ts": 1797629898
-  },
-  {
-   "id": "h0b48f8baca",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Renfe confirma el robo de datos personales de clientes tras un ciberataque",
-   "l": "Renfe ha confirmado que sufrió un ciberataque el viernes 11 de diciembre y que se robaron datos personales de sus clientes. La empresa lo detectó el lunes 14.",
-   "x": "Según los medios, la información comprometida incluye direcciones de correo electrónico y números de teléfono de usuarios registrados en Renfe Viajeros. La Vanguardia indica que no consta que se hayan visto afectados datos de tarjetas bancarias ni documentos de identidad. Libertad Digital señala que es el segundo ciberataque que sufre la compañía en pocos meses. El Español relaciona el caso con una ola de incidentes que también ha afectado a Grifols y a entes administrativos.",
-   "e": [
-    "Ataque el viernes 11 de diciembre",
-    "Detectado el lunes 14",
-    "Afectados: correos y teléfonos de clientes",
-    "No consta robo de datos bancarios"
-   ],
-   "izq": "",
-   "der": "Libertad Digital recuerda que es el segundo ciberataque sufrido por Renfe en pocos meses.",
-   "co": "Todos coinciden en que Renfe sufrió un ciberataque y que se robaron datos personales de clientes.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elespanol",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
-    "eldiario": "https://www.eldiario.es/economia/renfe-sufre-ciberataque-roban-datos-personales-clientes_1_13747644.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html",
-    "theobjective": "https://theobjective.com/economia/transporte/2026-12-18/renfe-ciberataque-robo-datos-usuarios/",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-18/renfe-sufre-un-segundo-ciberataque-y-confirma-el-robo-de-datos-de-usuarios-7507582/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elespanol": "https://www.elespanol.com/invertia/empresas/20261219/renfe-proxima-victima-hackeo-abierto-brechas-seguridad-importantes/1003744499977_0.html"
-   },
-   "ts": 1797652800
-  },
-  {
-   "id": "h746107dbce",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Muere la actriz canadiense Geneviève Bujold a los 84 años",
-   "l": "Muere a los 84 años la actriz canadiense Geneviève Bujold, nominada al Oscar por Ana de los mil días. Su carrera duró cinco décadas.",
-   "x": "El País recuerda que alcanzó reconocimiento internacional con su interpretación de Ana Bolena. Trabajó con cineastas como Alain Resnais y Brian De Palma. Su carrera se extendió durante cinco décadas.",
-   "e": [
-    "Nominada al Oscar por Ana de los mil días",
-    "Interpretó a Ana Bolena",
-    "Cinco décadas de carrera",
-    "Trabajó con Alain Resnais y Brian De Palma"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "La noticia informa de la muerte de la actriz a los 84 años.",
-   "o": [
-    "elpais"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/cultura/cine/2026-12-18/muere-genevieve-bujold-actriz-nominada-al-oscar-por-ana-de-los-mil-dias-a-los-84-anos.html"
-   },
-   "ts": 1797621121
-  },
-  {
-   "id": "h174e78c0db",
-   "c": "Política",
-   "min": 2,
-   "t": "El PSOE y el PP reciben del Gobierno 28 documentos con 2.200 páginas para el traspaso de poderes",
-   "l": "El Gobierno en funciones ha remitido a PP y Vox 28 documentos con 2.200 páginas, con los que dice responder a sus peticiones para el traspaso de poderes. Deja fuera los informes del CNI.",
-   "x": "El equipo de Feijóo había planteado 93 solicitudes de información. Según los textos, los documentos incluyen datos sobre el marco financiero europeo, los acuerdos sobre Gibraltar y Ceuta y los Presupuestos. The Objective y El Español señalan que los informes del CNI quedan excluidos. Libertad Digital asegura que el Gobierno bloquea informes sobre las cuentas.",
-   "e": [
-    "28 documentos y 2.200 páginas",
-    "Enviados a PP y Vox",
-    "Excluidos los informes del CNI",
-    "El equipo de Feijóo planteó 93 solicitudes"
-   ],
-   "izq": "",
-   "der": "El Español, The Objective y Libertad Digital subrayan que el Gobierno deja fuera los informes del CNI y bloquea datos sobre las cuentas.",
-   "co": "Todos coinciden en que el Gobierno remitió 28 documentos con 2.200 páginas a PP y Vox.",
-   "o": [
-    "elpais",
-    "elespanol",
-    "theobjective",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-18/gobierno-remite-28-documentos-ppy-vox/",
-    "elpais": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-18/el-gobierno-en-funciones-remite-2-200-paginas-a-pp-y-vox-sobre-el-traspaso-de-poderes-pero-bloquea-los-informes-del-cni-7507564/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797617671
-  },
-  {
-   "id": "h278a6e2b7d",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Trump anuncia nuevas sanciones contra Cuba y advierte de que algo pasará en dos años",
-   "l": "EEUU ha impuesto 11 sanciones al sector financiero cubano en medio de la tensión por una posible intervención en la isla. Trump advierte de que algo sucederá en menos de dos años.",
-   "x": "Las medidas citan una orden ejecutiva de Trump contra los responsables de la represión en Cuba. The Objective recoge que el secretario de Estado Marco Rubio anunció sanciones contra cinco personas y once entidades. El País indica que el gobierno confirmó a EL PAÍS sus planes migratorios en Texas. Trump también aventuró una posible reunión con Kim Jong-un en 2027.",
-   "e": [
-    "11 sanciones al sector financiero cubano",
-    "Sanciones contra cinco personas y once entidades",
-    "Trump habla de un plazo de menos de dos años",
-    "Orden ejecutiva contra responsables de la represión"
-   ],
-   "izq": "",
-   "der": "The Objective destaca las palabras de Trump sobre algo dramático que ocurrirá en Cuba.",
-   "co": "Todos coinciden en que EEUU ha impuesto nuevas sanciones contra Cuba y que Trump ha hecho declaraciones sobre la isla.",
-   "o": [
-    "elpais",
-    "theobjective"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/internacional/2026-12-18/eeuu-sanciones-sector-financiero-industrial-energetico-cuba/",
-    "elpais": "https://elpais.com/us/2026-12-18/ee-uu-golpea-al-sector-financiero-cubano-con-11-sanciones-en-medio-de-la-tension-por-una-posible-intervencion-en-la-isla.html"
-   },
-   "ts": 1797639175
-  },
-  {
-   "id": "h1093c9a0b1",
-   "c": "Economía",
-   "min": 2,
-   "t": "El Banco de España revisa al alza el déficit y prevé que el paro se estanque en el 10%",
-   "l": "El Banco de España prevé una desinflación más rápida en 2027, pero teme que el paro se quede en el 10%. El Mundo advierte de que la revisión del déficit público puede abocar a España a un expediente de Bruselas.",
-   "x": "El Confidencial explica que la entidad mantiene su previsión de desaceleración de la economía por un frenazo del consumo privado. La creación de empleo caerá desde el 2%, lo que dificultará el ajuste del paro. El Mundo indica que el Banco de España revisó tres veces al alza su estimación de déficit. El Español asocia una factura oculta de 3.300 millones con los decretos del Gobierno.",
-   "e": [
-    "Desinflación más rápida en 2027",
-    "Paro que podría estancarse en el 10%",
-    "Creación de empleo que caería desde el 2%",
-    "Déficit revisado al alza tres veces"
-   ],
-   "izq": "",
-   "der": "El Mundo y El Español ponen el foco en el descontrol del gasto y el déficit del Gobierno.",
-   "co": "Todos coinciden en que el Banco de España prevé un desempleo elevado y una desaceleración de la economía.",
-   "o": [
-    "elconfidencial",
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-18/banco-espana-desinflacion-mas-rapida-teme-paro-estanque-10_4487363/",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261219/banco-espana-aflora-factura-oculta-ultimos-decretos-sanchez-dejan-feijoo/1003744500434_0.html"
-   },
-   "ts": 1797652800
-  },
-  {
-   "id": "h54d07412fa",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Anthropic ofrece 100 millones de dólares para verificar hallazgos genéticos de su IA Claude",
-   "l": "Anthropic ha anunciado que su IA Claude ha generado cientos de posibles hallazgos en biología a partir de datos genómicos públicos. Ofrece 100 millones de dólares en subvenciones para verificarlos.",
-   "x": "Según ABC, la compañía con sede en San Francisco busca investigadores que demuestren o refuten los hallazgos. Los datos proceden de genómica y de estructura de proteínas de acceso público.",
-   "e": [
-    "Cientos de posibles hallazgos en biología",
-    "100 millones de dólares en subvenciones",
-    "Datos genómicos y de proteínas públicos"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Anthropic ofrece 100 millones de dólares para que investigadores verifiquen hallazgos de Claude.",
-   "o": [
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/ciencia/anthropic-ofrece-cien-millones-dolares-investigar-cientos-20261219011019-nt.html"
-   },
-   "ts": 1797639071
-  },
-  {
-   "id": "ha1717f9806",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "Detenida una tercera parte del caso Nemiña con quince arrestos en la segunda fase",
-   "l": "La segunda fase de la Operación Nemiña ha dejado otros quince detenidos. Conecta a Sito Miñanco con el hijastro de Oubiña, que queda en libertad sin cargos.",
-   "x": "El Confidencial relaciona el narcoyate en Baleares con el capo de Cambados. 20minutos repasa a los grandes capos del contrabando y narco gallego, desde el tabaco hasta la cocaína. Ambos medios sitúan la operación en el marco del crecimiento de los imperios del narcotráfico en Galicia.",
-   "e": [
-    "Quince detenidos en la segunda fase",
-    "Operación que cazó a Sito Miñanco",
-    "Hijastro de Oubiña en libertad sin cargos"
-   ],
-   "izq": "",
-   "der": "El Confidencial centra la información en el vínculo entre Miñanco y la familia de Oubiña.",
-   "co": "Ambos medios informan de la operación contra el narcotráfico gallego y de los nuevos detenidos.",
-   "o": [
-    "20minutos",
-    "elconfidencial"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/galicia/otros-grandes-capos-contrabando-narcotrafico-gallego_7075465_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/galicia/2026-12-19/operacion-nemina-ii-fase-sito-minanco-hijastro-oubina_4487133/"
-   },
-   "ts": 1797652800
+   "ts": 1797629838
   },
   {
    "id": "h4c14e47ce1",
    "c": "Internacional",
-   "min": 2,
-   "t": "El Reino Unido debate abolir la Cámara de los Lores y crear un Senado de las Naciones",
-   "l": "El primer ministro británico, Burnham, propone convertir la Cámara de los Lores en un Senado elegido por voto popular. La propuesta ha generado críticas de políticos y de la Casa Real.",
-   "x": "El Confidencial explica que la Cámara Alta de 700 años de antigüedad se convertiría en un Senado de las Naciones y las Regiones. El Mundo recoge que el rey Carlos III pide explicaciones al primer ministro sobre cuestiones concretas de la reforma. El Español recoge el veto británico en la ONU a Lana Nusseibeh.",
+   "min": 1,
+   "t": "El Gobierno británico propone sustituir la Cámara de los Lores por un senado elegido por voto popular",
+   "l": "El primer ministro británico, Burnham, propone convertir la Cámara de los Lores en un Senado de las Naciones y las Regiones elegido por voto popular. La Casa Real pide explicaciones.",
+   "x": "La Cámara Alta tiene unos 700 años de antigüedad. La propuesta ha generado críticas de políticos, nobles y cargos neutrales, según El Confidencial. El Mundo recoge que el rey Carlos III pide al primer ministro explicaciones concretas sobre la reforma de la Constitución no escrita. El Español vincula la propuesta con el veto británico en la ONU.",
    "e": [
-    "Cámara de los Lores de 700 años",
+    "Cámara de los Lores con unos 700 años de historia",
     "Propuesta de un Senado elegido por voto popular",
-    "Carlos III pide explicaciones"
+    "Carlos III pide explicaciones al Gobierno"
    ],
    "izq": "",
-   "der": "El Mundo y El Confidencial destacan la inquietud de la Corona y de los nobles ante la reforma.",
-   "co": "Todos coinciden en que Burnham quiere reformar la Cámara de los Lores y que la propuesta genera críticas.",
+   "der": "El Mundo y El Confidencial destacan la tensión entre Buckingham y Downing Street y las críticas a la propuesta.",
+   "co": "El primer ministro Burnham propone reemplazar la Cámara de los Lores por un Senado elegido, lo que provoca críticas desde la Casa Real.",
    "o": [
     "elconfidencial",
     "elespanol",
@@ -292,54 +191,218 @@
    "ts": 1797652800
   },
   {
-   "id": "h00cf22d3bc",
-   "c": "Política",
-   "min": 2,
-   "t": "Puigdemont regresa al Ayuntamiento de Girona nueve años después de su huida",
-   "l": "Carles Puigdemont ha sido recibido en el Ayuntamiento de Girona, donde fue alcalde, tras nueve años en Bélgica. Desde el balcón ha dicho: no nos han doblegado.",
-   "x": "Europa Press indica que fue alcalde entre 2011 y 2016. La Vanguardia recoge que entre 1.800 y 2.000 personas se congregaron en la plaza del Vi. Libertad Digital informa de que recibió la insignia de oro en un pleno extraordinario. El Mundo añade que su vuelta busca rearmar el movimiento independentista.",
+   "id": "h6be9f7b4e5",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Reino Unido veta en la ONU a la candidata apoyada por Rusia y EEUU para suceder a Guterres",
+   "l": "Reino Unido ha vetado a Lana Nusseibeh en el Consejo de Seguridad de la ONU, su primer veto desde 1989. El Consejo aplaza la decisión sobre el líder para dos meses.",
+   "x": "El Español indica que el veto se debe al papel de Nusseibeh en la guerra de Sudán. El País explica que la guyanesa Catherine Pollard aparecía como favorita tras fracasar otro intento. La decisión se aplaza al lunes, según El País.",
    "e": [
-    "Nueve años de exilio en Bélgica",
-    "Alcalde de Girona entre 2011 y 2016",
-    "Entre 1.800 y 2.000 personas en la plaza del Vi",
-    "Recibe la insignia de oro"
+    "Primer veto británico en la ONU desde 1989",
+    "Candidata vetada: Lana Nusseibeh",
+    "Decisión aplazada al lunes"
    ],
    "izq": "",
-   "der": "Libertad Digital y El Mundo destacan la reivindicación del procés y el objetivo de desgastar al Gobierno.",
-   "co": "Todos coinciden en que Puigdemont fue recibido en el Ayuntamiento de Girona tras nueve años fuera.",
+   "der": "",
+   "co": "La ONU no ha logrado elegir a un nuevo líder para sustituir a Guterres y la decisión se aplaza.",
+   "o": [
+    "elpais",
+    "elespanol"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/internacional/2026-12-18/la-onu-baraja-un-lider-para-dos-meses-tras-fracasar-otro-intento-de-atajar-la-crisis.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/reino-unido-da-golpe-mesa-onu-vetando-candidata-apoyada-rusia-eeuu-suceder-guterres/1003744500222_0.html"
+   },
+   "ts": 1797652800
+  },
+  {
+   "id": "h1093c9a0b1",
+   "c": "Economía",
+   "min": 2,
+   "t": "El Banco de España revisa al alza el déficit y prevé una desinflación más rápida en 2027",
+   "l": "El Banco de España anticipa una desinflación más rápida en 2027, pero teme que el paro se estanque en el 10%. También revisa al alza tres veces su estimación de déficit público.",
+   "x": "La entidad mantiene su previsión de desaceleración de la economía por un frenazo del consumo privado. La creación de empleo caerá desde el 2%, según El Confidencial. El Mundo advierte de que la AIReF proyecta un incumplimiento de la regla de gasto en 2027, lo que podría abrir un expediente de Bruselas.",
+   "e": [
+    "Paro previsto en torno al 10%",
+    "Creación de empleo: caída desde el 2%",
+    "Estimación de déficit revisada al alza tres veces"
+   ],
+   "izq": "",
+   "der": "El Mundo habla de descontrol del gasto del Gobierno y de expediente de Bruselas.",
+   "co": "El Banco de España prevé una desaceleración de la economía y advierte de problemas para el ajuste del paro y del gasto público.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "elmundo"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-18/banco-espana-desinflacion-mas-rapida-teme-paro-estanque-10_4487363/",
+    "elmundo": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261219/banco-espana-aflora-factura-oculta-ultimos-decretos-sanchez-dejan-feijoo/1003744500434_0.html"
+   },
+   "ts": 1797652800
+  },
+  {
+   "id": "h4d3287686a",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Óscar Freire queda en prisión provisional sin fianza tras la denuncia por agresión",
+   "l": "Un juez de Torrelavega ha ordenado la prisión provisional sin fianza para Óscar Freire por presunta agresión a su mujer y a otro hombre. Están en proceso de divorcio.",
+   "x": "Freire fue detenido el jueves de madrugada. La acusación particular contempla un posible delito de tentativa de homicidio, según MARCA. El exciclista asegura que fue retenido contra su voluntad. La alcaldesa de Santander ha defendido separar lo personal de lo deportivo.",
+   "e": [
+    "Prisión provisional sin fianza",
+    "Detenido el jueves de madrugada",
+    "Juez del Tribunal de Instancia de Torrelavega"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Óscar Freire ha quedado en prisión sin fianza por la agresión denunciada a su mujer y a otro hombre.",
+   "o": [
+    "eldiario",
+    "europapress",
+    "marca"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/cantabria/noticia-prision-oscar-freire-ser-detenido-agredir-mujer-otro-hombre-20261218133839.html",
+    "eldiario": "https://www.eldiario.es/cantabria/alcaldesa-santander-oscar-freire-debe-separar-conseguido-terreno-deportivo-personal_1_13746917.html",
+    "marca": "https://www.marca.com/ciclismo/2026/12/18/ultimas-claves-caso-oscar-freire-version-juez-amenazas-tratamiento-psiquiatrico.html"
+   },
+   "ts": 1797619543
+  },
+  {
+   "id": "h0b48f8baca",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Renfe confirma el robo de datos personales de clientes en un ciberataque",
+   "l": "Renfe confirma un ciberataque que se produjo el viernes 11 de diciembre y que no detectó hasta el lunes 14. Se han robado correos electrónicos y números de teléfono de clientes.",
+   "x": "La Vanguardia indica que no consta que se hayan visto afectados datos de tarjetas bancarias ni números de documento de identidad. Libertad Digital informa de que es el segundo ciberataque que sufre la compañía en pocos meses. El Español relaciona el caso con una ola de incidentes en empresas y administraciones.",
+   "e": [
+    "Ataque detectado el lunes 14 de diciembre",
+    "Datos robados: correos y teléfonos",
+    "Sin datos bancarios según la compañía"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Renfe ha sufrido un ciberataque que ha expuesto datos personales de sus clientes.",
    "o": [
     "eldiario",
     "lavanguardia",
-    "elmundo",
-    "theobjective",
-    "libertaddigital",
-    "europapress"
+    "libertaddigital"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/catalunya/noticia-puigdemont-vuelve-ayuntamiento-girona-anos-despues-no-nos-doblegado-20261218202423.html",
-    "theobjective": "https://theobjective.com/espana/cataluna/2026-12-18/puigdemont-emociona-gerona-vuelto-a-casa/",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261218/11712387/carles-puigdemont-emociona-regreso-girona.html",
-    "libertaddigital": "https://www.libertaddigital.com/cataluna/2026-12-18/puigdemont-regresa-al-ayuntamiento-de-gerona-tras-nueve-anos-y-proclama-no-nos-han-doblegado-7507600/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/catalunya/puigdemont-lagrimas-regreso-girona-dia-especial-dificil-olvidar_1_13747890.html",
-    "elmundo": "https://www.elmundo.es/cataluna/2026/12/19/6b257b7421efa04b4f8b45ee.html"
+    "eldiario": "https://www.eldiario.es/economia/renfe-sufre-ciberataque-roban-datos-personales-clientes_1_13747644.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html",
+    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-18/renfe-sufre-un-segundo-ciberataque-y-confirma-el-robo-de-datos-de-usuarios-7507582/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797642453
+   "ts": 1797623369
+  },
+  {
+   "id": "h28c75bebf9",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Muere Pasqual Maragall y su fundación y varios medios recuerdan su legado",
+   "l": "La Fundación Pasqual Maragall ha despedido al expresidente de la Generalitat, que ha muerto. La entidad destaca su impulso a la investigación del alzhéimer en España.",
+   "x": "Sus tres hijos, Cristina, Airy y Guillem, han permanecido a su lado hasta el final, según El Español. La Vanguardia recuerda la idea de ciudad que empezó a formarse en su juventud. Libertad Digital critica la gestión posterior de la actualidad catalana y señala cuatro días de luto oficial.",
+   "e": [
+    "Cuatro días de luto oficial",
+    "Destacado impulso a la investigación del alzhéimer",
+    "Tres hijos a su lado hasta la muerte"
+   ],
+   "izq": "",
+   "der": "Libertad Digital critica la degradación de la política catalana tras el luto oficial.",
+   "co": "Pasqual Maragall ha muerto y su fundación destaca su papel en la investigación del alzhéimer.",
+   "o": [
+    "elespanol",
+    "libertaddigital"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-18/editorial-la-degradacion-institucional-llega-a-maximos-en-cataluna-7507566/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elespanol": "https://www.elespanol.com/corazon/famosos/20261219/emotiva-despedida-fundacion-pasqual-maragall-nunca-quisiste-considerado-enfermo-cataluna/1003744499610_0.html"
+   },
+   "ts": 1797640800
+  },
+  {
+   "id": "h250c5811e6",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Ponen en duda el canibalismo de los neandertales con un nuevo análisis de marcas en hueso",
+   "l": "Un nuevo análisis pone en duda la condena de canibalismo contra los neandertales. Las estrías sobre hueso no se habían comparado con el rigor forense que exigía el caso.",
+   "x": "Durante décadas, el hallazgo de restos humanos con marcas de corte o fracturas en yacimientos paleolíticos se interpretó como canibalismo. ABC explica que esa interpretación pudo haberse dictado demasiado pronto. El texto no detalla más estudios ni nuevas pruebas.",
+   "e": [
+    "Cuestiona la interpretación de marcas en hueso como canibalismo",
+    "Se basa en comparaciones con rigor forense"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "abc"
+   ],
+   "links": {
+    "abc": "https://www.abc.es/ciencia/ponen-duda-canibalismo-neandertales-20261219013019-nt.html"
+   },
+   "ts": 1797640364
+  },
+  {
+   "id": "h746107dbce",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Muere la actriz canadiense Geneviève Bujold, nominada al Oscar por Ana de los mil días",
+   "l": "Muere a los 84 años Geneviève Bujold, nominada al Oscar por Ana de los mil días. Alcanzó el reconocimiento internacional con su papel de Ana Bolena.",
+   "x": "Desarrolló una carrera de cinco décadas junto a cineastas como Alain Resnais o Brian De Palma. El País recuerda su trayectoria desde Canadá. El texto no indica causa de la muerte.",
+   "e": [
+    "Edad: 84 años",
+    "Nominada al Oscar por Ana de los mil días",
+    "Carrera de cinco décadas"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "elpais"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/cultura/cine/2026-12-18/muere-genevieve-bujold-actriz-nominada-al-oscar-por-ana-de-los-mil-dias-a-los-84-anos.html"
+   },
+   "ts": 1797621121
+  },
+  {
+   "id": "h307d8de74a",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Una nueva guerra en el streaming enfrenta a ElXokas e Ibai Llanos en redes",
+   "l": "Dos de los streamers más relevantes de España se enfrentan públicamente y el choque se extiende por las redes. Libertad Digital recoge el enfrentamiento.",
+   "x": "El texto no detalla el origen del enfrentamiento ni sus declaraciones concretas. Los dos creadores son de los más seguidos del país, según el artículo.",
+   "e": [
+    "Enfrentamiento público entre ElXokas e Ibai Llanos",
+    "Impacto en redes sociales"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "libertaddigital"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-18/guerra-abierta-en-el-mundo-del-streaming-el-intenso-enfrentamiento-entre-elxokas-e-ibai-llanos-que-enciende-las-redes-7507573/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797618523
   },
   {
    "id": "h1e8db833e6",
    "c": "Deportes",
    "min": 1,
-   "t": "Un jugador del Barça cae ante la Virtus y acumula siete derrotas seguidas en Europa",
-   "l": "El Barça cae ante la Virtus por 97-106 y encadena su séptima derrota consecutiva en la Euroliga. Es la peor marca de su historia en la competición.",
-   "x": "MARCA recoge las palabras de Sekulic, que asegura que el equipo lo logrará. AS señala la pitada y la pañolada del Palau. La Vanguardia habla de un equipo a la deriva. El País subraya que la racha es la peor de la historia del club en la competición.",
+   "t": "El Barça cae ante la Virtus y acumula siete derrotas seguidas en la Euroliga",
+   "l": "El Barça ha perdido ante la Virtus por 97-106 y encadena siete derrotas seguidas en la Euroliga. Es la peor racha europea de su historia.",
+   "x": "El equipo de Sekulic sufrió la derrota en el Palau, donde la afición mostró su enfado con pitos y pañolada. El entrenador, según MARCA, dice que lograrán salir adelante y que no han olvidado cómo jugar. La Vanguardia habla de un equipo a la deriva.",
    "e": [
-    "Derrota por 97-106 ante la Virtus",
+    "Resultado: Barça 97-106 Virtus",
     "Séptima derrota consecutiva en la Euroliga",
-    "Peor marca de la historia del club en la competición"
+    "Peor marca de su historia en la competición"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que el Barça encadena siete derrotas seguidas en la Euroliga.",
+   "co": "El Barça ha perdido ante la Virtus y acumula su séptima derrota seguida en la Euroliga.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -352,23 +415,50 @@
     "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/18/barca-frena-caida-encadena-peor-racha-europea-historia.html",
     "elpais": "https://elpais.com/deportes/baloncesto/2026-12-18/siete-derrotas-seguidas-en-europa-este-barca-es-un-descalabro.html"
    },
-   "ts": 1797634227
+   "ts": 1797632663
+  },
+  {
+   "id": "h02bfe7da64",
+   "c": "Deportes",
+   "min": 2,
+   "t": "Endrick y el Real Madrid: Mourinho, el Milan y la continuidad del brasileño",
+   "l": "El Real Madrid da prioridad a la continuidad de Endrick por delante de ofertas como la del Milan. El representante de Endrick y Vinicius ha propuesto una salida a la Roma.",
+   "x": "El Mundo cuenta que el agente Fred Pena propuso la salida de Endrick a la Roma y recomendó a Vinicius no renovar. AS informa de que el Milan no entrará en guerra con el Madrid por el jugador. MARCA señala que el club prioriza mantenerlo y que hubo un gesto de reconciliación entre Mourinho y Endrick en la comida de Navidad.",
+   "e": [
+    "El Madrid prioriza la continuidad de Endrick",
+    "El Milan no confrontará con el Madrid",
+    "Gesto de Mourinho y Endrick en la comida de Navidad"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "El Real Madrid mantiene a Endrick y el Milan no confrontará con el club por el jugador.",
+   "o": [
+    "elmundo",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "as": "https://as.com/futbol/primera/abrazo-bajo-la-tormenta-f202612-n/",
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-mejor-dinero.html",
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html"
+   },
+   "ts": 1797643819
   },
   {
    "id": "h13f7620ec6",
    "c": "Deportes",
    "min": 1,
-   "t": "Cancelo recibe dos partidos de sanción en la Copa del Rey tras su expulsión ante el Zaragoza",
-   "l": "El jugador portugués del Barça no podrá jugar los octavos ni unos hipotéticos cuartos de la Copa del Rey. Fue expulsado ante el Zaragoza por hacer el gesto de las gafas hacia el árbitro.",
-   "x": "MARCA indica que la expulsión llegó en el minuto 66. La Vanguardia recuerda que la sanción afecta a los octavos y a unos posibles cuartos. Ambas informaciones coinciden en el castigo.",
+   "t": "La Fiscalía pide sanción de dos partidos para Cancelo tras su expulsión ante el Zaragoza",
+   "l": "João Cancelo ha sido sancionado con dos partidos de suspensión en la Copa por su expulsión ante el Zaragoza. No podrá jugar los octavos ni unos hipotéticos cuartos.",
+   "x": "Fue expulsado en el minuto 66 por realizar el gesto de las gafas hacia el árbitro, según MARCA. La Vanguardia recoge que el portugués no podrá jugar los octavos ni unos hipotéticos cuartos de la competición.",
    "e": [
-    "Dos partidos de sanción",
-    "Expulsión en el minuto 66",
-    "Se pierde octavos y unos posibles cuartos de Copa"
+    "Sanción de dos partidos en la Copa",
+    "Expulsión en el minuto 66 ante el Zaragoza",
+    "Se pierde octavos y unos hipotéticos cuartos"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en que Cancelo recibe dos partidos de sanción tras su expulsión ante el Zaragoza.",
+   "co": "João Cancelo ha sido sancionado con dos partidos de suspensión en la Copa tras su expulsión ante el Zaragoza.",
    "o": [
     "lavanguardia",
     "marca"
@@ -378,36 +468,6 @@
     "marca": "https://www.marca.com/futbol/barcelona/2026/12/18/dos-partidos-suspension-joan-cancelo.html"
    },
    "ts": 1797621760
-  },
-  {
-   "id": "h02bfe7da64",
-   "c": "Deportes",
-   "min": 2,
-   "t": "Endrick pide salir en enero y pone al Real Madrid ante una decisión sobre su futuro",
-   "l": "La petición pública de Endrick de salir en enero obliga al Real Madrid a decidir entre vender o mantener su planificación. MARCA señala que el club da prioridad a su continuidad.",
-   "x": "El País explica que el brasileño está a disgusto y que el club tendría que decidir entre hacer caja y mantener la planificación. El Mundo recoge que su agente, Fred Pena, propuso una salida a la Roma. AS informa de que el Milan no confrontará con el Madrid por el caso.",
-   "e": [
-    "Endrick pide salir en enero",
-    "Real Madrid prioriza su continuidad según MARCA",
-    "El Milan no confrontará con el Madrid",
-    "Agente Fred Pena propuso salida a la Roma"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el futuro de Endrick genera tensión en el Real Madrid.",
-   "o": [
-    "elpais",
-    "elmundo",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-mejor-dinero.html",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-18/el-ordago-de-endrick-compromete-al-real-madrid.html",
-    "as": "https://as.com/futbol/internacional/el-milan-no-ira-a-la-guerra-con-el-madrid-por-endrick-f202612-n/",
-    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html"
-   },
-   "ts": 1797643819
   }
  ]
 }
