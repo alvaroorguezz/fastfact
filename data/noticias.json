@@ -1,51 +1,22 @@
 {
- "actualizado": "2026-12-19T10:38:23+00:00",
+ "actualizado": "2026-12-19T10:53:18+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
-  {
-   "id": "h0dd5df4bae",
-   "c": "Política",
-   "min": 2,
-   "t": "La Fiscalía Europea investiga a Vox por posible desvío de fondos y la UDEF registra su sede",
-   "l": "La UDEF ha registrado la sede nacional de Vox en una investigación de la Fiscalía Europea por presunto fraude al presupuesto de la UE. Vox responsabiliza al Gobierno en funciones.",
-   "x": "La investigación analiza cómo se contrataron los equipos de asesores de los eurodiputados de Vox en Bruselas, según infoLibre. El Mundo sitúa el foco en un cargo de la Oficina Técnica del partido, Alfonso Carreto, cuya contratación se estudia. ABC señala que el procedimiento puede mantener a Vox bajo el foco al menos tres meses. Los textos citan delitos de fraude contra el presupuesto europeo, malversación y falsedad documental.",
-   "e": [
-    "El registro se produjo este jueves 17 de diciembre.",
-    "La investigación la lleva la Fiscalía Europea contra el Fraude (EPPO).",
-    "Se investigan presuntos delitos de fraude, malversación y falsedad documental.",
-    "Alfonso Carreto es diputado electo por Cádiz."
-   ],
-   "izq": "infoLibre destaca el coste de más de 30.000 euros mensuales por diputado y el sistema opaco de los equipos parlamentarios.",
-   "der": "El Mundo y ABC se centran en el cargo implicado y en la duración previsible de la investigación.",
-   "co": "Todos coinciden en que la Fiscalía Europea investiga el uso de fondos de la UE por parte de Vox.",
-   "o": [
-    "infolibre",
-    "elmundo",
-    "abc"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/politica/vox-convierte-sanchez-escudo-sospechas-corrupcion-feijoo-blinda-negociacion_1_2243004.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
-    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html"
-   },
-   "ts": 1797656467
-  },
   {
    "id": "h0eb43f1474",
    "c": "Internacional",
    "min": 2,
-   "t": "Trump amenaza a Cuba y EEUU prepara una posible operación militar, según CNN",
-   "l": "Trump asegura que algo \"muy dramático\" ocurrirá en menos de dos años en Cuba. La CNN informa de que el Pentágono prepara una posible operación militar.",
-   "x": "Según la CNN, citada por varios medios, Washington organiza a su ejército para una posible operación contra la isla, con fuentes oficiales en activo. Trump dijo que todavía no contempla una acción militar, aunque en un futuro no muy lejano algo ocurrirá. Los medios recuerdan la operación del año pasado en Venezuela. Los objetivos y el calendario de la operación no están claros según la propia cadena.",
+   "t": "EEUU prepara una posible operación militar contra Cuba, según CNN",
+   "l": "La CNN informa de que el ejército estadounidense se organiza a alto nivel para una posible operación en Cuba. Trump asegura que algo \"muy trascendental\" ocurrirá antes de dos años.",
+   "x": "Según la CNN, citando a funcionarios en activo, la cúpula militar prepara los preparativos de una acción sin objetivos ni cronograma claros. Trump, por su parte, ha dicho que todavía no contempla una acción militar, pero que \"en un futuro no muy lejano\" algo ocurrirá, y ha afirmado que el Gobierno cubano \"no tendrá más remedio que caer\". Los medios vinculan la presión sobre La Habana con la operación militar del año pasado en Venezuela.",
    "e": [
-    "Trump habla de que el Gobierno cubano \"no tendrá más remedio que caer\".",
-    "La CNN cita a tres funcionarios en activo y un exfuncionario.",
-    "Trump no descarta algo \"en menos de dos años\".",
-    "El plan se centra en fuerzas de operaciones especiales, según La Razón."
+    "Fuente: CNN, citando fuentes oficiales anónimas",
+    "Trump: algo ocurrirá en menos de dos años",
+    "Gobierno cubano liderado por Miguel Díaz-Canel"
    ],
-   "izq": "elDiario.es y El País se centran en la presión sobre La Habana y en las declaraciones de Trump.",
-   "der": "El Mundo y ABC subrayan los preparativos militares y la capacidad de las fuerzas armadas en el Caribe.",
-   "co": "Todos recogen que EEUU prepara una posible operación militar en Cuba según la CNN y que Trump no la descarta.",
+   "izq": "elDiario.es subraya las amenazas de Trump y el aumento de la presión sobre La Habana.",
+   "der": "El Mundo y ABC destacan la pérdida de potencia de fuego en el Caribe tras la operación en Venezuela.",
+   "co": "EEUU prepara una posible operación militar en Cuba y Trump insiste en sus amenazas.",
    "o": [
     "eldiario",
     "20minutos",
@@ -53,7 +24,6 @@
     "elespanol",
     "elmundo",
     "abc",
-    "larazon",
     "libertaddigital",
     "europapress"
    ],
@@ -65,92 +35,92 @@
     "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-19/trump-sobre-el-gobierno-de-diaz-canel-no-tendran-mas-remedio-que-caer-7507630/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
     "eldiario": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
-    "abc": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
-    "larazon": "https://www.larazon.es/internacional/prepara-posible-operacion-militar-cuba-segun-cnn_202612196b26526ea7447d0a78c5fc7c.html"
+    "abc": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html"
    },
-   "ts": 1797673582
+   "ts": 1797672381
   },
   {
-   "id": "h5be6ba073f",
+   "id": "h410d47a4ea",
    "c": "Sociedad",
    "min": 1,
-   "t": "La borrasca Diane deja alertas por viento, oleaje, lluvia y nieve en gran parte de España",
-   "l": "La borrasca Diane activa avisos en 15 comunidades autónomas, además de Ceuta y Melilla. Se esperan olas de más de 10 metros y nevadas en zonas de montaña.",
-   "x": "La Aemet avisa de nieve desde 1.000 metros en el norte y de aviso rojo por oleaje en cinco zonas del litoral cantábrico y gallego, según El Confidencial. En Madrid, las precipitaciones serán más intensas el sábado y la cota de nieve bajará hasta 1.300 metros en la sierra. Las previsiones apuntan a que la situación mejorará el lunes y que la Nochebuena y la Navidad tendrán tiempo estable. Asturias ha enviado un mensaje ES-Alert por el aviso rojo en su litoral.",
+   "t": "La borrasca Diane deja avisos por viento, oleaje y nieve en gran parte de España",
+   "l": "La borrasca Diane activa avisos en 15 comunidades y en Ceuta y Melilla por viento y oleaje. La Aemet prevé nevadas y olas de hasta 10 metros en el norte.",
+   "x": "La Aemet ha activado avisos rojos por oleaje en el litoral cantábrico y gallego y prevé nevadas de más de 20 centímetros en zonas de montaña. Según los medios, la situación empezará a mejorar el lunes y se espera una Nochebuena de tiempo estable. En Madrid, el paso de la borrasca dejará precipitaciones y viento intenso durante el fin de semana.",
    "e": [
-    "15 comunidades autónomas estarán en aviso el sábado.",
-    "Olas de hasta 10 metros y vientos de fuerza 8 en el litoral.",
-    "La cota de nieve bajará a 1.300 metros en la Sierra de Madrid.",
-    "La mejora está prevista para el lunes."
+    "Avisos en 15 comunidades autónomas, Ceuta y Melilla",
+    "Olas de hasta 10 metros en el norte",
+    "Nieve desde 1.000 metros en el norte",
+    "Mejora prevista el lunes"
    ],
-   "izq": "elDiario.es informa de olas de más de 10 metros, fuertes vientos y nevadas durante el fin de semana.",
+   "izq": "",
    "der": "",
-   "co": "Todos informan de avisos por viento, oleaje, lluvia y nieve del fin de semana, con mejora prevista el lunes.",
+   "co": "La borrasca Diane trae viento, lluvia, nieve y fuerte oleaje este fin de semana, con mejoría el lunes.",
    "o": [
     "eldiario",
+    "20minutos",
     "lavanguardia",
-    "elconfidencial",
-    "theobjective"
+    "elconfidencial"
    ],
    "links": {
     "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/borrasca-diane-azota-espana-semana-olas-10-metros-fuertes-vientos-nevadas-pm_1_13747094.html",
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/",
     "lavanguardia": "https://www.lavanguardia.com/vida/20261219/11712705/borrasca-diane-pone-alerta-toda-espana-viento-fuerte-oleaje.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/emergencias-asturias-aviso-rojo-asturias/"
+    "20minutos": "https://www.20minutos.es/nacional/borrasca-diane-llega-con-lluvias-nieve-fuertes-vientos-olas-10-metros_7075637_0.html"
    },
-   "ts": 1797676229
+   "ts": 1797676727
   },
   {
-   "id": "h788601cdf9",
+   "id": "h0ad0c3021d",
    "c": "Política",
-   "min": 1,
-   "t": "El PSOE de Puerto Real pide medidas contra Felipe González por votar en blanco",
-   "l": "La agrupación socialista de Puerto Real aprobó con el 91% de los votos pedir medidas disciplinarias contra el expresidente. La petición se traslada a Ferraz.",
-   "x": "La propuesta surge tras las declaraciones de González en las últimas elecciones generales, en las que anunció su voto en blanco, y de sus críticas al partido. La asamblea extraordinaria aprobó trasladar la petición a los órganos federales del PSOE. Según elDiario.es, el viejo PSOE deja solo a González y cierra filas con Sánchez para pedir el voto.",
+   "min": 2,
+   "t": "La UDEF registra la sede de Vox por una investigación de la Fiscalía Europea",
+   "l": "La Policía registra la sede nacional de Vox en el marco de una investigación por presunto fraude al presupuesto europeo. La Fiscalía Europea analiza la contratación de equipos parlamentarios en Bruselas.",
+   "x": "La UDEF ha registrado la sede de Vox el 17 de diciembre. La investigación parte de la Fiscalía Europea contra el Fraude, que estudia cómo se contrataron los servicios de asesoría de los equipos parlamentarios. Vox responsabiliza al Gobierno en funciones de la investigación. Según los medios, el procedimiento podría prolongarse al menos tres meses.",
    "e": [
-    "La propuesta obtuvo el 91% de los votos en asamblea extraordinaria.",
-    "La agrupación pertenece al PSOE de Puerto Real (Cádiz).",
-    "La petición se trasladará a los órganos federales del partido."
+    "Registro de la sede nacional de Vox por la UDEF",
+    "Investigación de la Fiscalía Europea por presunto fraude, malversación y falsedad documental",
+    "Más de 30.000 euros al mes por diputado en equipos de Bruselas"
    ],
-   "izq": "elDiario.es subraya que el viejo PSOE deja solo a Felipe González y que el partido cierra filas con Sánchez.",
-   "der": "",
-   "co": "Todos coinciden en que la agrupación pide estudiar un expediente a Felipe González por votar en blanco.",
+   "izq": "infoLibre subraya el sistema opaco de los equipos parlamentarios en Bruselas y la contratación de asesores.",
+   "der": "ABC y La Razón centran el foco en la investigación y en la defensa del diputado José María Sánchez.",
+   "co": "La Policía registró la sede de Vox por una investigación europea sobre fondos del Parlamento Europeo.",
    "o": [
-    "eldiario",
-    "libertaddigital"
+    "infolibre",
+    "elmundo",
+    "abc",
+    "larazon"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/andalucia/cadiz/militancia-psoe-puerto-real-pide-medidas-disciplinarias-felipe-gonzalez-votar-blanco-generales_1_13747892.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-19/los-socialistas-de-puerto-real-piden-a-ferraz-estudiar-un-expediente-a-felipe-gonzalez-por-su-voto-en-blanco-7507632/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "infolibre": "https://www.infolibre.es/politica/vox-convierte-sanchez-escudo-sospechas-corrupcion-feijoo-blinda-negociacion_1_2243004.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+    "larazon": "https://www.larazon.es/espana/jose-maria-sanchez-diputado-vox-facturas-retribuyen-que-valida-parlamento-europeo_202612196b256d48ca3ee244ee076a55.html"
    },
-   "ts": 1797668997
+   "ts": 1797677292
   },
   {
    "id": "h08e094a6c4",
    "c": "Mundo online",
    "min": 1,
    "t": "Renfe confirma el robo de datos de usuarios en un nuevo ciberataque",
-   "l": "Renfe ha sufrido un nuevo ciberataque que ha comprometido datos de usuarios registrados en su web. La compañía recomienda cambiar contraseñas y extremar la precaución.",
-   "x": "Según la comunicación enviada por Renfe a sus clientes, el ataque afecta a datos personales de usuarios de Renfe Viajeros, entre ellos correos electrónicos, teléfonos y contraseñas protegidas. El Español sitúa el caso dentro de una ola de incidentes de ciberseguridad que también ha afectado a Grifols. Los medios citan a consultoras que alertan de posibles oleadas de ciberestafas tras el robo masivo de datos.",
+   "l": "Renfe sufre un nuevo ciberataque que ha comprometido datos de usuarios registrados en su web. La compañía recomienda cambiar contraseñas y extremar la precaución ante posibles fraudes.",
+   "x": "Según la compañía, el ataque afectó a usuarios de la web Renfe Viajeros, con robo de correos electrónicos, teléfonos y contraseñas protegidas. Los medios apuntan a un aumento de ciberataques en España, algunos de ellos vinculados al uso de IA por parte de los hackers. Grifols ha sufrido también un incidente de ciberseguridad.",
    "e": [
-    "Se han comprometido correos, teléfonos y contraseñas protegidas.",
-    "Renfe recomienda cambiar las contraseñas.",
-    "Grifols ha sufrido también un ciberataque, según El Español.",
-    "Las consultoras alertan de posibles intentos de fraude."
+    "Robo de datos de usuarios de Renfe Viajeros",
+    "Comprometidos correos, teléfonos y contraseñas protegidas",
+    "Renfe recomienda cambiar contraseñas"
    ],
    "izq": "",
-   "der": "El Español vincula el caso a un contexto más amplio de brechas de seguridad en grandes corporaciones y entes administrativos.",
-   "co": "Todos informan de que Renfe ha sufrido un ciberataque con robo de datos de usuarios y recomiendan precaución.",
+   "der": "",
+   "co": "Renfe ha sufrido un nuevo ciberataque con robo de datos de usuarios y recomienda cambiar contraseñas.",
    "o": [
     "20minutos",
-    "lavanguardia",
     "elespanol",
     "europapress"
    ],
    "links": {
     "europapress": "https://www.europapress.es/economia/transportes-00343/noticia-renfe-sufre-nuevo-ciberataque-confirma-robo-datos-usuarios-20261219004925.html",
     "elespanol": "https://www.elespanol.com/invertia/empresas/20261219/renfe-proxima-victima-hackeo-abierto-brechas-seguridad-importantes/1003744499977_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261219/11712380/expertos-temen-oleada-ciberestafas-robo-masivo-datos.html",
     "20minutos": "https://www.20minutos.es/nacional/ciberataque-renfe-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075624_0.html"
    },
    "ts": 1797674578
@@ -159,18 +129,17 @@
    "id": "h1093c9a0b1",
    "c": "Economía",
    "min": 2,
-   "t": "El déficit público y el gasto del Gobierno en 2027 preocupan al Banco de España y la AIReF",
-   "l": "El Banco de España ha revisado al alza tres veces su estimación de déficit público en un año. La AIReF proyecta un incumplimiento amplio de la regla de gasto en 2027.",
-   "x": "El Mundo informa de que la AIReF prevé un incumplimiento amplio de la regla de gasto y de que la Comisión Europea podría abrir un expediente a España en 2027. El Español recoge que el Banco de España ha detectado una factura oculta de 3.300 millones que dejan los decretos sociales del anterior Gobierno, y que los cambios legislativos del nuevo Ejecutivo pueden modificar ese cálculo.",
+   "t": "El déficit público se desvía y la AIReF prevé incumplir la regla de gasto en 2027",
+   "l": "El Banco de España eleva tres veces su estimación de déficit público en un año. La AIReF prevé un incumplimiento amplio de la regla de gasto.",
+   "x": "El Banco de España ha revisado al alza tres veces su estimación de déficit para este año, mientras la AIReF proyecta un incumplimiento de la regla de gasto. Según El Español, el Banco de España ha detectado una factura oculta de 3.300 millones vinculada a decretos sociales del Gobierno, y la UE pide recortar 15.000 millones por exceso de gasto.",
    "e": [
-    "El Banco de España ha revisado tres veces al alza el déficit en un año.",
-    "La AIReF proyecta un incumplimiento de la regla de gasto.",
-    "El Español cifra una factura oculta de 3.300 millones.",
-    "Los decretos citados son los de vivienda, SMI, transporte y autónomos."
+    "Tres revisiones al alza del déficit en un año",
+    "AIReF proyecta incumplimiento de la regla de gasto",
+    "Factura oculta de 3.300 millones según el Banco de España"
    ],
    "izq": "",
-   "der": "El Mundo y El Español enfatizan el descontrol del gasto y el riesgo de expediente de Bruselas.",
-   "co": "Ambos medios coinciden en que el Banco de España alerta de un déficit superior al previsto y de un gasto difícil de controlar.",
+   "der": "El Mundo y El Español destacan el descontrol del gasto del Gobierno y el riesgo de expediente de Bruselas.",
+   "co": "El Banco de España y la AIReF alertan de desvíos del gasto público y del déficit.",
    "o": [
     "elespanol",
     "elmundo"
@@ -185,18 +154,17 @@
    "id": "h1d0560ae86",
    "c": "Internacional",
    "min": 1,
-   "t": "Un juez de EEUU reconoce la inmunidad soberana de Delcy Rodríguez y desestima una demanda",
-   "l": "Un tribunal estadounidense desestima una demanda por torturas contra Delcy Rodríguez al reconocer su inmunidad soberana. El caso se produce un día después de que Maduro pidiera la misma condición.",
-   "x": "La demanda fue presentada por tres ciudadanos estadounidenses que denunciaron haber sido secuestrados y mantenidos como rehenes durante casi dos años por el Gobierno de Maduro. Según La Vanguardia y Libertad Digital, el Gobierno estadounidense reconoce a Delcy Rodríguez como líder de Venezuela, lo que la protege frente a reclamaciones civiles. El País señala que Maduro había pedido la misma inmunidad para no ser juzgado en Nueva York.",
+   "t": "La Policía de la ONU y la juez Tardón: Delcy Rodríguez obtiene inmunidad en EEUU",
+   "l": "Un tribunal de EEUU reconoce la inmunidad soberana de Delcy Rodríguez y desestima las demandas por torturas. La decisión llega un día después de que Maduro pidiera esa misma condición.",
+   "x": "Las demandas fueron presentadas por tres ciudadanos estadounidenses que denunciaron haber sido secuestrados y mantenidos como rehenes casi dos años por el Gobierno de Maduro. El tribunal considera que el Gobierno de EEUU reconoce a Rodríguez como líder de Venezuela, lo que la protege frente a reclamaciones civiles.",
    "e": [
-    "La demanda la presentaron tres ciudadanos estadounidenses.",
-    "Denunciaban secuestro y retención durante casi dos años.",
-    "El tribunal está en Miami, según The Objective.",
-    "Maduro pidió la misma inmunidad un día antes."
+    "Tribunal federal de Miami desestima las demandas",
+    "Demandantes: tres ciudadanos estadounidenses",
+    "Maduro pidió la misma inmunidad un día antes"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que un tribunal de EEUU reconoce la inmunidad de Delcy Rodríguez y desestima la demanda.",
+   "co": "Un tribunal de EEUU reconoce la inmunidad de Delcy Rodríguez y desestima la demanda por torturas.",
    "o": [
     "elpais",
     "20minutos",
@@ -214,49 +182,45 @@
    "ts": 1797675132
   },
   {
-   "id": "h1605321477",
-   "c": "Política",
-   "min": 2,
-   "t": "La juez Tardón y la jefa de gabinete de Marlaska, en el centro del caso de Ceuta",
-   "l": "La juez Tardón proyectó vídeos de Ceuta durante la declaración de la número dos de Marlaska. Un juzgado pide valorar citar al ministro tras las declaraciones de Calvo.",
-   "x": "Según El Español, Tardón reprochó a Aina Calvo que, a diferencia de Defensa y Exteriores, no telefoneara al presidente de Ceuta tras sus llamadas. Libertad Digital señala que los vídeos desmontaban la versión de Calvo de que la crisis era gestionable. El Mundo recoge que Calvo afirmó que las decisiones se compartían con el ministro, por lo que Tardón deberá valorar citar a Marlaska.",
+   "id": "h00e9dd9b19",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Facua denuncia a una alcaldesa del PP por enganchar sus luces navideñas a la red pública",
+   "l": "Facua pide investigar si la alcaldesa pedánea de Gévora usó recursos públicos para iluminar su vivienda. La asociación sostiene que los hechos podrían constituir un delito.",
+   "x": "Según la asociación, la edil conectó las luces navideñas de su casa a una farola de la red pública. Facua pide determinar si la electricidad de su vivienda particular se pagó con recursos públicos y si los hechos pueden ser constitutivos de delito. La denuncia es presentada contra una alcaldesa del PP.",
    "e": [
-    "Aina Calvo es la número dos del Ministerio del Interior.",
-    "Tardón proyectó vídeos durante la declaración.",
-    "La juez deberá valorar citar al ministro Marlaska.",
-    "Calvo dijo que las decisiones se compartían."
+    "Denuncia de Facua contra una alcaldesa pedánea del PP",
+    "Presunto uso de la red pública para su vivienda",
+    "Piden investigar si hay delito"
    ],
    "izq": "",
-   "der": "El Español, El Mundo y Libertad Digital centran la información en las contradicciones de Calvo y en la posible citación de Marlaska.",
-   "co": "Todos coinciden en que la declaración de Aina Calvo sobre la crisis de Ceuta ha dejado dudas que la juez quiere valorar.",
+   "der": "",
+   "co": "Facua denuncia a una alcaldesa del PP por conectar las luces navideñas de su casa a la red pública.",
    "o": [
-    "elespanol",
-    "elmundo",
+    "20minutos",
     "libertaddigital"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html",
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261219/video-juez-mostro-marlaska-recordarle-alertas-vivas-ministro-no-minutos/1003744500685_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-19/la-juez-tardon-proyecto-los-videos-de-ceuta-cuando-la-no-2-de-marlaska-minimizaba-la-invasion-durante-su-declaracion-7507605/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "20minutos": "https://www.20minutos.es/extremadura/badajoz/facua-denuncia-una-alcaldesa-pp-por-presuntamente-enganchar-las-luces-navidad-su-casa-red-electrica-publica_7075623_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-19/denuncian-a-la-alcaldesa-pedanea-de-gevora-del-pp-por-conectar-las-luces-navidenas-de-su-casa-a-una-farola-7507642/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797658617
+   "ts": 1797674377
   },
   {
    "id": "h90d8ffa108",
    "c": "Política",
    "min": 2,
    "t": "Las hijas de Zapatero entregan al juez facturas y contratos de su actividad de marketing",
-   "l": "Las hijas del expresidente han presentado al juez 127 facturas y contratos. Una consultora les pagó 239.580 euros, mientras que otra empresa abonó 842.160 euros entre 2021 y 2026.",
-   "x": "Según elDiario.es, la consultora Análisis Relevante tenía una iguala de 3.000 euros mensuales con las hijas de Zapatero. El Mundo informa de que las facturas enviadas al juez suman 1.081.740 euros entre 2020 y 2026 y que las firmas habrían pagado comisiones por el rescate de Plus Ultra. Una de las hijas defiende ante el juez sus trabajos para las consultoras investigadas.",
+   "l": "Las hijas del expresidente Zapatero envían al juez 127 facturas y contratos para justificar su actividad. Una de ellas defiende sus trabajos para consultoras bajo sospecha.",
+   "x": "Según elDiario.es, la consultora Análisis Relevante pagó 239.580 euros a una de las hijas con una iguala de 3.000 euros mensuales, mientras que Inteligencia Prospectiva abonó 842.160 euros entre 2021 y 2026. El Mundo cifra en 1.081.740 euros las facturas enviadas al juez y señala que las empresas habrían pagado comisiones por el rescate de Plus Ultra.",
    "e": [
-    "Se entregaron 127 facturas y contratos al juez.",
-    "Análisis Relevante abonó 239.580 euros.",
-    "Inteligencia Prospectiva pagó 842.160 euros entre 2021 y 2026.",
-    "Las facturas enviadas suman 1.081.740 euros, según El Mundo."
+    "127 facturas y contratos entregados al juez",
+    "842.160 euros pagados por Inteligencia Prospectiva entre 2021 y 2026",
+    "Facturas por 1.081.740 euros según El Mundo"
    ],
-   "izq": "elDiario.es se centra en las cifras pagadas por cada consultora y en la defensa de una de las hijas.",
-   "der": "El Mundo destaca que los pagos se produjeron hasta días antes de la imputación del expresidente y las vincula al rescate de Plus Ultra.",
-   "co": "Ambos medios coinciden en que las hijas de Zapatero han entregado al juez facturas de sus trabajos para consultoras bajo sospecha.",
+   "izq": "elDiario.es informa de las cantidades pagadas por las consultoras y la defensa de una de las hijas ante el juez.",
+   "der": "El Mundo habla de facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación.",
+   "co": "Las hijas de Zapatero han entregado al juez facturas y contratos de sus trabajos para consultoras.",
    "o": [
     "eldiario",
     "elmundo"
@@ -271,17 +235,17 @@
    "id": "h871a31a434",
    "c": "Cultura",
    "min": 1,
-   "t": "El Gobierno de Japón y la F1 aparte: Dune 3 cancela preestrenos en China por una túnica",
-   "l": "China cancela varios preestrenos de Dune: Parte Tres por una túnica del protagonista inspirada en el dalái lama. Su estreno en el país ya no es seguro.",
-   "x": "La Vanguardia informa de que la prenda que luce Timothée Chalamet está inspirada en un atuendo del líder espiritual tibetano. Libertad Digital precisa que se suspenden las sesiones del 19 y el 20 de diciembre y que la llegada a la cartelera china, prevista para el 31, ya no es segura.",
+   "t": "Se estrena la polémica en Asia: China cancela pases de 'Dune: Parte Tres' por una túnica",
+   "l": "China cancela varios preestrenos de 'Dune: Parte Tres' por una túnica de Timothée Chalamet inspirada en un atuendo del dalái lama. Las sesiones del 19 y 20 de diciembre quedan suspendidas.",
+   "x": "Según La Vanguardia y Libertad Digital, la prenda que luce el protagonista está inspirada en un atuendo del líder espiritual tibetano. La llegada de la película a la cartelera china, fijada para el 31 de diciembre, ya no es segura.",
    "e": [
-    "Se cancelan las sesiones del 19 y el 20 de diciembre.",
-    "La llegada a China estaba fijada para el 31 de diciembre.",
-    "La túnica está inspirada en un atuendo del dalái lama."
+    "Cancelados los pases del 19 y 20 de diciembre",
+    "Llegada a China prevista para el 31 de diciembre",
+    "Túnica inspirada en el dalái lama"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en que China cancela preestrenos de Dune 3 por la túnica de Chalamet.",
+   "co": "China cancela preestrenos de 'Dune: Parte Tres' por la túnica de Chalamet.",
    "o": [
     "lavanguardia",
     "libertaddigital"
@@ -293,21 +257,96 @@
    "ts": 1797664712
   },
   {
-   "id": "h025f19667c",
-   "c": "Sociedad",
+   "id": "h21f9ff90a5",
+   "c": "Internacional",
    "min": 1,
-   "t": "Detenido en Torrevieja un hombre de 73 años reclamado por Reino Unido por 15 delitos sexuales",
-   "l": "La Policía Nacional ha detenido en Torrevieja a un hombre de 73 años buscado por Reino Unido. Está acusado de 15 delitos sexuales contra menores cometidos entre 1981 y 1991.",
-   "x": "Según Europa Press, la detención se ejecutó con una Orden Internacional de Detención dictada por las autoridades británicas. The Objective precisa que la Audiencia Nacional tramitará la extradición, según La Vanguardia. El arrestado queda a disposición judicial mientras se estudia su entrega.",
+   "t": "Mangione, condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
+   "l": "Luigi Mangione recibe una condena federal de 425 meses por el asesinato de Brian Thompson. Espera un juicio en un tribunal estatal de Nueva York previsto para el 9 de febrero.",
+   "x": "La jueza Margaret Garnett ha impuesto la pena superando el máximo de las directrices federales y ha advertido de que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo. Mangione mató a Brian Thompson, consejero delegado de UnitedHealthcare, hace dos años. Además, un juez ha rechazado el argumento de la doble incriminación y el juicio estatal por asesinato seguirá adelante.",
    "e": [
-    "El detenido tiene 73 años.",
-    "Se le acusa de 15 delitos de abuso y agresión sexual a menores.",
-    "Los hechos son de entre 1981 y 1991.",
-    "La Audiencia Nacional tramitará la extradición."
+    "425 meses de prisión, unos 35 años y medio",
+    "Juicio estatal previsto para el 9 de febrero",
+    "Víctima: Brian Thompson, CEO de UnitedHealthcare"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la detención en Torrevieja de un fugitivo reclamado por Reino Unido por 15 delitos sexuales.",
+   "co": "Luigi Mangione ha sido condenado a unos 35 años de cárcel en el caso federal.",
+   "o": [
+    "eldiario",
+    "elconfidencial",
+    "abc"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
+    "abc": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html"
+   },
+   "ts": 1797666123
+  },
+  {
+   "id": "h250c5811e6",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Científicos cuestionan la condena de canibalismo contra los neandertales",
+   "l": "Un nuevo análisis pone en duda que las marcas de corte en huesos prueben el canibalismo de los neandertales. Durante décadas se dio por bueno ese relato.",
+   "x": "ABC explica que las estrías sobre hueso que se usaron para sostener la hipótesis no se habían comparado con el rigor forense necesario. Durante décadas, el hallazgo de restos humanos con marcas de corte o fracturas en yacimientos paleolíticos se atribuyó a prácticas caníbales.",
+   "e": [
+    "Estrías en huesos sin comparación forense rigurosa",
+    "Hipótesis vigente durante décadas"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "abc"
+   ],
+   "links": {
+    "abc": "https://www.abc.es/ciencia/ponen-duda-canibalismo-neandertales-20261219013019-nt.html"
+   },
+   "ts": 1797640364
+  },
+  {
+   "id": "h1605321477",
+   "c": "Política",
+   "min": 2,
+   "t": "El Gobierno de Marlaska, en el foco por el caos de Ceuta en pleno traspaso de poderes",
+   "l": "La jueza Tardón reprocha a la número dos de Marlaska que no informara de las alertas de Ceuta. La magistrada valora citar al ministro.",
+   "x": "Según El Mundo, la juez Tardón deberá valorar citar a Marlaska tras las declaraciones de Aina Calvo, que afirmó que las decisiones se compartían. Libertad Digital informa de que Tardón proyectó vídeos de la invasión durante la declaración, mientras El Español recoge las alertas del presidente de Ceuta, Vivas.",
+   "e": [
+    "Tardón valora citar al ministro Marlaska",
+    "Aina Calvo declaró que informó de la situación",
+    "Alertas del presidente de Ceuta, Juan Vivas"
+   ],
+   "izq": "",
+   "der": "El Mundo, El Español y Libertad Digital centran el foco en el papel del ministerio y en los vídeos proyectados.",
+   "co": "La jueza Tardón cuestiona la actuación del Ministerio del Interior en la crisis de Ceuta.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "libertaddigital"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261219/video-juez-mostro-marlaska-recordarle-alertas-vivas-ministro-no-minutos/1003744500685_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-19/la-juez-tardon-proyecto-los-videos-de-ceuta-cuando-la-no-2-de-marlaska-minimizaba-la-invasion-durante-su-declaracion-7507605/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797658617
+  },
+  {
+   "id": "h025f19667c",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un hombre de 73 años, reclamado por Reino Unido, detenido en Torrevieja",
+   "l": "La Policía detiene en Torrevieja a un hombre de 73 años reclamado por Reino Unido por 15 delitos sexuales contra menores. Su extradición está en trámite.",
+   "x": "Los delitos que se le atribuyen se habrían cometido entre 1981 y 1991. La Audiencia Nacional tramitará la extradición, según La Vanguardia. El arrestado queda a disposición judicial mientras se estudia su entrega a las autoridades británicas.",
+   "e": [
+    "Detenido en Torrevieja (Alicante)",
+    "73 años de edad",
+    "15 delitos sexuales contra menores entre 1981 y 1991"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Un hombre de 73 años reclamado por Reino Unido por 15 delitos sexuales ha sido detenido en Torrevieja.",
    "o": [
     "20minutos",
     "elconfidencial",
@@ -325,21 +364,45 @@
    "ts": 1797672757
   },
   {
+   "id": "h788601cdf9",
+   "c": "Política",
+   "min": 1,
+   "t": "El PSOE de Puerto Real pide medidas disciplinarias contra Felipe González por su voto en blanco",
+   "l": "La agrupación socialista de Puerto Real aprueba con el 91% de los votos pedir medidas contra el expresidente. La propuesta se traslada a los órganos federales del partido.",
+   "x": "La militancia critica las declaraciones de González tras las últimas elecciones generales, en las que votó en blanco, y sus críticas al partido. La propuesta se aprobó en una asamblea extraordinaria y se traslada a Ferraz. Según elDiario.es, el partido cierra filas con Sánchez mientras deja solo a González.",
+   "e": [
+    "Respaldo del 91% en la asamblea extraordinaria",
+    "Motivo: voto en blanco en las elecciones generales",
+    "Propuesta trasladada a los órganos federales del PSOE"
+   ],
+   "izq": "elDiario.es señala que el partido cierra filas con Sánchez y deja solo a González.",
+   "der": "",
+   "co": "La agrupación del PSOE de Puerto Real pide medidas disciplinarias contra Felipe González.",
+   "o": [
+    "eldiario",
+    "libertaddigital"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/andalucia/cadiz/militancia-psoe-puerto-real-pide-medidas-disciplinarias-felipe-gonzalez-votar-blanco-generales_1_13747892.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-19/los-socialistas-de-puerto-real-piden-a-ferraz-estudiar-un-expediente-a-felipe-gonzalez-por-su-voto-en-blanco-7507632/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797668997
+  },
+  {
    "id": "h2227a0dfd7",
    "c": "Internacional",
    "min": 1,
-   "t": "Francia moviliza a 70.000 policías ante el riesgo de protestas violentas convocadas en redes",
-   "l": "Francia desplegará este sábado 70.000 policías ante un elevado riesgo para el orden público. Las protestas han sido anunciadas en redes sociales.",
-   "x": "El Español informa de que el riesgo de saqueos y destrozos procede de convocatorias en redes sociales. Libertad Digital recoge que los comercios protegen sus escaparates con tablones y que las autoridades prohíben las manifestaciones. Las convocatorias apelan a una \"Navidad gratuita\".",
+   "t": "Francia despliega 70.000 policías ante el riesgo de protestas violentas convocadas en redes",
+   "l": "Macron despliega 70.000 policías en todo el país ante el riesgo de saqueos en protestas anunciadas en redes sociales. Los comercios blindan sus escaparates.",
+   "x": "Las convocatorias se difunden con la consigna de una \"Navidad gratuita\". Las autoridades prohíben las manifestaciones ante el riesgo para el orden público, según Libertad Digital y El Español. Los comerciantes protegen sus escaparates con tablones de madera.",
    "e": [
-    "Se desplegarán 70.000 policías en todo el país.",
-    "El riesgo se considera elevado para el orden público.",
-    "Las protestas se anunciaron en redes sociales.",
-    "Las autoridades prohíben las manifestaciones convocadas."
+    "70.000 policías desplegados en Francia",
+    "Protestas anunciadas en redes sociales",
+    "Prohibición de manifestaciones en algunas zonas"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en que Francia se blinda ante convocatorias de protestas y saqueos anunciadas en redes.",
+   "co": "Francia se blinda con 70.000 policías ante protestas anunciadas en redes sociales.",
    "o": [
     "elespanol",
     "libertaddigital"
@@ -351,102 +414,27 @@
    "ts": 1797672833
   },
   {
-   "id": "hb7786dbaa5",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Un exjefe de IA de Google dimite alertando del riesgo de un \"Chernóbil\" de la inteligencia artificial",
-   "l": "Neel Nanda, jefe de un departamento de IA de Google, ha dimitido. Advierte de que las empresas avanzan demasiado rápido, algo \"muy arriesgado\".",
-   "x": "Según elDiario.es, Nanda cree que las empresas del sector avanzan demasiado deprisa y que podría provocar un \"incidente grave y dramático\". El mismo medio incluye en su información una guía sobre cómo desconectar Muse de WhatsApp, la nueva IA de Meta que funciona como agente. La información procede solo de un medio, por lo que se incluye como dato del día en el ámbito digital.",
-   "e": [
-    "Neel Nanda ha dimitido de un departamento de IA de Google.",
-    "Advierte del riesgo de un \"Chernóbil\" de la IA.",
-    "Habla de un posible \"incidente grave y dramático\"."
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo elDiario.es recoge la dimisión y las advertencias del directivo.",
-   "o": [
-    "eldiario"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/theguardian/dimite-jefe-ia-google-advertencias-riesgo-chernobil-inteligencia-artificial_1_13747829.html"
-   },
-   "ts": 1797627680
-  },
-  {
-   "id": "h0c22e44d08",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Hallan una población de rorcuales que migra del Mediterráneo al golfo de Vizcaya",
-   "l": "Un seguimiento por satélite de siete ejemplares ha documentado una ruta migratoria de rorcuales desde el Mediterráneo hasta el golfo de Vizcaya. Los investigadores identifican posibles zonas de alimentación.",
-   "x": "Según elDiario.es, los científicos españoles han seguido a siete ejemplares mediante satélite. El estudio señala zonas de alimentación en aguas próximas a Lisboa, Galicia y el golfo de Vizcaya. El movimiento de estos cetáceos todavía guarda numerosas incógnitas, según el mismo medio.",
-   "e": [
-    "El seguimiento se hizo con siete ejemplares.",
-    "Las zonas de alimentación están cerca de Lisboa, Galicia y el golfo de Vizcaya.",
-    "La ruta conecta el Mediterráneo con el golfo de Vizcaya."
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo elDiario.es recoge el estudio.",
-   "o": [
-    "eldiario"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/spin/mundo-animal/mediterraneo-golfo-vizcaya-cientificos-espanoles-documentan-sorprendente-ruta-migratoria-rorcuales-pm_1_13741519.html"
-   },
-   "ts": 1797667171
-  },
-  {
-   "id": "h2450499135",
-   "c": "Economía",
-   "min": 2,
-   "t": "La Lotería de Navidad reparte más de 2.870 millones en premios y el Gordo mantiene su precio",
-   "l": "El sorteo de Navidad del 22 de diciembre reparte más de 2.870 millones de euros en premios. El Gordo mantiene sus 400.000 euros por décimo.",
-   "x": "Según 20minutos, de cada 20 euros que cuesta un décimo, 14 van a parar a premios. Libertad Digital precisa que Hacienda retiene el 20% a partir de 40.000 euros. ABC recoge que la estimación de la LAE es que el gasto por español sea elevado, mientras que El País señala que el premio mayor no ha cambiado desde 2011 frente a un aumento del 80% en el precio de la vivienda en la última década.",
-   "e": [
-    "Se reparten más de 2.870 millones de euros.",
-    "De cada 20 euros, 14 van a premios.",
-    "El Gordo mantiene 400.000 euros por décimo.",
-    "Hacienda retiene el 20% a partir de 40.000 euros."
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos explican el reparto de premios y el funcionamiento del sorteo del 22 de diciembre.",
-   "o": [
-    "elpais",
-    "20minutos",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/loteria-de-navidad/puede-comprar-loteria-navidad-ultimo-dia-hora-20261219051500-nt.html",
-    "elpais": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html",
-    "libertaddigital": "https://www.libertaddigital.com/sociedad/2026-12-19/todos-los-premios-de-la-loteria-de-navidad-2026-que-reparte-exactamente-el-bombo-y-cuanto-toca-por-decimo-7495974/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/sabes-donde-va-dinero-que-te-gastas-loteria-navidad-te-contamos-un-minuto_7075614_0.html"
-   },
-   "ts": 1797672240
-  },
-  {
-   "id": "h43582d1145",
+   "id": "h404acb913d",
    "c": "Deportes",
-   "min": 2,
-   "t": "Mourinho cierra la puerta a Endrick, que quiere salir del Real Madrid en enero",
-   "l": "El entrenador del Real Madrid asegura que \"si la puerta estaba cerrada, ahora más\" tras las declaraciones del delantero brasileño. Endrick quiere irse en enero.",
-   "x": "Según El País, el delantero dijo que quiere irse del club en enero. Mourinho insiste en que \"no hay caso\" y, según MARCA, sostiene que tiene \"mucha confianza\" en la profesionalidad del jugador. ABC señala que las palabras de Mourinho llegaron antes del partido ante el Deportivo. El Mundo añade que el representante de ambos delanteros propuso una salida de Endrick a la Roma en verano.",
+   "min": 1,
+   "t": "Mourinho cierra la puerta a Endrick: \"Si la puerta estaba cerrada, ahora más\"",
+   "l": "El entrenador del Real Madrid responde a Endrick, que pidió salir del club en enero. Mourinho asegura que no hay \"caso Endrick\" y que no hablará con el delantero.",
+   "x": "Endrick pidió públicamente salir del Real Madrid para tener más minutos, y Mourinho respondió en la rueda de prensa previa al partido contra el Deportivo. Según El Mundo, el representante del jugador propuso una salida a la Roma en verano. El club ha criticado que se haga público el interés del Milan.",
    "e": [
-    "Endrick pidió salir del club en enero.",
-    "Mourinho repite \"si la puerta estaba cerrada, ahora más\".",
-    "El partido ante el Deportivo es el domingo a las 21.00.",
-    "El representante de Endrick propuso una salida a la Roma, según El Mundo."
+    "Endrick pidió salir del club en enero",
+    "Mourinho: \"Si la puerta estaba cerrada, ahora más\"",
+    "Partido de Liga contra el Deportivo en Riazor"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos recogen la respuesta de Mourinho sobre Endrick y su deseo de salir del Real Madrid.",
+   "co": "Mourinho cierra la puerta a la salida de Endrick en enero.",
    "o": [
     "elpais",
     "20minutos",
     "lavanguardia",
+    "elespanol",
     "elmundo",
+    "theobjective",
     "abc",
     "marca",
     "as"
@@ -457,26 +445,28 @@
     "marca": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-intrahistoria-fotografia-endrick-verdadero-significado-rm-nation.html",
     "lavanguardia": "https://www.lavanguardia.com/deportes/real-madrid/20261219/11712735/mourinho-responde-endrick-puerta-cerrada-mas.html",
     "as": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
+    "theobjective": "https://theobjective.com/deportes/futbol/laliga/2026-12-19/mourinho-endrick-puerta-cerrada/",
     "elpais": "https://elpais.com/deportes/futbol/2026-12-19/mourinho-sobre-endrick-si-la-puerta-estaba-cerrada-ahora-mas-todavia.html",
-    "abc": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html"
+    "abc": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/mourinho-cierra-puerta-endrick-acusa-milan-cerrada-ahora-todavia/1003744500848_0.html"
    },
-   "ts": 1797675351
+   "ts": 1797676035
   },
   {
    "id": "h47e4aead64",
    "c": "Deportes",
    "min": 1,
    "t": "La Fiscalía se querella contra el Barça, Bartomeu y el hermano de Messi por delito fiscal",
-   "l": "El Ministerio Público acusa de delito fiscal al Barça, a Bartomeu y al hermano de Messi. Investiga el pago de comisiones en operaciones como las de Ansu Fati o Sergiño Dest.",
-   "x": "Según El Mundo, la Fiscalía acusa a la directiva de Bartomeu de encubrir el pago de comisiones a representantes. MARCA sitúa el importe investigado en 2,7 millones de euros. El Mundo añade que en dos años se dejaron de tributar hasta 2,7 millones de euros. Las operaciones citadas incluyen las renovaciones de Ansu Fati e Ilaix Moriba y el fichaje de Sergiño Dest.",
+   "l": "La Fiscalía acusa al club y a Bartomeu de encubrir comisiones en las operaciones de Ansu Fati, Sergiño Dest e Ilaix Moriba. El delito fiscal asciende a 2,7 millones de euros.",
+   "x": "Según El Mundo, la Fiscalía acusa a la directiva de Bartomeu de encubrir el pago de comisiones a representantes en esas operaciones. Las presuntas cantidades dejadas de tributar suman hasta 2,7 millones de euros en dos años. La querella también afecta al hermano de Messi.",
    "e": [
-    "La querella se dirige contra el Barça, Bartomeu y el hermano de Messi.",
-    "Se investigan comisiones por 2,7 millones de euros.",
-    "Las operaciones citadas son Ansu Fati, Sergiño Dest e Ilaix Moriba."
+    "Querella contra el Barça, Bartomeu y el hermano de Messi",
+    "Presunto delito fiscal de 2,7 millones de euros",
+    "Operaciones de Ansu Fati, Sergiño Dest e Ilaix Moriba"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en la querella de la Fiscalía y en el importe investigado por presuntos delitos fiscales.",
+   "co": "La Fiscalía se querella por presunto delito fiscal relacionado con comisiones en fichajes del Barça.",
    "o": [
     "elmundo",
     "marca"
