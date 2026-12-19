@@ -1,22 +1,127 @@
 {
- "actualizado": "2026-12-19T16:09:55+00:00",
+ "actualizado": "2026-12-19T16:24:52+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
+  {
+   "id": "h3df2cd56d1",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "El papa León XIV recibe en audiencia privada a Juan Carlos I",
+   "l": "El papa León XIV recibió este sábado en el Vaticano al rey emérito Juan Carlos I en una audiencia privada que no figuraba en su agenda. Es el primer encuentro del emérito con un pontífice desde su abdicación en 2014.",
+   "x": "La reunión se celebró a petición del propio Juan Carlos I, según elDiario.es y El Español. La Vanguardia la sitúa en medio del debate sobre su posible regreso a España. The Objective indica que duró más de una hora. El Vaticano no difundió imágenes ni incluyó la visita en su agenda, según ABC. La Razón recoge que el emérito dejó un cáliz de oro y una dedicatoria personal.",
+   "e": [
+    "Audiencia privada en el Vaticano",
+    "Primer encuentro con un papa desde la abdicación de junio de 2014",
+    "Sin imágenes ni foto oficial"
+   ],
+   "izq": "elDiario.es y El País destacan la audiencia como un encuentro privado y la primera vez que el emérito se reúne con un papa desde 2014.",
+   "der": "ABC y El Español subrayan que el Vaticano no incluyó la visita en su agenda y que no hubo foto oficial.",
+   "co": "Todos coinciden en que Juan Carlos I se reunió en privado con León XIV en el Vaticano.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "theobjective",
+    "abc",
+    "larazon"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/gente/20261219/11712764/juan-carlos-i-reune-leon-xiv-audiencia-privada-vaticano.html",
+    "theobjective": "https://theobjective.com/sociedad/2026-12-19/leon-xiv-juan-carlos-audiencia-vaticano/",
+    "elespanol": "https://www.elespanol.com/corazon/casas-reales/20261219/rey-emerito-juan-carlos-reune-papa-leon-xiv-vaticano-audiencia-privada-sin-foto-oficial/1003744500414_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html",
+    "larazon": "https://www.larazon.es/gente/casa-real/don-juan-carlos-abandona-vaticano-primer-encuentro-leon-xiv-caliz-oro-dedicatoria-personal_202612196b269ad1e379b114e4e0af11.html",
+    "eldiario": "https://www.eldiario.es/sociedad/papa-leon-xiv-recibio-audiencia-privada-juan-carlos-i_1_13748627.html",
+    "20minutos": "https://www.20minutos.es/internacional/papa-leon-xiv-recibe-audiencia-privada-vaticano-juan-carlos-i_7075708_0.html",
+    "abc": "https://www.abc.es/espana/vaticano-incluye-visita-juan-carlos-agenda-leon-20261219135420-nt.html"
+   },
+   "ts": 1797695422
+  },
+  {
+   "id": "h420f146a9f",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "La borrasca Diane deja alerta roja por temporal marítimo en el norte de España",
+   "l": "La borrasca Diane activa avisos rojos por olas de hasta 12 metros en Galicia, Asturias y Cantabria. Aemet y el Gobierno piden prudencia y se esperan alteraciones en trenes y nevadas.",
+   "x": "Según El País, el temporal es uno de los más adversos de los últimos años, y toda España menos Canarias y Navarra está en aviso. El Confidencial y elDiario.es citan vientos de hasta 110 km/h y olas de más de 10 metros. Renfe advierte de posibles alteraciones y La Vanguardia informa de la interrupción de trenes de alta velocidad entre Madrid y Andalucía. Aemet prevé después un tiempo más estable para Navidad.",
+   "e": [
+    "Avisos rojos en Galicia, Asturias y Cantabria",
+    "Olas de hasta 12 metros y vientos de 110 km/h",
+    "Alteraciones en trenes de alta velocidad entre Madrid y Andalucía"
+   ],
+   "izq": "elDiario.es y El País se centran en el aviso rojo y en el carácter extraordinario del temporal marítimo.",
+   "der": "El Confidencial y The Objective destacan el aviso rojo y la petición de prudencia de Sánchez.",
+   "co": "Todos coinciden en el aviso rojo por temporal marítimo en el norte peninsular y en el riesgo para la costa.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elconfidencial",
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/borrasca-diane-azota-espana-semana-olas-10-metros-fuertes-vientos-nevadas-pm_1_13747094.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/",
+    "lavanguardia": "https://www.lavanguardia.com/local/madrid/20261219/11712746/nieve-cubre-sierra-parques-madrid-permanecen-cerrados-viento.html",
+    "europapress": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-sanchez-pide-prudencia-temporal-maritimo-aviso-rojo-galicia-asturias-cantabria-euskadi-20261219124426.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-19/sanchez-prudencia-temporal-maritimo/",
+    "elpais": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
+    "20minutos": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html"
+   },
+   "ts": 1797695040
+  },
+  {
+   "id": "h09f6f2d20a",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Rumanía derriba un dron y acusa a Rusia de atacar tres buques en el mar Negro",
+   "l": "Rumanía derribó un dron que había violado su espacio aéreo sobre el mar Negro, un día después de que tres buques comerciales resultaran alcanzados. Bucarest atribuye los ataques a Rusia.",
+   "x": "Los buques, con bandera de Panamá, Togo y Chipre, habían zarpado de Turquía con destino a puertos ucranios y rumanos, según El País. El presidente rumano Nicusor Dan asegura que los drones salieron de Crimea y pide una respuesta conjunta a la OTAN y la UE, recoge Libertad Digital. El Español habla de una nueva frente de guerra híbrida. Polonia informa de restos de misiles y drones rusos en su territorio, según elDiario.es.",
+   "e": [
+    "Derribo de un dron con cazas F-16",
+    "Tres buques mercantes alcanzados",
+    "Rumanía atribuye los drones a Rusia y pide respuesta de OTAN y UE"
+   ],
+   "izq": "elDiario.es y El País centran la información en el derribo del dron y en el ataque a los buques.",
+   "der": "El Español y Libertad Digital subrayan la acusación directa a Rusia y la petición de respuesta a la OTAN.",
+   "co": "Todos coinciden en que Rumanía derribó un dron sobre el mar Negro tras ataques a buques mercantes.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "elconfidencial",
+    "elespanol",
+    "libertaddigital"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/rumania-culpa-rusia-ataques-buques-mercantes-mar-negro-no-duda-drones-rusos/1003744500891_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-19/rumania-derriba-un-dron-con-cazas-f-16-sobre-el-mar-negro-tras-el-ataque-a-tres-mercantes-que-atribuye-a-rusia-7507694/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/internacional/rumania-derriba-dron-habia-violado-espacio-aereo-mar-negro_1_13748687.html",
+    "20minutos": "https://www.20minutos.es/internacional/rumania-derriba-un-dron-que-habia-violado-su-espacio-aereo-sobre-mar-negro_7075717_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/rumania-derriba-dron-habia-violado-su-espacio-aereo-sobre-el-mar-negro_4488402/"
+   },
+   "ts": 1797696780
+  },
   {
    "id": "h0eb43f1474",
    "c": "Internacional",
    "min": 2,
-   "t": "EEUU prepara una posible operación militar en Cuba, según la CNN",
-   "l": "La CNN informa de que la cúpula militar estadounidense planifica una acción contra Cuba. Trump asegura que algo sucederá antes de dos años, aunque evita hablar de intervención militar.",
-   "x": "Según la CNN, el Pentágono analiza una acción reservada mientras Washington combina la presión económica con contactos discretos con La Habana. ABC cuenta que se celebró una reunión de alto nivel para planificar una intervención y El Mundo recuerda que las fuerzas armadas han perdido potencia de fuego en el Caribe tras la operación del año pasado en Venezuela. Trump ha afirmado que el Gobierno de Díaz-Canel no tendrá más remedio que caer y ha pedido a sus contactos un cambio en la isla. Libertad Digital y El Español señalan que el presidente no descarta una acción militar en un futuro no muy lejano.",
+   "t": "Trump insiste en amenazas a Cuba y la CNN revela preparativos militares",
+   "l": "Trump asegura que algo trascendental ocurrirá en Cuba antes de dos años y no descarta una acción. La CNN informa de reuniones militares de alto nivel para una posible operación.",
+   "x": "Según El Confidencial y El Mundo, la cúpula del Pentágono analiza una acción reservada mientras Washington combina presión económica y contactos discretos con La Habana. ABC detalla una reunión presidida por el jefe de Gabinete de Pete Hegseth. Trump afirma que el Gobierno de Díaz-Canel no tendrá más remedio que caer, aunque evita pronunciarse sobre una intervención militar, según 20minutos y El Español.",
    "e": [
-    "La CNN revela la planificación militar de alto nivel para una operación en Cuba",
-    "Trump asegura que algo sucederá en menos de dos años",
-    "Trump evita pronunciarse sobre una posible intervención militar"
+    "Trump sitúa un cambio en Cuba antes de dos años",
+    "La CNN habla de reuniones militares de alto nivel",
+    "Trump evita confirmar una intervención militar"
    ],
-   "izq": "elDiario.es destaca que Trump insiste en sus amenazas y promete algo muy dramático.",
-   "der": "Los medios de derecha subrayan la planificación militar y la reunión de alto nivel en el Pentágono.",
-   "co": "Todos recogen que EEUU prepara una posible acción contra Cuba y que Trump habla de un cambio en la isla.",
+   "izq": "elDiario.es destaca la presión creciente sobre La Habana y la preparación de una operación militar.",
+   "der": "El Mundo, ABC y Libertad Digital subrayan que Washington prepara una posible operación militar.",
+   "co": "Todos coinciden en que Trump amenaza a Cuba con un cambio político y que la CNN publicó preparativos militares.",
    "o": [
     "eldiario",
     "20minutos",
@@ -32,88 +137,26 @@
     "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-19/trump-sobre-el-gobierno-de-diaz-canel-no-tendran-mas-remedio-que-caer-7507630/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
     "eldiario": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
-    "abc": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
-    "20minutos": "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html"
+    "20minutos": "https://www.20minutos.es/internacional/trump-vuelve-senalar-gobierno-cubano-apunta-que-algo-sucedera-menos-dos-anos_7075697_0.html",
+    "abc": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html"
    },
-   "ts": 1797689813
-  },
-  {
-   "id": "h3df2cd56d1",
-   "c": "Internacional",
-   "min": 1,
-   "t": "El papa León XIV recibe en audiencia privada en el Vaticano a Juan Carlos I",
-   "l": "El papa León XIV recibió este sábado al rey emérito en una audiencia privada no incluida en la agenda oficial. Es su primer encuentro con un pontífice desde su abdicación en 2014.",
-   "x": "La reunión se celebró a petición del propio Juan Carlos I y no se difundieron imágenes. Según El Español, el encuentro tuvo lugar sin foto oficial. ABC señala que el Vaticano no incluyó la visita en la agenda del papa y que el vehículo con banderas de España cruzó la Puerta del Perugino. La Vanguardia vincula la visita a Roma con el debate sobre un posible regreso del emérito a España. The Objective añade que la audiencia duró más de una hora. Los medios coinciden en que es el primer encuentro del emérito con un papa desde 2014.",
-   "e": [
-    "Audiencia privada de más de una hora",
-    "Primer encuentro con un papa desde la abdicación en junio de 2014",
-    "El Vaticano no difundió imágenes ni incluyó la visita en la agenda"
-   ],
-   "izq": "elDiario.es y El País destacan el carácter privado de la audiencia y la ausencia de imágenes.",
-   "der": "The Objective, El Mundo y ABC resaltan la duración de la audiencia y la discreción vaticana.",
-   "co": "Todos cuentan que León XIV recibió a Juan Carlos I en audiencia privada en el Vaticano, sin imágenes oficiales.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "theobjective",
-    "abc"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261219/11712764/juan-carlos-i-reune-leon-xiv-audiencia-privada-vaticano.html",
-    "theobjective": "https://theobjective.com/sociedad/2026-12-19/leon-xiv-juan-carlos-audiencia-vaticano/",
-    "elespanol": "https://www.elespanol.com/corazon/casas-reales/20261219/rey-emerito-juan-carlos-reune-papa-leon-xiv-vaticano-audiencia-privada-sin-foto-oficial/1003744500414_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html",
-    "eldiario": "https://www.eldiario.es/sociedad/papa-leon-xiv-recibio-audiencia-privada-juan-carlos-i_1_13748627.html",
-    "20minutos": "https://www.20minutos.es/internacional/papa-leon-xiv-recibe-audiencia-privada-vaticano-juan-carlos-i_7075708_0.html",
-    "abc": "https://www.abc.es/espana/vaticano-incluye-visita-juan-carlos-agenda-leon-20261219135420-nt.html"
-   },
-   "ts": 1797695422
-  },
-  {
-   "id": "h1bccb6be54",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Rumanía acusa a Rusia de atacar tres buques en el mar Negro con drones desde Crimea",
-   "l": "Rumanía atribuye a Rusia el ataque a tres buques mercantes con bandera de Panamá, Togo y Chipre. Bucarest pide una respuesta conjunta a la OTAN y a la UE.",
-   "x": "Los barcos habían zarpado de Turquía y se dirigían a puertos ucranios y rumanos. El presidente rumano, Nicusor Dan, afirma que los drones salieron de Crimea y que es innegable que se trata de una agresión rusa. Libertad Digital informa de que Rumanía derribó un dron con cazas F-16 sobre el mar Negro. El Español vincula el episodio a una nueva frente de guerra híbrida en la zona que desafía la capacidad de disuasión de la OTAN.",
-   "e": [
-    "Tres buques mercantes atacados con drones",
-    "Barcos con bandera de Panamá, Togo y Chipre",
-    "Rumanía derriba un dron con cazas F-16"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recogen que Rumanía atribuye a Rusia el ataque con drones contra tres buques en el mar Negro.",
-   "o": [
-    "elpais",
-    "elespanol",
-    "libertaddigital"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/rumania-culpa-rusia-ataques-buques-mercantes-mar-negro-no-duda-drones-rusos/1003744500891_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-19/rumania-derriba-un-dron-con-cazas-f-16-sobre-el-mar-negro-tras-el-ataque-a-tres-mercantes-que-atribuye-a-rusia-7507694/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797694723
+   "ts": 1797696212
   },
   {
    "id": "h13bd4245ba",
    "c": "Internacional",
    "min": 1,
-   "t": "Protestas en Francia con despliegue de 70.000 policías ante el riesgo de disturbios",
-   "l": "Francia despliega 70.000 policías ante las protestas convocadas en redes sociales. La jornada deriva en manifestaciones dispersas y contenidas por la vigilancia policial.",
-   "x": "Las convocatorias en redes sociales anunciaban saqueos y destrozos bajo el lema de una navidad gratuita. La Vanguardia informa de incidentes en París, Marsella, Toulouse, Lyon y Burdeos, donde los antidisturbios reprimieron protestas espontáneas. El Mundo cuenta que hubo más de 500 manifestaciones. Libertad Digital recoge que los comercios blindaron sus escaparates y que las autoridades prohibieron algunas manifestaciones.",
+   "t": "Francia despliega 70.000 policías ante convocatorias de protestas en redes",
+   "l": "Francia despliega 70.000 policías ante el riesgo de protestas violentas y saqueos convocados en redes sociales. La jornada acabó con manifestaciones dispersas y contenidas.",
+   "x": "Según La Vanguardia, los antidisturbios reprimieron protestas espontáneas en París, Marsella, Toulouse, Lyon y Burdeos. El Mundo cifra en más de 500 las manifestaciones del día. El Español habla de un elevado riesgo para el orden público. Libertad Digital recoge que los comercios han protegido sus escaparates con tablones y que las autoridades han prohibido manifestaciones en algunos lugares.",
    "e": [
-    "70.000 policías desplegados en todo el país",
+    "70.000 policías desplegados",
     "Más de 500 manifestaciones según El Mundo",
-    "Incidentes en París, Marsella, Toulouse, Lyon y Burdeos"
+    "Convocatorias de saqueos en redes sociales"
    ],
    "izq": "",
-   "der": "El Mundo destaca que la jornada deriva en protestas dispersas y contenidas por la vigilancia policial.",
-   "co": "Todos cuentan que Francia desplegó un amplio dispositivo policial ante las protestas convocadas en redes.",
+   "der": "El Mundo y El Español enfatizan el alto riesgo y el blindaje policial.",
+   "co": "Todos coinciden en el despliegue policial masivo y en protestas convocadas en redes sociales.",
    "o": [
     "lavanguardia",
     "elespanol",
@@ -129,20 +172,105 @@
    "ts": 1797693688
   },
   {
+   "id": "h8a3282c11f",
+   "c": "Internacional",
+   "min": 1,
+   "t": "EEUU cancela el estatus de refugio a unos 4.440 somalíes y prepara su deportación",
+   "l": "El Gobierno de Estados Unidos ha iniciado procedimientos para expulsar a más de 4.440 ciudadanos somalíes que entraron como refugiados. Alega motivos de seguridad nacional y pública.",
+   "x": "Según El País, la medida puede afectar a casi 5.000 personas y es una nueva pieza en la política de expulsión de la Casa Blanca. Europa Press indica que el Departamento de Seguridad Nacional podrá iniciar los procedimientos porque los afectados no obtuvieron la residencia permanente legal.",
+   "e": [
+    "Unas 4.440 personas afectadas",
+    "Motivo alegado: seguridad nacional y pública",
+    "Procedimientos a cargo del Departamento de Seguridad Nacional"
+   ],
+   "izq": "El País presenta la medida como una nueva pieza de la política de expulsión de la Casa Blanca.",
+   "der": "",
+   "co": "Ambos coinciden en la cancelación del estatus de refugio y el inicio de la deportación por motivos de seguridad.",
+   "o": [
+    "elpais",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/internacional/noticia-eeuu-ordena-expulsar-miles-somalies-acogidos-refugiados-motivos-seguridad-nacional-20261219032211.html",
+    "elpais": "https://elpais.com/us/2026-12-19/la-administracion-trump-alega-que-miles-de-refugiados-somalies-son-una-amenaza-para-ee-uu-y-ordena-la-deportacion.html"
+   },
+   "ts": 1797695017
+  },
+  {
+   "id": "h1c394186d8",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "GLS sufre un ciberataque que expone datos de clientes y proveedores",
+   "l": "La empresa de paquetería GLS Spain ha sufrido un ciberataque que ha extraído datos personales de proveedores y destinatarios de envíos. La compañía ha avisado a Protección de Datos.",
+   "x": "Según Europa Press, se han expuesto nombres, direcciones postales, correos electrónicos y teléfonos. El incidente se produjo en la extranet de GLS, la plataforma que usan algunas empresas para gestionar envíos, según 20minutos. El País indica que la empresa pide desconfiar de mensajes que pidan dinero o datos. Libertad Digital señala posibles intentos de fraude por SMS, WhatsApp o correo en su nombre, y se produce en plena campaña de Navidad y en medio de una ola de ciberataques, según La Vanguardia.",
+   "e": [
+    "Datos de destinatarios y proveedores expuestos",
+    "Incidente en la extranet de GLS",
+    "Aviso a Protección de Datos y alerta de fraude"
+   ],
+   "izq": "El País se centra en la petición a los clientes de desconfiar de mensajes sospechosos.",
+   "der": "Libertad Digital subraya el riesgo de fraude por SMS, WhatsApp o correo.",
+   "co": "Todos coinciden en que GLS ha sufrido un ciberataque que ha expuesto datos personales de destinatarios.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "theobjective",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html",
+    "elpais": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+    "europapress": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/gls-ciberataque-datos-personales-clientes-proveedores/",
+    "elespanol": "https://www.elespanol.com/invertia/20261219/empresa-mensajeria-gls-denuncia-ciberataque-expone-datos-destinatarios-plena-campana-navidad/1003744500996_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-19/gls-sufre-un-ciberataque-y-roban-nombres-direcciones-y-telefonos-de-destinatarios-de-sus-paquetes-7507678/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/ciberataque-gls-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075694_0.html"
+   },
+   "ts": 1797690974
+  },
+  {
+   "id": "h0501faa4f3",
+   "c": "Economía",
+   "min": 1,
+   "t": "El Gobierno en funciones prepara un decreto para prorrogar los blindajes económicos",
+   "l": "El Ejecutivo en funciones agrupará en un decreto ley las prórrogas de los escudos antiquiebra y antiopas que vencen el 31 de diciembre. El decreto será aprobado el próximo lunes.",
+   "x": "Según El País, el paquete reúne las prórrogas de los escudos antiquiebra y antiopa y tendrá que ser convalidado por el nuevo Congreso, donde PP y Vox tienen mayoría. 20minutos añade que el Consejo de Ministros estudiará ampliar el escudo social y el escudo antiopas para sectores estratégicos.",
+   "e": [
+    "Decreto de medidas urgentes el próximo lunes",
+    "Escudos antiquiebra y antiopa vencen el 31 de diciembre",
+    "Convalidación en el nuevo Congreso"
+   ],
+   "izq": "El País describe el decreto como un paquete de medidas urgentes que tendrá que convalidar la mayoría de PP y Vox.",
+   "der": "",
+   "co": "Ambos coinciden en que el Gobierno aprobará el lunes una prórroga del blindaje antiquiebra.",
+   "o": [
+    "elpais",
+    "20minutos"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+    "20minutos": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html"
+   },
+   "ts": 1797695749
+  },
+  {
    "id": "h2ada63cbc8",
    "c": "Política",
    "min": 1,
-   "t": "Illa se ofrece a colaborar con el futuro Gobierno si respeta a Cataluña",
-   "l": "El president de la Generalitat, Salvador Illa, se muestra dispuesto a colaborar con el futuro Gobierno si respeta a Cataluña. En caso contrario, advierte de que actuará con firmeza.",
-   "x": "Illa habla del Gobierno que previsiblemente encabezará Feijóo con el apoyo de Vox. Según La Vanguardia, advierte de que, si no se da esa condición, actuará con firmeza para defender el autogobierno. El Mundo habla de que el president amenaza con movilizar a la sociedad civil catalana. Ambos textos coinciden en la advertencia. The Objective recoge la misma declaración y elDiario.es la enmarca en la defensa de las instituciones de autogobierno.",
+   "t": "Illa se ofrece a colaborar con el nuevo Gobierno si respeta a Cataluña",
+   "l": "El president de la Generalitat, Salvador Illa, se muestra dispuesto a colaborar con el futuro Gobierno si respeta a Cataluña. Advierte de que, si no lo hace, actuará con firmeza para defender el autogobierno.",
+   "x": "Según La Vanguardia, Illa pone como condición que el Gobierno respete y entienda a Cataluña. El Mundo añade que amaga con movilizar a la sociedad civil catalana contra un eventual Gobierno de PP y Vox. The Objective recoge su afirmación de que el Gobierno de PP y Vox debe respetar a Cataluña. 20minutos indica que defenderán las instituciones de autogobierno según los valores catalanes.",
    "e": [
-    "Illa condiciona la colaboración a que el Gobierno respete a Cataluña",
-    "Advierte que actuará con firmeza para defender el autogobierno",
-    "El futuro Gobierno previsiblemente será de PP con apoyo de Vox"
+    "Disposición a colaborar si hay respeto a Cataluña",
+    "Advertencia de actuar con firmeza",
+    "Referencia al nuevo Gobierno de PP y Vox"
    ],
-   "izq": "elDiario.es subraya la defensa de las instituciones de autogobierno frente al futuro Gobierno.",
-   "der": "El Mundo presenta la declaración como una amenaza y menciona la posible movilización de la sociedad civil catalana.",
-   "co": "Todos recogen que Illa ofrece colaboración condicionada al respeto a Cataluña y advierte de firmeza si no lo hay.",
+   "izq": "elDiario.es enfatiza la advertencia de firmeza en defensa del autogobierno.",
+   "der": "El Mundo destaca que Illa amenaza con movilizar a la sociedad civil catalana contra el Gobierno.",
+   "co": "Todos coinciden en que Illa ofrece colaboración condicionada al respeto a Cataluña.",
    "o": [
     "eldiario",
     "20minutos",
@@ -160,142 +288,72 @@
    "ts": 1797689522
   },
   {
-   "id": "h0501faa4f3",
-   "c": "Economía",
-   "min": 1,
-   "t": "El Gobierno aprobará un decreto para prorrogar los blindajes económicos",
-   "l": "El Gobierno en funciones aprobará el lunes un decreto ley de medidas urgentes que agrupa las prórrogas de los escudos antiquiebra y antiopas. El texto deberá ser convalidado por el nuevo Congreso.",
-   "x": "El decreto prorrogará el blindaje antiquiebra para empresas, que decae el 31 de diciembre, y ampliará el escudo antiopas a sectores estratégicos. 20minutos indica que el Consejo de Ministros estudiará también ampliar el escudo social. El País señala que el nuevo Congreso tendrá que convalidarlo con mayoría de PP y Vox, lo que condiciona su tramitación.",
-   "e": [
-    "Decreto de medidas urgentes el próximo lunes",
-    "El escudo antiquiebra y el antiopas decaen el 31 de diciembre",
-    "El Congreso deberá convalidarlo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos cuentan que el Gobierno prorrogará los escudos antiquiebra y antiopas mediante un decreto el lunes.",
-   "o": [
-    "elpais",
-    "20minutos"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
-    "20minutos": "https://www.20minutos.es/nacional/gobierno-aprobara-este-lunes-prorroga-blindaje-antiquiebra-para-empresas-estudiara-ampliar-escudo-social-familias_7075691_0.html"
-   },
-   "ts": 1797695749
-  },
-  {
-   "id": "h420f146a9f",
-   "c": "Sociedad",
+   "id": "h2c20b2eac9",
+   "c": "Política",
    "min": 2,
-   "t": "Tormenta Diane: avisos rojos y temporal en el norte y fin de semana de borrasca",
-   "l": "La borrasca Diane deja avisos rojos por olas en Asturias, Cantabria, Galicia y Euskadi, con vientos y nevadas en el norte. La situación mejorará el lunes según las previsiones.",
-   "x": "El Confidencial y El País citan olas de hasta 12 metros y vientos de 110 km/h en zonas del norte, con aviso rojo en el litoral cantábrico y gallego. Renfe advierte de posibles alteraciones en el servicio este sábado y domingo. Europa Press recoge el aviso de Sánchez para extremar la prudencia. AS informa de que Aemet prevé una Navidad con tiempo estable, lo que coincide con elDiario.es. La Vanguardia añade que la nieve cubre la sierra madrileña y que se cerraron parques por el viento.",
+   "t": "Avanzan las negociaciones PP y Vox para formar el nuevo Gobierno",
+   "l": "Las negociaciones entre PP y Vox para formar el nuevo Gobierno avanzan con el traspaso de poderes en marcha. Los presidentes autonómicos ya han trasladado sus peticiones a Feijóo.",
+   "x": "El Español describe un reparto de carteras en el que Vox pugna por Exteriores, Agricultura y una cartera de Familia y Trabajo. Europa Press indica que los presidentes autonómicos priorizan la reforma de la financiación autonómica y la aprobación de los Presupuestos. AS habla de negociaciones entre PP y Vox y de posibles ministros de Feijóo. El Congreso celebrará su sesión constitutiva el próximo miércoles, según Europa Press.",
    "e": [
-    "Avisos rojos en Asturias, Cantabria, Galicia y el litoral cantábrico",
-    "Olas de hasta 12 metros y vientos de 110 km/h",
-    "Renfe advierte de alteraciones este fin de semana"
+    "Vox pugna por Exteriores, Agricultura y una cartera de Familia y Trabajo",
+    "Presidentes autonómicos piden reforma de financiación y PGE",
+    "Sesión constitutiva del Congreso el próximo miércoles"
    ],
    "izq": "",
-   "der": "",
-   "co": "Todos recogen que la borrasca Diane afecta al norte con avisos rojos por temporal marítimo y que la situación mejorará después.",
+   "der": "El Español detalla los nombres de los ministrables del PP y el peso de Vox en el reparto.",
+   "co": "Todos coinciden en que PP y Vox negocian el nuevo Gobierno y que el traspaso de poderes está en marcha.",
    "o": [
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elconfidencial",
+    "elespanol",
     "theobjective",
     "europapress",
     "as"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/",
-    "lavanguardia": "https://www.lavanguardia.com/local/madrid/20261219/11712746/nieve-cubre-sierra-parques-madrid-permanecen-cerrados-viento.html",
-    "europapress": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-sanchez-pide-prudencia-temporal-maritimo-aviso-rojo-galicia-asturias-cantabria-euskadi-20261219124426.html",
-    "as": "https://as.com/actualidad/ciencia/aemet-advierte-sobre-la-borrasca-diane-y-lanza-su-prediccion-para-las-navidades-hay-una-gran-diferencia-f202612-n/",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-19/sanchez-prudencia-temporal-maritimo/",
-    "elpais": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
-    "20minutos": "https://www.20minutos.es/nacional/ultima-hora-borrasca-diane-directo-temporal-golpea-con-fuertes-vientos-lluvia-nieve-con-maxima-alerta-norte_7075709_6.html"
+    "elespanol": "https://www.elespanol.com/espana/politica/20261219/sudoku-nuevo-gobierno-pp-vox-empieza-despejar-mesa-reuniones-traspaso-poderes/1003744500246_0.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-19/presidentes-autonomicos-deberes-feijoo-deseos/",
+    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-n/"
    },
-   "ts": 1797695040
+   "ts": 1797696996
   },
   {
-   "id": "h1c394186d8",
-   "c": "Mundo online",
+   "id": "h0c22e44d08",
+   "c": "Ciencia",
    "min": 1,
-   "t": "Ciberataque a la mensajería GLS: expuestos datos de destinatarios y proveedores",
-   "l": "GLS ha sufrido un ciberataque en su plataforma para empresas que expone nombres, direcciones, correos y teléfonos de destinatarios y proveedores. La compañía avisa de posibles intentos de fraude.",
-   "x": "El ataque se produce en plena campaña de compras navideñas, con más paquetes de lo habitual. La empresa ha comunicado la brecha a Protección de Datos y pide a sus clientes que desconfíen de mensajes que pidan dinero o datos. El Español y Libertad Digital coinciden en los datos expuestos. Renfe, en una oleada de ciberataques, ha confirmado también el robo de datos de sus usuarios en su web.",
+   "t": "Científicos españoles documentan la ruta migratoria de los rorcuales",
+   "l": "Científicos españoles han seguido por satélite a siete rorcuales y han identificado posibles zonas de alimentación. La ruta va del Mediterráneo al golfo de Vizcaya.",
+   "x": "Según elDiario.es, el seguimiento ha identificado posibles zonas de alimentación en aguas próximas a Lisboa, Galicia y el golfo de Vizcaya. El texto recuerda que los movimientos migratorios de estos cetáceos todavía esconden numerosas incógnitas.",
    "e": [
-    "Datos expuestos: nombres, direcciones, correos y teléfonos",
-    "Ataque a la extranet de la plataforma usada por algunas empresas",
-    "La compañía ha informado a Protección de Datos"
+    "Seguimiento por satélite de siete ejemplares",
+    "Zonas de alimentación cerca de Lisboa, Galicia y golfo de Vizcaya",
+    "Ruta desde el Mediterráneo"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que GLS sufrió un ciberataque que expuso datos personales de destinatarios y proveedores.",
+   "co": "Solo elDiario.es recoge la información sobre la ruta migratoria de los rorcuales.",
    "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "theobjective",
-    "libertaddigital",
-    "europapress"
+    "eldiario"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html",
-    "elpais": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
-    "europapress": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/gls-ciberataque-datos-personales-clientes-proveedores/",
-    "elespanol": "https://www.elespanol.com/invertia/20261219/empresa-mensajeria-gls-denuncia-ciberataque-expone-datos-destinatarios-plena-campana-navidad/1003744500996_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-19/gls-sufre-un-ciberataque-y-roban-nombres-direcciones-y-telefonos-de-destinatarios-de-sus-paquetes-7507678/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/ciberataque-gls-estos-son-los-datos-los-clientes-que-han-resultado-afectados_7075694_0.html"
+    "eldiario": "https://www.eldiario.es/spin/mundo-animal/mediterraneo-golfo-vizcaya-cientificos-espanoles-documentan-sorprendente-ruta-migratoria-rorcuales-pm_1_13741519.html"
    },
-   "ts": 1797690974
-  },
-  {
-   "id": "h3bb97a9941",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Renfe confirma el robo de datos de usuarios en un nuevo ciberataque",
-   "l": "Renfe confirma un ciberataque que ha robado datos personales de usuarios registrados en su web Renfe Viajeros. Es el segundo incidente de este tipo en poco tiempo.",
-   "x": "Europa Press informa de que la compañía lo comunicó a sus clientes. El Español señala que el ataque ocurrió el viernes y expuso correos y teléfonos de clientes. El Mundo sitúa este episodio dentro de un ataque masivo al sector público que alcanza ahora a Red.es.",
-   "e": [
-    "Robo de datos de usuarios de Renfe Viajeros",
-    "Ataque ocurrido el viernes según El Español",
-    "Ciberataque masivo al sector público también afecta a Red.es"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Europa Press y El Español coinciden en que Renfe confirmó el robo de datos personales de sus clientes.",
-   "o": [
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/economia/transportes-00343/noticia-renfe-sufre-nuevo-ciberataque-confirma-robo-datos-usuarios-20261219004925.html",
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html"
-   },
-   "ts": 1797685318
+   "ts": 1797667171
   },
   {
    "id": "h10ab0750f2",
    "c": "Cultura",
    "min": 1,
-   "t": "Sanz celebra su 58 cumpleaños con una fiesta inspirada en Las mil y una noches",
+   "t": "Alejandro Sanz celebra su 58 cumpleaños con una fiesta de Las mil y una noches",
    "l": "Alejandro Sanz celebró su cumpleaños en Madrid con una fiesta temática inspirada en Las mil y una noches. Reunió a su pareja, a su exmujer y a amigos conocidos.",
-   "x": "La fiesta se celebró en un hotel de la Gran Vía madrileña, según La Vanguardia. Acudieron su pareja, Stephanie Cayo, su hija Manuela, Eugenia Martínez de Irujo, Silvia Abascal y su exmujer, Raquel Perera. El País señala que la exesposa asistió junto a la exministra Soraya Sáenz de Santamaría. El cantante mantiene la tradición de celebraciones temáticas.",
+   "x": "Según La Vanguardia, la fiesta se celebró en un hotel de la Gran Vía y reunió a Stephanie Cayo, su hija Manuela, Eugenia Martínez de Irujo, Silvia Abascal y su exmujer Raquel Perera. El País señala que la exministra Soraya Sáenz de Santamaría también acudió. ABC añade una prenda de la duquesa de Alba entre los detalles de la fiesta.",
    "e": [
-    "Fiesta temática inspirada en Las mil y una noches",
-    "Celebración de sus 58 años en Madrid",
-    "Asistentes: Raquel Perera, Stephanie Cayo, Eugenia Martínez de Irujo"
+    "Fiesta temática por su 58 cumpleaños",
+    "Celebrada en Madrid",
+    "Asistieron Stephanie Cayo, Raquel Perera y Eugenia Martínez de Irujo"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que Alejandro Sanz celebró sus 58 años en Madrid con una fiesta inspirada en Las mil y una noches.",
+   "co": "Todos coinciden en la fiesta temática de Las mil y una noches y en la presencia de su exmujer y de amigos conocidos.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -311,70 +369,82 @@
    "ts": 1797686640
   },
   {
-   "id": "h033074d3b5",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Un caso de MERS en China reaparece tras once años con tres casos y una muerte",
-   "l": "China notifica tres casos del virus MERS, con una muerte, once años después de los últimos registros. La paciente fallecida tenía enfermedades previas graves.",
-   "x": "La Vanguardia informa de que la paciente fallecida presentaba múltiples complicaciones. El texto no aporta más detalles sobre el origen de los contagios ni sobre medidas adoptadas.",
-   "e": [
-    "Tres casos de MERS en China",
-    "Una muerte, de una paciente con enfermedades previas",
-    "Último registro comparable hace once años"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo La Vanguardia recoge la noticia.",
-   "o": [
-    "lavanguardia"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261219/11712763/virus-mers-reaparece-china-once-anos-tres-casos-muerte.html"
-   },
-   "ts": 1797677555
-  },
-  {
-   "id": "h646a573713",
+   "id": "h38a85cc8e4",
    "c": "Sociedad",
    "min": 1,
-   "t": "Vecinos del edificio de Campanar recuperan sus casas tres años después del incendio",
-   "l": "Los vecinos del edificio de Campanar, en Valencia, reciben las llaves de sus viviendas tras la reconstrucción. El incendio de febrero de 2024 causó la muerte de diez personas.",
-   "x": "En el siniestro, 138 viviendas resultaron afectadas y más de 400 personas se quedaron sin hogar, según La Vanguardia. ABC cuenta que los afectados recibieron las llaves en un acto simbólico antes de regresar. El Mundo recoge el testimonio de vecinos que llevan décadas en la finca y hablan de la capacidad para levantarse tras la tragedia.",
+   "t": "Ceuta registra pisos patera para localizar a inmigrantes ocultos",
+   "l": "La Policía Nacional ha desplegado una operación en la barriada del Príncipe de Ceuta para localizar viviendas usadas como pisos patera. Investiga quién las gestiona y si se cobraba por alojar a extranjeros.",
+   "x": "Según El Español, las fuerzas de seguridad mantienen bajo investigación una treintena de viviendas. El Confidencial indica que la UCRIF inspeccionó varios domicilios. The Objective señala que la operación comenzó de madrugada.",
    "e": [
-    "Diez muertos en el incendio de febrero de 2024",
-    "138 viviendas afectadas y más de 400 personas sin hogar",
-    "Entrega de llaves tras la reconstrucción"
+    "Operación en la barriada del Príncipe",
+    "Una treintena de viviendas bajo investigación",
+    "Se investiga si se cobraba por el alojamiento"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que los vecinos vuelven a sus casas tras la reconstrucción del edificio incendiado.",
+   "co": "Todos coinciden en que la Policía busca inmigrantes en pisos patera de Ceuta.",
    "o": [
-    "20minutos",
-    "elmundo",
-    "abc"
+    "elconfidencial",
+    "elespanol",
+    "theobjective"
    ],
    "links": {
-    "20minutos": "https://www.20minutos.es/comunidad-valenciana/valencia/ilusion-futuro-recuerdo-reencuentro-los-vecinos-edificio-campanar-reanudamos-nuestra-historia_7075696_0.html",
-    "abc": "https://www.abc.es/espana/comunidad-valenciana/reanudamos-historia-afectados-incendio-campanar-regresaran-hogares-20261219140826-nt.html",
-    "elmundo": "https://www.elmundo.es/comunidad-valenciana/2026/12/19/6b2699d621efa00c2f8b458e.html"
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/policia-operacion-inmigrantes-pisos-patera/",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/operacion-pisos-patera-ceuta-inmigrantes-1tna-1tps_4488311/",
+    "elespanol": "https://www.elespanol.com/espana/20261219/policia-despliega-gran-operacion-buscar-invasores-ocultos-pisos-patera-barriada-ceuti-principe/1003744500881_0.html"
    },
-   "ts": 1797692689
+   "ts": 1797681924
+  },
+  {
+   "id": "h404acb913d",
+   "c": "Deportes",
+   "min": 2,
+   "t": "Mourinho cierra la puerta a Endrick tras su petición de salir del Real Madrid",
+   "l": "Mourinho asegura que si la puerta estaba cerrada para Endrick, ahora lo está más. El delantero había pedido salir del club para tener más minutos.",
+   "x": "Según El Español, el técnico critica que se haga público el interés del Milan y niega que exista un caso Endrick. MARCA informa de un acuerdo verbal con el Milan por 80 millones. El Mundo añade que el representante de Endrick propuso una salida a la Roma. AS recoge que Mourinho habló de la foto no preparada en su primera aparición tras las declaraciones del jugador.",
+   "e": [
+    "Endrick pidió salir del Real Madrid para tener más minutos",
+    "Mourinho: si la puerta estaba cerrada, ahora más",
+    "El Milan está interesado según MARCA"
+   ],
+   "izq": "El País destaca que Mourinho insiste en que no hay caso.",
+   "der": "El Español y El Mundo subrayan la critica al Milan y las negociaciones del entorno del jugador.",
+   "co": "Todos coinciden en que Mourinho mantiene cerrada la puerta de salida de Endrick en enero.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/real-madrid/20261219/11712735/mourinho-responde-endrick-puerta-cerrada-mas.html",
+    "as": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-19/mourinho-sobre-endrick-si-la-puerta-estaba-cerrada-ahora-mas-todavia.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/mourinho-cierra-puerta-endrick-acusa-milan-cerrada-ahora-todavia/1003744500848_0.html",
+    "abc": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html",
+    "marca": "https://www.marca.com/radio/2026/12/19/endrick-da-palabra-milan-acuerdo-verbal-estan-dispuestos-pagar-80-millones.html"
+   },
+   "ts": 1797695690
   },
   {
    "id": "h5194746d51",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La Fiscalía brasileña denuncia a Antony por agresiones a su exnovia",
-   "l": "La Fiscalía de Brasil denuncia al futbolista del Betis Antony por presuntas agresiones físicas y abusos psicológicos a su exnovia entre 2021 y 2023. El jugador niega todo.",
-   "x": "La denuncia se presentó cuando el futbolista pertenecía al Manchester United. El Español indica que un juzgado especializado en maltrato doméstico deberá decidir si admite el caso. ABC y La Vanguardia coinciden en que los hechos ocurrieron cuando jugaba en el Manchester United. 20minutos recoge que el Ministerio Público presentó la denuncia.",
+   "c": "Deportes",
+   "min": 2,
+   "t": "La Fiscalía brasileña denuncia a Antony por presuntas agresiones a su exnovia",
+   "l": "La Fiscalía de Brasil denuncia al jugador del Betis Antony por presuntas agresiones físicas y abusos psicológicos a su exnovia. Los hechos se habrían producido entre 2021 y 2023.",
+   "x": "Según El Español, un juzgado especializado en maltrato doméstico deberá decidir si admite el caso, mientras el jugador niega todo. Los episodios se remontan a su etapa en el Manchester United, según La Vanguardia y ABC. AS habla de violencia física y psicológica. The Objective indica que la denuncia incluye dos agresiones físicas.",
    "e": [
     "Denuncia de la Fiscalía brasileña",
     "Hechos entre 2021 y 2023",
-    "Un juzgado deberá decidir si admite el caso"
+    "El jugador niega los hechos"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que la Fiscalía brasileña denuncia a Antony por agresiones y abusos psicológicos a su exnovia.",
+   "izq": "El País habla de agresiones y abusos psicológicos entre 2021 y 2023.",
+   "der": "El Español señala que el jugador niega todo y que un juzgado debe decidir si admite el caso.",
+   "co": "Todos coinciden en la denuncia de la Fiscalía contra Antony por agresiones y abusos a su exnovia.",
    "o": [
     "elpais",
     "20minutos",
@@ -396,49 +466,20 @@
    "ts": 1797696069
   },
   {
-   "id": "h84de574dd9",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Llegan a El Hierro dos cayucos con 296 inmigrantes, entre ellos 31 menores",
-   "l": "Dos cayucos con 296 personas llegaron a El Hierro tras navegar entre seis y ocho días desde Gambia y Senegal. Entre los llegados hay 31 menores y dos embarazadas.",
-   "x": "Las embarcaciones fueron localizadas a siete y trece millas de la costa. 20minutos indica que los sanitarios atendieron a dos embarazadas y a otros dos migrantes con lesiones. The Objective precisa que entre los llegados hay 53 mujeres. Libertad Digital recuerda que Canarias acumula un incremento del 80,4% de entradas irregulares en 2026.",
-   "e": [
-    "296 personas llegadas a El Hierro",
-    "31 menores a bordo",
-    "Partieron de Gambia y Senegal"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan la llegada de dos cayucos con cerca de 300 inmigrantes a El Hierro, con 31 menores.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/canarias/2026-12-19/el-hierro-recibe-una-nueva-patera-y-espera-otra-cinco-dias-despues-de-levantarse-la-emergencia-7507677/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261219/11712837/llegan-hierro-dos-cayucos-295-migrantes-bordo.html",
-    "20minutos": "https://www.20minutos.es/canarias/llegan-hierro-dos-cayucos-con-296-inmigrantes-entre-ellos-31-menores_7075703_0.html",
-    "theobjective": "https://theobjective.com/espana/2026-12-19/dos-cayucos-hierro-inmigrantes/"
-   },
-   "ts": 1797692319
-  },
-  {
    "id": "h0df8c91036",
    "c": "Deportes",
    "min": 1,
-   "t": "El Sevilla golea 4-0 al Racing y cierra el año en Europa",
-   "l": "El Sevilla se impone con claridad al Racing de Santander por 4-0 en el Pizjuán. El equipo andaluz cierra el año en puestos europeos.",
-   "x": "MARCA destaca el estado de felicidad en Nervión y el resumen del encuentro. AS señala que es la segunda goleada seguida del Sevilla en casa, tras los seis goles al Málaga, y que el Racing ya ha recibido 40 tantos en 17 jornadas. La Vanguardia habla de una soberbia actuación con 23 remates, 10 de ellos a puerta. El País recoge la misma victoria por paliza.",
+   "t": "El Sevilla golea 4-0 al Racing y termina el año con una victoria clara",
+   "l": "El Sevilla se impone con claridad al Racing de Santander por 4-0 y cierra el año en Europa. Es su segunda goleada seguida en casa tras la del Málaga.",
+   "x": "Según El País, el Sevilla arrolló a un rival débil con 23 remates, 10 de ellos a puerta, y queda quinto a dos puntos de la Champions. AS recoge que el Racing ha recibido 40 goles en 17 jornadas y que Marc Scuri debutó en LaLiga con gol. MARCA destaca el estado de felicidad en Nervión.",
    "e": [
-    "Sevilla 4-0 Racing de Santander",
-    "Segunda goleada seguida en casa tras el 6-0 al Málaga",
-    "El Racing ha recibido 40 goles en 17 jornadas"
+    "Sevilla 4-0 Racing",
+    "23 remates, 10 a puerta",
+    "Quinto a dos puntos de la Champions"
    ],
-   "izq": "",
+   "izq": "El País habla de una soberbia actuación del Sevilla y de un rival débil.",
    "der": "",
-   "co": "Todos cuentan que el Sevilla goleó al Racing y terminó el año en puestos europeos.",
+   "co": "Todos coinciden en la victoria del Sevilla por 4-0 sobre el Racing.",
    "o": [
     "elpais",
     "as",
@@ -450,39 +491,6 @@
     "elpais": "https://elpais.com/deportes/futbol/2026-12-19/el-sevilla-le-pega-una-paliza-al-racing.html"
    },
    "ts": 1797694672
-  },
-  {
-   "id": "h404acb913d",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Mourinho cierra la puerta a Endrick y rechaza su salida del Real Madrid en enero",
-   "l": "Mourinho asegura que la puerta para la salida de Endrick está cerrada y que ahora lo está más. El delantero había pedido salir del club en enero.",
-   "x": "Según ABC, el entrenador rechazó hablar con el jugador y criticó que se hiciera público el interés del Milan. AS recoge que la declaración se produjo antes del duelo ante el Deportivo y que el técnico sonrió al ser preguntado por la foto. El Mundo añade que el representante Fred Pena propuso una salida a la Roma. MARCA informa de que Endrick tiene un acuerdo verbal con el Milan.",
-   "e": [
-    "Mourinho: si la puerta estaba cerrada, ahora más",
-    "Endrick pidió salir del club en enero",
-    "El Milan estaría dispuesto a pagar 80 millones según MARCA"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recogen que Mourinho mantiene cerrada la puerta a la salida de Endrick en enero.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "abc",
-    "libertaddigital",
-    "as",
-    "marca"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
-    "as": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/mourinho-cierra-puerta-endrick-acusa-milan-cerrada-ahora-todavia/1003744500848_0.html",
-    "abc": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html",
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-estalla-caso-endrick-cerrada-todavia-video.html",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-19/mourinho-acepta-el-ordago-de-endrick-y-le-deja-temblando-con-su-respuesta-7507682/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797695690
   }
  ]
 }
