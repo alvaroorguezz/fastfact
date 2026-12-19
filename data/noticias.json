@@ -1,22 +1,262 @@
 {
- "actualizado": "2026-12-19T13:53:23+00:00",
+ "actualizado": "2026-12-19T14:08:28+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
+  {
+   "id": "h3cfaeb6dc7",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "La borrasca Diane activa avisos rojos por temporal marítimo en el norte de España",
+   "l": "La Aemet activa avisos rojos por olas de hasta 12 metros en Asturias, Cantabria, Galicia y Euskadi. Casi toda España está en alerta por viento y oleaje.",
+   "x": "La borrasca Diane azota el país este fin de semana con rachas de hasta 110 km/h y nevadas en zonas de montaña. Asturias ha enviado mensajes ES-Alert a los municipios costeros y Pedro Sánchez ha pedido prudencia a la población. Los textos señalan que la situación debería mejorar el lunes y que las previsiones apuntan a una Navidad de tiempo estable.",
+   "e": [
+    "Avisos rojos en Asturias, Cantabria y Galicia",
+    "Olas de hasta 12 metros y rachas de 110 km/h",
+    "Aviso en 15 comunidades, además de Ceuta y Melilla",
+    "Mejora prevista el lunes"
+   ],
+   "izq": "elDiario.es y El País destacan el carácter extraordinario del temporal y los avisos en casi toda España.",
+   "der": "Los medios de derecha subrayan la altura de las olas y el aviso rojo en Asturias y Galicia.",
+   "co": "Avisos rojos por temporal marítimo en el norte y olas de hasta 12 metros.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elconfidencial",
+    "theobjective",
+    "larazon",
+    "europapress"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/borrasca-diane-azota-espana-semana-olas-10-metros-fuertes-vientos-nevadas-pm_1_13747094.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/",
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261219/11712705/borrasca-diane-pone-alerta-toda-espana-viento-fuerte-oleaje.html",
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/emergencias-asturias-aviso-rojo-asturias/",
+    "europapress": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-sanchez-pide-prudencia-temporal-maritimo-aviso-rojo-galicia-asturias-cantabria-euskadi-20261219124426.html",
+    "20minutos": "https://www.20minutos.es/nacional/sanchez-pide-prudencia-por-temporal-maritimo-ante-aviso-rojo-galicia-asturias-cantabria-euskadi_7075675_0.html",
+    "elpais": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
+    "larazon": "https://www.larazon.es/el-tiempo/olas-12-metros-rachas-110-kmh-aemet-eleva-aviso-diane-registrar-mas-nueve-metros-oleaje-galicia-b50m_202612196b2688bbca3ee244ee07dbcf.html"
+   },
+   "ts": 1797687483
+  },
+  {
+   "id": "h404acb913d",
+   "c": "Deportes",
+   "min": 2,
+   "t": "Mourinho cierra la puerta a la salida de Endrick del Real Madrid",
+   "l": "El técnico del Real Madrid dice que «si la puerta estaba cerrada, ahora más» tras las declaraciones del delantero, que quiere salir en enero. Mourinho niega que exista un «caso Endrick».",
+   "x": "Endrick pidió públicamente salir del club para tener más minutos, con interés del Milan según los medios. Mourinho respondió en la previa del partido ante el Deportivo y evitó hablar directamente con el jugador. Varios medios señalan que el agente Fred Pena propuso una salida a la Roma en verano.",
+   "e": [
+    "Endrick pide salir en enero",
+    "Mourinho: «Si la puerta estaba cerrada, ahora más»",
+    "Interés del Milan según los medios",
+    "El Real Madrid juega en Riazor ante el Deportivo"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Mourinho mantiene cerrada la puerta de salida de Endrick en enero.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-intrahistoria-fotografia-endrick-verdadero-significado-rm-nation.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/real-madrid/20261219/11712735/mourinho-responde-endrick-puerta-cerrada-mas.html",
+    "as": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
+    "theobjective": "https://theobjective.com/deportes/futbol/laliga/2026-12-19/mourinho-endrick-puerta-cerrada/",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-19/mourinho-sobre-endrick-si-la-puerta-estaba-cerrada-ahora-mas-todavia.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/mourinho-cierra-puerta-endrick-acusa-milan-cerrada-ahora-todavia/1003744500848_0.html",
+    "abc": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html"
+   },
+   "ts": 1797677079
+  },
+  {
+   "id": "h2a0bb52f63",
+   "c": "Deportes",
+   "min": 2,
+   "t": "La Fiscalía se querella contra el Barça, Bartomeu y el hermano de Messi por delito fiscal",
+   "l": "La Fiscalía presenta una querella por un presunto delito fiscal de 2,7 millones de euros. Va dirigida contra el club, su expresidente Josep Maria Bartomeu y representantes de jugadores.",
+   "x": "Según los medios, la investigación se centra en el pago de comisiones vinculadas a operaciones de Ansu Fati, Sergiño Dest e Ilaix Moriba. La Razón señala que el club habría usado contratos de intermediación para encubrir esos pagos. La querella está dirigida también contra Rodrigo Messi.",
+   "e": [
+    "Presunto delito fiscal de 2,7 millones de euros",
+    "Querella contra el club y Josep Maria Bartomeu",
+    "Operaciones de Ansu Fati, Sergiño Dest e Ilaix Moriba",
+    "Incluye a representantes de jugadores, entre ellos Rodrigo Messi"
+   ],
+   "izq": "",
+   "der": "Los medios de derecha destacan la mención a contratos de intermediación usados para encubrir comisiones.",
+   "co": "La Fiscalía se querella contra el Barça por un presunto delito fiscal de 2,7 millones.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "theobjective",
+    "larazon",
+    "marca"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/19/fiscalia-querella-barca-bartomeu-hermano-messi-presuntos-delitos-fiscales.html",
+    "larazon": "https://www.larazon.es/deportes/futbol/fiscalia-querella-barca-presunto-delito-fiscal-27-millones_202612196b267da6ca3ee244ee07d678.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-19/fiscalia-barca-presunto-delito-fiscal/",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/fiscalia-se-querella-contra-barca-hermano-messi-por-un-presunto-delito-fiscal-2-7-millones_7075680_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/fc-barcelona/20261219/11712820/fiscalia-querella-barca-presunto-delito-fiscal-2-7-millones.html"
+   },
+   "ts": 1797686593
+  },
+  {
+   "id": "h2ada63cbc8",
+   "c": "Política",
+   "min": 1,
+   "t": "Illa avisa al futuro Gobierno de PP y Vox: colaboración si respeta a Cataluña",
+   "l": "El president de la Generalitat, Salvador Illa, se ofrece a colaborar con el nuevo Gobierno si respeta a Cataluña. Advierte que, si no lo hace, actuará con firmeza para defender el autogobierno.",
+   "x": "Illa habla en un contexto de formación del nuevo Gobierno tras las elecciones generales del 29 de noviembre. Los medios recogen que ya ha apuntado a la sociedad civil catalana como posible respuesta. El Mundo lo presenta como una amenaza al eventual Gobierno de PP y Vox.",
+   "e": [
+    "Ofrecimiento de colaboración condicionado",
+    "Advertencia de «firmeza» para defender el autogobierno",
+    "Contexto de la formación del nuevo Gobierno"
+   ],
+   "izq": "",
+   "der": "El Mundo lo enmarca como una amenaza al futuro Gobierno de PP y Vox.",
+   "co": "Illa condiciona su colaboración con el nuevo Gobierno al respeto a Cataluña.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "elmundo"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
+    "20minutos": "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html"
+   },
+   "ts": 1797687891
+  },
+  {
+   "id": "h90d8ffa108",
+   "c": "Política",
+   "min": 2,
+   "t": "Las hijas de Zapatero entregan al juez facturas y contratos de su actividad de marketing",
+   "l": "Las hijas del expresidente han entregado al juez 127 facturas y contratos para justificar su actividad para consultoras. Las consultoras investigadas les pagaron cientos de miles de euros.",
+   "x": "Según elDiario.es, la consultora Análisis Relevante pagó 239.580 euros con una iguala de 3.000 euros mensuales, y la empresa de los Amaro Chacón, 842.160 euros entre 2021 y 2026. El Mundo cifra en 1.081.740 euros las facturas enviadas al juez y señala que se pagaron hasta días antes de la imputación del expresidente.",
+   "e": [
+    "127 facturas y contratos entregados al juez",
+    "239.580 euros pagados por Análisis Relevante",
+    "842.160 euros pagados por Inteligencia Prospectiva",
+    "1.081.740 euros en facturas según El Mundo"
+   ],
+   "izq": "elDiario.es se centra en las cifras de los pagos y la justificación de los trabajos.",
+   "der": "El Mundo destaca que las facturas se cobraron hasta días antes de la imputación de Zapatero.",
+   "co": "Las hijas de Zapatero han enviado al juez facturas para justificar su actividad de marketing para consultoras investigadas.",
+   "o": [
+    "eldiario",
+    "elmundo"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+   },
+   "ts": 1797677719
+  },
+  {
+   "id": "h0dd5df4bae",
+   "c": "Política",
+   "min": 2,
+   "t": "La Fiscalía Europea investiga fondos de la UE de Vox y la UDEF registra su sede",
+   "l": "La UDEF ha registrado la sede de Vox en el marco de una investigación por un presunto fraude al presupuesto de la UE. La Fiscalía Europea analiza la contratación de asesores en Bruselas.",
+   "x": "La investigación parte de la Fiscalía Europea contra el Fraude (EPPO), que examina cómo se contrató a personal de los equipos parlamentarios en Bruselas. Los medios señalan que Alfonso Carreto, elegido diputado por Cádiz, es una de las personas cuya contratación se estudia. ABC indica que la investigación podría durar al menos tres meses.",
+   "e": [
+    "Registro de la sede de Vox por la UDEF el 17 de diciembre",
+    "Presunto fraude al presupuesto de la UE",
+    "Investigación de la Fiscalía Europea",
+    "Alfonso Carreto, uno de los investigados"
+   ],
+   "izq": "infoLibre describe el sistema de equipos parlamentarios como opaco y con más de 30.000 euros al mes por diputado.",
+   "der": "",
+   "co": "La Fiscalía Europea investiga el uso de fondos de la UE por personal vinculado a Vox en Bruselas.",
+   "o": [
+    "infolibre",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+    "infolibre": "https://www.infolibre.es/politica/30-000-euros-mes-diputado-funciona-opaco-sistema-equipos-parlamentarios-bruselas_1_2243010.html"
+   },
+   "ts": 1797656466
+  },
+  {
+   "id": "h788601cdf9",
+   "c": "Política",
+   "min": 1,
+   "t": "Felipe González: la agrupación socialista de Puerto Real pide medidas por su voto en blanco",
+   "l": "El PSOE de Puerto Real pide a los órganos federales medidas disciplinarias contra Felipe González por votar en blanco en las generales. La propuesta fue aprobada con el 91% de los votos en asamblea.",
+   "x": "Según elDiario.es, la asamblea extraordinaria respaldó la propuesta por sus declaraciones en las últimas elecciones y sus críticas al partido. Libertad Digital recoge el mismo dato y precisa que la agrupación trasladará el anuncio a los órganos federales.",
+   "e": [
+    "Respaldo del 91% en asamblea extraordinaria",
+    "Motivo: voto en blanco y críticas al partido",
+    "La propuesta se traslada a Ferraz"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "La agrupación de Puerto Real pide medidas disciplinarias contra Felipe González tras su voto en blanco.",
+   "o": [
+    "eldiario",
+    "libertaddigital"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/andalucia/cadiz/militancia-psoe-puerto-real-pide-medidas-disciplinarias-felipe-gonzalez-votar-blanco-generales_1_13747892.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-19/los-socialistas-de-puerto-real-piden-a-ferraz-estudiar-un-expediente-a-felipe-gonzalez-por-su-voto-en-blanco-7507632/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797668997
+  },
+  {
+   "id": "h307c74a88b",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Rumanía acusa a Rusia de atacar tres buques mercantes en el mar Negro con drones",
+   "l": "Rumanía atribuye a Rusia el ataque con drones lanzados desde Crimea contra tres buques mercantes. Los barcos llevaban bandera de Panamá, Togo y Chipre.",
+   "x": "Según El País, los barcos habían zarpado de Turquía y se dirigían a puertos ucranios y rumanos. El Español recoge las palabras del presidente rumano, que habla de una agresión rusa innegable, y lo relaciona con una nueva guerra híbrida en el mar Negro que pone a prueba la disuasión de la OTAN.",
+   "e": [
+    "Tres buques con bandera de Panamá, Togo y Chipre",
+    "Drones lanzados desde Crimea",
+    "Los barcos se dirigían a puertos ucranios y rumanos"
+   ],
+   "izq": "",
+   "der": "El Español subraya que Rusia abre un nuevo frente híbrido que desafía a la OTAN.",
+   "co": "Rumanía atribuye a Rusia el ataque con drones contra tres buques mercantes en el mar Negro.",
+   "o": [
+    "elpais",
+    "elespanol"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/rumania-culpa-rusia-ataques-buques-mercantes-mar-negro-no-duda-drones-rusos/1003744500891_0.html"
+   },
+   "ts": 1797687135
+  },
   {
    "id": "h0eb43f1474",
    "c": "Internacional",
    "min": 2,
-   "t": "EEUU prepara una posible operación militar contra Cuba, según CNN",
-   "l": "Según CNN, la cúpula militar estadounidense analiza una posible acción contra Cuba mientras Washington combina presión económica y contactos discretos. Trump asegura que algo \"muy trascendental\" ocurrirá antes de dos años.",
-   "x": "La cadena cita a funcionarios en activo y a un exfuncionario para describir reuniones militares de alto nivel sobre una operación en la isla. Los medios recuerdan que Trump ya habló de que el Gobierno cubano \"no tendrá más remedio que caer\". Varias cabeceras señalan que las fuerzas armadas estadounidenses han perdido potencia de fuego en el Caribe tras la operación del año pasado en Venezuela. Trump dice que todavía no contempla una acción militar, aunque admite que algo puede ocurrir en un futuro no muy lejano.",
+   "t": "Trump asegura que algo «muy dramático» ocurrirá en Cuba antes de dos años",
+   "l": "El presidente de EEUU insiste en sus amenazas al Gobierno cubano y asegura que el cambio llegará antes de dos años. Evita confirmar una acción militar.",
+   "x": "La CNN informa de que Washington prepara una posible operación militar para cambiar la cúpula dirigente de la isla, citando a funcionarios en activo. Trump afirma que todavía no contempla una acción militar, pero que algo ocurrirá en un futuro no muy lejano. ABC señala que las reuniones militares de alto nivel ya se están organizando.",
    "e": [
-    "Fuente: CNN, con tres funcionarios en activo y un exfuncionario como fuentes",
-    "Trump sitúa un cambio en la isla en menos de dos años",
-    "Washington combina presión económica con contactos discretos con La Habana"
+    "Trump habla de un cambio en la isla antes de dos años",
+    "CNN informa de preparativos militares",
+    "Trump dice que todavía no contempla una acción militar",
+    "Referencias a la operación previa en Venezuela"
    ],
-   "izq": "elDiario.es pone el foco en la presión sobre La Habana y en las amenazas de Trump.",
-   "der": "Los medios de derecha destacan la preparación de la operación militar y la reserva de Trump sobre una acción inmediata.",
-   "co": "Todos recogen que CNN informa de preparativos militares y que Trump habla de un cambio en Cuba sin concretar fechas.",
+   "izq": "elDiario.es destaca las declaraciones sobre una operación militar y la presión sobre La Habana.",
+   "der": "Los medios de derecha subrayan que EEUU prepara una posible operación militar según CNN.",
+   "co": "Trump mantiene las amenazas contra el Gobierno cubano y no descarta un cambio en la isla.",
    "o": [
     "eldiario",
     "elconfidencial",
@@ -36,141 +276,139 @@
    "ts": 1797687557
   },
   {
-   "id": "h90d8ffa108",
-   "c": "Política",
-   "min": 2,
-   "t": "Zapatero: sus hijas entregan al juez facturas y contratos de su actividad de marketing",
-   "l": "Las hijas del expresidente del Gobierno han entregado al juez 127 facturas y contratos para justificar su actividad en consultoras. Las cifras de pagos recibidos por ambas empresas se sitúan en cientos de miles de euros.",
-   "x": "Según elDiario.es, la consultora Análisis Relevante tenía una iguala de 3.000 euros mensuales y abonó 239.580 euros, mientras que Inteligencia Prospectiva pagó 842.160 euros entre 2021 y 2026. El Mundo asegura que se enviaron al juez facturas por 1.081.740 euros entre 2020 y 2026 y que algunas firmas habrían pagado comisiones por el rescate de Plus Ultra. La documentación se entrega en el marco de una investigación en la que el expresidente está imputado.",
-   "e": [
-    "127 facturas y contratos entregados al juez",
-    "Análisis Relevante: 239.580 euros pagados",
-    "Inteligencia Prospectiva: 842.160 euros entre 2021 y 2026"
-   ],
-   "izq": "elDiario.es se centra en la defensa de las hijas ante el juez y en las cifras de cada consultora.",
-   "der": "El Mundo destaca que las facturas son de una empresa fantasma y que llegan hasta días antes de la imputación.",
-   "co": "Ambos medios coinciden en que las hijas de Zapatero han entregado documentación al juez sobre sus contratos con consultoras.",
-   "o": [
-    "eldiario",
-    "elmundo"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
-   },
-   "ts": 1797677719
-  },
-  {
-   "id": "h0dd5df4bae",
-   "c": "Política",
-   "min": 2,
-   "t": "La Fiscalía Europea investiga a Vox por posible uso de fondos de la UE",
-   "l": "La Fiscalía Europea investiga si fondos del Parlamento Europeo se usaron de forma indebida en contrataciones vinculadas a Vox. La UDEF ha registrado la sede del partido en el marco de la causa.",
-   "x": "Según infoLibre, la investigación analiza cómo se contrataron equipos parlamentarios en Bruselas, con más de 30.000 euros al mes por diputado. El Mundo señala a Alfonso Carreto, elegido diputado por Cádiz, como una de las personas cuya contratación se estudia. ABC indica que la investigación puede durar al menos tres meses y que se investigan posibles delitos de fraude al presupuesto europeo, malversación o falsedad documental.",
-   "e": [
-    "UDEF registró la sede de Vox el 17 de diciembre",
-    "Investigación de la Fiscalía Europea por fraude al presupuesto de la UE",
-    "Alfonso Carreto, elegido diputado por Cádiz, entre los investigados"
-   ],
-   "izq": "infoLibre se fija en el sistema opaco de contratación de equipos parlamentarios en Bruselas.",
-   "der": "Los medios de derecha ponen el acento en la duración de la investigación y en el cargo de la Oficina Técnica de Vox implicado.",
-   "co": "Todos recogen que la Fiscalía Europea investiga el uso de fondos de la UE por personal vinculado a Vox.",
-   "o": [
-    "infolibre",
-    "elmundo",
-    "abc"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
-    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
-    "infolibre": "https://www.infolibre.es/politica/30-000-euros-mes-diputado-funciona-opaco-sistema-equipos-parlamentarios-bruselas_1_2243010.html"
-   },
-   "ts": 1797656466
-  },
-  {
-   "id": "h2c20b2eac9",
-   "c": "Política",
+   "id": "h21f9ff90a5",
+   "c": "Internacional",
    "min": 1,
-   "t": "Los presidentes autonómicos fijan su lista de peticiones al próximo Gobierno de Feijóo",
-   "l": "Los presidentes autonómicos han trasladado sus demandas al futuro Gobierno que previsiblemente dirigirá Feijóo. Piden reforma de la financiación, Presupuestos y nuevas infraestructuras.",
-   "x": "Según 20minutos, los líderes autonómicos prometen la misma firmeza que mostraron con Pedro Sánchez. Europa Press recoge que la lista de deseos incluye la reforma de la financiación autonómica y la aprobación de los Presupuestos Generales del Estado. The Objective describe las peticiones como deberes para el líder del PP. Todos sitúan el debate en el marco de la negociación posterior a las elecciones generales.",
+   "t": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal",
+   "l": "Un tribunal federal condena a Luigi Mangione a 425 meses de prisión por el asesinato del CEO de UnitedHealthCare. Espera un juicio en un tribunal estatal de Nueva York.",
+   "x": "La jueza Margaret Garnett va más allá del máximo que marcan las directrices federales, según El Confidencial, y advierte de que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo. elDiario.es informa de que el juez rechaza el argumento de la doble incriminación y que el juicio estatal, previsto para el 9 de febrero, seguirá adelante.",
    "e": [
-    "Reforma de la financiación autonómica entre las peticiones",
-    "Aprobación de los Presupuestos Generales del Estado",
-    "Demanda de nuevas infraestructuras"
+    "425 meses de prisión, unos 35 años y medio",
+    "Condena por el asesinato de Brian Thompson",
+    "Juicio estatal previsto para el 9 de febrero",
+    "El juez rechaza el argumento de la doble incriminación"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que los presidentes autonómicos piden financiación, Presupuestos e infraestructuras al próximo Gobierno.",
-   "o": [
-    "20minutos",
-    "theobjective",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-19/presidentes-autonomicos-deberes-feijoo-deseos/",
-    "20minutos": "https://www.20minutos.es/nacional/los-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-su-lista-deseos-reforma-financiacion-pge_7075651_0.html"
-   },
-   "ts": 1797685591
-  },
-  {
-   "id": "h3cfaeb6dc7",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "Un temporal marítimo extraordinario activa avisos rojos en el norte de España",
-   "l": "La borrasca Diane deja olas de hasta 12 metros y rachas de viento de 110 km/h en el litoral atlántico y cantábrico. Asturias, Cantabria, Galicia y Euskadi tienen avisos rojos o naranjas.",
-   "x": "Según El País, el temporal es uno de los más adversos de los últimos años, y casi toda España está en aviso salvo Canarias y Navarra. Aemet eleva el aviso y las boyas de Galicia superan los nueve metros. Sánchez pide evitar playas y paseos marítimos. La Razón y El Confidencial informan de que el Principado ha enviado mensajes ES-Alert a los municipios costeros, mientras la nieve se extiende desde 1.000 metros en el norte.",
-   "e": [
-    "Olas de hasta 12 metros en el litoral norte y atlántico",
-    "Rachas de viento de 110 km/h",
-    "Avisos rojos en Asturias, Cantabria y Galicia"
-   ],
-   "izq": "El País subraya el carácter extraordinario del temporal y el número de comunidades en aviso.",
-   "der": "El Confidencial y La Razón se centran en los mensajes ES-Alert y en la altura de las olas registradas.",
-   "co": "Todos informan de avisos rojos por el temporal marítimo de la borrasca Diane en el norte peninsular.",
+   "co": "Luigi Mangione ha sido condenado a unos 35 años de cárcel en el caso federal por el asesinato de Brian Thompson.",
    "o": [
     "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
     "elconfidencial",
-    "theobjective",
-    "larazon",
-    "europapress"
+    "abc"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/",
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261219/11712705/borrasca-diane-pone-alerta-toda-espana-viento-fuerte-oleaje.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/emergencias-asturias-aviso-rojo-asturias/",
-    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/aemet-activa-aviso-rojo-asturias-cantabria-galicia-fuerte-temporal-maritimo_1_13748359.html",
-    "europapress": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-sanchez-pide-prudencia-temporal-maritimo-aviso-rojo-galicia-asturias-cantabria-euskadi-20261219124426.html",
-    "elpais": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
-    "20minutos": "https://www.20minutos.es/nacional/aemet-alerta-temporal-maritimo-extraordinario-litorales-atlanticos-cantabricos-olas-metros_7075681_0.html",
-    "larazon": "https://www.larazon.es/el-tiempo/olas-12-metros-rachas-110-kmh-aemet-eleva-aviso-diane-registrar-mas-nueve-metros-oleaje-galicia-b50m_202612196b2688bbca3ee244ee07dbcf.html"
+    "eldiario": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
+    "abc": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html"
    },
-   "ts": 1797687483
+   "ts": 1797666123
+  },
+  {
+   "id": "h458139c47b",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Hallan muerto a un joven apuñalado en una reyerta entre dos grupos en Bolbaite (Valencia)",
+   "l": "Un joven ha muerto apuñalado tras una reyerta entre dos grupos en la madrugada en Bolbaite. La Guardia Civil investiga los hechos.",
+   "x": "Según La Vanguardia, el suceso se produjo de madrugada en esta localidad valenciana tras enfrentarse dos grupos. The Objective indica que las fuentes consultadas informan de una herida de arma blanca. El Español señala que se desconoce la identidad de la víctima y las circunstancias de la agresión.",
+   "e": [
+    "Joven muerto por arma blanca",
+    "Reyerta entre dos grupos de madrugada",
+    "Investigación de la Guardia Civil"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Un joven ha muerto apuñalado tras una reyerta entre dos grupos en Bolbaite.",
+   "o": [
+    "lavanguardia",
+    "elespanol",
+    "theobjective",
+    "larazon"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/valencia/sucesos/20261219/joven-muere-apunalado-participar-pelea-grupos-bolbaite-valencia/1003744500850_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261219/11712781/fallece-joven-apunalado-reyerta-bolbaite-valencia.html",
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/muere-apunalado-joven-pelea-valencia/",
+    "larazon": "https://www.larazon.es/comunidad-valenciana/fallece-joven-reyerta-bolbaite-valencia_202612196b267e11a7447d0a78c610c3.html"
+   },
+   "ts": 1797684753
+  },
+  {
+   "id": "h1aafe796a4",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Entrega de llaves en el edificio quemado de Campanar, reconstruido tras el incendio de 2024",
+   "l": "Los afectados por el incendio de Campanar reciben las llaves de sus viviendas tras la reconstrucción del edificio. El acto sirve de homenaje a las diez víctimas mortales.",
+   "x": "La Razón recuerda que el incendio del 22 de febrero de 2024 afectó a 138 viviendas y dejó a más de 400 personas sin hogar. ABC cita a los vecinos, que dicen «Reanudamos nuestra historia». El Español informa de que el nuevo edificio tendrá un mural en homenaje a las víctimas.",
+   "e": [
+    "Diez fallecidos en el incendio de 2024",
+    "138 viviendas afectadas",
+    "Más de 400 personas sin hogar",
+    "Mural en homenaje a las víctimas"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Los vecinos del edificio incendiado de Campanar regresan a sus casas tras la reconstrucción.",
+   "o": [
+    "elespanol",
+    "abc",
+    "larazon"
+   ],
+   "links": {
+    "larazon": "https://www.larazon.es/comunidad-valenciana/entrega-llaves-rehabilitado-edificio-quemado-campanar-convierte-homenaje-victimas_202612196b2683a4182d56027db4d236.html",
+    "elespanol": "https://www.elespanol.com/valencia/valencia-ciudad/20261219/vecinos-edificio-incendiado-campanar-celebran-volver-casas-fin-hoy-cerramos-etapa/1003744501003_0.html",
+    "abc": "https://www.abc.es/espana/comunidad-valenciana/reanudamos-historia-afectados-incendio-campanar-regresaran-hogares-20261219140826-nt.html"
+   },
+   "ts": 1797688378
+  },
+  {
+   "id": "h38a85cc8e4",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "La Policía despliega una operación para localizar inmigrantes en pisos patera de Ceuta",
+   "l": "La Policía Nacional inspecciona viviendas de la barriada del Príncipe en Ceuta para localizar a inmigrantes alojados en pisos patera. Investiga quién gestiona estos alojamientos.",
+   "x": "El Confidencial indica que el dispositivo de la UCRIF inspeccionó varios domicilios y busca saber si se cobraba por acoger a extranjeros. El Español habla de una treintena de viviendas bajo investigación. The Objective precisa que la operación comenzó de madrugada.",
+   "e": [
+    "Operación en la barriada del Príncipe",
+    "Una treintena de viviendas bajo investigación",
+    "Investigación de quién gestiona los alojamientos"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "La Policía investiga los pisos patera de la barriada del Príncipe en Ceuta.",
+   "o": [
+    "elconfidencial",
+    "elespanol",
+    "theobjective"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/policia-operacion-inmigrantes-pisos-patera/",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/operacion-pisos-patera-ceuta-inmigrantes-1tna-1tps_4488311/",
+    "elespanol": "https://www.elespanol.com/espana/20261219/policia-despliega-gran-operacion-buscar-invasores-ocultos-pisos-patera-barriada-ceuti-principe/1003744500881_0.html"
+   },
+   "ts": 1797681924
   },
   {
    "id": "h1c394186d8",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "GLS sufre un ciberataque que expone datos de destinatarios y proveedores",
-   "l": "La empresa de paquetería GLS ha detectado un incidente de seguridad que ha extraído nombres, direcciones, correos y teléfonos. El ataque se produce en plena campaña de compras navideñas.",
-   "x": "Según elDiario.es, el hackeo afecta a una plataforma usada por empresas que envían paquetes y coincide con un volumen de envíos superior al habitual. The Objective y Europa Press precisan que se han extraído datos de proveedores y destinatarios. La compañía ha comunicado la brecha a Protección de Datos y pide a sus clientes que desconfíen de mensajes que pidan dinero o datos personales. La Vanguardia señala que es una más de la ola de ciberataques, después de los sufridos por Renfe.",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "GLS sufre un ciberataque que expone datos de destinatarios y proveedores en Navidad",
+   "l": "La empresa de paquetería GLS ha detectado un ciberataque que ha extraído nombres, direcciones, correos y teléfonos. El incidente se produce en plena campaña navideña.",
+   "x": "Según elDiario.es, el hackeo afecta a una plataforma usada por algunas empresas de envíos y llega en un momento de más paquetes de lo habitual. El País señala que la empresa ha comunicado la brecha a Protección de Datos y pide desconfiar de mensajes que pidan dinero o datos. Renfe también ha sufrido un ciberataque por esas fechas.",
    "e": [
-    "Datos extraídos: nombres, direcciones, correos y teléfonos",
-    "La brecha se comunicó a Protección de Datos",
-    "Ataque en plena campaña navideña"
+    "Datos de nombres, direcciones, correos y teléfonos",
+    "Brecha comunicada a Protección de Datos",
+    "Campaña de Navidad con más paquetes de lo habitual"
    ],
-   "izq": "elDiario.es y El País se centran en los datos expuestos y en la campaña de compras.",
-   "der": "The Objective destaca que el ataque compromete datos de proveedores además de clientes.",
-   "co": "Todos coinciden en que GLS ha sufrido un ciberataque que ha extraído datos personales de destinatarios.",
+   "izq": "",
+   "der": "",
+   "co": "GLS ha sufrido un ciberataque que expone datos personales de destinatarios y proveedores.",
    "o": [
     "eldiario",
     "elpais",
     "lavanguardia",
+    "elespanol",
     "theobjective",
+    "larazon",
     "europapress"
    ],
    "links": {
@@ -178,102 +416,27 @@
     "lavanguardia": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html",
     "elpais": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
     "europapress": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/gls-ciberataque-datos-personales-clientes-proveedores/"
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/gls-ciberataque-datos-personales-clientes-proveedores/",
+    "elespanol": "https://www.elespanol.com/invertia/20261219/empresa-mensajeria-gls-denuncia-ciberataque-expone-datos-destinatarios-plena-campana-navidad/1003744500996_0.html",
+    "larazon": "https://www.larazon.es/economia/gls-tambien-sufre-un-ciberataque-que-expone-datos-personales-direcciones-y-telefonos-de-clientes-y-proveedores_202612196b268a3bca3ee244ee07dc7d.html"
    },
-   "ts": 1797686789
-  },
-  {
-   "id": "h3bb97a9941",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Renfe confirma el robo de datos de usuarios en un nuevo ciberataque",
-   "l": "Renfe ha sufrido un nuevo ciberataque que ha provocado el robo de datos personales de usuarios registrados en su web. La compañía pide extremar la precaución ante correos inesperados.",
-   "x": "Europa Press informa de que el robo afecta a usuarios de 'Renfe Viajeros' y que la compañía lo ha comunicado en un comunicado a los consumidores. 20minutos recoge el correo en el que Renfe pide no facilitar credenciales ni datos bancarios a través de comunicaciones inesperadas. El Español vincula el caso a otras brechas de seguridad recientes en grandes corporaciones y entes administrativos.",
-   "e": [
-    "Robo de datos personales de usuarios de Renfe Viajeros",
-    "Renfe pide no facilitar credenciales ni datos bancarios",
-    "Otros incidentes recientes en empresas y administraciones"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de que Renfe ha sufrido un ciberataque con robo de datos de usuarios y recomiendan precaución.",
-   "o": [
-    "20minutos",
-    "elespanol",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/economia/transportes-00343/noticia-renfe-sufre-nuevo-ciberataque-confirma-robo-datos-usuarios-20261219004925.html",
-    "elespanol": "https://www.elespanol.com/invertia/empresas/20261219/renfe-proxima-victima-hackeo-abierto-brechas-seguridad-importantes/1003744499977_0.html",
-    "20minutos": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html"
-   },
-   "ts": 1797685773
-  },
-  {
-   "id": "h2227a0dfd7",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Francia despliega 70.000 policías ante convocatorias de protestas y saqueos",
-   "l": "Francia se blinda este sábado con 70.000 policías ante el riesgo de saqueos y disturbios en protestas convocadas en redes sociales. Los comercios protegen sus escaparates con tablones.",
-   "x": "El Español informa de que el Gobierno de Macron ha movilizado a 70.000 agentes por un elevado riesgo para el orden público. Libertad Digital señala que las autoridades han prohibido manifestaciones ante las convocatorias que circulan bajo el lema de una 'Navidad gratuita'. Las protestas se anuncian en redes sociales, lo que ha aumentado la preocupación por los destrozos.",
-   "e": [
-    "70.000 policías desplegados en Francia",
-    "Convocatorias de protesta difundidas en redes sociales",
-    "Comercios protegen escaparates con tablones de madera"
-   ],
-   "izq": "",
-   "der": "El Español y Libertad Digital subrayan el riesgo de saqueos y la prohibición de manifestaciones.",
-   "co": "Ambos medios coinciden en el despliegue policial y en el riesgo de saqueos ante las convocatorias en redes.",
-   "o": [
-    "elespanol",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/alarma-francia-amenaza-manifestaciones-violentas-macron-saca-calle-policias-pais/1003744500715_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-19/blindaje-en-francia-ante-los-llamamientos-a-saqueos-con-la-excusa-de-una-navidad-gratuita-7507639/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797672833
-  },
-  {
-   "id": "h21f9ff90a5",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Un tribunal de Nueva York condena a Luigi Mangione a 35 años por federal",
-   "l": "Luigi Mangione ha sido condenado en un tribunal federal a 425 meses de prisión, unos 35 años, por el asesinato del CEO de UnitedHealthCare. Espera ahora un juicio en el estado de Nueva York.",
-   "x": "Según elDiario.es, la condena se produce mientras el juicio estatal por asesinato está previsto para el 9 de febrero. El juez ha rechazado el argumento de la doble incriminación. El Confidencial añade que la jueza Margaret Garnett va más allá del máximo que marcan las directrices federales y afirma que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo.",
-   "e": [
-    "Condena de 425 meses, unos 35 años y medio",
-    "Juicio estatal previsto para el 9 de febrero",
-    "Víctima: Brian Thompson, CEO de UnitedHealthCare"
-   ],
-   "izq": "elDiario.es se centra en el rechazo al argumento de la doble incriminación y en la continuidad del juicio estatal.",
-   "der": "El Confidencial destaca que la jueza supera el máximo de las directrices federales.",
-   "co": "Ambos medios informan de la condena federal de 35 años a Mangione por el asesinato de Brian Thompson.",
-   "o": [
-    "eldiario",
-    "elconfidencial"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/"
-   },
-   "ts": 1797629460
+   "ts": 1797688263
   },
   {
    "id": "h2328096687",
    "c": "Mundo online",
    "min": 1,
-   "t": "Google: un responsable de IA dimite y alerta del riesgo de un \"Chernóbil\" de la IA",
-   "l": "Neel Nanda ha dimitido de Google DeepMind y advierte de que las empresas de inteligencia artificial avanzan demasiado rápido. Alerta de un posible incidente grave que haga caer la confianza pública.",
-   "x": "Según elDiario.es, Nanda cree que la carrera del sector es muy arriesgada y podría provocar un incidente grave y dramático. El Mundo señala que el investigador deja la compañía y revela su temor a un 'Chernóbil de IA', porque las empresas desarrollan la tecnología sin terminar de entenderla. 20minutos recoge que avisa de que sin controles habrá un incidente que vuelva a la opinión pública contra esta tecnología.",
+   "t": "Google: un responsable de IA dimite y alerta de un «Chernóbil» de la inteligencia artificial",
+   "l": "Neel Nanda deja su puesto en el departamento de IA de Google y advierte de que las empresas avanzan demasiado rápido. Habla de un posible incidente grave que dañaría la opinión pública.",
+   "x": "Según elDiario.es, Nanda cree que la carrera del sector es «muy arriesgada». El Mundo indica que la tecnología se desarrolla sin terminar de entenderla. 20minutos recoge que avisa de que un gran incidente podría poner a la opinión pública masivamente en contra de la IA.",
    "e": [
-    "Neel Nanda deja Google DeepMind",
-    "Advierte de un posible \"Chernóbil de la IA\"",
-    "Critica la velocidad de desarrollo de las empresas del sector"
+    "Neel Nanda deja el departamento de IA de Google",
+    "Advierte de un «Chernóbil» de la IA",
+    "Critica la velocidad de las empresas del sector"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos recogen la dimisión de Neel Nanda y su advertencia sobre la velocidad del desarrollo de la IA.",
+   "co": "Un responsable de IA de Google dimite y advierte del riesgo de una carrera acelerada en el sector.",
    "o": [
     "eldiario",
     "20minutos",
@@ -287,105 +450,20 @@
    "ts": 1797682572
   },
   {
-   "id": "h3f3da8a75a",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Un estudio sobre la potencia muscular de los caballos ligada a una sustancia",
-   "l": "Un estudio sugiere que una peculiaridad del metabolismo equino permite aprovechar compuestos potencialmente tóxicos para obtener energía durante esfuerzos prolongados.",
-   "x": "Según elDiario.es, la investigación de genética evolutiva apunta a una sustancia responsable del mal olor de las flatulencias de los caballos. Los autores abren la puerta a nuevas líneas de investigación sobre enfermedades que afectan a humanos. El texto no detalla más datos de la investigación.",
-   "e": [
-    "Compuestos potencialmente tóxicos usados para obtener energía",
-    "Efecto en esfuerzos prolongados",
-    "Posible relación con enfermedades humanas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "",
-   "o": [
-    "eldiario"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/spin/mundo-animal/secreto-potencia-muscular-caballos-sustancia-toxica-responsable-mal-olor-flatulencias-pm_1_13742425.html"
-   },
-   "ts": 1797678021
-  },
-  {
-   "id": "h10ab0750f2",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Alejandro Sanz celebra su 58 cumpleaños con una fiesta de 'Las mil y una noches'",
-   "l": "El cantante ha celebrado su cumpleaños en Madrid con una fiesta temática inspirada en 'Las mil y una noches'. Han asistido su pareja, su exmujer y varios conocidos.",
-   "x": "Según La Vanguardia, la fiesta se celebró en un hotel de la Gran Vía madrileña con su pareja, Stephanie Cayo, su hija Manuela y numerosos amigos. Entre los invitados figuran Eugenia Martínez de Irujo, Silvia Abascal y su exmujer, Raquel Perera. El País destaca la presencia de la exministra Soraya Sáenz de Santamaría y señala que el cantante mantiene la tradición de organizar celebraciones temáticas. ABC indica que el cumpleaños fue el 18 de diciembre.",
-   "e": [
-    "Cumpleaños el 18 de diciembre, 58 años",
-    "Fiesta temática de 'Las mil y una noches' en Madrid",
-    "Asistentes: Stephanie Cayo, Raquel Perera, Eugenia Martínez de Irujo y Soraya Sáenz de Santamaría"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en la fiesta temática en Madrid y en la presencia de su pareja y su exmujer.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "abc",
-    "as"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/gente/fiesta-mil-noches-alejandro-sanz-novia-exmujer-20261219130019-nt.html",
-    "as": "https://as.com/tikitakas/fotorrelato/alejandro-sanz-celebra-su-58-cumpleanos-con-una-exclusiva-fiesta-inspirada-en-las-mil-y-una-noches-f202612-f/",
-    "elpais": "https://elpais.com/gente/2026-12-19/alejandro-sanz-celebra-un-cumpleanos-inspirado-en-las-mil-y-unas-noches-y-rodeado-de-amigos-como-su-exmujer-y-la-exministra-soraya-saenz-de-santamaria.html",
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261219/11712818/alejandro-sanz-celebra-58-anos-fiesta-inspirada-mil-noches.html"
-   },
-   "ts": 1797686640
-  },
-  {
-   "id": "h404acb913d",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Mourinho cierra la puerta a Endrick: \"Si estaba cerrada, ahora más todavía\"",
-   "l": "El entrenador del Real Madrid rechaza que exista un caso Endrick tras las declaraciones del delantero, que pidió salir del club en enero. Mourinho insiste en que no habrá salida.",
-   "x": "Según El Español, Mourinho critica que se haya hecho público el interés del Milan y niega que haya un caso Endrick. El Mundo señala que el agente del jugador propuso una salida a la Roma en verano. AS recoge que el delantero se mostró apagado en el último entrenamiento antes del partido en Riazor. ABC y La Vanguardia coinciden en la frase del técnico.",
-   "e": [
-    "Endrick pidió salir del Real Madrid en enero",
-    "Mourinho: \"Si la puerta estaba cerrada, ahora más todavía\"",
-    "Interés del AC Milan en el jugador"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recogen la frase de Mourinho y su negativa a hablar de un caso Endrick.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "as"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/real-madrid/20261219/11712735/mourinho-responde-endrick-puerta-cerrada-mas.html",
-    "as": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-19/mourinho-sobre-endrick-si-la-puerta-estaba-cerrada-ahora-mas-todavia.html",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/mourinho-cierra-puerta-endrick-acusa-milan-cerrada-ahora-todavia/1003744500848_0.html",
-    "abc": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html"
-   },
-   "ts": 1797677079
-  },
-  {
    "id": "h6c8b759a3e",
    "c": "Deportes",
    "min": 1,
-   "t": "El Palma gana el primer Torneo de Apertura de la Liga Prime Futsal",
-   "l": "El Illes Balears Palma conquista su primer título nacional tras imponerse al Jimbee Cartagena por 2-7. Llegó al torneo con trece victorias en otras tantas jornadas.",
-   "x": "MARCA recuerda que el equipo ya tenía tres UEFA Futsal Champions y tres Copas Intercontinentales. AS subraya que el conjunto llegó al torneo con un desempeño perfecto de trece victorias y que el título rompe su maldición de no ganar ningún trofeo nacional.",
+   "t": "El Palma gana el primer Torneo Apertura de la Liga Prime Futsal al Jimbee Cartagena",
+   "l": "El Illes Balears Palma conquista su primer título nacional tras imponerse al Jimbee Cartagena por 2-7. Llegaba con trece victorias en otras tantas jornadas.",
+   "x": "MARCA y AS recogen el resultado y destacan que el equipo balear suma así su primer título nacional, después de tres UEFA Futsal Champions y tres Copas Intercontinentales. AS indica que el triunfo llega tras la goleada en Cartagena.",
    "e": [
-    "Resultado: Jimbee Cartagena 2-7 Illes Balears Palma",
-    "Trece victorias en otras tantas jornadas",
-    "Primer título nacional del club"
+    "Resultado: 2-7 ante el Jimbee Cartagena",
+    "Primer título nacional del Palma",
+    "Trece victorias en trece jornadas"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios informan de que el Palma gana el Torneo de Apertura tras golear al Cartagena.",
+   "co": "El Palma gana el Torneo Apertura de la Liga Prime Futsal tras golear al Jimbee Cartagena.",
    "o": [
     "marca",
     "as"
@@ -395,37 +473,6 @@
     "as": "https://as.com/masdeporte/el-palma-rompe-su-maldicion-para-lograr-el-primer-titulo-nacional-f202612-n/"
    },
    "ts": 1797684879
-  },
-  {
-   "id": "h2a0bb52f63",
-   "c": "Deportes",
-   "min": 2,
-   "t": "La Fiscalía se querella contra el Barça, Bartomeu y el hermano de Messi",
-   "l": "La Fiscalía presenta una querella por un presunto delito fiscal de 2,7 millones de euros contra el club, su expresidente y varios representantes de jugadores.",
-   "x": "MARCA indica que la investigación analiza el pago de comisiones relacionadas con las operaciones de Ansu Fati, Sergiño Dest e Ilaix Moriba. La Razón afirma que el club habría usado contratos de intermediación para encubrir esas comisiones. La Vanguardia y 20minutos precisan que la querella va contra el club, Josep María Bartomeu y varios representantes, entre ellos Rodrigo Messi.",
-   "e": [
-    "Presunto delito fiscal de 2,7 millones de euros",
-    "Querella contra el club, Bartomeu y representantes de jugadores",
-    "Operaciones de Ansu Fati, Sergiño Dest e Ilaix Moriba"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en la querella de la Fiscalía por un presunto delito fiscal de 2,7 millones.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "theobjective",
-    "larazon",
-    "marca"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/barcelona/2026/12/19/fiscalia-querella-barca-bartomeu-hermano-messi-presuntos-delitos-fiscales.html",
-    "larazon": "https://www.larazon.es/deportes/futbol/fiscalia-querella-barca-presunto-delito-fiscal-27-millones_202612196b267da6ca3ee244ee07d678.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-19/fiscalia-barca-presunto-delito-fiscal/",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/fiscalia-se-querella-contra-barca-hermano-messi-por-un-presunto-delito-fiscal-2-7-millones_7075680_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/fc-barcelona/20261219/11712820/fiscalia-querella-barca-presunto-delito-fiscal-2-7-millones.html"
-   },
-   "ts": 1797686593
   }
  ]
 }
