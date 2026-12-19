@@ -1,23 +1,22 @@
 {
- "actualizado": "2026-12-19T14:55:05+00:00",
+ "actualizado": "2026-12-19T15:09:19+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h3cfaeb6dc7",
    "c": "Sociedad",
    "min": 1,
-   "t": "La borrasca Diane deja avisos rojos por temporal marítimo en Galicia, Asturias y Cantabria",
-   "l": "La borrasca Diane ha activado avisos rojos por oleaje y viento en el litoral norte y noroeste. La Aemet habla de un temporal marítimo extraordinario con olas de hasta 12 metros y rachas de 110 km/h.",
-   "x": "Según la Aemet, el temporal afecta sobre todo a Asturias, Cantabria y Galicia, mientras casi toda España está en aviso por viento y oleaje. El Principado ha enviado un mensaje ES-Alert a los municipios costeros y pide alejarse del litoral. El Gobierno en funciones, por medio de Pedro Sánchez, pidió prudencia. Varios medios indican que la situación debería mejorar el lunes y que las previsiones para Nochebuena y Navidad apuntan a tiempo estable.",
+   "t": "Borrasca Diane deja avisos rojos por temporal marítimo en Asturias, Cantabria y Galicia",
+   "l": "La borrasca Diane ha activado avisos rojos por oleaje y viento en el litoral cantábrico y gallego. Asturias ha enviado un mensaje Es-Alert a los municipios costeros.",
+   "x": "La Aemet alerta de un temporal marítimo extraordinario con olas de hasta 12 metros y rachas de viento de 110 km/h. Casi toda España está en aviso, salvo Canarias y Navarra, según El País. El Gobierno en funciones, Pedro Sánchez, ha pedido prudencia. La situación empezará a mejorar el lunes y las previsiones apuntan a una Navidad de tiempo estable.",
    "e": [
-    "Avisos rojos en Asturias, Cantabria, Galicia y Euskadi",
+    "Avisos rojos en Asturias, Cantabria y Galicia",
     "Olas de hasta 12 metros y rachas de 110 km/h",
-    "Aviso por viento y oleaje en 15 comunidades y en Ceuta y Melilla",
-    "Mejoría prevista a partir del lunes"
+    "Mejora prevista el lunes"
    ],
-   "izq": "elDiario.es informa del aviso rojo y del mensaje ES-Alert, y El País destaca el carácter extraordinario del temporal.",
-   "der": "El Confidencial y La Razón destacan las olas de más de nueve metros y la nieve desde 1.000 metros, mientras El Español recoge la advertencia de prudencia.",
-   "co": "Todos coinciden en el aviso rojo por temporal marítimo en el norte y noroeste peninsular y en las rachas de viento.",
+   "izq": "elDiario.es y El País destacan el temporal extraordinario y el aviso rojo en el litoral del norte.",
+   "der": "El Confidencial y La Razón subrayan las olas de más de nueve metros en Galicia y el aviso rojo asturiano.",
+   "co": "Todos coinciden en el aviso rojo en el litoral norte por el temporal marítimo de Diane.",
    "o": [
     "eldiario",
     "elpais",
@@ -26,14 +25,16 @@
     "elconfidencial",
     "theobjective",
     "larazon",
-    "europapress"
+    "europapress",
+    "as"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/borrasca-diane-azota-espana-semana-olas-10-metros-fuertes-vientos-nevadas-pm_1_13747094.html",
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/",
     "lavanguardia": "https://www.lavanguardia.com/vida/20261219/11712705/borrasca-diane-pone-alerta-toda-espana-viento-fuerte-oleaje.html",
     "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/emergencias-asturias-aviso-rojo-asturias/",
+    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/aemet-activa-aviso-rojo-asturias-cantabria-galicia-fuerte-temporal-maritimo_1_13748359.html",
     "europapress": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-sanchez-pide-prudencia-temporal-maritimo-aviso-rojo-galicia-asturias-cantabria-euskadi-20261219124426.html",
+    "as": "https://as.com/actualidad/ciencia/aemet-advierte-sobre-la-borrasca-diane-y-lanza-su-prediccion-para-las-navidades-hay-una-gran-diferencia-f202612-n/",
     "elpais": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
     "20minutos": "https://www.20minutos.es/nacional/aemet-alerta-temporal-maritimo-extraordinario-litorales-atlanticos-cantabricos-olas-metros_7075681_0.html",
     "larazon": "https://www.larazon.es/el-tiempo/olas-12-metros-rachas-110-kmh-aemet-eleva-aviso-diane-registrar-mas-nueve-metros-oleaje-galicia-b50m_202612196b2688bbca3ee244ee07dbcf.html"
@@ -41,21 +42,63 @@
    "ts": 1797687483
   },
   {
+   "id": "h1c394186d8",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Ciberataque a GLS expone datos de destinatarios y proveedores en plena campaña navideña",
+   "l": "GLS ha confirmado un ciberataque que ha extraído datos personales de proveedores y destinatarios. La empresa pide desconfiar de mensajes que pidan dinero o datos.",
+   "x": "El incidente se produjo en la extranet que usan algunas empresas para gestionar envíos, en plena campaña de compras navideñas con más paquetes de lo habitual. Según los medios, se expusieron nombres, direcciones, correos y teléfonos. GLS lo ha comunicado a Protección de Datos. Renfe sufrió también un ciberataque que robó datos de usuarios, en un contexto de ataques en cadena.",
+   "e": [
+    "Datos expuestos: nombres, direcciones, correos y teléfonos",
+    "GLS ha informado a Protección de Datos",
+    "Renfe sufrió un ataque similar"
+   ],
+   "izq": "elDiario.es y El País centran la noticia en el ciberataque y el riesgo para los datos personales.",
+   "der": "Libertad Digital y El Español recuerdan el ataque a Renfe y alertan de intentos de fraude.",
+   "co": "GLS sufrió un ciberataque que expuso datos personales de destinatarios y proveedores.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "larazon",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/economia/transportes-00343/noticia-renfe-sufre-nuevo-ciberataque-confirma-robo-datos-usuarios-20261219004925.html",
+    "infolibre": "https://www.infolibre.es/opinion/plaza-publica/pancarta-urna_129_2242838.html",
+    "eldiario": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html",
+    "elpais": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html",
+    "20minutos": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html",
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/gls-ciberataque-datos-personales-clientes-proveedores/",
+    "elespanol": "https://www.elespanol.com/invertia/20261219/empresa-mensajeria-gls-denuncia-ciberataque-expone-datos-destinatarios-plena-campana-navidad/1003744500996_0.html",
+    "larazon": "https://www.larazon.es/economia/gls-tambien-sufre-un-ciberataque-que-expone-datos-personales-direcciones-y-telefonos-de-clientes-y-proveedores_202612196b268a3bca3ee244ee07dc7d.html",
+    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-19/gls-sufre-un-ciberataque-y-roban-nombres-direcciones-y-telefonos-de-destinatarios-de-sus-paquetes-7507678/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797690974
+  },
+  {
    "id": "h0eb43f1474",
    "c": "Internacional",
-   "min": 2,
-   "t": "Trump afirma que algo ocurrirá en Cuba en menos de dos años y no descarta una acción militar",
-   "l": "Trump asegura que el Gobierno cubano \"no tendrá más remedio que caer\" y que algo sucederá antes de dos años. Evita confirmar una posible intervención militar.",
-   "x": "Las declaraciones llegan tras informaciones de CNN que apuntan a que Washington prepara una operación militar para cambiar la cúpula dirigente de la isla. Según ABC, se han celebrado reuniones militares de alto nivel en esta semana. El Mundo recuerda que las fuerzas armadas estadounidenses han perdido potencia de fuego en el Caribe tras la operación del año pasado en Venezuela. Trump había dicho antes que no contemplaba todavía una acción militar, aunque sí en un futuro no muy lejano.",
+   "min": 1,
+   "t": "Estados Unidos prepara una posible operación militar en Cuba, según CNN",
+   "l": "Según CNN, Washington analiza una posible operación militar contra Cuba. Trump asegura que algo sucederá antes de dos años, sin confirmar una intervención.",
+   "x": "La CNN informa de reuniones militares de alto nivel para planificar una acción en la isla, mientras la presión sobre La Habana crece. Trump afirma que el Gobierno cubano no tendrá más remedio que caer, pero dice que todavía no contempla una acción militar. Según la prensa, la fuerza en el Caribe se ha reducido tras la operación del año pasado en Venezuela.",
    "e": [
-    "Trump habla de cambio en Cuba antes de dos años",
-    "CNN informa de la preparación de una operación militar",
-    "Reuniones militares de alto nivel según ABC",
-    "Díaz-Canel es el presidente cubano señalado"
+    "Reuniones militares de alto nivel según CNN",
+    "Trump: algo sucederá en menos de dos años",
+    "Trump evita confirmar una intervención"
    ],
-   "izq": "elDiario.es subraya la presión sobre La Habana y la preparación de una operación militar, citando a CNN.",
-   "der": "El Mundo y ABC destacan la planificación militar y la reunión en el Pentágono, mientras Libertad Digital recoge el plazo fijado por Trump.",
-   "co": "Todos recogen las declaraciones de Trump sobre el futuro del Gobierno cubano y la posibilidad de una acción militar.",
+   "izq": "elDiario.es destaca las amenazas de Trump y la preparación de una operación para cambiar la cúpula cubana.",
+   "der": "El Confidencial, El Mundo y ABC resaltan los preparativos militares y la reunión presidida por el jefe de gabinete de Hegseth.",
+   "co": "Todos recogen que EEUU prepara una posible operación militar en Cuba y que Trump habla de un cambio en la isla.",
    "o": [
     "eldiario",
     "20minutos",
@@ -77,394 +120,84 @@
    "ts": 1797689813
   },
   {
-   "id": "h2ada63cbc8",
-   "c": "Política",
-   "min": 1,
-   "t": "Illa se ofrece a colaborar con el Gobierno de Feijóo si respeta a Cataluña",
-   "l": "El president de la Generalitat, Salvador Illa, se dice dispuesto a colaborar con el futuro Gobierno si respeta a Cataluña. Advierte de que, si no lo hace, actuará con firmeza para defender el autogobierno.",
-   "x": "Illa hizo estas declaraciones tras conocerse que el nuevo Gobierno sería del PP con Vox, aunque los medios no detallan la composición final. El Mundo informa de que el presidente catalán amaga con movilizar a la sociedad civil catalana contra un eventual Gobierno de PP y Vox. 20minutos recoge que los presidentes autonómicos ya han presentado sus peticiones a Feijóo, entre ellas la reforma de la financiación y los Presupuestos. Las condiciones que plantea Illa se repiten en varios medios.",
-   "e": [
-    "Illa condiciona la colaboración al respeto a Cataluña",
-    "Advierte de firmeza para defender el autogobierno",
-    "El Mundo habla de una posible movilización de la sociedad civil",
-    "Coincide con las peticiones de otros presidentes autonómicos"
-   ],
-   "izq": "elDiario.es destaca la disposición a colaborar y la defensa del autogobierno, sin mencionar amenazas.",
-   "der": "El Mundo titula con la amenaza de Illa al Gobierno de PP y Vox, y The Objective se centra en la condición de respeto a Cataluña.",
-   "co": "Todos coinciden en que Illa ofrece colaborar si el nuevo Gobierno respeta a Cataluña y en que advierte de firmeza si no lo hace.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "lavanguardia",
-    "elmundo",
-    "theobjective"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html",
-    "elmundo": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
-    "20minutos": "https://www.20minutos.es/cataluna/illa-promete-nuevo-gobierno-colaborar-si-respeta-cataluna-firmeza-si-no-hace_7075692_0.html",
-    "eldiario": "https://www.eldiario.es/catalunya/illa-muestra-dispuesto-colaborar-futuro-gobierno-feijoo-si-respeta-catalunya_1_13748590.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-19/illa-nuevo-gobierno-cataluna-colaborar/"
-   },
-   "ts": 1797689522
-  },
-  {
-   "id": "h1c394186d8",
-   "c": "Mundo online",
-   "min": 2,
-   "t": "Renfe y GLS sufren ciberataques que exponen datos de clientes y destinatarios",
-   "l": "La empresa de paquetería GLS y Renfe han confirmado ciberataques que han expuesto datos personales de clientes y destinatarios. Ambas piden desconfiar de mensajes que pidan dinero o datos.",
-   "x": "GLS ha detectado el incidente en la plataforma que utilizan algunas empresas para gestionar envíos, en plena campaña de compras navideñas. Según los medios, se han extraído nombres, direcciones, correos y teléfonos de proveedores y destinatarios, y GLS ha comunicado la brecha a Protección de Datos. Renfe, por su parte, confirma el robo de datos de usuarios registrados en su web Renfe Viajeros. Varios medios señalan que se trata de una ola de ciberataques que también ha afectado al sector público, con un ataque reciente al Ministerio de Óscar López.",
-   "e": [
-    "GLS detecta un incidente en su extranet",
-    "Se extraen nombres, direcciones, correos y teléfonos",
-    "Renfe confirma el robo de datos de usuarios",
-    "Ambas empresas alertan de posibles fraudes por SMS o correo"
-   ],
-   "izq": "El País y elDiario.es presentan el ataque a GLS como parte de una campaña de Navidad expuesta y como un hecho que obliga a desconfiar de mensajes.",
-   "der": "El Español y Libertad Digital relacionan el ataque a GLS con el de Renfe y advierten de posibles intentos de fraude.",
-   "co": "Todos coinciden en que GLS ha sufrido un ciberataque que expone datos personales y en que la empresa alerta de posibles fraudes.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "theobjective",
-    "larazon",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/economia/transportes-00343/noticia-renfe-sufre-nuevo-ciberataque-confirma-robo-datos-usuarios-20261219004925.html",
-    "eldiario": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html",
-    "elpais": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
-    "20minutos": "https://www.20minutos.es/nacional/renfe-advierte-sus-clientes-los-riesgos-tras-reciente-ciberataque-indica-que-pasos-seguir-para-protegerse_7075639_0.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-19/gls-ciberataque-datos-personales-clientes-proveedores/",
-    "elespanol": "https://www.elespanol.com/invertia/20261219/empresa-mensajeria-gls-denuncia-ciberataque-expone-datos-destinatarios-plena-campana-navidad/1003744500996_0.html",
-    "larazon": "https://www.larazon.es/economia/gls-tambien-sufre-un-ciberataque-que-expone-datos-personales-direcciones-y-telefonos-de-clientes-y-proveedores_202612196b268a3bca3ee244ee07dc7d.html",
-    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-19/gls-sufre-un-ciberataque-y-roban-nombres-direcciones-y-telefonos-de-destinatarios-de-sus-paquetes-7507678/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797690974
-  },
-  {
-   "id": "h21f9ff90a5",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Un tribunal federal condena a Luigi Mangione a unos 35 años de cárcel",
-   "l": "Luigi Mangione ha sido condenado en un tribunal federal de Nueva York a 425 meses de prisión, unos 35 años y medio, por el asesinato del CEO de UnitedHealthCare. El juicio en el tribunal estatal sigue previsto para febrero.",
-   "x": "La jueza Margaret Garnett ha impuesto una pena que supera el máximo que marcan las directrices federales, según El Confidencial. La sentencia incluye además cinco años de libertad vigilada, según ABC. Mangione mató en 2024 a Brian Thompson, consejero delegado de UnitedHealthCare, la mayor aseguradora médica de Estados Unidos. Mientras tanto, un juez rechazó el argumento de la doble incriminación y permite que siga el juicio estatal por asesinato.",
-   "e": [
-    "425 meses de prisión, unos 35 años y medio",
-    "Asesinato de Brian Thompson en 2024",
-    "Juicio estatal previsto para el 9 de febrero",
-    "Libertad vigilada de cinco años"
-   ],
-   "izq": "elDiario.es informa de la condena federal y del juicio estatal que sigue, sin añadir matices adicionales.",
-   "der": "El Confidencial y ABC destacan que la pena supera el máximo de las directrices federales y las palabras de la jueza.",
-   "co": "Todos informan de la condena a unos 35 años de prisión por el asesinato del CEO de UnitedHealthCare y del juicio estatal pendiente.",
-   "o": [
-    "eldiario",
-    "elconfidencial",
-    "abc"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
-    "abc": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html"
-   },
-   "ts": 1797666123
-  },
-  {
-   "id": "h307c74a88b",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Rumanía acusa a Rusia de atacar tres buques en el mar Negro con drones",
-   "l": "Rumanía atribuye a Rusia el ataque a tres buques mercantes en el mar Negro, lanzado con drones desde Crimea. Los barcos llevaban bandera de Panamá, Togo y Chipre.",
-   "x": "Según El País, los buques habían zarpado de Turquía y se dirigían a puertos ucranios y rumanos. El presidente rumano afirmó que \"es innegable que se trata de una agresión rusa\". El Español recoge que el episodio se enmarca en lo que describe como una nueva frente de guerra híbrida en el mar Negro, que desafía la capacidad de disuasión de la OTAN. Moscú no aparece en los textos como respondiendo a la acusación.",
-   "e": [
-    "Tres buques atacados en el mar Negro",
-    "Drones lanzados desde Crimea según Rumanía",
-    "Barcos con bandera de Panamá, Togo y Chipre",
-    "Destinos en puertos ucranios y rumanos"
-   ],
-   "izq": "",
-   "der": "El Español destaca la afirmación rumana de agresión rusa y el reto a la disuasión de la OTAN.",
-   "co": "Ambos medios coinciden en que Rumanía acusa a Rusia de atacar tres buques mercantes en el mar Negro con drones.",
-   "o": [
-    "elpais",
-    "elespanol"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/rumania-culpa-rusia-ataques-buques-mercantes-mar-negro-no-duda-drones-rusos/1003744500891_0.html"
-   },
-   "ts": 1797687135
-  },
-  {
-   "id": "h3df2cd56d1",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Juan Carlos I es recibido por el papa León XIV en una audiencia privada en el Vaticano",
-   "l": "El papa León XIV ha recibido en audiencia privada al rey emérito Juan Carlos I. Es el primer encuentro entre ambos desde la abdicación de 2014.",
-   "x": "La audiencia, según The Objective, duró más de una hora y se celebró a petición expresa del Rey. El encuentro no figuraba en la agenda oficial del pontífice, según La Razón, y el Vaticano no lo incluyó en su agenda, como recoge ABC. La visita a Roma coincide con el debate sobre un posible regreso del rey emérito a España, según La Vanguardia. El Español añade que Juan Carlos I había enviado una felicitación navideña privada a sus amigos.",
-   "e": [
-    "Audiencia privada de más de una hora",
-    "Primer encuentro con un papa desde 2014",
-    "Celebrada a petición del Rey",
-    "No incluida en la agenda oficial del Vaticano"
-   ],
-   "izq": "El País destaca que es la primera visita del rey emérito a un pontífice en 12 años.",
-   "der": "ABC y La Razón subrayan que la visita no figuraba en la agenda oficial del Vaticano y no hubo foto oficial.",
-   "co": "Todos informan de que León XIV recibió en audiencia privada a Juan Carlos I, el primer encuentro desde su abdicación en 2014.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "elespanol",
-    "theobjective",
-    "abc",
-    "larazon"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/espana/vaticano-incluye-visita-juan-carlos-agenda-leon-20261219135420-nt.html",
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261219/11712764/juan-carlos-i-reune-leon-xiv-audiencia-privada-vaticano.html",
-    "theobjective": "https://theobjective.com/sociedad/2026-12-19/leon-xiv-juan-carlos-audiencia-vaticano/",
-    "larazon": "https://www.larazon.es/espana/papa-leon-xiv-recibe-audiencia-privada-juan-carlos_202612196b2690fce379b114e4e0aac7.html",
-    "elespanol": "https://www.elespanol.com/corazon/casas-reales/20261219/rey-emerito-juan-carlos-reune-papa-leon-xiv-vaticano-audiencia-privada-sin-foto-oficial/1003744500414_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html"
-   },
-   "ts": 1797691903
-  },
-  {
-   "id": "h646a573713",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Vecinos del edificio de Campanar reciben las llaves tras la reconstrucción",
-   "l": "Los vecinos afectados por el incendio del edificio de Campanar, en Valencia, han recibido las llaves de sus viviendas en un acto simbólico. Podrán volver a sus casas tras la reconstrucción.",
-   "x": "El incendio se produjo el 22 de febrero de 2024 y causó la muerte de diez personas, según La Razón y ABC. Se vieron afectadas 138 viviendas y más de 400 personas perdieron su hogar, según 20minutos. Los vecinos han hablado de \"reanudar nuestra historia\". La Razón describe el acto como un homenaje a las víctimas.",
-   "e": [
-    "Diez personas murieron en el incendio",
-    "138 viviendas afectadas",
-    "Más de 400 personas perdieron su hogar",
-    "Incendio del 22 de febrero de 2024"
-   ],
-   "izq": "",
-   "der": "La Razón presenta la entrega de llaves como un homenaje a las víctimas.",
-   "co": "Todos recogen la entrega de llaves a los vecinos tras la reconstrucción del edificio y el balance del incendio de 2024.",
-   "o": [
-    "20minutos",
-    "abc",
-    "larazon"
-   ],
-   "links": {
-    "larazon": "https://www.larazon.es/comunidad-valenciana/entrega-llaves-rehabilitado-edificio-quemado-campanar-convierte-homenaje-victimas_202612196b2683a4182d56027db4d236.html",
-    "abc": "https://www.abc.es/espana/comunidad-valenciana/reanudamos-historia-afectados-incendio-campanar-regresaran-hogares-20261219140826-nt.html",
-    "20minutos": "https://www.20minutos.es/comunidad-valenciana/valencia/ilusion-futuro-recuerdo-reencuentro-los-vecinos-edificio-campanar-reanudamos-nuestra-historia_7075696_0.html"
-   },
-   "ts": 1797689124
-  },
-  {
-   "id": "h788601cdf9",
-   "c": "Política",
-   "min": 1,
-   "t": "Felipe González: el PSOE de Puerto Real pide medidas disciplinarias por su voto en blanco",
-   "l": "La agrupación socialista de Puerto Real (Cádiz) ha pedido medidas disciplinarias contra Felipe González por votar en blanco en las elecciones generales. La propuesta fue aprobada con el 91% de los votos.",
-   "x": "La propuesta se aprobó en una asamblea extraordinaria, según elDiario.es, por sus declaraciones en las últimas elecciones y sus críticas al partido. Libertad Digital señala que la agrupación pide trasladar el anuncio a los órganos federales del PSOE. Ambos medios coinciden en que la decisión no tiene efecto inmediato y depende de la dirección federal.",
-   "e": [
-    "Aprobada con el 91% de los votos",
-    "Asamblea extraordinaria de la agrupación",
-    "Motivo: voto en blanco en las generales",
-    "Se traslada a los órganos federales"
-   ],
-   "izq": "elDiario.es informa de la propuesta y de las críticas de Felipe González al partido.",
-   "der": "Libertad Digital recoge la petición de estudiar un expediente y la traslada a Ferraz.",
-   "co": "Ambos medios coinciden en que la agrupación de Puerto Real pide medidas contra Felipe González por su voto en blanco, con un 91% de respaldo.",
-   "o": [
-    "eldiario",
-    "libertaddigital"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/andalucia/cadiz/militancia-psoe-puerto-real-pide-medidas-disciplinarias-felipe-gonzalez-votar-blanco-generales_1_13747892.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-19/los-socialistas-de-puerto-real-piden-a-ferraz-estudiar-un-expediente-a-felipe-gonzalez-por-su-voto-en-blanco-7507632/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797668997
-  },
-  {
-   "id": "h0dd5df4bae",
-   "c": "Política",
-   "min": 2,
-   "t": "La UDEF registra la sede de Vox por una investigación de la Fiscalía Europea",
-   "l": "La UDEF ha registrado la sede de Vox en el marco de una investigación de la Fiscalía Europea por un presunto fraude al presupuesto de la UE. Se analiza la contratación de equipos parlamentarios en Bruselas.",
-   "x": "Según infoLibre, la Fiscalía Europea contra el Fraude investiga cómo se ha producido la contratación de estos equipos. ABC señala que el procedimiento podría mantener a Vox bajo la lupa al menos tres meses. El Mundo indica que un cargo de la oficina técnica del partido, elegido diputado por Cádiz, es una de las personas cuya contratación se estudia. Libertad Digital destaca que la investigación supone un obstáculo para la buena sintonía entre PP y Vox en la negociación.",
-   "e": [
-    "Registro de la sede de Vox por la UDEF",
-    "Investigación de la Fiscalía Europea",
-    "Presunto fraude al presupuesto de la UE",
-    "Más de 30.000 euros al mes por diputado según infoLibre"
-   ],
-   "izq": "infoLibre se centra en el sistema opaco de los equipos parlamentarios en Bruselas y en el registro de la sede.",
-   "der": "El Mundo y Libertad Digital se centran en el cargo investigado y en el efecto sobre la negociación PP-Vox.",
-   "co": "Todos informan de que la UDEF y la Fiscalía Europea investigan un presunto fraude con fondos de la UE relacionado con Vox.",
-   "o": [
-    "infolibre",
-    "elmundo",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
-    "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
-    "infolibre": "https://www.infolibre.es/politica/30-000-euros-mes-diputado-funciona-opaco-sistema-equipos-parlamentarios-bruselas_1_2243010.html",
-    "libertaddigital": "https://esradio.libertaddigital.com/la-trinchera-de-llamas/2026-12-19/del-19-12-2026-la-fiscalia-europea-se-entromete-en-la-buena-sintonia-entre-pp-y-vox-7507679/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797688795
-  },
-  {
-   "id": "h2450499135",
-   "c": "Economía",
-   "min": 1,
-   "t": "Hacienda prevé recaudar cerca de 400 millones con la Lotería de Navidad",
-   "l": "La Lotería de Navidad dejará a Hacienda una recaudación cercana a los 400 millones de euros. El Gordo mantiene su premio de 400.000 euros por décimo.",
-   "x": "MARCA indica que la recaudación crecerá alrededor de un 25% respecto al año anterior. Libertad Digital recoge que Hacienda retiene el 20% de los premios a partir de 40.000 euros, por lo que el importe neto del Gordo es menor. El sorteo se celebra el 22 de diciembre y reparte premios que se pagan en el mismo bombo.",
-   "e": [
-    "Recaudación cercana a 400 millones",
-    "Crecimiento de alrededor del 25%",
-    "El Gordo mantiene 400.000 euros por décimo",
-    "Hacienda retiene el 20% a partir de 40.000 euros"
-   ],
-   "izq": "",
-   "der": "Libertad Digital explica las retenciones fiscales del premio y el reparto del bombo.",
-   "co": "Ambos medios coinciden en que el Gordo mantiene sus 400.000 euros por décimo y en que Hacienda obtiene un ingreso relevante del sorteo.",
-   "o": [
-    "libertaddigital",
-    "marca"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/sociedad/2026-12-19/todos-los-premios-de-la-loteria-de-navidad-2026-que-reparte-exactamente-el-bombo-y-cuanto-toca-por-decimo-7495974/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "marca": "https://www.marca.com/loteria/loteria-navidad/2026/12/19/cara-gordo-hacienda-embolsara-400-millones-euros-loteria-navidad.html"
-   },
-   "ts": 1797674037
-  },
-  {
-   "id": "h1c9b02a18f",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Muere la actriz Geneviève Bujold a los 84 años",
-   "l": "La actriz canadiense Geneviève Bujold ha muerto a los 84 años en Los Ángeles, según ha informado su familia. Es conocida por 'Ana de los mil días' y 'Coma'.",
-   "x": "La Vanguardia recoge que la familia comunicó el fallecimiento en un comunicado. AS recuerda que trabajó en 'Inseparables' de David Cronenberg y en 'Fascinación' de Brian De Palma. Según AS, ganó un Globo de Oro y recibió una nominación al Oscar a la mejor actriz por 'Ana de los mil días'.",
-   "e": [
-    "Murió a los 84 años en Los Ángeles",
-    "Protagonista de 'Ana de los mil días' y 'Coma'",
-    "Globo de Oro y nominación al Oscar",
-    "Trabajó con Cronenberg y De Palma"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios informan de la muerte de Geneviève Bujold y repasan sus películas más conocidas.",
-   "o": [
-    "lavanguardia",
-    "as"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/cultura/cine/20261219/11712694/fallece-actriz-canadiense-genevieve-bujold-84-anos.html",
-    "as": "https://as.com/meristation/cine/muere-genevieve-bujold-mitica-actriz-de-inseparables-david-cronenberg-y-fascinacion-brian-de-palma-f202612-n/"
-   },
-   "ts": 1797687922
-  },
-  {
-   "id": "hb0544fa0c1",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Un vídeo de la BBC con dos niñas de 1971 sobre la desigualdad se vuelve viral",
-   "l": "Una entrevista de la BBC de 1971 a dos escolares sobre la desigualdad de las mujeres ha ganado popularidad en redes. La cadena la rescató y en una semana acumula más de un millón de visualizaciones.",
-   "x": "Según 20minutos, las dos niñas hablan sobre la desigualdad de las mujeres y una de ellas dice \"ya verás cuando sea mayor\". La BBC rescató la entrevista del archivo. El vídeo ha circulado masivamente en redes sociales en una sola semana.",
-   "e": [
-    "Entrevista de la BBC emitida en 1971",
-    "Más de un millón de visualizaciones en una semana",
-    "Tema: desigualdad de las mujeres"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo 20minutos recoge la noticia, que describe el vídeo viral y su difusión en redes.",
-   "o": [
-    "20minutos"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/internacional/video-viral-bbc-donde-dos-ninas-hablan-1971-sobre-desigualdad-las-mujeres-ya-veras-cuando-sea-mayor_7075700_0.html"
-   },
-   "ts": 1797691652
-  },
-  {
-   "id": "h3f3da8a75a",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Científicos documentan una peculiaridad metabólica de los caballos relacionada con sus flatulencias",
-   "l": "Un estudio describe una peculiaridad del metabolismo equino que permite aprovechar compuestos potencialmente tóxicos para obtener energía extra durante esfuerzos prolongados. Abre líneas de investigación sobre enfermedades humanas.",
-   "x": "El texto de elDiario.es explica que el compuesto responsable del olor de las flatulencias puede servir para obtener energía en esfuerzos largos. Según el artículo, esta vía metabólica abre posibilidades de investigación sobre algunas enfermedades que afectan a las personas. No se citan cifras ni otros estudios en el texto recibido.",
-   "e": [
-    "Peculiaridad del metabolismo equino",
-    "Compuesto responsable del mal olor de las flatulencias",
-    "Energía adicional en esfuerzos prolongados",
-    "Posibles líneas de investigación en humanos"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo elDiario.es cubre la noticia, por lo que no hay coincidencias entre medios.",
-   "o": [
-    "eldiario"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/spin/mundo-animal/secreto-potencia-muscular-caballos-sustancia-toxica-responsable-mal-olor-flatulencias-pm_1_13742425.html"
-   },
-   "ts": 1797678021
-  },
-  {
    "id": "h404acb913d",
    "c": "Deportes",
    "min": 1,
-   "t": "Mourinho cierra la puerta a Endrick: \"Si estaba cerrada, ahora está más cerrada todavía\"",
-   "l": "José Mourinho rechaza el \"caso Endrick\" tras la petición del delantero de salir del Real Madrid en enero. El técnico dice que la puerta está más cerrada que antes.",
-   "x": "Según AS, Endrick había pedido salir del club y acaparó la atención antes del duelo ante el Deportivo en Riazor. Mourinho dijo que no había hablado con el jugador y que criticaba que se publicara el interés del Milan. El Mundo informa de que el agente del jugador propuso su salida a la Roma. MARCA recoge que Mourinho aclaró después el origen de la fotografía con Endrick.",
+   "t": "Mourinho cierra la puerta a Endrick tras su petición de salir del Real Madrid",
+   "l": "Mourinho ha respondido a Endrick, que pidió salir del club en enero. El técnico asegura que la puerta está más cerrada que nunca.",
+   "x": "El delantero brasileño quiere marcharse para tener más minutos, y según El Mundo el Milan y la Roma han mostrado interés. Mourinho niega que exista un caso Endrick y critica que se publique el interés del club italiano. El partido ante el Deportivo es el domingo.",
    "e": [
-    "Endrick pidió salir del Real Madrid en enero",
-    "Mourinho: \"Si la puerta estaba cerrada, ahora está más cerrada todavía\"",
-    "Interés del Milan según Mourinho",
-    "Partido ante el Deportivo en Riazor"
+    "Endrick pidió salir en enero",
+    "Mourinho: si la puerta estaba cerrada, ahora más",
+    "Partido ante el Deportivo el domingo"
    ],
    "izq": "",
    "der": "",
-   "co": "MARCA y AS coinciden en que Mourinho cierra la puerta a la salida de Endrick en enero.",
+   "co": "Todos cuentan que Mourinho mantiene cerrada la salida de Endrick.",
    "o": [
+    "elpais",
+    "lavanguardia",
     "elespanol",
-    "theobjective",
+    "elmundo",
+    "abc",
+    "libertaddigital",
     "as",
     "marca"
    ],
    "links": {
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/real-madrid/20261219/11712735/mourinho-responde-endrick-puerta-cerrada-mas.html",
     "as": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
-    "theobjective": "https://theobjective.com/deportes/futbol/laliga/2026-12-19/mourinho-endrick-puerta-cerrada/",
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-acusa-milan-niega-haya-caso-endrick.html",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-19/mourinho-sobre-endrick-si-la-puerta-estaba-cerrada-ahora-mas-todavia.html",
     "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/mourinho-cierra-puerta-endrick-acusa-milan-cerrada-ahora-todavia/1003744500848_0.html",
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-estalla-caso-endrick-cerrada-todavia-video.html"
+    "abc": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-19/mourinho-acepta-el-ordago-de-endrick-y-le-deja-temblando-con-su-respuesta-7507682/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797690008
+   "ts": 1797690146
+  },
+  {
+   "id": "h2a0bb52f63",
+   "c": "Deportes",
+   "min": 1,
+   "t": "La Fiscalía se querella contra el Barça y el hermano de Messi por delito fiscal de 2,7 millones",
+   "l": "La Fiscalía ha presentado una querella contra el Barça, Josep Maria Bartomeu y varios representantes de jugadores por un presunto delito fiscal de 2,7 millones.",
+   "x": "La querella incluye a Rodrigo Messi entre los representantes denunciados, según 20minutos y The Objective. La Vanguardia la atribuye a El Mundo. El caso se refiere a presuntas irregularidades fiscales vinculadas a contratos de jugadores.",
+   "e": [
+    "Delito fiscal presunto de 2,7 millones",
+    "Querella contra el club y Bartomeu",
+    "Incluye a Rodrigo Messi"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la querella de la Fiscalía contra el Barça por delito fiscal de 2,7 millones.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "theobjective"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-19/fiscalia-barca-presunto-delito-fiscal/",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/fiscalia-se-querella-contra-barca-hermano-messi-por-un-presunto-delito-fiscal-2-7-millones_7075680_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/fc-barcelona/20261219/11712820/fiscalia-querella-barca-presunto-delito-fiscal-2-7-millones.html"
+   },
+   "ts": 1797686593
   },
   {
    "id": "h6c8b759a3e",
    "c": "Deportes",
    "min": 1,
-   "t": "El Palma gana el primer Torneo de Apertura de la Liga Prime Futsal",
-   "l": "El Illes Balears Palma se ha proclamado campeón del primer Torneo de Apertura de la Liga Prime Futsal. Venció al Jimbee Cartagena por 2-7.",
-   "x": "MARCA informa de que es el primer título nacional del club tras tres UEFA Futsal Champions y tres Copas Intercontinentales. AS destaca que el equipo logró el título con trece victorias en otras tantas jornadas. La final se disputó en Cartagena.",
+   "t": "El Palma gana el primer Torneo Apertura de la Liga Prime Futsal",
+   "l": "El Illes Balears Palma ha ganado el primer Torneo Apertura de la Liga Prime Futsal tras imponerse 7-2 al Jimbee Cartagena. Es su primer título nacional.",
+   "x": "MARCA y AS coinciden en el resultado y en el carácter histórico del título, tras tres UEFA Futsal Champions y tres Copas Intercontinentales. AS destaca que el equipo logró trece victorias en otras tantas jornadas.",
    "e": [
-    "Victoria por 2-7 ante el Jimbee Cartagena",
-    "Primer título nacional del club",
-    "Trece victorias en trece jornadas",
-    "Tres UEFA Futsal Champions previas"
+    "Resultado: 2-7 ante el Jimbee Cartagena",
+    "Primer título nacional del Palma",
+    "Trece victorias en trece jornadas"
    ],
    "izq": "",
    "der": "",
-   "co": "MARCA y AS coinciden en que el Palma gana el Torneo de Apertura tras golear en Cartagena por 2-7.",
+   "co": "Ambos medios coinciden en que el Palma gana el Torneo Apertura tras golear en Cartagena.",
    "o": [
     "marca",
     "as"
@@ -474,31 +207,6 @@
     "as": "https://as.com/masdeporte/el-palma-rompe-su-maldicion-para-lograr-el-primer-titulo-nacional-f202612-n/"
    },
    "ts": 1797684879
-  },
-  {
-   "id": "h344b6c7f93",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Thomas Müller se proclama campeón de la MLS y critica a la liga norteamericana",
-   "l": "Thomas Müller ha ganado la MLS con su equipo y después ha criticado el nivel de fútbol de la liga norteamericana. Sus declaraciones han generado polémica.",
-   "x": "MARCA titula que el alemán conquista la MLS y sigue agrandando su leyenda. AS recoge que, tras proclamarse campeón, Müller atizó contra los jugadores de la liga por no dar un buen nivel de fútbol. Ambos medios sitúan la noticia en el contexto de la carrera del jugador tras su paso por el Bayern.",
-   "e": [
-    "Título de la MLS para Thomas Müller",
-    "Críticas al nivel de la liga norteamericana",
-    "Declaraciones tras proclamarse campeón"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "MARCA y AS coinciden en que Thomas Müller ha ganado la MLS y en que ha lanzado críticas a la liga.",
-   "o": [
-    "as",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/internacional/lio-con-muller-en-usa-gana-la-mls-y-se-ceba-con-ella-f202612-n/",
-    "marca": "https://www.marca.com/futbol/estados-unidos/2026/12/19/thomas-mueller-conquista-mls-sigue-agrandando-leyenda-video.html"
-   },
-   "ts": 1797690155
   }
  ]
 }
