@@ -1,56 +1,89 @@
 {
- "actualizado": "2026-12-19T07:51:59+00:00",
+ "actualizado": "2026-12-19T08:07:36+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h0dd5df4bae",
    "c": "Política",
    "min": 2,
-   "t": "La Policía registra la sede de Vox en una investigación de la Fiscalía Europea por fondos de la UE",
-   "l": "La UDEF ha registrado la sede nacional de Vox en el marco de una investigación de la Fiscalía Europea por presunto fraude al presupuesto comunitario. Vox responsabiliza al Gobierno en funciones.",
-   "x": "La Fiscalía Europea contra el Fraude investiga cómo se contrató personal con fondos del Parlamento Europeo para el grupo de Vox, con presuntos delitos de fraude, malversación y falsedad documental. Según infoLibre, el sistema de equipos parlamentarios en Bruselas permite cobrar más de 30.000 euros al mes por diputado. El Mundo señala a Alfonso Carreto, elegido diputado por Cádiz, como una de las personas cuya contratación se estudia. ABC indica que la investigación podría mantener a Vox bajo foco al menos tres meses.",
+   "t": "La Fiscalía Europea investiga a Vox por presunto desvío de fondos de la UE",
+   "l": "La Policía registró el 17 de diciembre la sede nacional de Vox en una investigación de la Fiscalía Europea por presunto fraude al presupuesto de la UE. La causa examina la contratación de personal con fondos del Parlamento Europeo.",
+   "x": "La investigación analiza cómo se contrataba a asesores en Bruselas, según infoLibre, que cifra en más de 30.000 euros al mes el coste por diputado. El Mundo señala que un cargo de la Oficina Técnica de Vox, elegido diputado por Cádiz, es una de las personas cuya contratación se estudia. ABC indica que el procedimiento podría mantener a Vox bajo el foco al menos tres meses. Vox ha responsabilizado al Gobierno en funciones de la investigación, según infoLibre, y defiende al diputado contratado con dinero del Parlamento Europeo, según elDiario.es.",
    "e": [
-    "Registro de la sede de Vox por la UDEF el 17 de diciembre",
-    "Investigación de la Fiscalía Europea por presunto fraude al presupuesto de la UE",
-    "Equipos parlamentarios con más de 30.000 euros al mes por diputado",
-    "Alfonso Carreto, citado por El Mundo como persona investigada"
+    "Registro de la sede nacional de Vox por la UDEF",
+    "Investigación de la Fiscalía Europea por fraude, malversación y falsedad documental",
+    "Más de 30.000 euros al mes por diputado en equipos parlamentarios en Bruselas",
+    "El procedimiento podría durar al menos tres meses"
    ],
-   "izq": "infoLibre pone el foco en el sistema opaco de contratación de los equipos parlamentarios en Bruselas.",
-   "der": "ABC y El Mundo destacan la duración previsible de la investigación y el caso concreto de un cargo de Vox.",
-   "co": "Todos coinciden en que la UDEF registró la sede de Vox por una investigación de la Fiscalía Europea sobre fondos comunitarios.",
+   "izq": "infoLibre y elDiario.es ponen el foco en el sistema de contratación de asesores en Bruselas y en la respuesta de Vox contra el Gobierno.",
+   "der": "El Mundo destaca la contratación de un cargo de la Oficina Técnica de Vox, y ABC la duración prevista de la investigación.",
+   "co": "Todos coinciden en que la Fiscalía Europea investiga el uso de fondos de la UE por parte de Vox.",
    "o": [
     "infolibre",
+    "eldiario",
     "elmundo",
     "abc"
    ],
    "links": {
     "infolibre": "https://www.infolibre.es/politica/vox-convierte-sanchez-escudo-sospechas-corrupcion-feijoo-blinda-negociacion_1_2243004.html",
+    "eldiario": "https://www.eldiario.es/opinion/casa_131_13747894.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
     "abc": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html"
    },
    "ts": 1797656466
   },
   {
+   "id": "h0f451aeedc",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "La borrasca Diane deja olas de más de 10 metros, viento, lluvia y nieve en España",
+   "l": "La borrasca Diane llega este fin de semana con lluvias, viento intenso y nieve desde 1.000 metros en el norte. La Aemet mantiene avisos rojos por oleaje en el litoral cantábrico y gallego.",
+   "x": "Según La Razón, hay 15 comunidades en alerta este sábado, con Asturias, Cantabria y Galicia en nivel rojo. Libertad Digital informa de que Meteorología activa la máxima alerta en Galicia y el Cantábrico ante olas de gran altura. El Confidencial recoge que el temporal marítimo será intenso en el litoral norte durante la jornada del sábado. elDiario.es prevé que la cota de nieve baje hasta 1.300 metros en la Sierra madrileña al final del día. La situación mejorará el lunes y las previsiones apuntan a una Nochebuena y una Navidad de tiempo estable.",
+   "e": [
+    "Aviso rojo por oleaje en Asturias, Cantabria y Galicia",
+    "15 comunidades en alerta por viento y olas el sábado",
+    "Nieve desde 1.000 metros en el norte",
+    "Mejora prevista el lunes con tiempo estable en Navidad"
+   ],
+   "izq": "elDiario.es se centra en el tiempo en Madrid y en la mejora prevista para Nochebuena.",
+   "der": "El Confidencial, La Razón y Libertad Digital destacan el aviso rojo por oleaje y el número de comunidades en alerta.",
+   "co": "Todos recogen el paso de la borrasca Diane el fin de semana con viento, lluvia, nieve y fuerte oleaje.",
+   "o": [
+    "eldiario",
+    "elconfidencial",
+    "larazon",
+    "libertaddigital"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-19/la-borrasca-diane-azota-espana-con-olas-de-10-metros-viento-y-lluvias-generalizadas-7507221/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/borrasca-diane-azota-espana-semana-olas-10-metros-fuertes-vientos-nevadas-pm_1_13747094.html",
+    "larazon": "https://www.larazon.es/castilla-y-leon/borrasca-diane-pone-aviso-estas-zonas-castilla-leon-nieve-fuertes-rachas-viento-segun-aemet_202612196b2558a5187d0d4959baf51c.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/"
+   },
+   "ts": 1797667395
+  },
+  {
    "id": "h118cb4b72c",
    "c": "Internacional",
-   "min": 1,
-   "t": "Mangione es condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare",
-   "l": "Un tribunal federal de Nueva York ha condenado a Luigi Mangione a unos 35 años de prisión por el asesinato de Brian Thompson. El juicio estatal por asesinato seguirá en febrero.",
-   "x": "Mangione, de 28 años, había reconocido previamente su culpabilidad por el asesinato del ejecutivo de la aseguradora UnitedHealthCare en 2024. El juez rechazó el argumento de la doble incriminación, lo que permite que continúe el juicio estatal en Nueva York, previsto para el 9 de febrero, con acusaciones de asesinato y riesgo de cadena perpetua. El Confidencial recoge que la jueza superó el máximo de las directrices federales y advirtió de que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo.",
+   "min": 2,
+   "t": "Luigi Mangione condenado a 35 años de cárcel en el caso federal por Brian Thompson",
+   "l": "Un tribunal federal de Estados Unidos ha condenado a Luigi Mangione a 425 meses de prisión, unos 35 años, por el asesinato del CEO de UnitedHealthcare, Brian Thompson. El juicio por asesinato en el tribunal estatal está previsto para febrero.",
+   "x": "La jueza Margaret Garnett fue más allá del máximo que marcan las directrices federales, según El Confidencial, y advirtió de que una sociedad civilizada no puede celebrar que se mate a alguien por su trabajo. Mangione ya había reconocido su culpabilidad por acoso en el caso federal, según El Mundo. La familia de la víctima pedía la pena máxima, mientras los allegados de Mangione solicitaban clemencia, según El Español. elDiario.es recoge que el juez rechaza el argumento de la doble incriminación y permite que siga el juicio estatal por asesinato. ABC indica que la sentencia incluye además cinco años de libertad bajo vigilancia.",
    "e": [
-    "Condena de 425 meses, unos 35 años y medio",
-    "Juicio estatal previsto para el 9 de febrero",
-    "Asesinato de Brian Thompson en 2024",
-    "La jueza superó el máximo de las directrices federales"
+    "Condena de 425 meses, unos 35 años",
+    "Asesinato de Brian Thompson, CEO de UnitedHealthcare",
+    "Juicio estatal por asesinato previsto para el 9 de febrero",
+    "La jueza rechaza el argumento de la doble incriminación"
    ],
-   "izq": "",
-   "der": "El Confidencial y El Mundo se centran en la dureza de la sentencia y en las palabras de la jueza.",
-   "co": "Todos informan de la condena a unos 35 años por los cargos federales y del juicio estatal que vendrá.",
+   "izq": "elDiario.es prioriza el rechazo del juez a la doble incriminación y la continuidad del juicio estatal.",
+   "der": "El Confidencial y ABC destacan la pena y la advertencia de la jueza, y El Mundo subraya el juicio estatal con riesgo de cadena perpetua.",
+   "co": "Todos recogen la condena federal a unos 35 años de cárcel por el asesinato de Brian Thompson.",
    "o": [
     "eldiario",
     "elconfidencial",
     "elespanol",
     "elmundo",
+    "abc",
     "europapress"
    ],
    "links": {
@@ -58,26 +91,107 @@
     "europapress": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
     "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261218/condenado-luigi-mangione-anos-carcel-asesinato-brian-thompson-ceo-unitedhealthcare/1003744500379_0.html",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/"
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
+    "abc": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html"
    },
-   "ts": 1797629460
+   "ts": 1797666123
+  },
+  {
+   "id": "h90d8ffa108",
+   "c": "Política",
+   "min": 2,
+   "t": "Las hijas de Zapatero entregan al juez 127 facturas y contratos de su actividad",
+   "l": "Las hijas del expresidente han entregado al juez 127 facturas y contratos para justificar su actividad de marketing. Según elDiario.es, la consultora Análisis Relevante les pagó 239.580 euros.",
+   "x": "elDiario.es informa de que la empresa de los Amaro Chacón, Inteligencia Prospectiva, les pagó 842.160 euros entre 2021 y 2026. El Mundo recoge que las facturas por 15.000 euros mensuales de una empresa fantasma se cobraron hasta días antes de la imputación del expresidente. Según El Mundo, las facturas suman 1.081.740 euros entre 2020 y 2026 de firmas que habrían pagado comisiones por el rescate de Plus Ultra. Una de las hijas defiende ante el juez sus trabajos para las consultoras bajo sospecha.",
+   "e": [
+    "127 facturas y contratos entregados al juez",
+    "Análisis Relevante: 239.580 euros",
+    "Inteligencia Prospectiva: 842.160 euros entre 2021 y 2026",
+    "Facturas por 1.081.740 euros entre 2020 y 2026 según El Mundo"
+   ],
+   "izq": "elDiario.es destaca los pagos de 842.160 euros de Inteligencia Prospectiva y los contratos entregados al juez.",
+   "der": "El Mundo subraya que una empresa fantasma cobró facturas hasta días antes de la imputación del expresidente.",
+   "co": "Coinciden en que las hijas de Zapatero entregaron facturas y contratos al juez por su actividad de marketing.",
+   "o": [
+    "eldiario",
+    "elmundo"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+   },
+   "ts": 1797630839
+  },
+  {
+   "id": "h353bf52015",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Suben a 16 los muertos por las explosiones en una fábrica militar cerca de Belgrado",
+   "l": "Las explosiones en una fábrica militar a unos 30 kilómetros al este de Belgrado han dejado 16 muertos. Entre las víctimas figuran un bombero y un miembro de la gendarmería.",
+   "x": "Según El Confidencial, el resto de víctimas mortales eran civiles. Libertad Digital informa de que la planta de Nitro-Chem, integrada en el grupo estatal de armamento polaco, concentra ahora la producción a gran escala de TNT en Europa tras la destrucción de la planta de Serbia. La polaca Nitro-Chem se convierte así en el único gran productor de TNT en el continente.",
+   "e": [
+    "16 muertos por la explosión",
+    "Fábrica militar a unos 30 km al este de Belgrado",
+    "Un bombero y un miembro de la gendarmería entre las víctimas",
+    "Nitro-Chem, único gran productor de TNT en Europa según Libertad Digital"
+   ],
+   "izq": "",
+   "der": "Libertad Digital centra la noticia en el impacto de la destrucción de la planta para la producción europea de TNT.",
+   "co": "Ambos sitúan la explosión en la fábrica militar de Serbia cerca de Belgrado.",
+   "o": [
+    "elconfidencial",
+    "libertaddigital"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-18/suben-16-muertos-explosiones-en-una-fabrica-militar-cerca-de-belgrado_4488002/",
+    "libertaddigital": "https://www.libertaddigital.com/defensa/2026-12-19/la-polaca-nitro-chem-se-convierte-en-el-unico-gran-productor-de-tnt-en-europa-tras-la-destruccion-de-la-planta-de-serbia-7505417/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797657606
+  },
+  {
+   "id": "h2450499135",
+   "c": "Economía",
+   "min": 1,
+   "t": "El Gordo mantiene 400.000 euros por décimo; Hacienda retiene el 20% desde 40.000",
+   "l": "El Sorteo Extraordinario de Navidad del 22 de diciembre reparte 2.870 millones de euros, 98 millones más que el año pasado. El Gordo mantiene sus 400.000 euros por décimo.",
+   "x": "Libertad Digital explica que Hacienda retiene el 20% de los premios a partir de 40.000 euros. ABC recoge que muchos compran décimos para compensar la subida de precios de los últimos años. La Razón ilustra el premio con una casa en Valencia que podría comprarse con el Gordo. Los medios señalan que el sorteo se celebra el martes 22 de diciembre.",
+   "e": [
+    "Sorteo el 22 de diciembre",
+    "2.870 millones de euros en premios",
+    "El Gordo: 400.000 euros por décimo",
+    "Retención del 20% desde 40.000 euros"
+   ],
+   "izq": "",
+   "der": "Libertad Digital centra el dato en la retención fiscal y La Razón en el premio como compra de vivienda.",
+   "co": "Coinciden en que el sorteo del 22 de diciembre reparte los premios del Gordo.",
+   "o": [
+    "abc",
+    "larazon",
+    "libertaddigital"
+   ],
+   "links": {
+    "abc": "https://www.abc.es/loteria-de-navidad/puede-comprar-loteria-navidad-ultimo-dia-hora-20261219051500-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/sociedad/2026-12-19/todos-los-premios-de-la-loteria-de-navidad-2026-que-reparte-exactamente-el-bombo-y-cuanto-toca-por-decimo-7495974/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "larazon": "https://www.larazon.es/loteria/loteria-de-navidad/casa-que-podrias-comprarte-valencia-toca-gordo-loteria-navidad_202612196b25132aca3ee244ee072974.html"
+   },
+   "ts": 1797665415
   },
   {
    "id": "h16b795007d",
-   "c": "Mundo online",
+   "c": "Sociedad",
    "min": 2,
-   "t": "Hacienda y Gobierno en funciones: la ola de ciberataques afecta a Renfe, Grifols, GLS y otras entidades",
-   "l": "Una nueva ola de ciberataques ha afectado a empresas y organismos públicos en España, entre ellos GLS, Chollometro y Forus. Los expertos advierten de un aumento de estafas.",
-   "x": "Según 20minutos, GLS, Chollometro y los gimnasios Forus han alertado de nuevas brechas de seguridad. El Español cita el caso de Grifols, que sufrió un ciberataque con una exposición limitada de datos sin afectar a sus operaciones. El Mundo informa de que los atacantes entraron en el Ministerio de Interior con el objetivo de atacar el Centro Nacional de Protección de Infraestructuras Críticas, y de que la Ley de Ciberseguridad lleva dos años en un cajón. Libertad Digital recoge que los delincuentes cruzan datos robados de distintas empresas para crear fraudes a medida.",
+   "t": "Oleada de ciberataques en España: GLS, Chollometro y Forus entre las víctimas",
+   "l": "GLS, Chollometro y los gimnasios Forus figuran entre las nuevas víctimas de la oleada de ciberataques en España. Los expertos temen ciberestafas tras el robo masivo de datos.",
+   "x": "El Español menciona el caso de Renfe y advierte de que se han abierto brechas de seguridad importantes en grandes corporaciones y entes administrativos. Libertad Digital cita también el hackeo a Hacienda, AENA, la DGT y Redsys, y advierte de que los ciberdelincuentes cruzan información robada para crear fraudes a medida. El Mundo recuerda que la Ley de Ciberseguridad lleva dos años en un cajón y que la Comisión Europea tiene abierto un expediente. ABC señala que la IA permite a los hackers explotar todas las vulnerabilidades.",
    "e": [
-    "GLS, Chollometro y Forus han alertado de brechas de seguridad",
-    "Grifols sufrió un ciberataque con exposición limitada de datos",
-    "Los atacantes entraron en el Ministerio de Interior",
-    "Expertos advierten de un aumento de ciberestafas"
+    "GLS, Chollometro y gimnasios Forus afectados",
+    "Hackeos a Hacienda, AENA, la DGT y Redsys según Libertad Digital",
+    "Ley de Ciberseguridad parada según El Mundo",
+    "Expediente abierto por la Comisión Europea"
    ],
    "izq": "",
-   "der": "El Mundo y ABC señalan la falta de una ley de ciberseguridad y el papel de la IA en los ataques.",
-   "co": "Todos coinciden en que se ha producido una oleada de ciberataques en España con datos expuestos.",
+   "der": "El Mundo critica el retraso de la Ley de Ciberseguridad, y El Español y Libertad Digital centran la amenaza en las brechas y los fraudes.",
+   "co": "Todos coinciden en que se multiplican los ciberataques y los robos de datos en España.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -97,183 +211,21 @@
    "ts": 1797665096
   },
   {
-   "id": "hcca223b152",
-   "c": "Política",
-   "min": 1,
-   "t": "El Gobierno entrega a PP y Vox 28 documentos para el traspaso de poderes tras 93 peticiones",
-   "l": "El Gobierno en funciones ha remitido a PP y Vox 28 documentos, con 2.200 páginas, y asegura que responde a sus peticiones salvo los informes del CNI. El equipo de Feijóo había planteado 93 solicitudes.",
-   "x": "El Gobierno en funciones remitió los documentos para el traspaso de poderes, con los que dice cumplir todas las peticiones de información salvo los informes del CNI. El equipo de Feijóo había planteado 93 solicitudes. El Español recoge que PP y Vox salen de Moncloa sin información para preparar el Consejo Europeo y sin garantías de que no habrá indulto al fiscal. El Gobierno deberá preparar además un decreto ley de medidas urgentes el próximo lunes.",
-   "e": [
-    "28 documentos con 2.200 páginas",
-    "93 solicitudes planteadas por el equipo de Feijóo",
-    "Excepción: informes del CNI",
-    "Próximo Consejo Europeo como referencia de la urgencia"
-   ],
-   "izq": "",
-   "der": "El Español subraya que PP y Vox salen sin información suficiente para preparar el Consejo Europeo.",
-   "co": "Ambos informan de que el Gobierno ha enviado 28 documentos con 2.200 páginas y de que se excluyen los informes del CNI.",
-   "o": [
-    "elespanol",
-    "europapress"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261218/gobierno-entrega-pp-vox-documentos-dice-cumple-todas-peticiones-feijoo-salvo-informes-cni/1003744500620_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html"
-   },
-   "ts": 1797617418
-  },
-  {
-   "id": "h45df5afb4a",
-   "c": "Política",
-   "min": 1,
-   "t": "El PSOE entrega al juez Pedraz la lista y los contratos de sus abogados entre 2021 y 2025",
-   "l": "El PSOE ha entregado al juez del caso Leire Díez contratos con 200 despachos de abogados por valor de 3,6 millones de euros. La entrega llega dos días antes de que venciera el ultimátum.",
-   "x": "El instructor Santiago Pedraz había dado un ultimátum al PSOE para entregar las hojas de encargo de abogados contratados entre 2021 y 2025. Según elDiario.es, el partido ha entregado contratos firmados por su dirección federal y por sus federaciones autonómicas, además de la trazabilidad de los pagos. Europa Press detalla el listado de abogados identificados. La entrega se produce en plena tensión interna del PSOE.",
-   "e": [
-    "Contratos con 200 despachos de abogados",
-    "Valor de 3,6 millones de euros",
-    "Periodo entre 2021 y 2025",
-    "Entrega dos días antes del ultimátum"
-   ],
-   "izq": "elDiario.es destaca el volumen de contratos y la trazabilidad de los pagos entregados.",
-   "der": "",
-   "co": "Todos coinciden en que el PSOE entregó al juez un listado de abogados contratados entre 2021 y 2025.",
-   "o": [
-    "infolibre",
-    "europapress"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/justicia/psoe-entrega-pedraz-contratos-centenares-abogados-trazabilidad-pagos_1_2242974.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-psoe-entrega-juez-caso-leire-diez-listado-abogados-contratado-2021-2025-20261218184548.html"
-   },
-   "ts": 1797615948
-  },
-  {
-   "id": "h3af3aed490",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Expertos y Gobierno: Francia despliega 70.000 policías ante el temor a violencia urbana este sábado",
-   "l": "Francia despliega 70.000 policías por el temor a violencia urbana en las protestas convocadas este sábado. El Gobierno denuncia llamadas a la insurrección en redes sociales.",
-   "x": "Las protestas anunciadas en redes sociales han generado alarma en Francia por el riesgo de saqueos y destrozos. El Español informa de que el Gobierno califica el riesgo de elevado para el orden público y de que la policía se blindará con 70.000 agentes en todo el país. La Vanguardia recoge que el Gobierno avisa de que será inflexible ante lo que denuncia como llamadas a la insurrección.",
-   "e": [
-    "70.000 policías desplegados",
-    "Protestas convocadas en redes sociales",
-    "Gobierno denuncia llamadas a la insurrección",
-    "Riesgo elevado para el orden público"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos coinciden en el despliegue de 70.000 policías por el riesgo de violencia en las protestas del sábado.",
-   "o": [
-    "lavanguardia",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/alarma-francia-amenaza-manifestaciones-violentas-macron-saca-calle-policias-pais/1003744500715_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html"
-   },
-   "ts": 1797656400
-  },
-  {
-   "id": "h1093c9a0b1",
-   "c": "Economía",
-   "min": 2,
-   "t": "El Banco de España eleva la factura oculta del gasto y Bruselas podría abrir un expediente a España",
-   "l": "El Banco de España revisa al alza el déficit público y sitúa una factura oculta de 3.300 millones. La AIReF prevé un incumplimiento amplio de la regla de gasto en 2027.",
-   "x": "El Español indica que los cuatro decretos del Gobierno (vivienda, deducción por SMI, transporte público y autónomos) dejan una factura oculta de 3.300 millones que el Banco de España ha aflorado. El Mundo añade que el Banco de España ha revisado tres veces al alza en un año su estimación de déficit y que la AIReF proyecta un incumplimiento de la regla de gasto, lo que podría llevar a un expediente de Bruselas en 2027. El Español recuerda que la UE pide recortar 15.000 millones por exceso de gasto.",
-   "e": [
-    "Factura oculta de 3.300 millones de euros",
-    "Cuatro decretos con impacto presupuestario",
-    "Déficit revisado al alza tres veces en un año",
-    "Posible expediente de Bruselas en 2027"
-   ],
-   "izq": "",
-   "der": "El Mundo y El Español destacan el exceso de gasto del Gobierno y el riesgo de expediente europeo.",
-   "co": "Todos coinciden en que el Banco de España y la AIReF alertan de un mayor gasto público y de riesgos fiscales.",
-   "o": [
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261219/banco-espana-aflora-factura-oculta-ultimos-decretos-sanchez-dejan-feijoo/1003744500434_0.html"
-   },
-   "ts": 1797652800
-  },
-  {
-   "id": "h90d8ffa108",
-   "c": "Política",
-   "min": 2,
-   "t": "Las hijas de Zapatero entregan al juez facturas y contratos de su actividad de marketing",
-   "l": "Las hijas del expresidente han entregado al juez 127 facturas y contratos. La consultora Análisis Relevante les pagó 239.580 euros, según elDiario.es.",
-   "x": "elDiario.es explica que la consultora Análisis Relevante tenía una iguala de 3.000 euros mensuales y que la empresa Inteligencia Prospectiva pagó 842.160 euros entre 2021 y 2026. El Mundo señala que las facturas por 1.081.740 euros entre 2020 y 2026 provienen de firmas que habrían pagado comisiones por el rescate de Plus Ultra. Las hijas defienden ante el juez sus trabajos para las consultoras bajo sospecha.",
-   "e": [
-    "127 facturas y contratos entregados al juez",
-    "Inteligencia Prospectiva pagó 842.160 euros entre 2021 y 2026",
-    "Facturas por 1.081.740 euros según El Mundo",
-    "Vinculación con el rescate de Plus Ultra"
-   ],
-   "izq": "elDiario.es se centra en los pagos recibidos por las hijas y en su defensa ante el juez.",
-   "der": "El Mundo vincula las facturas con comisiones por el rescate de Plus Ultra.",
-   "co": "Ambos informan de que las hijas de Zapatero han entregado facturas y contratos al juez por su actividad de marketing.",
-   "o": [
-    "eldiario",
-    "elmundo"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/politica/hijas-zapatero-entregan-juez-127-facturas-contratos-justificar-actividad-marketing_1_13747888.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
-   },
-   "ts": 1797630839
-  },
-  {
-   "id": "h2450499135",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La Lotería de Navidad reparte 2.870 millones: el Gordo se sortea el 22 de diciembre",
-   "l": "El Sorteo Extraordinario de Navidad repartirá 2.870 millones de euros el 22 de diciembre, 98 millones más que el año pasado. El Gordo mantiene sus 400.000 euros por décimo.",
-   "x": "La Razón indica que el sorteo repartirá 2.870 millones de euros, 98 millones más que en 2025. Libertad Digital precisa que el Gordo mantiene sus 400.000 euros por boleto, de los que Hacienda retiene el 20% a partir de 40.000. ABC recoge que muchos compran décimos para compensar la subida de precios. Otros medios ofrecen consejos para comprobar números o recuperar un décimo extraviado.",
-   "e": [
-    "2.870 millones de euros en premios",
-    "98 millones más que el año pasado",
-    "El Gordo: 400.000 euros por décimo",
-    "Sorteo el 22 de diciembre"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en la fecha del sorteo del 22 de diciembre y en los premios que se reparten.",
-   "o": [
-    "elespanol",
-    "theobjective",
-    "abc",
-    "larazon",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/20261219/tocado-alguna-vez-decimo-descubre-suerte-numero-cante-gordo/1003744499799_0.html",
-    "abc": "https://www.abc.es/loteria-de-navidad/puede-comprar-loteria-navidad-ultimo-dia-hora-20261219051500-nt.html",
-    "theobjective": "https://theobjective.com/loterias/loteria-navidad/2026-12-19/cuando-es-la-loteria-de-navidad-2026-a-que-hora-y-donde-ver-en-tv-el-sorteo-extraordinario/",
-    "libertaddigital": "https://www.libertaddigital.com/sociedad/2026-12-19/todos-los-premios-de-la-loteria-de-navidad-2026-que-reparte-exactamente-el-bombo-y-cuanto-toca-por-decimo-7495974/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "larazon": "https://www.larazon.es/loteria/loteria-de-navidad/casa-que-podrias-comprarte-valencia-toca-gordo-loteria-navidad_202612196b25132aca3ee244ee072974.html"
-   },
-   "ts": 1797665415
-  },
-  {
    "id": "h9dd5b5ab4a",
    "c": "Internacional",
    "min": 1,
-   "t": "Delcy Rodríguez queda protegida por su inmunidad en EEUU frente a la demanda de tres estadounidenses",
-   "l": "Un juez federal de Miami reconoce la inmunidad soberana de Delcy Rodríguez y desestima la demanda por torturas presentada por tres ciudadanos estadounidenses.",
-   "x": "La demanda fue presentada por tres ciudadanos estadounidenses que denunciaron haber sido secuestrados y mantenidos como rehenes durante casi dos años por el Gobierno de Nicolás Maduro. The Objective y La Vanguardia informan de que el tribunal federal de Miami considera que Rodríguez está amparada por su inmunidad como presidenta encargada de Venezuela. Libertad Digital señala que el Gobierno estadounidense la reconoce como líder de Venezuela, lo que la protege frente a reclamaciones civiles.",
+   "t": "Un juez de EEUU reconoce la inmunidad de Delcy Rodríguez y desestima una demanda",
+   "l": "Un tribunal federal de Miami ha desestimado las demandas contra Delcy Rodríguez por su inmunidad soberana. Las demandas habían sido presentadas por tres ciudadanos estadounidenses.",
+   "x": "Los demandantes denunciaron haber sido secuestrados y mantenidos como rehenes durante casi dos años por el Gobierno de Nicolás Maduro, según La Vanguardia. Libertad Digital señala que Estados Unidos reconoce a Delcy Rodríguez como líder de Venezuela, y eso la protege frente a reclamaciones civiles en sus tribunales. The Objective indica que la demanda reclamaba por torturas y que el tribunal la rechazó por la inmunidad de la presidenta encargada de Venezuela.",
    "e": [
+    "Tres ciudadanos estadounidenses demandantes",
+    "Casi dos años como rehenes según la demanda",
     "Tribunal federal de Miami",
-    "Demanda de tres ciudadanos estadounidenses",
-    "Casi dos años de presunto secuestro",
-    "Reconocimiento como líder de Venezuela por EEUU"
+    "Inmunidad soberana de Delcy Rodríguez"
    ],
    "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el tribunal desestima la demanda por la inmunidad soberana de Delcy Rodríguez.",
+   "der": "Libertad Digital subraya que el reconocimiento de Estados Unidos como líder de Venezuela es lo que la protege.",
+   "co": "Todos coinciden en que el tribunal desestimó la demanda por la inmunidad de Delcy Rodríguez.",
    "o": [
     "lavanguardia",
     "theobjective",
@@ -287,75 +239,102 @@
    "ts": 1797665325
   },
   {
-   "id": "h6167ded04e",
-   "c": "Deportes",
+   "id": "h3af3aed490",
+   "c": "Internacional",
    "min": 1,
-   "t": "Endrick: el Milan no entrará en guerra con el Madrid y el delantero pide salir",
-   "l": "El representante Fred Pena propuso la salida de Endrick a la Roma. El Real Madrid sigue firme en su postura y el Milan deja el asunto en manos del propio jugador.",
-   "x": "El Mundo recoge que el representante del delantero propuso una salida a la Roma en verano y que era una de las voces que recomendaban a Vinicius no renovar. AS informa de que el Milan no entrará en guerra con el Madrid por el jugador y que el club blanco sigue firme en su oposición a su salida. AS compara también las declaraciones de Endrick con las de otros futbolistas que quisieron marcharse.",
+   "t": "Macron despliega 70.000 policías ante el temor a protestas violentas este sábado",
+   "l": "Francia despliega 70.000 policías este sábado ante el temor a protestas violentas anunciadas en redes sociales. El Gobierno denuncia llamadas a la insurrección y avisa de que será inflexible.",
+   "x": "El Español indica que el riesgo es de saqueos y destrozos en las protestas anunciadas en redes sociales, y que el Gobierno lo considera de elevado riesgo para el orden público. La Vanguardia recoge que el Ejecutivo denuncia llamadas a la insurrección en las redes. Ambos medios sitúan el despliegue como respuesta a la amenaza de disturbios.",
    "e": [
-    "Fred Pena propuso la salida de Endrick a la Roma",
-    "El Milan no entrará en guerra con el Madrid",
-    "El Madrid mantiene su oposición",
-    "Endrick ha pedido salir"
+    "70.000 policías desplegados en Francia",
+    "Protestas anunciadas en redes sociales",
+    "Gobierno: será inflexible",
+    "Riesgo de saqueos y destrozos según El Español"
    ],
    "izq": "",
-   "der": "",
-   "co": "Ambos coinciden en que el Real Madrid se opone a la salida de Endrick y en que el jugador quiere marcharse.",
+   "der": "El Español resalta el riesgo de saqueos y destrozos en las protestas anunciadas.",
+   "co": "Coinciden en el despliegue de 70.000 policías ante las protestas anunciadas en redes sociales.",
    "o": [
-    "elmundo",
-    "as"
+    "lavanguardia",
+    "elespanol"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
-    "as": "https://as.com/futbol/las-aristas-del-caso-endrick-f202612-n/"
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/alarma-francia-amenaza-manifestaciones-violentas-macron-saca-calle-policias-pais/1003744500715_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261219/11712240/francia-despliega-70-000-policias-temor-violencia-urbana-sabado.html"
    },
-   "ts": 1797660464
+   "ts": 1797656400
   },
   {
-   "id": "h1e8db833e6",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Barça sigue en caída libre en la Euroliga tras perder con la Virtus en el Palau",
-   "l": "El Barça pierde su séptimo partido consecutivo en la Euroliga tras caer ante la Virtus en el Palau. La afición despide al equipo con pitos y pañolada.",
-   "x": "MARCA y La Razón coinciden en que la Virtus asalta el Palau y que el equipo azulgrana encadena su peor racha europea de la historia. AS añade que el Palau, harto del devenir del equipo, muestra su enfado. Los tres medios destacan la caída libre del equipo y la reacción de la grada.",
+   "id": "h1605321477",
+   "c": "Política",
+   "min": 2,
+   "t": "Marlaska, implicado por su número dos en la crisis de Ceuta según la juez Tardón",
+   "l": "La jueza Tardón proyectó vídeos de Ceuta durante la declaración de la número dos de Marlaska. La declarante afirmó que informó al ministro de la situación en los días previos.",
+   "x": "Libertad Digital recoge que los vídeos desmontaron la versión de que la crisis era gestionable y la supuesta colaboración de las autoridades marroquíes. El Español informa de que la juez reprochó a la declarante que no hubiera telefoneado al presidente de Ceuta, a diferencia de Defensa y Exteriores. El Mundo señala que la juez deberá valorar citar al ministro, después de que la declarante dijera que las decisiones se compartían.",
    "e": [
-    "Séptima derrota consecutiva en la Euroliga",
-    "Derrota ante la Virtus en el Palau",
-    "Peor racha europea de la historia del Barça",
-    "Pitos y pañolada de la afición"
+    "La jueza proyectó vídeos de la crisis de Ceuta",
+    "La declarante afirma que informó al ministro",
+    "La juez deberá valorar citar a Marlaska",
+    "Reproche por no llamar al presidente de Ceuta"
    ],
    "izq": "",
-   "der": "",
-   "co": "Todos coinciden en la derrota ante la Virtus, la racha negativa en Euroliga y la protesta de la afición.",
+   "der": "Los tres medios de derecha ponen el foco en la implicación del ministro, y El Mundo lo enmarca en el caos de Ceuta en pleno traspaso de poderes.",
+   "co": "Todos sitúan la declaración en la causa sobre la crisis de Ceuta y las decisiones de Interior.",
    "o": [
-    "larazon",
-    "as",
-    "marca"
+    "elespanol",
+    "elmundo",
+    "libertaddigital"
    ],
    "links": {
-    "as": "https://as.com/baloncesto/el-barca-herido-de-muerte-f202612-n/",
-    "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/18/barca-frena-caida-encadena-peor-racha-europea-historia.html",
-    "larazon": "https://www.larazon.es/deportes/baloncesto/barca-sigue-caida-libre_202612196b262055e379b114e4e07c04.html"
+    "elmundo": "https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261219/video-juez-mostro-marlaska-recordarle-alertas-vivas-ministro-no-minutos/1003744500685_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-19/la-juez-tardon-proyecto-los-videos-de-ceuta-cuando-la-no-2-de-marlaska-minimizaba-la-invasion-durante-su-declaracion-7507605/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797660758
+   "ts": 1797658617
+  },
+  {
+   "id": "h29863acee3",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Dos jóvenes mueren y tres heridas en un accidente de tráfico en Porreres, Mallorca",
+   "l": "Dos jóvenes de 18 y 19 años han muerto en un accidente de coche en Porreres, Mallorca, tras colisionar contra un árbol. Tres menores resultaron heridas.",
+   "x": "El siniestro ocurrió de noche en la carretera Ma-5040, según El Confidencial. Una menor quedó atrapada y fue hospitalizada en estado grave, mientras otras dos ocupantes sufrieron lesiones menos graves. La Razón sitúa el accidente en el municipio mallorquín de Porreres.",
+   "e": [
+    "Dos fallecidos de 18 y 19 años",
+    "Tres heridas, una de ellas en estado grave",
+    "Accidente de noche en la Ma-5040"
+   ],
+   "izq": "",
+   "der": "El Confidencial detalla el estado de las heridas y el lugar de la carretera, mientras La Razón solo recoge el municipio.",
+   "co": "Todos coinciden en dos jóvenes fallecidos y tres heridos en un accidente en Mallorca.",
+   "o": [
+    "20minutos",
+    "elconfidencial",
+    "larazon"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/accidente-trafico-porreres-dos-muertos-1tna-1tps_4488241/",
+    "20minutos": "https://www.20minutos.es/baleares/mueren-jovenes-anos-menores-resultan-heridas-accidente-trafico-mallorca_7075601_0.html",
+    "larazon": "https://www.larazon.es/sociedad/dos-jovenes-fallecidos-tres-heridas-accidente-trafico-mallorca_202612196b26396da7447d0a78c5f12d.html"
+   },
+   "ts": 1797667181
   },
   {
    "id": "h2f9e547a7f",
    "c": "Deportes",
    "min": 1,
-   "t": "El Tribunal Supremo y la defensa de Freire: el tricampeón niega los hechos y estudia acciones",
-   "l": "El exciclista Óscar Freire ingresó en prisión tras la agresión a su mujer. Niega los hechos y su defensa estudia acciones legales contra los dos denunciantes.",
-   "x": "20minutos informa de que Freire ingresó en prisión este viernes tras la agresión a su mujer, con ataque con arma y prisión sin fianza. MARCA recoge que el tricampeón del mundo niega los hechos y que su defensa estudia emprender acciones legales contra los dos denunciantes. El caso se mantiene en curso.",
+   "t": "Óscar Freire, en prisión tras la agresión a su mujer; niega los hechos",
+   "l": "El exciclista Óscar Freire ingresó en prisión tras la agresión a su mujer. El tricampeón del mundo niega los hechos.",
+   "x": "20minutos informa de que la agresión se produjo con un arma y de que el juez decretó prisión sin fianza. MARCA recoge que la defensa de Freire estudia emprender acciones legales contra los dos denunciantes.",
    "e": [
-    "Freire ingresó en prisión este viernes",
-    "Agresión a su mujer con un arma",
+    "Ingreso en prisión tras la agresión a su mujer",
     "Prisión sin fianza",
-    "Niega los hechos y estudia acciones legales"
+    "Freire niega los hechos",
+    "Su defensa estudia acciones legales"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos informan de que Óscar Freire está en prisión por la agresión a su mujer y de que niega los hechos.",
+   "co": "Ambos informan de que Freire está en prisión por la agresión a su mujer.",
    "o": [
     "20minutos",
     "marca"
@@ -365,6 +344,57 @@
     "marca": "https://www.marca.com/ciclismo/2026/12/19/nuevas-claves-caso-oscar-freire-movil-desaparecido-recurso-prision-acusaciones-cruzadas.html"
    },
    "ts": 1797665639
+  },
+  {
+   "id": "h6167ded04e",
+   "c": "Deportes",
+   "min": 2,
+   "t": "El Madrid mantiene su postura mientras Endrick pide salir y el Milan no entra en guerra",
+   "l": "Endrick ha pedido salir del Real Madrid y el club mantiene su oposición. El Milan no entrará en guerra con el Madrid por el jugador, según AS.",
+   "x": "El Mundo informa de que Fred Pena, representante de Endrick y Vinicius, propuso una salida de Endrick a la Roma en verano. AS recuerda que Robinho, James, Kaká o Higuaín también pidieron salir antes de hacerlo. El club blanco sigue firme en su postura, según AS.",
+   "e": [
+    "Endrick pide salir del Real Madrid",
+    "El club se opone a su salida",
+    "El Milan deja la decisión en manos del Madrid",
+    "La Roma, interesada en verano según El Mundo"
+   ],
+   "izq": "",
+   "der": "El Mundo se centra en el papel del representante y en las dos negativas de Mourinho.",
+   "co": "Coinciden en que Endrick quiere salir del Real Madrid y que el club se opone.",
+   "o": [
+    "elmundo",
+    "as"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
+    "as": "https://as.com/futbol/las-aristas-del-caso-endrick-f202612-n/"
+   },
+   "ts": 1797666146
+  },
+  {
+   "id": "h3f8f6c64d3",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Mourinho se hace socio del CE Europa, su próximo rival en la Copa del Rey",
+   "l": "Mourinho se hizo socio del CE Europa, el club de Gràcia que será su próximo rival en Copa. El técnico portugués ya conoce lo que es perder contra el equipo del barrio.",
+   "x": "La Razón explica el motivo por el que Mourinho se hizo socio del club antes del partido de Copa. MARCA recoge la misma información en su portada deportiva.",
+   "e": [
+    "Rival en la Copa: CE Europa",
+    "El club es del barrio de Gràcia",
+    "Mourinho es socio del Europa"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos cuentan que Mourinho se hizo socio del CE Europa, su rival en Copa.",
+   "o": [
+    "larazon",
+    "marca"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/18/motivo-mourinho-hizo-socio-europa-video.html",
+    "larazon": "https://www.larazon.es/deportes/futbol/motivo-que-mourinho-hizo-socio-europa-proximo-rival-copa_202612196b26364de379b114e4e08329.html"
+   },
+   "ts": 1797666382
   }
  ]
 }
