@@ -1,22 +1,22 @@
 {
- "actualizado": "2026-12-20T07:29:14+00:00",
+ "actualizado": "2026-12-20T07:45:07+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h133e5417d5",
    "c": "Política",
-   "min": 1,
-   "t": "El Gobierno prepara el indulto a García Ortiz mientras espera la decisión de Sánchez",
-   "l": "El Gobierno tiene preparados los argumentos jurídicos para aplicar el indulto al exfiscal general García Ortiz, según El País. La medida depende de la decisión final de Pedro Sánchez.",
-   "x": "El Gobierno está en funciones tras las elecciones del 29 de noviembre. infoLibre, con el periodista Mateo Balín, afirma que el Ejecutivo no tiene otra salida que conceder el indulto. El Español recuerda que en 2023 un informe del Gobierno al Congreso decía que solo se habían resuelto denegaciones de indulto por estar en funciones, y Moncloa atribuye esa postura a una interpretación errónea. El País señala que los efectos prácticos de la medida son limitados y se reducen a una cancelación más rápida de antecedentes penales.",
+   "min": 2,
+   "t": "El Gobierno prepara el indulto al exfiscal general García Ortiz",
+   "l": "El Gobierno tiene preparados los argumentos jurídicos para indultar al exfiscal general Álvaro García Ortiz, a la espera de la decisión de Sánchez. El debate gira en torno a si un Gobierno en funciones puede conceder esta medida.",
+   "x": "El País informa de que el Gobierno ya tiene a punto los argumentos jurídicos y de que el Consejo de Ministros del lunes prorrogará medidas sociales. infoLibre sostiene que al Gobierno en funciones no le queda otra que conceder el indulto. El Español recuerda que el Gobierno dijo en 2023 que solo se habían resuelto denegaciones de indulto por estar en funciones, y Moncloa lo atribuye a una interpretación errónea de la ley. El País señala que los efectos prácticos son relativamente escasos y se limitan a una cancelación más rápida de antecedentes penales.",
    "e": [
-    "El Gobierno tiene a punto los argumentos jurídicos para el indulto",
-    "La decisión final corresponde a Pedro Sánchez",
-    "El Español cita un informe del Gobierno de 2023 sobre indultos en funciones"
+    "El Consejo de Ministros del lunes prorrogará medidas sociales",
+    "Moncloa atribuye a una interpretación errónea el criterio de 2023",
+    "La decisión final corresponde a Pedro Sánchez"
    ],
-   "izq": "infoLibre y El País subrayan que el Gobierno tiene los argumentos listos y que no debería dejar de concederlo.",
-   "der": "El Español recuerda el informe de 2023 que descartaba indultos a un Gobierno en funciones.",
-   "co": "Todos coinciden en que el Gobierno en funciones estudia conceder el indulto a García Ortiz.",
+   "izq": "infoLibre y El País presentan el indulto como una decisión ya preparada y de efectos limitados.",
+   "der": "El Español destaca que el Gobierno dijo en 2023 que solo se habían resuelto denegaciones de indulto en funciones.",
+   "co": "Todos coinciden en que el Gobierno en funciones estudia indultar a García Ortiz y que la decisión está en manos de Sánchez.",
    "o": [
     "infolibre",
     "elpais",
@@ -30,47 +30,267 @@
    "ts": 1797741001
   },
   {
-   "id": "h53e90506c7",
-   "c": "Política",
-   "min": 2,
-   "t": "PP y Vox ultiman el reparto de poder en las Cortes y negocian el programa de Gobierno",
-   "l": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado. Las negociaciones sobre programa y Gobierno siguen abiertas.",
-   "x": "El acuerdo entre PP y Vox se negocia antes de la constitución de las Cortes el 23 de diciembre, fecha que ambos partidos habían marcado como objetivo. 20minutos recoge que los temas más espinosos son la remigración, la prioridad nacional y los pactos europeos. El Mundo informa de que la Constitución y las leyes europeas frenan algunas de las propuestas de Vox en materia de extranjeros. El País apunta a que las negociaciones sobre la composición del Gobierno se llevan en secreto.",
+   "id": "h16b1f3288f",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Ucrania ataca de nuevo el puente de Crimea con más de 200 drones y misiles",
+   "l": "Ucrania atacó otra vez el puente de Crimea con más de 200 drones y misiles, según una autoridad rusa. El tránsito ferroviario ha quedado suspendido por segunda vez en menos de una semana.",
+   "x": "ABC informa de que el ataque lo denunció este domingo una autoridad rusa en su plataforma. El Confidencial y El Mundo recogen la suspensión de los trenes que cruzan la infraestructura. Las autoridades locales denuncian una nueva ofensiva y la suspensión se produce por segunda vez en menos de una semana.",
    "e": [
-    "El acuerdo para las mesas del Congreso y el Senado se cerraría antes del miércoles",
-    "Constituición de las Cortes prevista el 23 de diciembre",
-    "Remigración y prioridad nacional, los puntos más difíciles"
+    "Más de 200 drones y misiles",
+    "Suspensión ferroviaria por segunda vez en menos de una semana",
+    "Denuncia de una autoridad rusa"
    ],
    "izq": "",
-   "der": "El Mundo destaca que la Constitución y las leyes europeas limitan las propuestas de Vox sobre extranjeros.",
-   "co": "Todos coinciden en que PP y Vox negocian el reparto de poder y que el acuerdo está cerca pero no cerrado.",
+   "der": "",
+   "co": "Todos cuentan el ataque con más de 200 drones y misiles y la suspensión de trenes en el puente.",
    "o": [
-    "elpais",
-    "20minutos",
+    "elconfidencial",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/europa/2026-12-20/ataque-puente-crimea-drones-misiles-1tps_4488581/",
+    "abc": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html"
+   },
+   "ts": 1797751570
+  },
+  {
+   "id": "h1aa86184a7",
+   "c": "Economía",
+   "min": 2,
+   "t": "El nuevo Gobierno hereda un desvío de 20.000 millones y la regla de gasto incumplida",
+   "l": "Hacienda confirma tras el 29N que no cumple la regla de gasto, y La Vanguardia sitúa en 20.000 millones el desvío presupuestario que hereda el nuevo Gobierno. Bruselas ya avisó de un posible expediente a España.",
+   "x": "El Mundo explica que el Ministerio de Hacienda ha terminado su análisis sobre el cumplimiento de la regla de gasto, más tarde que nunca, y concluye que no la respetan ni Hacienda, ni las comunidades autónomas ni las corporaciones locales. La Vanguardia añade que el envejecimiento, la defensa y los intereses amenazan con elevar el déficit al 3%. Ambos medios sitúan el problema en el contexto posterior a las elecciones.",
+   "e": [
+    "Desvío presupuestario de 20.000 millones",
+    "Bruselas avisa de un posible expediente a España",
+    "El déficit público amenaza con llegar al 3%"
+   ],
+   "izq": "",
+   "der": "El Mundo se centra en que ni Hacienda ni las comunidades ni los ayuntamientos cumplen la regla de gasto.",
+   "co": "Ambos señalan que el nuevo Gobierno hereda problemas de gasto público y de déficit.",
+   "o": [
+    "lavanguardia",
     "elmundo"
    ],
    "links": {
+    "elmundo": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
+   },
+   "ts": 1797742800
+  },
+  {
+   "id": "h1e804c0876",
+   "c": "Cultura",
+   "min": 2,
+   "t": "La Audiencia condena a Fernández Díaz y Francisco Martínez a doce años y tres meses",
+   "l": "'La bola negra' se alzó con el Premio Forqué a mejor largometraje en una gala en la que Bardem y Victoria Luengo triunfaron con 'El ser querido'. 'El castillo' ganó como mejor serie de ficción.",
+   "x": "El Español califica a 'La bola negra' como la película española del año y recuerda que inaugura la temporada de premios. Libertad Digital señala que los Javis logran el gran premio de la 32ª edición y que Sorogoyen se lleva los dos galardones de interpretación. Europa Press recoge que el cine español llegó a la gala con miedo e incertidumbre por el futuro de la cultura con PP y Vox. La película acumulaba 20 nominaciones a los Goya.",
+   "e": [
+    "Mejor película: 'La bola negra'",
+    "Bardem y Luengo, premios de interpretación por 'El ser querido'",
+    "'El castillo', mejor serie de ficción"
+   ],
+   "izq": "elDiario.es se centra en la lista de premios y en las 20 nominaciones a los Goya.",
+   "der": "El Español presenta la película como la del año; El Mundo subraya el protagonismo de 'La bola negra'.",
+   "co": "Todos coinciden en que 'La bola negra' gana el premio a mejor película y que Bardem y Luengo se llevan los de interpretación.",
+   "o": [
+    "eldiario",
+    "elespanol",
+    "elmundo",
+    "libertaddigital",
+    "as",
+    "europapress"
+   ],
+   "links": {
+    "as": "https://as.com/tikitakas/fotorrelato/la-alfombra-roja-de-los-premios-forque-2026-f202612-f/",
+    "europapress": "https://www.europapress.es/cultura/cine-00128/noticia-cine-espanol-llega-forque-miedo-incertidumbre-futuro-cultura-pp-vox-20261219214500.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
+    "eldiario": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html",
+    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-20/premios-forque-la-bola-negra-gana-el-de-mejor-pelicula-y-bardem-y-luengo-triunfan-con-el-ser-querido-7507760/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797751568
+  },
+  {
+   "id": "h53e90506c7",
+   "c": "Política",
+   "min": 2,
+   "t": "PP y Vox negocian el reparto de poder en las Cortes y el programa de Gobierno",
+   "l": "PP y Vox dan por hecho que cerrarán antes del miércoles el acuerdo sobre las mesas del Congreso y el Senado. Siguen abiertas las negociaciones sobre el programa y la composición del Gobierno.",
+   "x": "Las Cortes se constituyen el 23 de diciembre, y ambos partidos habían expresado su voluntad de cerrar el acuerdo antes de esa fecha, según 20minutos. El País describe negociaciones en secreto sobre el programa. Los asuntos más espinosos son la remigración, la prioridad nacional y los pactos en Europa. El Mundo cita que la Constitución y las leyes europeas frenan la remigración y la prioridad nacional de Vox. ABC sitúa a Montse Lluis, la mujer que Vox eligió para la negociación.",
+   "e": [
+    "Las Cortes se constituyen el 23 de diciembre",
+    "Acuerdo sobre las mesas del Congreso y del Senado",
+    "Remigración y prioridad nacional, temas más delicados"
+   ],
+   "izq": "El País destaca las negociaciones en secreto y el papel de Montse Lluis.",
+   "der": "El Mundo subraya los límites constitucionales y europeos a la remigración; ABC se centra en Montse Lluis.",
+   "co": "Ambos partidos negocian el reparto de las Cortes y el programa, con la remigración y la prioridad nacional como puntos delicados.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
     "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+    "abc": "https://www.abc.es/espana/montse-lluis-legionaria-abascal-resuelve-vox-20261220025611-nt.html",
     "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
     "20minutos": "https://www.20minutos.es/nacional/feijoo-llega-semana-decisiva-acuerdo-con-vox-con-traspaso-poderes-marcha-coalicion-aire_7074805_0.html"
    },
    "ts": 1797749459
   },
   {
+   "id": "h3aafc7a077",
+   "c": "Mundo online",
+   "min": 2,
+   "t": "Ataques informáticos de la oleada reciente exponen datos de empresas y servicios públicos",
+   "l": "Una oleada de ciberataques ha afectado en las últimas semanas a empresas y servicios públicos, con robos de datos y caídas de plataformas. Ocho de cada diez españoles temen sufrir uno en el próximo año.",
+   "x": "infoLibre cita ataques a Endesa, Basic-Fit, Booking, Inditex, Iberdrola, Quirónsalud, Sanitas, SEUR, Aena y Renfe, y la caída de la plataforma de pagos Redsys. El País señala que los datos robados abren la puerta a futuros fraudes y suplantaciones. El Español informa de que Red.es asegura haber contenido una intrusión y descarta el robo de datos personales. Según el informe de Ipsos, solo un 41% confía en la respuesta institucional.",
+   "e": [
+    "Ataques a Redsys, Renfe, Aena y Sanitas",
+    "Ocho de cada diez españoles temen un ciberataque",
+    "Solo un 41% confía en la respuesta institucional"
+   ],
+   "izq": "infoLibre, elDiario.es y El País ponen el foco en el robo de datos y el riesgo de estafas.",
+   "der": "El Español destaca que Red.es asegura haber contenido la intrusión.",
+   "co": "Todos coinciden en que la oleada de ciberataques expone datos personales y servicios básicos.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "elpais",
+    "lavanguardia",
+    "elespanol"
+   ],
+   "links": {
+    "infolibre": "https://www.infolibre.es/economia-y-sociedad/segura-caja-fuerte-digital-contribuye-ia-robo-datos-crear-estafas-personalizadas_1_2242969.html",
+    "eldiario": "https://www.eldiario.es/opinion/plaga_131_13748806.html",
+    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
+    "elpais": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11712926/ocho-diez-espanoles-temen-sufrir-ciberataque-proximo-ano.html"
+   },
+   "ts": 1797742800
+  },
+  {
+   "id": "h4e96138959",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Las protestas en Francia movilizan a 70.000 policías y dejan cientos de detenidos",
+   "l": "Francia despliega 70.000 policías en una nueva jornada de protestas, con cientos de detenidos. El Gobierno había calificado la jornada de alto riesgo por mensajes en redes que llamaban al saqueo.",
+   "x": "El Confidencial cifra en 370 los arrestados en la jornada. El Español eleva a al menos 662 los detenidos, con cargas policiales, barricadas y hasta 73.000 personas en la calle pese a la prohibición de concentraciones. El Español relata que Macron sacó a la calle a 70.000 agentes en todo el país. Ambos medios señalan la amenaza de manifestaciones violentas.",
+   "e": [
+    "70.000 agentes desplegados en todo el país",
+    "Entre 370 y 662 detenidos según el medio",
+    "Hasta 73.000 personas en la calle"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos cuentan el despliegue de 70.000 policías y las cifras de detenidos tras la jornada de protestas.",
+   "o": [
+    "elconfidencial",
+    "elespanol"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/francia-blinda-ciudades-70-000-agentes-arresta-a-370-personas-protestas_4488419/",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/jornada-protestas-alto-riesgo-francia-blindada-cargas-policiales-barricadas-detenidos/1003744501121_0.html"
+   },
+   "ts": 1797706116
+  },
+  {
+   "id": "habf6e41cb9",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Científicos españoles plantean que el agujero negro galáctico actúa como acelerador",
+   "l": "Investigadores españoles han identificado señales energéticas que podrían ser la primera evidencia observacional del proceso magnético de Penrose en el agujero negro del centro de la Vía Láctea.",
+   "x": "elDiario.es explica que los agujeros negros en rotación pueden almacenar grandes cantidades de energía. Según el texto, el hallazgo se refiere a señales que podrían constituir la primera evidencia de este proceso. El mismo medio recoge en paralelo el descubrimiento de la estrella más rápida conocida de la galaxia, que alcanza 25.000 kilómetros por segundo.",
+   "e": [
+    "Agujero negro del centro de la Vía Láctea",
+    "Proceso magnético de Penrose",
+    "Estrella más rápida conocida: 25.000 km/s"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Solo un medio recoge esta noticia en los textos recibidos.",
+   "o": [
+    "eldiario"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/cientificos-espanoles-descubren-agujero-negro-centro-via-lactea-actuar-gran-acelerador-particulas-pm_1_13745905.html"
+   },
+   "ts": 1797746358
+  },
+  {
+   "id": "h5a1922681a",
+   "c": "Política",
+   "min": 2,
+   "t": "Sánchez deja la dirección del PSOE y las federaciones pugnan por la fecha del relevo",
+   "l": "Tras las elecciones del 29N, Pedro Sánchez ha dimitido como líder del PSOE y el partido no tiene líder. La búsqueda de consenso entre las federaciones retrasa la propuesta de Armengol sobre la fecha del relevo.",
+   "x": "La Vanguardia informa de tensión en las federaciones por la fecha del relevo. El Mundo recoge a Page, que pide que los barones no decidan quién es el nuevo líder y que la decisión sea de los militantes, sin precipitar el relevo. El Español apunta que los partidos independentistas pugnan por encabezar la resistencia a Feijóo con el PSOE sin líder.",
+   "e": [
+    "Dimisión de Sánchez como líder del PSOE",
+    "Elecciones generales del 29N",
+    "Page pide que decidan los militantes"
+   ],
+   "izq": "",
+   "der": "El Mundo recoge que los barones no deben decidir al nuevo líder y que el relevo no debe precipitarse.",
+   "co": "Todos coinciden en que el PSOE está sin líder tras el 29N y que el relevo está abierto.",
+   "o": [
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "as"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html",
+    "elespanol": "https://www.elespanol.com/espana/20261220/carrera-levantar-muro-frente-pp-vox-puigdemont-junqueras-otegi-manos-obra-pnv-perfil/1003744499181_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11712924/fecha-relevo-sanchez-eleva-tension-territorios-psoe.html",
+    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-d/"
+   },
+   "ts": 1797752336
+  },
+  {
+   "id": "h2662d7f55c",
+   "c": "Economía",
+   "min": 1,
+   "t": "La Generalitat aprueba la primera ley antiburocracia para acortar licencias de obras",
+   "l": "La Generalitat aprueba la primera ley antiburocracia, que reduce de 12 meses a 30 días la licencia de obras y acorta los permisos medioambientales. Se tramitará en el Parlament por vía de urgencia.",
+   "x": "La Razón explica que la norma pretende facilitar la construcción de viviendas, acelerar la implantación de nuevas actividades económicas y reforzar la competitividad de Cataluña. 20minutos añade que también acortará los trámites para obtener permisos medioambientales. Ambos medios presentan la ley como la primera de este tipo.",
+   "e": [
+    "Licencia de obras: de 12 meses a 30 días",
+    "Tramitación por vía de urgencia en el Parlament",
+    "Objetivo: facilitar vivienda y actividad económica"
+   ],
+   "izq": "",
+   "der": "La Razón destaca el objetivo de facilitar viviendas y reforzar la competitividad.",
+   "co": "Ambos coinciden en que la ley acelera las licencias de obras y los trámites ambientales.",
+   "o": [
+    "20minutos",
+    "larazon"
+   ],
+   "links": {
+    "larazon": "https://www.larazon.es/espana/generalitat-aprobara-este-martes-primera-ley-antiburocracia_202612206b24035ae379b114e4df67be.html",
+    "20minutos": "https://www.20minutos.es/cataluna/12-meses-30-dias-para-obtener-una-licencia-obras-govern-aprueba-ley-antiburocracia_7075376_0.html"
+   },
+   "ts": 1797751704
+  },
+  {
    "id": "h514c31fe66",
    "c": "Política",
    "min": 2,
-   "t": "La Audiencia Nacional condena a Fernández Díaz y Martínez por el caso Kitchen",
-   "l": "La Audiencia Nacional condenó el 15 de diciembre al exministro del Interior Jorge Fernández Díaz y a Francisco Martínez a doce años y tres meses de prisión cada uno. La sentencia se refiere al sabotaje del caso Gürtel y a maniobras en el ministerio.",
-   "x": "La condena se dicta por revelación de secretos en el marco del caso Kitchen, operación ligada a la etapa de Fernández Díaz como ministro del Interior con Mariano Rajoy. infoLibre sitúa la sentencia en el contexto de la impunidad de la trama política, y El País la conecta con el sabotaje del caso Gürtel, sentenciado la misma semana. La Vanguardia compara el trato dado al caso Kitchen con el caso Leire que afecta a Sánchez.",
+   "t": "La Audiencia condena a Fernández Díaz y Francisco Martínez a doce años y tres meses",
+   "l": "La Audiencia Nacional condenó el 15 de diciembre al exministro del Interior Jorge Fernández Díaz y a su secretario de Estado de Seguridad, Francisco Martínez, a doce años y tres meses de prisión cada uno. La sentencia alcanza al sabotaje del caso Gürtel.",
+   "x": "El País sitúa la condena en la etapa de Fernández Díaz como hombre de confianza de Rajoy en Interior y habla de maniobras urdidas en el ministerio, entre ellas el caso Kitchen. infoLibre enmarca la sentencia en la impunidad como método y la conecta con el caso Kitchen. La Vanguardia compara el trato dado a Rajoy en el caso Kitchen con el de Sánchez en el caso Leire.",
    "e": [
-    "Doce años y tres meses de prisión para Fernández Díaz y Francisco Martínez",
+    "Doce años y tres meses de prisión para cada uno",
     "Sentencia de la Audiencia Nacional del 15 de diciembre",
-    "Condena ligada al sabotaje del caso Gürtel"
+    "Antecedentes: caso Gürtel y caso Kitchen"
    ],
-   "izq": "infoLibre y El País insisten en la impunidad y en las maniobras urdidas durante la etapa de Fernández Díaz.",
+   "izq": "infoLibre y El País insisten en la impunidad y en las maniobras del Ministerio del Interior bajo Fernández Díaz.",
    "der": "",
-   "co": "Todos coinciden en que la Audiencia Nacional condenó a Fernández Díaz y a Francisco Martínez por el caso Kitchen y el sabotaje a Gürtel.",
+   "co": "Todos recogen la condena a Fernández Díaz y Martínez y la relacionan con el caso Kitchen.",
    "o": [
     "infolibre",
     "elpais",
@@ -84,282 +304,20 @@
    "ts": 1797742855
   },
   {
-   "id": "h5a1922681a",
-   "c": "Política",
-   "min": 1,
-   "t": "El PSOE fija la fecha del relevo de Sánchez entre tensiones con las federaciones",
-   "l": "La búsqueda de consenso entre las federaciones del PSOE retrasa la propuesta de Armengol sobre la fecha del relevo de Pedro Sánchez. Page pide que los barones no decidan el nuevo líder.",
-   "x": "Sánchez dimitió como líder del PSOE tras los resultados de las elecciones generales del 29 de noviembre. La Vanguardia informa de que la fijación de la fecha del relevo eleva la tensión en las federaciones. El Mundo recoge que Page advierte a los barones de que no deben interferir y que la decisión debe ser de los militantes. AS sigue la actualidad política en directo tras la dimisión.",
-   "e": [
-    "Sánchez dimitió como líder del PSOE tras el 29-N",
-    "La propuesta de fecha la hace Armengol",
-    "Page pide que decidan los militantes"
-   ],
-   "izq": "",
-   "der": "El Mundo destaca la advertencia de Page a los barones para que no interfieran en la elección del nuevo líder.",
-   "co": "Todos coinciden en que el PSOE debe decidir la fecha del relevo tras la dimisión de Sánchez.",
-   "o": [
-    "lavanguardia",
-    "elmundo",
-    "as"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11712924/fecha-relevo-sanchez-eleva-tension-territorios-psoe.html",
-    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-d/"
-   },
-   "ts": 1797751549
-  },
-  {
-   "id": "h4e96138959",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Francia moviliza a 70.000 policías ante protestas con cientos de detenidos",
-   "l": "Más de 70.000 personas se manifestaron en Francia en una jornada que dejó 660 detenciones según 20minutos. El Gobierno desplegó 70.000 agentes en todo el país.",
-   "x": "Las protestas se produjeron pese a la prohibición de concentraciones y tras la difusión en redes sociales de mensajes que llamaban al saqueo de comercios y al asalto de edificios públicos. El Confidencial y El Español hablan de cargas policiales, barricadas y 370 detenidos, mientras que 20minutos cita al ministro del Interior, que dice que se han evitado disturbios y saqueos.",
-   "e": [
-    "Entre 70.000 y 73.000 manifestantes según las fuentes",
-    "70.000 agentes desplegados",
-    "Entre 370 y 660 detenciones según el medio"
-   ],
-   "izq": "",
-   "der": "El Confidencial y El Español destacan el blindaje policial, las cargas y la alarma por la violencia anunciada.",
-   "co": "Todos coinciden en que hubo protestas masivas en Francia y un fuerte despliegue policial con detenidos.",
-   "o": [
-    "20minutos",
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/francia-blinda-ciudades-70-000-agentes-arresta-a-370-personas-protestas_4488419/",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/jornada-protestas-alto-riesgo-francia-blindada-cargas-policiales-barricadas-detenidos/1003744501121_0.html",
-    "20minutos": "https://www.20minutos.es/internacional/personas-manifiestan-toda-francia-jornada-salda-detenciones_7075773_0.html"
-   },
-   "ts": 1797715669
-  },
-  {
-   "id": "h47c021fc99",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Protestas frente a la casa del presidente de la Knéset tras el nuevo Gobierno israelí",
-   "l": "Manifestantes afines a Netanyahu acorralaron durante horas al presidente de la Knéset en su casa. Al menos seis policías resultaron heridos según El Confidencial.",
-   "x": "Las protestas se dirigen contra el nuevo Gobierno israelí, en el que participa Eisenkot. El Mundo informa de que Netanyahu promete luchar en las calles hasta derribarlo y de que al menos 29 agentes resultaron heridos y más de 20 manifestantes fueron detenidos. El Español indica que Netanyahu asegura que la existencia de Israel está en peligro, y que Israel anunció el regreso de su embajadora a España.",
-   "e": [
-    "Manifestantes acorralaron al presidente de la Knéset durante horas",
-    "Entre seis y 29 agentes heridos según el medio",
-    "Netanyahu promete luchar en las calles"
-   ],
-   "izq": "",
-   "der": "El Confidencial y El Mundo enfatizan la violencia de los manifestantes y las palabras de Netanyahu.",
-   "co": "Todos coinciden en que las protestas contra el nuevo Gobierno israelí acabaron en enfrentamientos con policías heridos.",
-   "o": [
-    "elconfidencial",
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/20261219/cientos-manifestantes-afines-netanyahu-acorralan-horas-presidente-parlamento-israeli/1003744501287_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html"
-   },
-   "ts": 1797725914
-  },
-  {
-   "id": "h18c6ef472a",
-   "c": "Internacional",
-   "min": 1,
-   "t": "EEUU atribuye al espionaje militar ruso las explosiones de una fábrica de TNT en Serbia",
-   "l": "La inteligencia de EEUU culpa al espionaje militar ruso de las explosiones que mataron a 16 personas en Serbia. Rusia rechaza las especulaciones.",
-   "x": "El Confidencial recoge que Serbia abre la investigación con fiscales europeos sin descartar un sabotaje. El Mundo señala que el GRU habría destruido una de las mayores fábricas de explosivos de Europa, atacando en un país que suministra munición a Ucrania a través de intermediarios.",
-   "e": [
-    "16 muertos en las explosiones de la fábrica en Serbia",
-    "EEUU atribuye la acción al espionaje militar ruso",
-    "Rusia rechaza esa versión"
-   ],
-   "izq": "",
-   "der": "El Mundo subraya que la fábrica abastecía de munición a Ucrania a través de intermediarios.",
-   "co": "Todos coinciden en que EEUU vincula las explosiones con Rusia y que Moscú lo niega.",
-   "o": [
-    "elconfidencial",
-    "elmundo"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/serbia-explosion-belgrado-rusia-sabotaje_4488523/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b26dc6a21efa0e1678b457a.html"
-   },
-   "ts": 1797747454
-  },
-  {
-   "id": "h5816f9c539",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Cuba vive un año difícil entre el cerco de Trump y el encarecimiento de los alimentos",
-   "l": "Los alimentos se han encarecido en Cuba y muchas familias sobreviven con la ayuda de la diáspora. La isla es más dependiente de Estados Unidos, según El País.",
-   "x": "El País recoge testimonios de cubanos que describen el peor año de su vida. ABC, desde Miami, plantea que la mejoría económica no compensa la represión del régimen y relata las conversaciones del exilio cubano sobre cómo acabar con el castrismo.",
-   "e": [
-    "Los alimentos se han encarecido",
-    "Muchas familias dependen de la ayuda de la diáspora",
-    "El sector privado prospera"
-   ],
-   "izq": "",
-   "der": "ABC cuestiona que la mejoría económica justifique al régimen castrista.",
-   "co": "Ambos medios describen una situación económica muy difícil en Cuba.",
-   "o": [
-    "elpais",
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/internacional/gente-cuba-aceptar-mejoria-economica-venga-matan-20261220024728-nt.html",
-    "elpais": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html"
-   },
-   "ts": 1797741600
-  },
-  {
-   "id": "h1aa86184a7",
-   "c": "Economía",
-   "min": 2,
-   "t": "El Gobierno en funciones hereda un desvío presupuestario y una regla de gasto incumplida",
-   "l": "El nuevo Gobierno hereda un desvío presupuestario de 20.000 millones según La Vanguardia. El Ministerio de Hacienda reconoce que tampoco cumple la regla de gasto.",
-   "x": "La Vanguardia informa de que Bruselas ya avisó de un posible expediente a España por el aumento del gasto público y de que envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%. El Mundo recoge que Hacienda confirma tras el 29-N que no cumple la regla de gasto, ni tampoco las comunidades ni los ayuntamientos.",
-   "e": [
-    "Desvío presupuestario de 20.000 millones",
-    "Bruselas avisa de un posible expediente",
-    "El déficit podría llegar al 3%"
-   ],
-   "izq": "",
-   "der": "El Mundo destaca que ni Hacienda ni las comunidades ni los ayuntamientos cumplen la regla de gasto.",
-   "co": "Todos coinciden en que el gasto público supera los límites fijados por la normativa europea.",
-   "o": [
-    "lavanguardia",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
-   },
-   "ts": 1797742800
-  },
-  {
-   "id": "h3aafc7a077",
-   "c": "Mundo online",
-   "min": 2,
-   "t": "Un ciberataque a Redsys, Renfe y otras entidades expone datos de millones de usuarios",
-   "l": "Los ciberataques a Redsys, Renfe, la Agencia Tributaria o LaLiga han expuesto información que puede servir para estafas. El Español recoge que Red.es también sufrió una intrusión.",
-   "x": "El País explica que los datos robados alimentan una industria de estafas cada vez más sofisticada y que los usuarios deben extremar la precaución. El Español indica que Red.es asegura haber contenido la intrusión sin robo de datos personales, y que GLS también denunció un ciberataque en plena campaña de Navidad. 20minutos advierte de que las aseguradoras podrían asumir costes por sustituir tarjetas. La Vanguardia recoge que ocho de cada diez españoles temen sufrir un ciberataque el próximo año.",
-   "e": [
-    "Ataques a Redsys, Renfe, Agencia Tributaria y LaLiga",
-    "Red.es dice haber contenido la intrusión",
-    "Ocho de cada diez españoles temen un ciberataque"
-   ],
-   "izq": "El País subraya que los datos robados abren la puerta a estafas y suplantaciones.",
-   "der": "El Español destaca que Red.es descarta el robo de datos personales.",
-   "co": "Todos coinciden en que hay una oleada de ciberataques que afecta a servicios públicos y empresas.",
-   "o": [
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/amenaza-un-unico-ciberataque-pone-apuros-toda-industria-aseguradora_7075481_0.html",
-    "elpais": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11712926/ocho-diez-espanoles-temen-sufrir-ciberataque-proximo-ano.html"
-   },
-   "ts": 1797749821
-  },
-  {
-   "id": "h1e804c0876",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Los Premios Forqué 2026 consagran a La bola negra como mejor película",
-   "l": "La bola negra gana el premio a mejor película en la 32ª edición de los Premios Forqué. Bardem y Luengo triunfan por El ser querido.",
-   "x": "Libertad Digital y El Mundo destacan que los Javis logran el gran premio de la noche. El Español indica que la película inaugura la temporada de premios y que la serie El castillo también se impuso. Europa Press recoge que el cine español acudió a la gala entre el miedo y la incertidumbre por el futuro de la cultura con PP y Vox, con dudas sobre la continuidad de las ayudas.",
-   "e": [
-    "La bola negra gana mejor película",
-    "Javier Bardem y Victoria Luengo premiados por El ser querido",
-    "Gala celebrada en IFEMA"
-   ],
-   "izq": "",
-   "der": "Libertad Digital y El Mundo centran la cobertura en el triunfo de La bola negra.",
-   "co": "Todos coinciden en que La bola negra gana el premio a mejor película y Bardem y Luengo son premiados.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/cultura/cine-00128/noticia-cine-espanol-llega-forque-miedo-incertidumbre-futuro-cultura-pp-vox-20261219214500.html",
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-20/premios-forque-la-bola-negra-gana-el-de-mejor-pelicula-y-bardem-y-luengo-triunfan-con-el-ser-querido-7507760/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797751568
-  },
-  {
-   "id": "he3f4952098",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "El Observatorio detecta indicios de posibles lunas fuera del sistema solar en Orión",
-   "l": "Hay indicios de la posible existencia de tres satélites naturales alrededor de un planeta gigante en la nebulosa de Orión. Es una oportunidad para estudiar el origen de las lunas.",
-   "x": "La Vanguardia explica que la posible existencia de tres lunas alrededor de un planeta gigante en la nebulosa de Orión permitiría estudiar cómo se forman las lunas fuera del sistema solar. La información procede de un único medio consultado.",
-   "e": [
-    "Posibles tres satélites naturales",
-    "Planeta gigante en la nebulosa de Orión",
-    "Oportunidad para estudiar el origen de las lunas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "",
-   "o": [
-    "lavanguardia"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/ciencia/20261220/11709404/hallados-indicios-primeras-lunas-fuera-sistema-solar-nebulosa-orion.html"
-   },
-   "ts": 1797746033
-  },
-  {
-   "id": "h7c4d61e480",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "El caso del Gordo de Villamanín deja sospechas y críticas por la gestión del comité",
-   "l": "Vecinos de Villamanín critican la gestión y la opacidad del comité que vendió papeletas de más en el Gordo de 2025. Las sospechas continúan a un año del sorteo.",
-   "x": "El País recoge las críticas de los vecinos del pueblo donde cayó el premio, que cuestionan la gestión y la quita que se aplicó entre los premiados. ABC describe la fiebre lotera en la localidad tras el bendito error, con agraciadas que reconocen que el premio trajo problemas.",
-   "e": [
-    "El Gordo de 2025 cayó en Villamanín",
-    "El comité vendió papeletas de más",
-    "Se aplicó una quita entre los premiados"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el comité vendió papeletas de más y en que el caso genera dudas entre los vecinos.",
-   "o": [
-    "elpais",
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/espana/castilla-leon/fiebre-lotera-villamanin-tras-bendito-error-pasada-20261220023942-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/el-ano-de-sombras-sobre-el-gordo-de-villamanin-cuatro-anos-para-que-todo-prescriba-mientras-continuan-las-sospechas.html"
-   },
-   "ts": 1797741001
-  },
-  {
    "id": "h21f49742c5",
    "c": "Sociedad",
    "min": 2,
-   "t": "Narcoestibadores de Valencia: la policía describe un pacto con MSC para ampliar el puerto",
-   "l": "Un informe de la Udyco sitúa la creación de dos sociedades con testaferros junto a la naviera MSC en el centro de un acuerdo con narcoestibadores. La policía acusa al presidente de MSC España.",
-   "x": "elDiario.es explica que el informe vincula el sí a la ampliación del Puerto de València con grandes beneficios mensuales. 20minutos recoge que la policía describe a los narcoestibadores como pieza clave en la entrada de droga y que el Estado no actúa por temor a una huelga de puertos.",
+   "t": "Los narcoestibadores del puerto de València y el pacto con la naviera MSC",
+   "l": "Un informe de la Udyco sitúa la creación de dos sociedades con testaferros junto a la naviera MSC en el centro de un acuerdo para garantizar la paz social en el puerto de València. La Policía acusa al presidente de MSC España de colaborar con narcoestibadores.",
+   "x": "elDiario.es relata que el pacto pasó de un no a la destrucción de empleo a un sí a la ampliación del puerto, según el informe policial. 20minutos explica que los narcoestibadores controlan la posición de los contenedores y el movimiento de camiones para ocultar la extracción de droga, y que el Estado no actúa por temor a una huelga de puertos.",
    "e": [
-    "Informe de la Udyco sobre dos sociedades con testaferros",
+    "Dos sociedades con testaferros junto a MSC",
     "Acusación al presidente de MSC España",
-    "Pacto para garantizar la paz social en el puerto"
+    "Ampliación del Puerto de València"
    ],
-   "izq": "elDiario.es se centra en el pacto secreto para la ampliación del puerto.",
+   "izq": "elDiario.es presenta el caso como un pacto secreto que cambió el no a la ampliación por un sí.",
    "der": "",
-   "co": "Todos coinciden en que la policía vincula a los narcoestibadores con la entrada de droga en el puerto.",
+   "co": "Ambos citan a la Policía y a los narcoestibadores como pieza clave del tráfico de droga en el puerto de València.",
    "o": [
     "eldiario",
     "20minutos"
@@ -371,21 +329,45 @@
    "ts": 1797749631
   },
   {
-   "id": "h054f1b9c3d",
-   "c": "Deportes",
+   "id": "h5f8d81006a",
+   "c": "Ciencia",
    "min": 1,
-   "t": "Barça gana 3-0 a la Real Sociedad con dobletes de Raphinha y Cancelo con diez",
-   "l": "El FC Barcelona goleó 3-0 a la Real Sociedad en el Spotify Camp Nou. Raphinha marcó un doblete en cinco minutos y Cancelo añadió otro gol con el equipo en inferioridad.",
-   "x": "Gerard Martín fue expulsado y el Barça jugó con diez desde el minuto 38. Joan García se lesionó tras chocar con Cubarsí. El Español y El Mundo destacan el triunfo del líder pese a jugar con uno menos. AS y Europa Press destacan la solidez del equipo en el cierre del año.",
+   "t": "Un estudio español describe las proteínas que indican a las plantas cuándo crecer",
+   "l": "Un estudio español identifica proteínas que actúan como sensores del azúcar y permiten a las plantas activar su crecimiento cuando las condiciones son favorables. Las plantas necesitan azúcar para crecer, desarrollar raíces y crear tejidos.",
+   "x": "elDiario.es explica que los investigadores han descrito el mecanismo molecular que hace posible esta respuesta. El mismo medio recuerda que científicos españoles lograron reprogramar las plantas para producir nutrientes a la carta, en una línea de investigación previa.",
    "e": [
-    "Resultado 3-0 en el Spotify Camp Nou",
-    "Doblete de Raphinha en cinco minutos",
-    "Gerard Martín expulsado en el minuto 38"
+    "Proteínas sensoras del azúcar",
+    "Activación del crecimiento en condiciones favorables",
+    "Investigación con autores españoles"
    ],
    "izq": "",
-   "der": "El Español y El Mundo destacan el doblete de Raphinha y el triunfo del líder con diez.",
-   "co": "Todos coinciden en el 3-0 del Barça, el doblete de Raphinha, el gol de Cancelo y la expulsión de Gerard Martín.",
+   "der": "",
+   "co": "Solo un medio recoge esta noticia en los textos recibidos.",
    "o": [
+    "eldiario"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/plantas-deben-crecer-estudio-espanol-descubre-mecanismo-molecular-posible-pm_1_13745910.html"
+   },
+   "ts": 1797748238
+  },
+  {
+   "id": "h50c0b5a70e",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Barça vence 3-0 a la Real Sociedad con dobletes de Raphinha y gol de Cancelo",
+   "l": "El Barça goleó 3-0 a la Real Sociedad en el Spotify Camp Nou, con un doblete de Raphinha en cinco minutos y otro gol de Cancelo. El equipo jugó con diez desde el minuto 38 por la expulsión de Gerard Martín.",
+   "x": "Europa Press recoge que el líder cerró 2026 con la victoria en la jornada 17 de LaLiga. MARCA y AS destacan la superioridad del equipo azulgrana aun con uno menos. El Mundo y El Español añaden que Gerard Martín fue expulsado y que Joan García cayó lesionado tras chocar con Cubarsí.",
+   "e": [
+    "Victoria por 3-0 en la jornada 17 de LaLiga",
+    "Doblete de Raphinha en cinco minutos",
+    "Expulsión de Gerard Martín en el minuto 38"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan la victoria por 3-0, el doblete de Raphinha y la expulsión de Gerard Martín.",
+   "o": [
+    "elespanol",
     "elmundo",
     "marca",
     "europapress",
@@ -393,11 +375,66 @@
    ],
    "links": {
     "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26f3fafc6c83010f8b4575.html",
-    "marca": "https://www.marca.com/futbol/barcelona/2026/12/19/peligroso-jugar-fuego.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/raphinha-desata-barca-doblete-minutos-lider-resiste-real-sociedad-impotente/1003744501160_0.html",
+    "marca": "https://www.marca.com/futbol/primera-division/cronica/2026/12/19/raphinha-subio-moto-marquez.html",
     "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-barca-despide-ano-sobrado-20261219231503.html",
     "as": "https://as.com/futbol/primera/hasta-en-inferioridad-son-superiores-f202612-n/"
    },
    "ts": 1797719375
+  },
+  {
+   "id": "h5a5e51f59e",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Joan García sale lesionado y con fractura nasal tras chocar con Cubarsí",
+   "l": "El portero del Barça abandonó el campo sangrando por la nariz tras un golpe fortuito con la rodilla de Cubarsí. AS informa de que sufrió una fractura nasal.",
+   "x": "MARCA indica que tuvo que dejar el césped en el minuto 62, sangrando por la nariz. El Español señala que cayó lesionado tras el choque. AS describe que salió visiblemente conmocionado tras recibir el golpe mientras el equipo ganaba a la Real Sociedad.",
+   "e": [
+    "Salida en el minuto 62",
+    "Fractura nasal según AS",
+    "Golpe fortuito con la rodilla de Cubarsí"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que el portero salió lesionado tras el choque con Cubarsí y sangrando por la nariz.",
+   "o": [
+    "elespanol",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "as": "https://as.com/futbol/primera/joan-garcia-ko-por-una-fractura-nasal-f202612-n/",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/raphinha-desata-barca-doblete-minutos-lider-resiste-real-sociedad-impotente/1003744501160_0.html",
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/19/tremendo-golpe-joan-garcia.html"
+   },
+   "ts": 1797718792
+  },
+  {
+   "id": "h7091973d96",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Marc Márquez hace el saque de honor en el Camp Nou entre pitos",
+   "l": "Marc Márquez realizó el saque de honor en el Spotify Camp Nou antes del Barça-Real Sociedad, entre pitos y silbidos. Llegó al estadio en moto.",
+   "x": "20minutos recoge su llegada en moto, y el diez veces campeón del mundo, recientemente retirado del motociclismo. La Razón informa de que el independentismo no le perdona su orgullo patriótico ni que celebrara su décimo título con la bandera de España, con gritos de Independencia. AS destaca que el Camp Nou recibió a Márquez con silbidos y al expresidente Puigdemont con aplausos.",
+   "e": [
+    "Saque de honor antes del Barça-Real Sociedad",
+    "Llegada en moto",
+    "Décimo título celebrado con la bandera de España"
+   ],
+   "izq": "",
+   "der": "La Razón subraya la polémica por el orgullo patriótico de Márquez y los gritos de Independencia.",
+   "co": "Todos cuentan que Márquez recibió pitos en el Camp Nou al hacer el saque de honor.",
+   "o": [
+    "20minutos",
+    "larazon",
+    "as"
+   ],
+   "links": {
+    "as": "https://as.com/futbol/primera/el-spotify-camp-nou-recibe-a-puigdemont-con-aplausos-y-a-marquez-con-silbidos-f202612-n/",
+    "larazon": "https://www.larazon.es/deportes/futbol/polemico-homenaje-marc-marquez-camp-nou-pitos-gritos-independencia_202612206b27749fca3ee244ee083788.html",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/asi-fue-espectacular-llegada-moto-marc-marquez-cesped-camp-nou-realizo-saque-honor-entre-pitos_7075761_0.html"
+   },
+   "ts": 1797751595
   }
  ]
 }
