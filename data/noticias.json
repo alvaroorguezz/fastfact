@@ -1,55 +1,252 @@
 {
- "actualizado": "2026-12-20T16:17:51+00:00",
+ "actualizado": "2026-12-20T16:33:04+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h0e193c699c",
    "c": "Sociedad",
-   "min": 1,
-   "t": "El temporal y un incendio dañan unos 320 vehículos eléctricos e híbridos en el puerto de Gijón",
-   "l": "El temporal marítimo y un incendio declarado en el puerto de El Musel han dañado unos 320 vehículos eléctricos e híbridos almacenados allí. El fuerte oleaje ha arrancado unos 60 metros del dique norte.",
-   "x": "Los daños se produjeron durante el paso de la borrasca Diane, con aviso rojo activo en el litoral cantábrico. Según elDiario.es, 255 de los vehículos se dañaron por el incendio. El Mundo recoge que en la zona había 4.400 vehículos y que los afectados estaban listos para su comercialización. ABC precisa que eran vehículos chinos llegados a la terminal la semana anterior para su distribución. El Musel ha quedado con un hueco en el espaldón por el que el agua ha rebasado la estructura.",
+   "min": 2,
+   "t": "La borrasca Diane deja avisos rojos, cientos de incidencias y daños en vehículos en el norte",
+   "l": "La borrasca Diane ha activado avisos rojos de la Aemet en Galicia, Asturias, Cantabria y Euskadi, con olas de hasta 12 metros y rachas de más de 150 km/h. En el puerto de Gijón, el temporal y un incendio han dañado unos 320 vehículos.",
+   "x": "El temporal ha dejado árboles caídos, cortes de carreteras, caídas de fachadas y una pasarela derribada en Santander, según El Mundo. Libertad Digital cifra en tres los heridos en Galicia y elDiario.es señala que el Gobierno vasco activó la fase de alerta de LABI. En Gijón, el oleaje ha arrancado unos 60 metros del dique norte y el agua ha pasado por un hueco abierto en la estructura, según El País. El Confidencial contabiliza 16 comunidades en alerta por lluvia, viento y nevadas.",
    "e": [
-    "Unos 320 vehículos dañados",
-    "60 metros del dique norte afectados",
-    "Incendio declarado durante el temporal",
-    "Aviso rojo en el litoral cantábrico"
+    "Avisos rojos en Galicia, Asturias, Cantabria y Euskadi",
+    "Olas de hasta 12 metros y rachas de más de 150 km/h",
+    "Unos 320 vehículos dañados en el puerto de Gijón",
+    "Tres heridos en Galicia"
    ],
-   "izq": "elDiario.es y El País se centran en los daños al dique y en la cifra de más de 300 vehículos afectados.",
-   "der": "ABC señala que eran vehículos chinos destinados a distribución y El Mundo cifra en 4.400 los vehículos en la zona.",
-   "co": "El temporal y un incendio dañaron cerca de 320 vehículos eléctricos o híbridos en el puerto de Gijón.",
+   "izq": "",
+   "der": "",
+   "co": "Todos recogen el aviso rojo por el temporal y los daños en el puerto de Gijón.",
    "o": [
     "eldiario",
     "elpais",
+    "elconfidencial",
+    "elespanol",
     "elmundo",
     "theobjective",
-    "abc"
+    "abc",
+    "libertaddigital"
    ],
    "links": {
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
     "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
     "elpais": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-20/temporal-maritimo-coches-electricos-gijon/",
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-20/andalucia-incidencias-viento-borrasca-diane/",
     "eldiario": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
-    "abc": "https://www.abc.es/espana/asturias/arden-cientos-coches-electricos-puerto-gijon-causa-20261220124509-nt.html"
+    "elespanol": "https://www.elespanol.com/espana/20261220/borrasca-diane-deja-cientos-incidencias-cantabrico-atlantico-danos-coches-electricos-olas-metros/1003744501442_0.html",
+    "abc": "https://www.abc.es/espana/asturias/arden-cientos-coches-electricos-puerto-gijon-causa-20261220124509-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-20/el-temporal-azota-el-norte-peninsular-con-olas-de-doce-metros-y-rachas-de-mas-de-150-kmh-7507882/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797774898
+   "ts": 1797782972
+  },
+  {
+   "id": "h56ab18b2ca",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Cuba rechaza que EEUU tenga fundamento militar para una invasión de la isla",
+   "l": "El presidente cubano, Miguel Díaz-Canel, ha negado que EEUU tenga fundamento militar o de seguridad para intervenir en la isla. Lo hace en medio de informes de prensa sobre posibles operaciones militares y de declaraciones amenazantes desde la Casa Blanca.",
+   "x": "elDiario.es recoge que Trump insiste en sus amenazas y asegura que algo muy dramático ocurrirá antes de dos años. Díaz-Canel afirma que Cuba no es una amenaza para nadie. El Confidencial añade que denuncia una campaña mediática estadounidense y condiciona cualquier acercamiento al respeto de la soberanía nacional.",
+   "e": [
+    "Díaz-Canel niega fundamento militar o de seguridad",
+    "Trump asegura que algo dramático ocurrirá antes de dos años",
+    "Cuba denuncia una campaña mediática de EEUU"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios coinciden en que Cuba rechaza cualquier justificación militar de EEUU.",
+   "o": [
+    "eldiario",
+    "elconfidencial"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/cuba-eeuu-tension-intervencion-1tps_4488590/",
+    "eldiario": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html"
+   },
+   "ts": 1797766249
+  },
+  {
+   "id": "hb4c1a2c837",
+   "c": "Cultura",
+   "min": 1,
+   "t": "'La bola negra' y 'El castillo' brillan en los Premios Forqué 2026",
+   "l": "La bola negra se impone en los Premios Forqué 2026 y El castillo se alza como mejor serie de ficción. Bardem y Victoria Luengo ganan por El ser querido.",
+   "x": "Raúl Arévalo recibe un galardón por El castillo y Carmen Machi gana como mejor intérprete femenina en serie por Celeste, según elDiario.es. Durante la gala, Sorogoyen ha dicho que el cine español podría llevarse un gran disgusto si Cultura recae en Vox. El Mundo destaca que La bola negra, de Javier Calvo y Javier Ambrossi, también gana el premio de los productores.",
+   "e": [
+    "La bola negra y El ser querido, premiadas",
+    "El castillo, mejor serie de ficción",
+    "Carmen Machi, mejor intérprete femenina en serie"
+   ],
+   "izq": "elDiario.es pone el foco en la advertencia del cine español sobre un posible Ministerio de Cultura en manos de Vox.",
+   "der": "El Mundo destaca el dominio de La bola negra en los premios.",
+   "co": "Los premios reconocen a La bola negra, El castillo y El ser querido.",
+   "o": [
+    "eldiario",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
+    "eldiario": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html"
+   },
+   "ts": 1797752684
+  },
+  {
+   "id": "h133e5417d5",
+   "c": "Política",
+   "min": 1,
+   "t": "El PP advierte de que quien indulte a García Ortiz deberá asumir las consecuencias",
+   "l": "El PP advierte al Gobierno de que quien conceda el indulto al exfiscal general del Estado García Ortiz tendrá que asumir las consecuencias. La vicesecretaria Carmen Fúnez pide a los socialistas que se pronuncien.",
+   "x": "El País explica que el Gobierno tiene a punto los argumentos jurídicos para aplicar la medida, a la espera de la decisión de Sánchez. Libertad Digital recuerda que el Gobierno está en funciones. El Español recoge que Moncloa sostiene que el PP también ve legal dar medidas de gracia tras las elecciones.",
+   "e": [
+    "Carmen Fúnez pide a los socialistas que se posicionen",
+    "El Gobierno tiene preparados los argumentos jurídicos",
+    "Gobierno en funciones tras el 29N"
+   ],
+   "izq": "El País destaca que el Gobierno tiene a punto los argumentos jurídicos para indultar.",
+   "der": "Los medios de derecha subrayan que el Gobierno está en funciones y que el indulto tendría consecuencias.",
+   "co": "Todos recogen la advertencia del PP sobre el posible indulto a García Ortiz.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "elespanol",
+    "theobjective",
+    "libertaddigital"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261220/gobierno-dijo-informe-congreso-solo-resuelto-denegaciones-indulto-funciones/1003744499340_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/pp-gobierno-garcia-ortiz-consecuencias/",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/el-pp-avisa-al-gobierno-de-que-quien-indulte-a-garcia-ortiz-tendra-que-asumir-las-consecuencias-7507895/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/nacional/pp-dice-que-quien-indulte-ex-fiscal-general-garcia-ortiz-debe-asumir-las-consecuencias_7075886_0.html"
+   },
+   "ts": 1797783143
+  },
+  {
+   "id": "h6820c22930",
+   "c": "Economía",
+   "min": 1,
+   "t": "Un ciberataque al banco francés Crédit Mutuel Arkéa eleva las pérdidas a 220 millones",
+   "l": "La fiscalía francesa eleva a 220 millones de euros el impacto del ciberataque al banco Crédit Mutuel Arkéa, que inicialmente se había valorado en 100 millones. Nueve personas están procesadas.",
+   "x": "La Fiscalía de París ha abierto una investigación por ciberataque, robo en banda organizada y blanqueo, según El País. El banco describe el suceso como el primer ataque fraudulento exitoso contra un banco europeo, según 20minutos. La Vanguardia recuerda que la entidad había calculado los daños hace un mes, y que cinco de los procesados están en prisión.",
+   "e": [
+    "Impacto de 220 millones de euros",
+    "Nueve personas procesadas, cinco en prisión",
+    "Investigación por ciberataque y blanqueo"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la cifra de 220 millones y en los nueve imputados.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "lavanguardia"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
+    "20minutos": "https://www.20minutos.es/internacional/ciberataque-banco-frances-credit-mutuel-arkea-provoca-perdidas-millones-euros_7075871_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11713399/fiscalia-francesa-duplica-220-millones-euros-impacto-ciberataque-banco-credit-mutuel-arkea.html"
+   },
+   "ts": 1797782004
+  },
+  {
+   "id": "h9af5a7d287",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "OpenAI afirma que su IA ha resuelto la conjetura de Birch y Swinnerton-Dyer",
+   "l": "OpenAI asegura que su inteligencia artificial ha resuelto la conjetura de Birch y Swinnerton-Dyer, uno de los Problemas del Milenio. Si se verifica, tendría un impacto profundo en la teoría de números.",
+   "x": "Según El Mundo, en el último trimestre la IA habría resuelto ya tres de los Problemas del Milenio. The Objective recuerda que la tecnológica es la creadora de ChatGPT. El Mundo apunta que, de confirmarse, el resultado afectaría también a aplicaciones tecnológicas como la ciberseguridad.",
+   "e": [
+    "OpenAI anuncia la resolución de la conjetura",
+    "Birch y Swinnerton-Dyer es uno de los Problemas del Milenio",
+    "Pendiente de verificación"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios informan del anuncio de OpenAI pendiente de verificación.",
+   "o": [
+    "elmundo",
+    "theobjective"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/ciencia/2026/12/20/6b279158e85ece6a088b457f.html",
+    "theobjective": "https://theobjective.com/tecnologia/2026-12-20/openai-ia-problemas-matematicos/"
+   },
+   "ts": 1797784245
+  },
+  {
+   "id": "h16b1f3288f",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Ucrania ataca de nuevo el puente de Crimea con más de 200 drones y misiles",
+   "l": "Ucrania ha lanzado más de 200 drones y misiles contra el puente que une Crimea con Rusia. Las autoridades locales suspenden por segunda vez en menos de una semana los trenes que cruzan la infraestructura.",
+   "x": "Ucrania asegura que el ataque ha dejado inutilizado el tramo ferroviario, según The Objective, y El Español habla de un arco parcialmente destruido. El Kremlin insiste en que Rusia no transporta cargamentos militares por esa vía, algo que Kyiv niega, según La Vanguardia. Kyiv intenta desde hace meses aislar la península por tierra, mar y aire.",
+   "e": [
+    "Más de 200 drones y misiles",
+    "Segunda suspensión de trenes en menos de una semana",
+    "El tramo ferroviario quedó parcialmente destruido"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan del ataque con más de 200 drones y misiles y de la suspensión del tren.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "theobjective",
+    "libertaddigital"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/europa/2026-12-20/ataque-puente-crimea-drones-misiles-1tps_4488581/",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261220/ucrania-inutiliza-puente-une-anexionada-crimea-rusia-ataque-drones-misiles/1003744501479_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-20/ucrania-lanza-mas-de-200-drones-y-misiles-contra-el-puente-de-crimea-7507885/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elpais": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-20/ucrania-asegura-ataque-deja-inutilizado-tramo-ferroviario-ruso-puente-crimea/"
+   },
+   "ts": 1797781486
+  },
+  {
+   "id": "h23e89ae5c1",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Timothée Chalamet pide limitar la IA en 'Saturday Night Live': 'No queremos morir'",
+   "l": "El actor Timothée Chalamet ha pedido poner límites a la inteligencia artificial en Saturday Night Live: 'No queremos morir'. En su monólogo previo ya había llamado villanos a la IA y a Jensen Huang.",
+   "x": "elDiario.es señala que la intervención llega en plena polémica sobre la IA, tras la dimisión de un jefe de IA de Google que advirtió de un Chernóbil de la inteligencia artificial. 20minutos recoge que el actor se dirigió a los expertos para que analicen las medidas necesarias y pongan límites al desarrollo.",
+   "e": [
+    "Chalamet pide límites a la IA en SNL",
+    "Ya había llamado villanos a la IA y a Jensen Huang",
+    "Intervención en Saturday Night Live"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios recogen la petición de Chalamet para poner límites a la IA.",
+   "o": [
+    "eldiario",
+    "20minutos"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/television/no-queremos-morir-todos-timothee-chalamet-pide-limites-ia-con-un-exabrupto-snl_7075865_0.html",
+    "eldiario": "https://www.eldiario.es/rastreador/timothee-chalamet-pide-limitar-ia-saturday-night-live-no-queremos-morir_132_13749648.html"
+   },
+   "ts": 1797782657
   },
   {
    "id": "h0570db1b4e",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un muerto y un desaparecido tras volcar una planeadora que huía de la Guardia Civil en Lugo",
-   "l": "Una persona ha muerto y otra sigue desaparecida tras volcar una planeadora frente a la costa de Burela (Lugo). La embarcación huía de la Guardia Civil y salió del muelle de mercantes de Alcoa en plena alerta roja por temporal.",
-   "x": "El suceso ocurrió durante el temporal de la borrasca Diane, con aviso rojo en todo el litoral lucense. Según La Vanguardia, la lancha estaba parada frente al muelle y escapó al acercarse la Guardia Civil. El Confidencial indica que había esquivado previamente los controles del muelle. El cuerpo de uno de los tripulantes fue recuperado por el helicóptero Pesca 2 de Gardacostas, mientras el dispositivo de búsqueda continúa para localizar al segundo ocupante.",
+   "t": "Un muerto y un desaparecido al volcar una planeadora que huía de la Guardia Civil en Lugo",
+   "l": "Una planeadora que huía de la Guardia Civil ha volcado frente a la costa de Burela (Lugo) en pleno temporal, con un muerto y un desaparecido. La búsqueda del segundo tripulante continúa.",
+   "x": "La embarcación había salido del muelle de mercantes de Alcoa, en San Cibrao, según El Mundo. El cuerpo de uno de los tripulantes fue recuperado por el helicóptero Pesca 2 de Gardacostas, según El Español. En el litoral de Lugo estaba vigente una alerta roja por temporal costero, según La Vanguardia. El Confidencial señala que la lancha había esquivado previamente los controles del muelle.",
    "e": [
-    "Un muerto y un desaparecido",
-    "Volcó frente a Burela (Lugo)",
-    "Huía de la Guardia Civil",
-    "Alerta roja por temporal en el litoral lucense"
+    "Un fallecido y un desaparecido",
+    "La planeadora huía de la Guardia Civil",
+    "Alerta roja por temporal en Lugo",
+    "Helicóptero Pesca 2 recuperó un cuerpo"
    ],
-   "izq": "elDiario.es y El País se centran en la huida de la embarcación y en el dispositivo de búsqueda.",
-   "der": "El Confidencial y El Mundo subrayan que la planeadora había esquivado los controles del muelle.",
-   "co": "Una planeadora volcó tras huir de la Guardia Civil: hay un muerto y un desaparecido.",
+   "izq": "El País subraya que la lancha escapó al acercarse a la Guardia Civil.",
+   "der": "El Confidencial destaca que la embarcación había esquivado los controles del muelle.",
+   "co": "Todos informan de un muerto y un desaparecido tras el vuelco de la planeadora.",
    "o": [
     "eldiario",
     "elpais",
@@ -79,21 +276,84 @@
    "ts": 1797780080
   },
   {
+   "id": "h1dce7e71cf",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Trump anuncia un informe sobre fraude electoral e injerencia extranjera en las midterms",
+   "l": "Donald Trump ha anunciado que desclasificará un informe sobre supuesto fraude electoral e injerencia extranjera en las elecciones de medio mandato. No concreta cuándo se conocerá su contenido.",
+   "x": "Este anuncio llega después de que el Departamento de Justicia imputara a principios de noviembre a 63 personas por emisión ilegal de votos, según El Confidencial. Las elecciones dieron a los demócratas el control del Congreso, según El Español. Trump asegura que el documento está clasificado de forma temporal y se publicará en el momento oportuno.",
+   "e": [
+    "Informe sobre fraude e injerencia extranjera",
+    "63 personas imputadas en noviembre por voto ilegal",
+    "Sin fecha de publicación"
+   ],
+   "izq": "El País subraya que Trump agita de nuevo el fantasma del fraude electoral tras la debacle republicana.",
+   "der": "El Español destaca la pérdida de popularidad del presidente tras las elecciones.",
+   "co": "Todos recogen el anuncio del informe sobre fraude sin fecha de publicación.",
+   "o": [
+    "elpais",
+    "elconfidencial",
+    "elespanol",
+    "theobjective",
+    "libertaddigital"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/trump-fraude-electoral-injerencia-extranjera-desclasificara-portuno_4488729/",
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261220/trump-promete-desclasificar-informe-supuesto-fraude-elecciones-medio-mandato-eeuu/1003744501513_0.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-20/trump-informe-fraude-injerencia-extranjera/",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-20/trump-anuncia-que-desclasificara-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-medio-mandato-7507891/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797780885
+  },
+  {
+   "id": "h31a53cd699",
+   "c": "Cultura",
+   "min": 2,
+   "t": "Tini Stoessel y Rodrigo de Paul se casan en Argentina con unos 300 invitados",
+   "l": "La cantante Tini Stoessel y el futbolista Rodrigo de Paul han celebrado su boda este sábado en Argentina, con unos 300 invitados. Entre ellos estuvo Leo Messi.",
+   "x": "La ceremonia se celebró en El Dok Haras, una finca a unos 90 kilómetros de Buenos Aires, según ABC. La ceremonia simbólica fue oficiada por el hermano del futbolista, según El País. Los móviles estaban vetados, según 20minutos. El País y ABC destacan la ausencia de los padres de la cantante.",
+   "e": [
+    "Unos 300 invitados",
+    "Ceremonia en El Dok Haras, cerca de Buenos Aires",
+    "Asistió Leo Messi",
+    "Sin los padres de la cantante"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos recogen que la boda reunió a unos 300 invitados, entre ellos Messi.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "abc",
+    "as"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/gente/20261220/11713273/rodrigo-paul-tini-stoessel-boda-argentina.html",
+    "elpais": "https://elpais.com/gente/2026-12-20/lo-que-se-sabe-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-invitados-estilismos-y-la-sonada-ausencia-de-los-padres-de-la-cantante.html",
+    "as": "https://as.com/tikitakas/famosos/asi-ha-sido-la-boda-secreta-de-tini-y-rodrigo-de-paul-300-invitados-y-una-norma-muy-estricta-f202612-n/",
+    "abc": "https://www.abc.es/gente/boda-tini-stoessel-rodrigo-paul-dos-vestidos-20261220122216-nt.html",
+    "20minutos": "https://www.20minutos.es/gente/los-detalles-gran-boda-rodrigo-paul-tini-stoessel-los-vestidos-artista-messi-entre-los-invitados-moviles-vetados_7075869_0.html"
+   },
+   "ts": 1797781132
+  },
+  {
    "id": "h00e0c38c3b",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un tiroteo en un bar de Latina deja cinco heridos, uno de ellos grave",
-   "l": "Cinco personas, entre ellas tres hombres y dos mujeres, han resultado heridas por arma de fuego en un bar de la calle Carpesa, en el distrito madrileño de Latina. Una de ellas está grave.",
-   "x": "La agresión se registró poco antes de las 23.00 del sábado. Según el relato de testigos recogido por elDiario.es, dos hombres entraron en el local, dispararon contra los clientes y huyeron. Los servicios de Emergencias atendieron a varias víctimas y dos de ellas fueron trasladadas al hospital, según El Confidencial. La Policía Nacional se ha hecho cargo de la investigación para esclarecer lo sucedido y localizar a los responsables.",
+   "t": "Cinco heridos, uno de ellos grave, en un tiroteo en un bar del distrito de Latina",
+   "l": "Cinco personas, entre ellas tres hombres y dos mujeres, han resultado heridas por arma de fuego en un bar de la calle Carpesa, en Latina, Madrid. Una de ellas está grave.",
+   "x": "Según el relato de testigos, dos hombres entraron en el local y dispararon contra los clientes antes de huir, según elDiario.es. Los servicios de Emergencias atendieron a varias víctimas poco antes de las 23.00 del sábado, y dos requirieron traslado hospitalario, según El Confidencial. El País eleva a seis los heridos, y la Policía Nacional investiga los hechos.",
    "e": [
-    "Cinco heridos por arma de fuego",
-    "Una persona grave con herida en la cara",
+    "Cinco o seis heridos por arma de fuego",
+    "Herido grave con una bala en la cara",
     "Calle Carpesa, distrito de Latina",
     "Policía Nacional investiga"
    ],
    "izq": "",
    "der": "",
-   "co": "Cinco personas heridas en un bar de Latina, una de ellas grave, y la Policía Nacional investiga.",
+   "co": "Todos informan de heridos por arma de fuego en un bar de Latina y de una investigación policial.",
    "o": [
     "eldiario",
     "elpais",
@@ -117,20 +377,18 @@
    "c": "Sociedad",
    "min": 1,
    "t": "Muere una mujer de 82 años en un incendio en una vivienda de Pamplona",
-   "l": "Una mujer de 82 años ha muerto en un incendio declarado de madrugada en un piso de Pamplona. Otras diez personas fueron trasladadas al hospital, una de ellas con pronóstico grave.",
-   "x": "El fuego se declaró en una habitación de un primer piso de la calle Monasterio de Fitero, según Libertad Digital. Un hombre de 56 años permanece en la UCI con pronóstico grave, según 20minutos. El Mundo indica que el resto de trasladados fue dado de alta horas después. El Confidencial recoge que hubo intoxicaciones por humo entre vecinos del edificio y rescates de residentes por parte de los bomberos.",
+   "l": "Una mujer de 82 años ha muerto en un incendio en una vivienda de Pamplona. Diez personas fueron trasladadas al Hospital Universitario de Navarra, una de ellas con pronóstico grave.",
+   "x": "El fuego se declaró de madrugada en una habitación de un primer piso de la calle Monasterio de Fitero, según Libertad Digital. Un hombre de 56 años sigue grave en la UCI, según la misma fuente. El Mundo indica que otras nueve personas han sido dadas de alta horas después. Los bomberos rescataron a varios residentes del edificio, según El Confidencial.",
    "e": [
     "Una mujer de 82 años fallecida",
     "Diez personas trasladadas al hospital",
-    "Un hombre de 56 años en la UCI",
-    "Incendio en un piso de la calle Monasterio de Fitero"
+    "Un hombre de 56 años grave en la UCI"
    ],
    "izq": "",
    "der": "",
-   "co": "Un incendio en un piso de Pamplona causó la muerte de una mujer de 82 años y heridos en el edificio.",
+   "co": "Todos informan de la muerte de una mujer de 82 años en el incendio de Pamplona.",
    "o": [
     "eldiario",
-    "20minutos",
     "elconfidencial",
     "elmundo",
     "libertaddigital"
@@ -138,326 +396,18 @@
    "links": {
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
     "eldiario": "https://www.eldiario.es/navarra/fallece-mujer-82-anos-incendio-vivienda-pamplona_1_13749328.html",
-    "20minutos": "https://www.20minutos.es/navarra/muere-una-mujer-82-anos-otras-diez-personas-resultan-heridas-incendio-un-piso-pamplona_7075843_0.html",
     "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-20/muere-una-mujer-de-82-anos-en-un-incendio-de-madrugada-en-pamplona-y-un-hombre-de-56-sigue-grave-en-la-uci-7507872/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27cb40fc6c832f3e8b457b.html"
    },
    "ts": 1797783050
   },
   {
-   "id": "h16b1f3288f",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
-   "l": "Ucrania ha atacado de nuevo el puente de Crimea con más de 200 drones y misiles. Las autoridades locales suspendieron por segunda vez en menos de una semana los trenes que cruzan la infraestructura.",
-   "x": "Según El Español, el transporte ferroviario quedó suspendido tras resultar parcialmente destruido el último arco en pie. The Objective recoge que Ucrania asegura haber inutilizado el tramo ferroviario ruso. El Kremlin insiste en que Rusia no transporta cargamentos militares por esa vía, algo que Kyiv niega, y que intenta aislar la península por tierra, mar y aire desde hace meses. Libertad Digital cita a las autoridades rusas, que evalúan el estado de la estructura.",
-   "e": [
-    "Más de 200 drones y misiles",
-    "Segunda suspensión del tren en menos de una semana",
-    "Último arco ferroviario parcialmente destruido",
-    "El Kremlin niega el uso militar del puente"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ucrania atacó el puente de Crimea con más de 200 drones y misiles, y el tren quedó suspendido.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "elconfidencial",
-    "elespanol",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/europa/2026-12-20/ataque-puente-crimea-drones-misiles-1tps_4488581/",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261220/ucrania-inutiliza-puente-une-anexionada-crimea-rusia-ataque-drones-misiles/1003744501479_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-20/ucrania-lanza-mas-de-200-drones-y-misiles-contra-el-puente-de-crimea-7507885/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elpais": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-20/ucrania-asegura-ataque-deja-inutilizado-tramo-ferroviario-ruso-puente-crimea/"
-   },
-   "ts": 1797781486
-  },
-  {
-   "id": "h47c021fc99",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Israel: violencia en las protestas contra el nuevo Gobierno y decenas de policías heridos",
-   "l": "Las protestas contra el nuevo Gobierno de Israel han dejado violencia y al menos 43 policías heridos. El nuevo ministro de Seguridad Pública responsabiliza a Netanyahu de incitar a los manifestantes.",
-   "x": "Según elDiario.es, el ministro acusó a Netanyahu de poner en peligro la vida de los agentes. El Confidencial recoge que cientos de manifestantes rodearon durante casi cuatro horas la casa del presidente de la Knéset, Matan Kahane, en Bnei Dekalim, y que uno de ellos afirmó que no permitirán que Netanyahu arrastre al país a una guerra civil. The Objective informa de que el Gobierno ha dado luz verde a una reforma del servicio militar para incorporar a los ultraortodoxos al Ejército.",
-   "e": [
-    "Al menos 43 policías heridos",
-    "Responsabilidad atribuida a Netanyahu por el ministro",
-    "Casi cuatro horas de asedio en Bnei Dekalim",
-    "Reforma del servicio militar para ultraortodoxos"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Las protestas en Israel contra el nuevo Gobierno han dejado violencia y agentes heridos.",
-   "o": [
-    "eldiario",
-    "elconfidencial",
-    "theobjective"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
-    "eldiario": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-20/israel-ley-reclutamiento-ultraortodoxos/"
-   },
-   "ts": 1797774106
-  },
-  {
-   "id": "h56ab18b2ca",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Cuba rechaza que EEUU tenga motivos militares para una invasión y dice que no es una amenaza",
-   "l": "El presidente cubano, Miguel Díaz-Canel, rechaza que EEUU tenga fundamento militar o de seguridad para una invasión. Asegura que Cuba no es una amenaza para nadie.",
-   "x": "La declaración responde a una oleada de informes de prensa sobre posibles operaciones militares en la isla y a amenazas desde la Casa Blanca. elDiario.es recoge que Trump insiste en sus amenazas y asegura que algo muy dramático ocurrirá antes de dos años. El Confidencial añade que Díaz-Canel denuncia una campaña mediática estadounidense y condiciona cualquier acercamiento al respeto de la soberanía nacional.",
-   "e": [
-    "Díaz-Canel niega fundamento militar o de seguridad",
-    "Trump asegura que algo dramático ocurrirá antes de dos años",
-    "Denuncia de campaña mediática estadounidense"
-   ],
-   "izq": "elDiario.es enfatiza las amenazas de Trump y los informes sobre operaciones militares.",
-   "der": "El Confidencial destaca la denuncia de una campaña mediática y la condición de respeto a la soberanía.",
-   "co": "Díaz-Canel rechaza que EEUU tenga motivos militares para intervenir en Cuba.",
-   "o": [
-    "eldiario",
-    "elconfidencial"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/cuba-eeuu-tension-intervencion-1tps_4488590/",
-    "eldiario": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html"
-   },
-   "ts": 1797766249
-  },
-  {
-   "id": "h0542828954",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Más de 600 detenidos en Francia en unas protestas con menos movilización",
-   "l": "El despliegue policial en Francia ha dejado más de 600 detenidos en unas protestas con menor movilización. Interior cifra en 73.000 los participantes y en 70.000 los agentes desplegados.",
-   "x": "elDiario.es explica que las autoridades volvieron a prohibir las movilizaciones en los grandes centros urbanos. ABC, en cambio, habla de más de 350 detenidos en protestas poco multitudinarias, convocadas por grupos de internautas que las bautizaron como la Navidad del pueblo. Según ABC, algunos se organizaron en grupos secretos de Telegram o Signal para proponer destrozos como los del 17 de octubre.",
-   "e": [
-    "Más de 600 detenidos según elDiario.es",
-    "73.000 participantes según Interior",
-    "70.000 agentes desplegados",
-    "Movilizaciones prohibidas en grandes ciudades"
-   ],
-   "izq": "",
-   "der": "ABC subraya la organización de las protestas a través de Telegram y Signal.",
-   "co": "Las protestas en Francia tuvieron poca movilización y acabaron con cientos de detenidos.",
-   "o": [
-    "eldiario",
-    "abc"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/francia-frena-nuevo-sabado-negro-600-detenidos-menor-movilizacion-calles_1_13749142.html",
-    "abc": "https://www.abc.es/internacional/350-detenidos-protestas-poco-multitudinarias-francia-20261219203231-nt.html"
-   },
-   "ts": 1797783153
-  },
-  {
-   "id": "hb8f8a9fdae",
-   "c": "Economía",
-   "min": 1,
-   "t": "Crédit Mutuel Arkéa sufre un ciberataque con pérdidas de 220 millones de euros",
-   "l": "Un ciberataque al banco francés Crédit Mutuel Arkéa ha generado pérdidas de 220 millones de euros. La Fiscalía de París ha abierto una investigación con nueve imputados.",
-   "x": "La entidad admite que se trata del primer ataque fraudulento exitoso a un banco europeo, según 20minutos. La Fiscalía de París investiga el caso por ciberataque, robo en banda organizada y blanqueo, según El País. Nueve personas han sido detenidas o imputadas. El caso se produce en un contexto de aumento de ciberataques potenciados por IA, según los expertos citados por 20minutos.",
-   "e": [
-    "Pérdidas de 220 millones de euros",
-    "Nueve imputados o detenidos",
-    "Investigación de la Fiscalía de París",
-    "Delitos: ciberataque, robo en banda y blanqueo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Un ciberataque al banco francés Crédit Mutuel Arkéa ha causado pérdidas de 220 millones y hay nueve implicados.",
-   "o": [
-    "elpais",
-    "20minutos"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
-    "20minutos": "https://www.20minutos.es/internacional/ciberataque-banco-frances-credit-mutuel-arkea-provoca-perdidas-millones-euros_7075871_0.html"
-   },
-   "ts": 1797780979
-  },
-  {
-   "id": "h05df6d50af",
-   "c": "Mundo online",
-   "min": 2,
-   "t": "Avalancha de ciberataques en España a empresas y administraciones antes de Navidad",
-   "l": "Una oleada de ciberataques ha afectado a entidades como Redsys, la AEAT, Renfe o GLS, con datos personales al descubierto. Red.es asegura que ha logrado contener una intrusión.",
-   "x": "20minutos recoge que nombres, teléfonos, correos, contraseñas y datos bancarios han quedado expuestos. El Español informa de que Red.es ha descartado el robo de datos personales en su caso. La Guardia Civil, según 20minutos, indica que un 31% de los ciberataques son a administraciones públicas. Los expertos prevén un 2027 difícil por el volumen de ataques potenciados por IA.",
-   "e": [
-    "Afecta a Redsys, AEAT, Renfe y GLS",
-    "Red.es asegura haber contenido la intrusión",
-    "31% de los ciberataques contra administraciones, según la Guardia Civil",
-    "Expertos prevén un 2027 muy duro"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Se ha producido una oleada de ciberataques en España que afecta a organismos y empresas.",
-   "o": [
-    "20minutos",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
-    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/rosalia-machin-responsable-guardia-civil-ciberseguridad-un-31-los-ciberataques-son-administraciones-publicas_7075842_0.html"
-   },
-   "ts": 1797779451
-  },
-  {
-   "id": "h133e5417d5",
-   "c": "Política",
-   "min": 1,
-   "t": "El Gobierno prepara el indulto a García Ortiz y el PP pide que no se conceda",
-   "l": "El Gobierno tiene preparados los argumentos jurídicos para indultar al exfiscal general del Estado, García Ortiz, a la espera de la decisión de Sánchez. El PP pide que no se conceda y advierte de sus consecuencias.",
-   "x": "El País recoge que el Consejo de Ministros del lunes prorrogará medidas sociales y que el Gobierno considera que no se puede no hacerlo. La vicesecretaria del PP, Carmen Fúnez, ha reclamado a los socialistas que se pronuncien sobre el indulto, según The Objective y El Español. Libertad Digital señala que el Gobierno en funciones debería abstenerse. El Español recoge una respuesta de Moncloa que atribuye a una interpretación errónea de la ley en la etapa de Pilar Llop la idea de que las denegaciones impiden nuevas medidas.",
-   "e": [
-    "Argumentos jurídicos preparados por el Gobierno",
-    "Decisión final en manos de Sánchez",
-    "PP pide que no se conceda el indulto",
-    "Consejo de Ministros del lunes"
-   ],
-   "izq": "",
-   "der": "El Español, The Objective y Libertad Digital destacan la advertencia del PP sobre las consecuencias del indulto.",
-   "co": "El PP pide al Gobierno que no indulte a García Ortiz y el Gobierno estudia la medida.",
-   "o": [
-    "elpais",
-    "elespanol",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261220/gobierno-dijo-informe-congreso-solo-resuelto-denegaciones-indulto-funciones/1003744499340_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/pp-gobierno-garcia-ortiz-consecuencias/",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/el-pp-avisa-al-gobierno-de-que-quien-indulte-a-garcia-ortiz-tendra-que-asumir-las-consecuencias-7507895/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797781372
-  },
-  {
-   "id": "h0eb09cf575",
-   "c": "Política",
-   "min": 1,
-   "t": "Otegi defiende un balance positivo de la era Sánchez y denuncia una operación de Estado",
-   "l": "Arnaldo Otegi, líder de EH Bildu, hace un balance muy positivo de la etapa de Sánchez y considera que la ventana de oportunidad se ha cerrado. Denuncia una operación de Estado para devolver al PSOE al régimen del 78.",
-   "x": "Según El Español, Otegi sostiene que hay un enorme avance en política penitenciaria y que la salida de Sánchez del Gobierno cierra esa ventana. La Razón recoge que califica de enormes avances las concesiones de Moncloa. Libertad Digital dice que cree que el próximo congreso socialista decidirá si el PSOE se enfrenta a PP y Vox o vuelve al régimen. The Objective recoge su mensaje sobre la operación de Estado con el objetivo de acabar con cualquier experiencia plurinacional.",
-   "e": [
-    "Balance muy positivo de la era Sánchez",
-    "La ventana de oportunidad se ha cerrado",
-    "Denuncia de operación de Estado contra el PSOE",
-    "Referencia al régimen del 78"
-   ],
-   "izq": "",
-   "der": "La Razón y Libertad Digital destacan las concesiones a presos de ETA y la crítica al PSOE.",
-   "co": "Otegi hace un balance muy positivo de la etapa de Sánchez y denuncia una operación de Estado.",
-   "o": [
-    "elespanol",
-    "theobjective",
-    "larazon",
-    "libertaddigital"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/otegi-denuncia-operacion-psoe-regimen/",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-20/otegi-lider-de-eh-bildu-hay-una-operacion-de-estado-para-devolver-al-psoe-al-regimen-del-78-7507839/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261220/otegi-hacemos-balance-positivo-sanchez-no-puede-negar-enorme-avance-politica-penitenciaria/1003744501435_0.html",
-    "larazon": "https://www.larazon.es/espana/otegi-agradece-concesiones-sanchez-etarras-hacemos-balance-muy-positivo_202612206b27efd5a7447d0a78c6ab1d.html"
-   },
-   "ts": 1797780014
-  },
-  {
-   "id": "hb4c1a2c837",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Los Forqué coronan a 'El ser querido' y a 'La bola negra' y el cine alerta sobre Vox y Cultura",
-   "l": "Los Premios Forqué han premiado a Bardem y a Victoria Luengo por 'El ser querido'. 'El castillo' se ha alzado como mejor serie de ficción y 'La bola negra' ha ganado el premio de productores.",
-   "x": "elDiario.es recoge la advertencia del cine español sobre un Gobierno del PP con Vox: Sorogoyen ha afirmado que se podría llevar un gran disgusto si Cultura recae en manos de Vox. Victoria Luengo ha reivindicado que el cine español se ha convertido en identidad de país. El Mundo destaca que 'La bola negra' sigue acumulando premios. Carmen Machi también ha sido premiada por 'Celeste' como mejor intérprete femenina en serie, según elDiario.es.",
-   "e": [
-    "Bardem y Victoria Luengo premiados por 'El ser querido'",
-    "'El castillo' mejor serie de ficción",
-    "'La bola negra' premio de productores",
-    "Advertencia sobre Cultura y Vox"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Los Premios Forqué han premiado a 'El ser querido' y a 'La bola negra' y a 'El castillo' como serie.",
-   "o": [
-    "eldiario",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
-    "eldiario": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html"
-   },
-   "ts": 1797752684
-  },
-  {
-   "id": "h31a53cd699",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Tini Stoessel y Rodrigo de Paul celebran su boda en Argentina con unos 300 invitados",
-   "l": "Tini Stoessel y Rodrigo de Paul se han casado en Argentina en una ceremonia con unos 300 invitados, entre ellos Messi. Sin los padres de la cantante, según la prensa.",
-   "x": "La boda se celebró en El Dok Haras, una finca situada a unos 90 kilómetros de Buenos Aires, según ABC. La ceremonia fue simbólica y oficiada por el hermano del futbolista, según El País. Asistieron Messi y Antonela Roccuzzo, Lola Índigo y María Becerra, según AS. 20minutos señala que los móviles estaban vetados. La ausencia de los padres de la cantante ha sido uno de los puntos más comentados.",
-   "e": [
-    "Unos 300 invitados",
-    "Ceremonia en El Dok Haras, a unos 90 km de Buenos Aires",
-    "Asistencia de Messi",
-    "Ausencia de los padres de la cantante"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Tini Stoessel y Rodrigo de Paul se casaron en Argentina con unos 300 invitados, entre ellos Messi.",
-   "o": [
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "abc",
-    "as"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261220/11713273/rodrigo-paul-tini-stoessel-boda-argentina.html",
-    "elpais": "https://elpais.com/gente/2026-12-20/lo-que-se-sabe-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-invitados-estilismos-y-la-sonada-ausencia-de-los-padres-de-la-cantante.html",
-    "as": "https://as.com/tikitakas/famosos/asi-ha-sido-la-boda-secreta-de-tini-y-rodrigo-de-paul-300-invitados-y-una-norma-muy-estricta-f202612-n/",
-    "abc": "https://www.abc.es/gente/boda-tini-stoessel-rodrigo-paul-dos-vestidos-20261220122216-nt.html",
-    "20minutos": "https://www.20minutos.es/gente/los-detalles-gran-boda-rodrigo-paul-tini-stoessel-los-vestidos-artista-messi-entre-los-invitados-moviles-vetados_7075869_0.html"
-   },
-   "ts": 1797781132
-  },
-  {
-   "id": "h10ad0236ca",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "La Tierra lleva 500 años sin girar de forma tan irregular, según registros de crecimiento arbóreo",
-   "l": "Un estudio reconstruye con registros del crecimiento de los árboles las fluctuaciones del giro terrestre durante cinco siglos. Las diferencias entre los días de invierno y verano aumentan.",
-   "x": "elDiario.es explica que los registros del crecimiento arbóreo permiten reconstruir las variaciones estacionales del giro planetario. El artículo explora la posible influencia de los cambios climáticos sobre la duración del día. Los movimientos del agua de los océanos podrían explicar parte de las variaciones observadas.",
-   "e": [
-    "Cinco siglos de registros",
-    "Giro terrestre más irregular en 500 años",
-    "Diferencias entre días de invierno y verano en aumento",
-    "Posible papel de los océanos y del clima"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "",
-   "o": [
-    "eldiario"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/spin/tierra-lleva-500-anos-girar-forma-irregular-diferencias-duracion-dias-invierno-verano-aumentando-pm_1_13745450.html"
-   },
-   "ts": 1797750061
-  },
-  {
    "id": "h7675fdef3c",
    "c": "Deportes",
-   "min": 1,
-   "t": "El Rayo vence 3-2 al Málaga con un doblete de Adrián Niño y el Málaga cierra el año sin ganar",
-   "l": "El Rayo Vallecano ha ganado 3-2 al Málaga. Adrián Niño marcó un doblete, pero el Málaga cierra el año sin victorias.",
-   "x": "MARCA recoge que el empate del Málaga llegó tras un gol en propia puerta de Herrero, y que otros dos tantos en dos minutos al inicio del segundo tiempo sentenciaron el encuentro. AS destaca el error de Alfonso Herrero y señala que el Málaga está cada vez más hundido. Niño marcó nueve de los quince goles de su equipo, según MARCA.",
+   "min": 2,
+   "t": "El Rayo gana 3-2 al Málaga, que cierra el año sin ganar",
+   "l": "El Rayo Vallecano ha vencido 3-2 al Málaga, que cierra el año sin ganar. Adrián Niño marcó un doblete en la derrota malaguista.",
+   "x": "El empate del Rayo llegó tras un gol en propia puerta de Herrero, según Marca. Otros dos tantos en dos minutos al inicio de la segunda parte sentenciaron el encuentro, también según Marca. AS destaca un error grosero de Alfonso Herrero y señala que el Málaga está cada vez más hundido.",
    "e": [
     "Rayo 3-2 Málaga",
     "Doblete de Adrián Niño",
@@ -466,7 +416,7 @@
    ],
    "izq": "",
    "der": "",
-   "co": "El Rayo ganó 3-2 al Málaga con un doblete de Adrián Niño.",
+   "co": "Marca y AS coinciden en la victoria del Rayo y el doblete de Adrián Niño.",
    "o": [
     "marca",
     "as"
@@ -478,32 +428,54 @@
    "ts": 1797781293
   },
   {
-   "id": "h16e050af33",
+   "id": "h5e052b468b",
    "c": "Deportes",
    "min": 1,
-   "t": "Abucheos a Marc Márquez en el Camp Nou y aplausos a Puigdemont en el mismo estadio",
-   "l": "Parte del público del Camp Nou ha abucheado a Marc Márquez durante el saque de honor del partido de LaLiga. Puigdemont había sido recibido en el mismo estadio.",
-   "x": "AS recoge que un sector del público blaugrana recibió al piloto con abucheos y gritos de Independencia, tras celebrar su último título con la bandera de España. The Objective destaca el contraste con los aplausos a Puigdemont, que había regresado al Camp Nou tras más de nueve años fuera de España. Libertad Digital califica los silbidos de miserables porque Márquez nunca ha renegado de ser catalán y español.",
+   "t": "Joan García, con una fractura nasal, se perfila para jugar ante el Espanyol",
+   "l": "El portero del Barça Joan García tiene una fractura nasal y no pasará por quirófano. Según Marca, estará frente al Espanyol salvo sorpresa.",
+   "x": "La Vanguardia recoge que le recolocaron la nariz en el hospital y que llevará una máscara. La lesión se produjo en el partido ante la Real Sociedad, que el Barça ganó 3-0, según El País. Marca recoge un mensaje tranquilizador del portero en redes sociales.",
    "e": [
-    "Abucheos a Marc Márquez en el saque de honor",
-    "Aplausos a Puigdemont",
-    "Puigdemont regresa tras más de nueve años fuera de España",
-    "Márquez celebró su título con la bandera de España"
+    "Fractura nasal",
+    "No necesitará quirófano",
+    "Posible vuelta ante el Espanyol"
    ],
    "izq": "",
-   "der": "Libertad Digital critica los silbidos a Márquez y defiende que nunca ha renegado de ser catalán y español.",
-   "co": "Parte del público del Camp Nou abucheó a Marc Márquez durante el partido de LaLiga.",
+   "der": "",
+   "co": "Ambos medios coinciden en que el portero no necesitará cirugía.",
    "o": [
-    "theobjective",
-    "libertaddigital",
+    "lavanguardia",
+    "marca"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/deportes/fc-barcelona/20261220/11713313/joan-garcia-fractura-nasal-cornella-espanyol-mascara.html",
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/20/joan-garcia-estara-frente-espanyol-salvo-sorpresa.html"
+   },
+   "ts": 1797769566
+  },
+  {
+   "id": "h669d1a5f0c",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Arbeloa ironiza sobre los árbitros tras la derrota del Fulham ante el Leeds",
+   "l": "El entrenador del Fulham, Álvaro Arbeloa, ironizó sobre los árbitros tras la derrota ante el Leeds. Dijo que son perfectos, no cometen errores y son los mejores.",
+   "x": "AS señala que la expulsión de Robinson marcó el partido y que Arbeloa estaba muy contento con los árbitros, en tono irónico. 20minutos recoge que la derrota llegó este sábado. Ambos medios recogen la ironía como respuesta a la polémica arbitral.",
+   "e": [
+    "Derrota del Fulham ante el Leeds",
+    "Ironía sobre los árbitros",
+    "Expulsión de Robinson"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios recogen las palabras irónicas de Arbeloa sobre los árbitros.",
+   "o": [
+    "20minutos",
     "as"
    ],
    "links": {
-    "as": "https://as.com/futbol/primera/que-hay-detras-de-los-pitos-a-marquez-en-el-camp-nou-f202612-n/",
-    "theobjective": "https://theobjective.com/deportes/futbol/laliga/2026-12-20/contraste-camp-nou-abucheos-gritos-marquez-aplausos-puigdemont/",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/motogp/2026-12-20/el-camp-nou-silbo-a-marquez-por-jamas-renegar-de-ser-espanol-7507887/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "as": "https://as.com/futbol/internacional/arbeloa-estalla-arbitros-perfectos-y-sin-errores-los-mejores-f202612-n/",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/alvaro-arbeloa-ironiza-sobre-los-arbitros-tras-una-nueva-derrota-son-perfectos-no-cometen-errores-son-los-mejores_7075848_0.html"
    },
-   "ts": 1797778082
+   "ts": 1797773865
   }
  ]
 }
