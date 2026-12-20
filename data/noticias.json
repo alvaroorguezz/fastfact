@@ -1,23 +1,51 @@
 {
- "actualizado": "2026-12-20T06:59:11+00:00",
+ "actualizado": "2026-12-20T07:14:04+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
+   "id": "h345dd4e505",
+   "c": "Política",
+   "min": 2,
+   "t": "El PP y Vox ultiman el reparto de poder en las Cortes y negocian en secreto el programa",
+   "l": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado. Las negociaciones sobre el programa y la composición del Gobierno siguen abiertas.",
+   "x": "El PP y Vox negocian tras las elecciones generales del 29N, en las que el PP consolidó una mayoría absoluta en el Senado. El Ayuntamiento de este proceso es el reparto de las mesas de ambas cámaras, que El País sitúa como primer reparto de poder entre ambos partidos. La Vanguardia habla de presión sobre las negociaciones y ABC señala a Montse Lluis, la persona elegida por Vox para negociar en nombre de Abascal. AS resume el momento como negociaciones PP-Vox, traspaso de poderes y posibles ministros de Feijóo.",
+   "e": [
+    "Acuerdo previsto antes del miércoles para las mesas del Congreso y el Senado",
+    "Negociaciones secretas sobre programa y composición del Gobierno",
+    "Montse Lluis, exdirectiva de la COPE, es la negociadora de Vox"
+   ],
+   "izq": "El País subraya el reparto de poder y que las negociaciones sobre el programa y el Gobierno siguen en secreto.",
+   "der": "ABC se fija en el perfil de Montse Lluis, la mujer que Vox eligió para negociar y que resuelve todo en el partido.",
+   "co": "Todos coinciden en que PP y Vox negocian el reparto de poder tras el 29N.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "abc",
+    "as"
+   ],
+   "links": {
+    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-n/",
+    "abc": "https://www.abc.es/espana/montse-lluis-legionaria-abascal-resuelve-vox-20261220025611-nt.html",
+    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html"
+   },
+   "ts": 1797742800
+  },
+  {
    "id": "h18c6ef472a",
    "c": "Internacional",
-   "min": 2,
-   "t": "Rusia, según EEUU, detrás de las explosiones de una fábrica de explosivos en Serbia",
-   "l": "Estados Unidos atribuye al espionaje militar ruso (GRU) las explosiones en una fábrica de explosivos de Serbia. Los medios citan 14 o 16 muertos y más de 1.700 heridos.",
-   "x": "Según The New York Times, citado por 20minutos, la inteligencia estadounidense sitúa al GRU tras las deflagraciones. El Confidencial recoge que Rusia rechaza las especulaciones que la vinculan con la tragedia de Barič y que Serbia ha abierto una investigación con fiscales europeos sin descartar un sabotaje. El Mundo señala que la fábrica suministra munición a Ucrania a través de intermediarios.",
+   "min": 1,
+   "t": "Estados Unidos atribuye al espionaje militar ruso las explosiones de una fábrica en Serbia",
+   "l": "La inteligencia estadounidense culpa al GRU ruso de las explosiones en una fábrica de explosivos en Serbia. Rusia rechaza las especulaciones que la vinculan con la tragedia.",
+   "x": "Las explosiones en una fábrica de explosivos en Serbia dejaron al menos 14 o 16 muertos y más de mil heridos, según las cifras que dan los medios. Según The New York Times, citado por 20minutos, la responsable sería el GRU, el servicio de inteligencia militar ruso. El Mundo destaca que la fábrica suministra munición a Ucrania a través de intermediarios. Serbia abre una investigación con fiscales europeos sin descartar un sabotaje.",
    "e": [
-    "Atribución a la GRU, según EEUU",
-    "14 a 16 muertos y más de 1.700 heridos según los medios",
-    "Rusia rechaza la acusación",
-    "Serbia investiga con fiscales europeos"
+    "Al menos 14 muertos y 1.700 heridos según 20minutos",
+    "Atribución al GRU, según The New York Times",
+    "Serbia abre investigación con fiscales europeos"
    ],
    "izq": "",
-   "der": "El Mundo destaca que la fábrica abastece a Ucrania y que el ataque es obra del GRU; El Confidencial se centra en la negativa rusa y la investigación.",
-   "co": "EEUU atribuye al espionaje militar ruso las explosiones en la fábrica serbia, con víctimas mortales y heridos.",
+   "der": "El Mundo subraya que el GRU habría destruido una de las mayores fábricas de explosivos de Europa.",
+   "co": "Todos cuentan que EEUU atribuye las explosiones al espionaje militar ruso.",
    "o": [
     "20minutos",
     "elconfidencial",
@@ -31,311 +59,63 @@
    "ts": 1797747454
   },
   {
-   "id": "h133e5417d5",
-   "c": "Política",
-   "min": 2,
-   "t": "El Gobierno prepara el indulto a García Ortiz, a la espera de la decisión de Sánchez",
-   "l": "El Gobierno tiene preparados los argumentos jurídicos para indultar al exfiscal general del Estado, condenado en el caso de revelación de secretos. La decisión final corresponde a Sánchez.",
-   "x": "El País informa de que el Ejecutivo dispone de los argumentos para aplicar la medida y de que el Consejo de Ministros del lunes prorrogará medidas sociales. infoLibre entrevista al periodista Mateo Balín, que sostiene que al Gobierno en funciones no le queda otra que conceder el indulto. El Español recoge que Moncloa atribuye a una interpretación errónea de la ley la doctrina de 2023 que impedía indultar en funciones, y subraya que el PP también ve legal dar medidas de gracia tras las elecciones.",
-   "e": [
-    "El Gobierno tiene listos los argumentos jurídicos",
-    "Decisión final en manos de Sánchez",
-    "El Consejo de Ministros del lunes prorrogará medidas sociales",
-    "Moncloa niega que el Gobierno en funciones no pueda indultar"
-   ],
-   "izq": "infoLibre y El País presentan el indulto como una decisión jurídicamente sostenible y necesaria.",
-   "der": "El Español pone el foco en que el Gobierno dijo en 2023 que solo se habían resuelto denegaciones de indulto en funciones.",
-   "co": "El Gobierno estudia o prepara el indulto al exfiscal general García Ortiz, y la decisión depende de Sánchez.",
-   "o": [
-    "infolibre",
-    "elpais",
-    "elespanol"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/como-lo-ve/mateo-balin-gobierno-funciones-no-le-queda-conceder-indulto-alvaro-garcia-ortiz_1_2242986.html",
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261220/gobierno-dijo-informe-congreso-solo-resuelto-denegaciones-indulto-funciones/1003744499340_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
-   },
-   "ts": 1797741001
-  },
-  {
-   "id": "h3aafc7a077",
-   "c": "Mundo online",
-   "min": 2,
-   "t": "Ciberataques a Redsys, Renfe y otras empresas exponen datos de millones de usuarios",
-   "l": "Varias empresas y organismos públicos han sufrido brechas de seguridad en los últimos meses. Los expertos advierten de que los datos robados alimentan estafas cada vez más sofisticadas.",
-   "x": "infoLibre y elDiario.es recogen una larga lista de incidentes: Endesa, Basic-Fit, Booking, Inditex, Iberdrola, Quirónsalud, Sanitas, SEUR, Aena y Renfe, además de la caída de la plataforma de pagos Redsys. El País señala que la información sustraída en estos ataques abre la puerta a suplantaciones. El Español informa de un ataque a Red.es y de otro a GLS en plena campaña de Navidad. La Vanguardia recoge una encuesta de Ipsos según la cual ocho de cada diez españoles temen sufrir un ciberataque.",
-   "e": [
-    "Redsys, Renfe, Aena, Sanitas y otras entidades afectadas",
-    "Ataque a Red.es con descarte de robo de datos personales",
-    "Ocho de cada diez españoles temen un ciberataque (Ipsos)",
-    "Solo un 41% confía en la respuesta institucional"
-   ],
-   "izq": "infoLibre y El País insisten en la fragilidad de la infraestructura digital y en el riesgo de estafas derivado de los datos robados.",
-   "der": "El Español se centra en los ataques a organismos públicos como Red.es y en las recomendaciones para evitar estafas.",
-   "co": "Se multiplican los ciberataques contra empresas y organismos públicos, y los datos robados facilitan fraudes.",
-   "o": [
-    "infolibre",
-    "elpais",
-    "lavanguardia",
-    "elespanol"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/economia-y-sociedad/segura-caja-fuerte-digital-contribuye-ia-robo-datos-crear-estafas-personalizadas_1_2242969.html",
-    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
-    "elpais": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11712926/ocho-diez-espanoles-temen-sufrir-ciberataque-proximo-ano.html"
-   },
-   "ts": 1797742856
-  },
-  {
-   "id": "h47c021fc99",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Manifestaciones contra Eisenkot en Israel acaban con agentes heridos y detenidos",
-   "l": "Miles de personas acudieron a la convocatoria de Netanyahu contra el nuevo Gobierno israelí de Eisenkot. Las protestas derivaron en disturbios en varias ciudades.",
-   "x": "20minutos cita al menos seis agentes heridos en altercados. El Confidencial informa de que manifestantes acorralaron durante horas al presidente de la Knéset en su casa y que el ministro de Seguridad Pública acusa a Netanyahu de querer arrastrar a Israel a una guerra civil. El Mundo eleva a 29 los agentes heridos y a más de 20 los detenidos, y recoge la promesa de Netanyahu de luchar en las calles hasta derribar a Eisenkot. El Español habla de cientos de manifestantes y de la vuelta de la embajadora israelí a España.",
-   "e": [
-    "Convocatoria de Netanyahu contra el nuevo Gobierno",
-    "Entre 6 y 29 agentes heridos según la fuente",
-    "Más de 20 detenidos según El Mundo",
-    "Presidente de la Knéset acorralado durante horas"
-   ],
-   "izq": "",
-   "der": "El Mundo y El Confidencial destacan la responsabilidad de Netanyahu y la acusación de guerra civil.",
-   "co": "Protestas multitudinarias convocadas por Netanyahu contra el Gobierno de Eisenkot acaban con disturbios y agentes heridos.",
-   "o": [
-    "20minutos",
-    "elconfidencial",
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/20261219/cientos-manifestantes-afines-netanyahu-acorralan-horas-presidente-parlamento-israeli/1003744501287_0.html",
-    "20minutos": "https://www.20minutos.es/internacional/miles-personas-acuden-llamada-netanyahu-causan-disturbios-protestas-contra-eisenkot-israel-esta-peligro_7075775_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html"
-   },
-   "ts": 1797725914
-  },
-  {
-   "id": "h1e804c0876",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Los Premios Forqué 2026 premian a La bola negra y Javier Bardem",
-   "l": "La bola negra, de Javier Calvo y Javier Ambrossi, gana el Forqué a mejor largometraje. Javier Bardem recibe el premio de interpretación por El ser querido.",
-   "x": "Europa Press informa de que la gala se celebró en el Palacio Municipal de IFEMA Madrid, en su 32ª edición. El Español y El Mundo coinciden en el premio a La bola negra, que también se impuso en el premio de los productores junto a la serie El castillo. Europa Press recoge el miedo y la incertidumbre del sector del cine ante el posible papel de Vox en el Ministerio de Cultura.",
-   "e": [
-    "32ª edición de los Premios Forqué, en IFEMA Madrid",
-    "La bola negra, mejor largometraje de ficción",
-    "Bardem y Victoria Luengo premiados por El ser querido",
-    "Preocupación del sector ante un posible Ministerio de Cultura de Vox"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "La bola negra gana el premio a mejor largometraje en la gala de los Forqué, con Bardem como protagonista destacado.",
-   "o": [
-    "elespanol",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/cultura/cine-00128/noticia-cine-espanol-llega-forque-miedo-incertidumbre-futuro-cultura-pp-vox-20261219214500.html",
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html"
-   },
-   "ts": 1797720896
-  },
-  {
-   "id": "h1aa86184a7",
-   "c": "Economía",
-   "min": 2,
-   "t": "El nuevo Gobierno hereda un desvío presupuestario de 20.000 millones",
-   "l": "Bruselas ha avisado de un posible expediente a España por el aumento del gasto público. El déficit podría situarse en el 3% por envejecimiento, defensa e intereses.",
-   "x": "La Vanguardia recoge que el desvío presupuestario supera los 20.000 millones y que el déficit público será uno de los retos del futuro Gobierno. El Mundo informa de que el Ministerio de Hacienda confirma que no cumple la regla de gasto, ni el propio Ministerio, ni las comunidades autónomas ni las corporaciones locales.",
-   "e": [
-    "Desvío presupuestario de unos 20.000 millones",
-    "Bruselas avisa de un posible expediente a España",
-    "El déficit podría llegar al 3%",
-    "Hacienda reconoce que no cumple la regla de gasto"
-   ],
-   "izq": "",
-   "der": "El Mundo subraya el incumplimiento de la regla de gasto también por parte de Hacienda.",
-   "co": "El gasto público supera los límites y el próximo Gobierno afronta un déficit elevado y riesgo de expediente europeo.",
-   "o": [
-    "lavanguardia",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
-   },
-   "ts": 1797742800
-  },
-  {
-   "id": "h0e4011ab5a",
-   "c": "Política",
-   "min": 2,
-   "t": "Vox y el PP ultiman el reparto de las mesas de las Cortes y negocian el Gobierno",
-   "l": "PP y Vox dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado. Las negociaciones sobre el programa y la composición del Gobierno siguen en secreto.",
-   "x": "El País explica que los populares ven cerca el acuerdo sobre las mesas mientras siguen las conversaciones sobre el programa. ABC señala que Montse Lluis, a la que Vox eligió para negociar, ha cruzado por primera vez en ocho años el complejo de La Moncloa para gestionar el traspaso de poderes. El País también recoge que la mujer fichada por Abascal es exdirectiva de la COPE y que Vox busca un papel en el futuro Ejecutivo.",
-   "e": [
-    "Acuerdo previsto antes del miércoles para las mesas de Congreso y Senado",
-    "Negociaciones secretas sobre programa y Gobierno",
-    "Montse Lluis, negociadora de Vox",
-    "Vox pide un peso en el Gobierno proporcional a su resultado"
-   ],
-   "izq": "El País se fija en el origen de Montse Lluis y en las contradicciones del discurso de Vox.",
-   "der": "ABC destaca el papel de Montse Lluis como figura clave de Vox en la negociación.",
-   "co": "PP y Vox negocian el reparto de poder, empezando por las mesas de las Cortes, mientras el programa de Gobierno sigue en secreto.",
-   "o": [
-    "elpais",
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/espana/montse-lluis-legionaria-abascal-resuelve-vox-20261220025611-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html"
-   },
-   "ts": 1797741001
-  },
-  {
-   "id": "h1026ce1fee",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "Vecinos de Villamanín recuerdan el Gordo y las dudas sobre la gestión del premio",
-   "l": "Cuatro años después del Gordo de 2025, el pueblo leonés sigue pendiente del proceso. Los vecinos critican la opacidad del comité que vendió papeletas de más.",
-   "x": "El País recoge que el comité vendió papeletas de más y propició una quita entre los premiados, y que las sospechas continúan mientras prescriben las posibles responsabilidades. ABC informa de que la agraciada Inmaculada Gutiérrez habla de un bendito error, aunque reconoce que nadie quiere que le ocurra algo así. 20minutos cuenta que la Asociación de Familiares de Enfermos de Alzheimer de Guardo ha invalidado 234 participaciones de Lotería de Navidad vendidas en un pueblo.",
-   "e": [
-    "Gordo de Villamanín de la Navidad de 2025",
-    "Papeletas vendidas de más y quita entre los premiados",
-    "Cuatro años para que prescriba",
-    "Invalidadas 234 participaciones en Guardo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "El Gordo de Villamanín sigue generando polémica por la venta de papeletas de más y la gestión del comité.",
-   "o": [
-    "elpais",
-    "20minutos",
-    "abc"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/castilla-y-leon/palencia/invalidan-234-participaciones-loteria-navidad-vendidas-un-pueblo-palencia-nos-hemos-dado-cuenta-antes-sorteo_7075589_0.html",
-    "abc": "https://www.abc.es/espana/castilla-leon/fiebre-lotera-villamanin-tras-bendito-error-pasada-20261220023942-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/el-ano-de-sombras-sobre-el-gordo-de-villamanin-cuatro-anos-para-que-todo-prescriba-mientras-continuan-las-sospechas.html"
-   },
-   "ts": 1797741001
-  },
-  {
-   "id": "h5f8d81006a",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Investigadores españoles describen cómo las plantas activan su crecimiento",
-   "l": "Un estudio español identifica unas proteínas que actúan como sensores del azúcar y permiten a las plantas crecer cuando las condiciones son favorables.",
-   "x": "elDiario.es explica que las plantas necesitan azúcar para crecer, desarrollar sus raíces y crear nuevos tejidos, y que los investigadores han descubierto el mecanismo molecular que lo regula. El mismo medio recoge que científicos españoles han logrado reprogramar las plantas para producir nutrientes a la carta.",
-   "e": [
-    "Proteínas sensoras del azúcar",
-    "Activan el crecimiento cuando las condiciones son favorables",
-    "Permite reprogramar plantas para producir nutrientes"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "",
-   "o": [
-    "eldiario"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/spin/plantas-deben-crecer-estudio-espanol-descubre-mecanismo-molecular-posible-pm_1_13745910.html"
-   },
-   "ts": 1797748238
-  },
-  {
-   "id": "h4e96138959",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Decenas de miles de personas se manifiestan en Francia con cientos de detenidos",
-   "l": "Unas 70.000 personas se manifestaron en toda Francia bajo un fuerte despliegue policial. Las autoridades registraron entre 370 y 660 detenciones según la fuente.",
-   "x": "20minutos cita 660 detenidos y al ministro del Interior destacando que se evitaron disturbios y saqueos. El Confidencial informa de 370 arrestos y de que el Gobierno había calificado la jornada de alto riesgo por mensajes en redes que llamaban al saqueo. El Español recoge cargas policiales y barricadas, con 70.000 agentes desplegados.",
-   "e": [
-    "Entre 70.000 y 73.000 manifestantes según la fuente",
-    "70.000 policías desplegados",
-    "Entre 370 y 660 detenidos",
-    "Convocatorias difundidas en redes sociales"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Una jornada de protestas en Francia con un fuerte despliegue policial deja cientos de detenidos.",
-   "o": [
-    "20minutos",
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/francia-blinda-ciudades-70-000-agentes-arresta-a-370-personas-protestas_4488419/",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/jornada-protestas-alto-riesgo-francia-blindada-cargas-policiales-barricadas-detenidos/1003744501121_0.html",
-    "20minutos": "https://www.20minutos.es/internacional/personas-manifiestan-toda-francia-jornada-salda-detenciones_7075773_0.html"
-   },
-   "ts": 1797715669
-  },
-  {
    "id": "h50c0b5a70e",
    "c": "Deportes",
    "min": 1,
-   "t": "El Barça gana 3-0 a la Real Sociedad con doblete de Raphinha y gol de Cancelo",
-   "l": "El líder goleó en el Spotify Camp Nou pese a jugar con diez desde el minuto 38 por la expulsión de Gerard Martín. Raphinha marcó dos goles en los cinco primeros minutos.",
-   "x": "Europa Press y MARCA coinciden en el resultado y en el doblete de Raphinha. AS destaca que el Barça cierra el año sólido y deja a 11 puntos al Madrid. El Español y El Mundo recogen la lesión de Joan García tras chocar con Cubarsí, que lo dejó con fractura nasal según AS. El Mundo señala que la expulsión de Gerard Martín obligó al equipo a jugar muchos minutos con diez.",
+   "t": "Barça gana 3-0 a la Real Sociedad con doblete de Raphinha y gol de Cancelo",
+   "l": "El Barça se impone 3-0 a la Real Sociedad en la jornada 17 de LaLiga y cierra el año como líder. Jugó una hora con diez por la expulsión de Gerard Martín.",
+   "x": "El equipo azulgrana ganó en el Spotify Camp Nou con dos goles de Raphinha en los primeros cinco minutos y otro de Cancelo tras el descanso. Gerard Martín vio la roja en el minuto 38. Joan García salió lesionado tras chocar con Cubarsí, con una fractura nasal según AS. Marca y AS coinciden en que el partido dejó a los azulgranas como líderes.",
    "e": [
-    "Barça 3-0 Real Sociedad en la jornada 17 de LaLiga",
-    "Doblete de Raphinha en cinco minutos",
-    "Gol de Cancelo tras el descanso",
-    "Joan García se retira con fractura nasal"
+    "Marcador final 3-0 en la jornada 17 de LaLiga",
+    "Raphinha marca dos goles en cinco minutos",
+    "Gerard Martín expulsado en el minuto 38",
+    "Joan García sale lesionado con fractura nasal"
    ],
    "izq": "",
    "der": "",
-   "co": "El Barça gana 3-0 a la Real Sociedad con dos goles de Raphinha y uno de Cancelo, y pierde a Joan García por lesión.",
+   "co": "Todos coinciden en el 3-0, el doblete de Raphinha, el gol de Cancelo y la expulsión de Gerard Martín.",
    "o": [
     "elespanol",
     "elmundo",
-    "as",
-    "europapress",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/primera/joan-garcia-ko-por-una-fractura-nasal-f202612-n/",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/raphinha-desata-barca-doblete-minutos-lider-resiste-real-sociedad-impotente/1003744501160_0.html",
-    "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26f3fafc6c83010f8b4575.html",
-    "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-barca-despide-ano-sobrado-20261219231503.html",
-    "marca": "https://www.marca.com/futbol/barcelona/2026/12/19/tremendo-golpe-joan-garcia.html"
-   },
-   "ts": 1797723317
-  },
-  {
-   "id": "h4d4e7d0ed2",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Mario Gila sufre una grave lesión de rodilla en el Milan-Como y se pierde la temporada",
-   "l": "El central español salió en camilla en el partido del Milan ante el Como. Sufre luxación de rótula y rotura completa del tendón rotuliano, según AS.",
-   "x": "20minutos y MARCA informan de que Gila fue retirado en camilla y entre lágrimas. AS detalla la lesión: luxación de la rótula y rotura completa del tendón rotuliano, con baja para el resto de la temporada. Los tres medios citan el empate de Nico Paz para el Como en San Siro.",
-   "e": [
-    "Lesión en el partido Milan-Como",
-    "Luxación de rótula y rotura del tendón rotuliano según AS",
-    "Se pierde la temporada",
-    "Nico Paz marcó el empate para el Como"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Mario Gila se lesiona de gravedad en el Milan-Como, sale en camilla y deja en vilo al club italiano.",
-   "o": [
-    "20minutos",
     "marca",
+    "europapress",
     "as"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/liga-italiana/cronica/2026/12/19/nico-paz-sostiene-san-siro.html",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/escalofriante-lesion-rodilla-un-exmadridista-con-milan-tuvo-que-salir-camilla-con-preocupantes-gestos-dolor_7075757_0.html",
-    "as": "https://as.com/futbol/internacional/nico-paz-silencia-san-siro-y-preocupa-mario-gila-f202612-n/"
+    "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26f3fafc6c83010f8b4575.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/raphinha-desata-barca-doblete-minutos-lider-resiste-real-sociedad-impotente/1003744501160_0.html",
+    "marca": "https://www.marca.com/futbol/primera-division/cronica/2026/12/19/raphinha-subio-moto-marquez.html",
+    "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-barca-despide-ano-sobrado-20261219231503.html",
+    "as": "https://as.com/futbol/primera/hasta-en-inferioridad-son-superiores-f202612-n/"
    },
-   "ts": 1797713232
+   "ts": 1797719375
+  },
+  {
+   "id": "h514c31fe66",
+   "c": "Política",
+   "min": 2,
+   "t": "Fiscalía de Abu Dabi y jueces se pronuncian sobre condena a Kitchen (ver nota)",
+   "l": "La Audiencia Nacional condenó al exministro del Interior Jorge Fernández Díaz y a Francisco Martínez a doce años y tres meses de prisión por el sabotaje del caso Gürtel.",
+   "x": "La Audiencia Nacional condenó el 15 de diciembre a Fernández Díaz y a su secretario de Estado de Seguridad, Francisco Martínez, a doce años y tres meses de prisión cada uno por revelación de secretos en el caso Kitchen. El País recuerda que el sabotaje del caso Gürtel es solo una pieza de las maniobras urdidas en Interior durante la etapa de Fernández Díaz. infoLibre sostiene que la impunidad ha sido el método en estos casos. La Vanguardia compara el trato dado a Rajoy en el caso Kitchen con el dado a Sánchez en el caso Leire.",
+   "e": [
+    "Condena a doce años y tres meses para Fernández Díaz y Francisco Martínez",
+    "Sentencia de la Audiencia Nacional del 15 de diciembre",
+    "Caso Gürtel y caso Kitchen"
+   ],
+   "izq": "infoLibre y El País señalan la impunidad y las maniobras en el Ministerio del Interior durante la etapa de Fernández Díaz.",
+   "der": "",
+   "co": "Todos coinciden en que la Audiencia condenó a Fernández Díaz y a Francisco Martínez por el caso Kitchen.",
+   "o": [
+    "infolibre",
+    "elpais",
+    "lavanguardia"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/espana/2026-12-20/los-oscuros-anos-de-jorge-fernandez-diaz-en-interior-dios-patria-y-kitchen.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11712921/kitchen-leire-dos-varas-medir.html",
+    "infolibre": "https://www.infolibre.es/opinion/ideas-propias/gurtel-kitchen-impunidad-metodo_129_2242936.html"
+   },
+   "ts": 1797742855
   }
  ]
 }
