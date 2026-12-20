@@ -1,23 +1,23 @@
 {
- "actualizado": "2026-12-20T12:01:36+00:00",
+ "actualizado": "2026-12-20T12:16:37+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h2c277df932",
    "c": "Sociedad",
-   "min": 1,
-   "t": "Un incendio y el temporal dañan más de 300 coches eléctricos en el puerto de Gijón",
-   "l": "El temporal marítimo rompió parte del dique del puerto de El Musel y un incendio afectó a 320 vehículos eléctricos almacenados allí. Los bomberos trabajaron entre una nube tóxica.",
-   "x": "Según los textos, el oleaje arrancó unos 60 metros del dique norte y dejó un hueco por el que entró el agua. De los 320 vehículos afectados, 255 se incendiaron y el resto chocó al desplazarse. El aviso llegó al Centro de Coordinación de Emergencias a las 2.50 horas. Los medios no detallan el origen del incendio ni el coste de los daños.",
+   "min": 2,
+   "t": "Un temporal y un incendio dañan más de 300 vehículos eléctricos en el puerto de Gijón",
+   "l": "El temporal marítimo ha dañado 320 vehículos eléctricos almacenados en el puerto de Gijón, 255 por un incendio y unos 70 al colisionar entre ellos. El oleaje ha arrancado unos 60 metros del dique norte del Musel.",
+   "x": "Según la Autoridad Portuaria, el fuerte oleaje abrió un hueco en el espaldón de hormigón por el que entró agua. El incendio se declaró en las instalaciones y el Centro de Coordinación de Emergencias recibió el aviso a las 2.50 horas. Los Bomberos trabajaron entre una nube tóxica, y el Principado desactivó después el plan territorial de emergencias en situación 1 al estar el fuego controlado. Varios medios señalan que se trataba de coches eléctricos chinos recién llegados para su distribución.",
    "e": [
-    "320 vehículos eléctricos dañados",
-    "255 por incendio y unos 70 por colisiones",
-    "Unos 60 metros del dique norte afectados",
-    "Aviso a Emergencias a las 2.50 horas"
+    "320 vehículos eléctricos dañados: 255 por el incendio y unos 70 por colisiones",
+    "Unos 60 metros del dique norte del puerto del Musel afectados por el mar",
+    "Aviso a emergencias a las 2.50 horas",
+    "El plan de emergencias se desactivó en situación 1 tras controlar el fuego"
    ],
-   "izq": "elDiario.es y El País destacan el alcance de los daños en el dique y la cifra de vehículos afectados.",
-   "der": "Libertad Digital y ABC subrayan que se trata de coches chinos y de la rotura del dique.",
-   "co": "Temporal, incendio y más de 300 coches eléctricos dañados en el puerto de Gijón.",
+   "izq": "elDiario.es y El País describen el temporal como el origen de los daños y dan cuenta del dique afectado.",
+   "der": "Libertad Digital, The Objective y ABC destacan que se trataba de coches eléctricos chinos y que el temporal rompió el dique.",
+   "co": "Todos coinciden en que el temporal dañó el dique y que un incendio destruyó cientos de vehículos eléctricos en el puerto de Gijón.",
    "o": [
     "eldiario",
     "elpais",
@@ -36,24 +36,172 @@
     "eldiario": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
     "abc": "https://www.abc.es/espana/asturias/arden-cientos-coches-electricos-puerto-gijon-causa-20261220124509-nt.html"
    },
-   "ts": 1797767109
+   "ts": 1797767972
+  },
+  {
+   "id": "h133e5417d5",
+   "c": "Política",
+   "min": 2,
+   "t": "El Supremo y el Gobierno preparan el indulto al exfiscal general García Ortiz",
+   "l": "El Gobierno tiene preparados los argumentos jurídicos para indultar al exfiscal general del Estado, Álvaro García Ortiz, a la espera de la decisión de Pedro Sánchez. Los medios debaten si un Gobierno en funciones puede concederlo.",
+   "x": "Según El País, el Ejecutivo considera que puede aplicar la medida pese a estar en funciones. El Español recuerda un informe del Gobierno de 2023 que señalaba que solo se habían resuelto denegaciones de indulto por estar en funciones, y Moncloa atribuye esa interpretación a un error. El Consejo de Ministros del lunes prorrogará medidas sociales en la misma semana.",
+   "e": [
+    "El Gobierno tiene a punto los argumentos jurídicos para el indulto",
+    "La decisión final corresponde a Pedro Sánchez",
+    "Un informe de 2023 se cita como precedente de denegaciones en funciones",
+    "El Consejo de Ministros se reúne el lunes"
+   ],
+   "izq": "infoLibre y El País subrayan que el Gobierno tiene preparado el indulto y que es la única salida jurídica.",
+   "der": "El Español pone el foco en el informe de 2023 que hablaba de denegaciones de indulto en funciones.",
+   "co": "Todos coinciden en que el Gobierno estudia conceder el indulto a García Ortiz mientras está en funciones.",
+   "o": [
+    "infolibre",
+    "elpais",
+    "elespanol"
+   ],
+   "links": {
+    "infolibre": "https://www.infolibre.es/como-lo-ve/mateo-balin-gobierno-funciones-no-le-queda-conceder-indulto-alvaro-garcia-ortiz_1_2242986.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261220/gobierno-dijo-informe-congreso-solo-resuelto-denegaciones-indulto-funciones/1003744499340_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
+   },
+   "ts": 1797741001
+  },
+  {
+   "id": "h16b1f3288f",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Ucrania ataca de nuevo el puente de Crimea con más de 200 drones y misiles",
+   "l": "Ucrania atacó otra vez el puente de Crimea con más de 200 drones y misiles, según una autoridad rusa. El ataque provocó la suspensión del tránsito ferroviario por segunda vez en menos de una semana.",
+   "x": "El Kremlin asegura que Rusia no transporta cargamentos militares por esa vía, algo que Kiev niega. Ucrania intenta desde hace meses aislar la península por tierra, mar y aire. Las autoridades locales denunciaron la nueva ofensiva y el cierre de los trenes que cruzan la infraestructura.",
+   "e": [
+    "Más de 200 drones y misiles según la versión rusa",
+    "Segunda suspensión ferroviaria en menos de una semana",
+    "Kiev intenta aislar Crimea por tierra, mar y aire",
+    "El Kremlin niega el transporte militar por el puente"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan del nuevo ataque con más de 200 drones y misiles y de la suspensión del tránsito ferroviario en el puente.",
+   "o": [
+    "lavanguardia",
+    "elconfidencial",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/europa/2026-12-20/ataque-puente-crimea-drones-misiles-1tps_4488581/",
+    "abc": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
+   },
+   "ts": 1797752087
+  },
+  {
+   "id": "h1e804c0876",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Ganadores de los Premios Forqué 2026: 'La bola negra' y 'El ser querido' triunfan",
+   "l": "'La bola negra' se ha llevado el premio a mejor película en los Premios Forqué 2026, y 'El ser querido' ha dado a Javier Bardem y Victoria Luengo sus galardones de interpretación. La serie 'El castillo' es la mejor ficción.",
+   "x": "La ceremonia se celebró en la 32ª edición de los premios, que inauguran la temporada de galas del cine español. Raúl Arévalo ganó el premio a mejor interpretación masculina en serie por 'El castillo' y Carmen Machi el de mejor intérprete femenina por 'Celeste'. Durante la gala, Victoria Luengo afirmó que el cine español es 'identidad de país'.",
+   "e": [
+    "'La bola negra' gana el premio a mejor película",
+    "Bardem y Luengo ganan por 'El ser querido'",
+    "'El castillo' es la mejor serie de ficción",
+    "Carmen Machi gana por 'Celeste'"
+   ],
+   "izq": "elDiario.es destaca el aviso del cine español sobre un posible Gobierno del PP con Vox en Cultura.",
+   "der": "El Mundo y Libertad Digital centran la información en los premios de 'La bola negra' y las alfombras rojas.",
+   "co": "Todos coinciden en los premios principales: 'La bola negra', 'El ser querido', 'El castillo' y las interpretaciones de Bardem, Luengo y Machi.",
+   "o": [
+    "eldiario",
+    "elespanol",
+    "elmundo",
+    "libertaddigital",
+    "as"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
+    "eldiario": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html",
+    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-20/premios-forque-la-bola-negra-gana-el-de-mejor-pelicula-y-bardem-y-luengo-triunfan-con-el-ser-querido-7507760/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "as": "https://as.com/meristation/cine/premios-forque-2026-la-bola-negra-y-el-ser-querido-con-javier-bardem-son-los-grandes-triunfadores-f202612-n/"
+   },
+   "ts": 1797763500
+  },
+  {
+   "id": "h56ab18b2ca",
+   "c": "Internacional",
+   "min": 2,
+   "t": "EEUU presiona a Cuba y el presidente Díaz-Canel rechaza cualquier intervención militar",
+   "l": "El presidente cubano Miguel Díaz-Canel afirma que no existe \"fundamento militar o de seguridad\" para una invasión de su país. Lo dice tras las amenazas de Trump y los informes de prensa sobre posibles operaciones militares.",
+   "x": "Trump insiste en sus amenazas y asegura que algo \"muy dramático\" ocurrirá antes de dos años. El Mundo describe una estrategia de guerra psicológica y ofertas de exilio a jerarcas del régimen. Díaz-Canel denuncia una campaña mediática estadounidense y condiciona cualquier acercamiento al respeto de la soberanía. El País describe el año de dificultades económicas en la isla, con alimentos más caros.",
+   "e": [
+    "Díaz-Canel niega cualquier amenaza militar cubana para EEUU",
+    "Trump asegura que algo \"muy dramático\" ocurrirá antes de dos años",
+    "EEUU combina presión psicológica y ofertas de exilio",
+    "Los alimentos se han encarecido en la isla"
+   ],
+   "izq": "elDiario.es y El País subrayan la defensa de Díaz-Canel y las dificultades cotidianas de los cubanos.",
+   "der": "El Confidencial, El Mundo y Libertad Digital recogen la estrategia estadounidense y la posible operación contra el régimen.",
+   "co": "Todos recogen que Díaz-Canel rechaza una intervención y que EEUU mantiene las amenazas contra Cuba.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elconfidencial",
+    "elmundo",
+    "libertaddigital"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b23f8fbfc6c830a7d8b458d.html",
+    "elpais": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/cuba-eeuu-tension-intervencion-1tps_4488590/",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-20/mike-waltz-futuro-portavoz-de-la-casa-blanca-no-descarta-en-cuba-una-operacion-como-la-que-capturo-a-maduro-7507767/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html"
+   },
+   "ts": 1797766249
+  },
+  {
+   "id": "h384d55e6f2",
+   "c": "Política",
+   "min": 2,
+   "t": "Hernando y Dolset, en el centro de la investigación sobre la campaña mediática del caso Leire",
+   "l": "Mensajes y audios reconstruyen cómo Moncloa y Ferraz impulsaron una campaña que alargó el mandato de Pedro Sánchez, según El Español. La UCO remite al juez Pedraz nuevas anotaciones del empresario Pérez Dolset.",
+   "x": "Las anotaciones de Pérez Dolset, imputado en el caso Leire, aparecen en un nuevo oficio de la Guardia Civil dirigido al juez Pedraz. En ellas se menciona la presencia del director adjunto del Gabinete de Presidencia, Antonio Hernando, en una cita clave. 20minutos recoge el contenido de esas anotaciones, bajo el título 'Destruir el procedimiento del hermano'. El Español vincula a Hernando con la trama que investiga la UCO.",
+   "e": [
+    "La UCO envía al juez Pedraz un nuevo oficio con las anotaciones de Pérez Dolset",
+    "Pérez Dolset está imputado en el caso Leire",
+    "Antonio Hernando aparece citado en una reunión clave",
+    "El Español habla de una campaña que alargó dos años y medio el mandato"
+   ],
+   "izq": "",
+   "der": "El Español pone el foco en el papel de Antonio Hernando y en la campaña impulsada desde Moncloa y Ferraz.",
+   "co": "Ambos medios informan de las anotaciones de Pérez Dolset en poder de la UCO y del papel de Antonio Hernando en la investigación.",
+   "o": [
+    "20minutos",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/20261220/dias-cloaca-prorrogo-sanchismo-perez-dolset-convierte-antonio-hernando-eslabon-clave/1003744500623_0.html",
+    "20minutos": "https://www.20minutos.es/nacional/destruir-procedimiento-hermano-las-anotaciones-empresario-perez-dolset-poder-uco_7075824_0.html"
+   },
+   "ts": 1797765540
   },
   {
    "id": "h00e0c38c3b",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un tiroteo en un bar de Latina deja cinco o seis heridos, uno de ellos grave",
-   "l": "Dos hombres entraron en un bar de la calle Carpesa, en Madrid, y dispararon contra los clientes. Hay cinco o seis heridos, uno de ellos grave por un disparo en la cara.",
-   "x": "Los testigos relatan que los atacantes huyeron tras disparar. La Policía Nacional investiga el suceso y busca a los autores. Según ABC, la víctima más grave es un joven de 22 años. Las cifras de heridos varían entre cinco y seis según el medio.",
+   "t": "Al menos cinco heridos a balazos en un bar del distrito de Latina en Madrid",
+   "l": "Cinco personas, tres hombres y dos mujeres, han resultado heridas en un bar de la calle Carpesa, en el distrito madrileño de Latina. Una de ellas está grave con un disparo en la cara.",
+   "x": "Según el relato de los testigos, dos hombres entraron en el local y dispararon contra los clientes antes de huir. Los servicios de Emergencias Madrid atendieron a las víctimas y dos de ellas fueron trasladadas al hospital. La Policía Nacional se ha hecho cargo de la investigación para localizar a los autores. ABC y El Mundo elevan a seis el número de heridos según otras fuentes.",
    "e": [
-    "Calle Carpesa, distrito de Latina",
-    "Cinco o seis heridos",
-    "Uno grave con disparo en la cara",
-    "Policía Nacional investiga"
+    "Cinco heridos en el bar de la calle Carpesa",
+    "Una víctima grave con disparo en la cara",
+    "Dos hombres huyeron tras disparar según testigos",
+    "La Policía Nacional investiga el suceso"
    ],
-   "izq": "elDiario.es y El País se centran en el relato de los testigos y en el número de heridos por arma de fuego.",
-   "der": "El Mundo, El Confidencial y The Objective destacan el tiroteo y la herida grave en la cara.",
-   "co": "Un tiroteo en un bar de Latina, en Madrid, deja heridos, uno de ellos grave.",
+   "izq": "elDiario.es y El País describen el ataque con el relato de los testigos y la herida de bala.",
+   "der": "El Mundo y ABC elevan el número de heridos a seis en algunas informaciones.",
+   "co": "Todos informan de un tiroteo o agresión con arma de fuego en un bar de Latina con varios heridos y una víctima grave.",
    "o": [
     "eldiario",
     "elpais",
@@ -79,143 +227,47 @@
    "ts": 1797766303
   },
   {
-   "id": "h02be0abf95",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La borrasca Diane mantiene en alerta a 16 comunidades y suspende búsquedas en San Sebastián",
-   "l": "La borrasca Diane activa avisos por lluvia, viento y nevadas en 16 comunidades, cuatro de ellas en aviso rojo. Las búsquedas de un hombre caído al río Urumea están suspendidas.",
-   "x": "El Confidencial informa de rachas de hasta 120 km/h y de bajadas de temperatura. La Agencia de Emergencias de Andalucía coordinó 119 incidencias sin daños personales. En San Sebastián, la búsqueda del hombre visto por última vez el día anterior a las 11.20 horas sigue suspendida por el viento y la lluvia. La Vanguardia, por su parte, recoge rachas de 132 km/h en Xodos.",
-   "e": [
-    "16 comunidades y Melilla en alerta",
-    "Cuatro comunidades en aviso rojo",
-    "Rachas de hasta 120 km/h",
-    "Búsqueda suspendida en el Urumea"
-   ],
-   "izq": "",
-   "der": "El Confidencial, El Mundo y Libertad Digital centran la información en las alertas y en la búsqueda del hombre.",
-   "co": "La borrasca Diane deja alertas por viento y lluvia y suspende la búsqueda en el río Urumea.",
-   "o": [
-    "lavanguardia",
-    "elconfidencial",
-    "elmundo",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/economia/transporte/2026-12-20/alta-veloicdad-madrid-andalucia-normalidad-temporal/",
-    "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-20/continua-desaparecido-el-hombre-que-cayo-al-rio-urumea-en-san-sebastian-7507779/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
-    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261220/11713305/temporal-deja-rachas-viento-132-km-h-xodos-temperaturas-rozando-cero.html",
-    "elmundo": "https://www.elmundo.es/pais-vasco/2026/12/20/6b27afadfdddff95678b45a2.html"
-   },
-   "ts": 1797764751
-  },
-  {
-   "id": "h157677b9fa",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un hombre detenido en Logroño por una trama que estafó a musulmanes con viajes a La Meca",
-   "l": "La Guardia Civil ha detenido a un hombre en Logroño y ha investigado a otros dos en Barcelona y Girona. La trama cobró anticipos por peregrinaciones que no se realizaron.",
-   "x": "Según elDiario.es, los viajes costaban hasta 12.000 euros por persona y la trama defraudó miles de euros. El detenido es una persona influyente en la comunidad musulmana de La Rioja. 20minutos señala que la investigación continúa abierta y que algunos afectados pagaron anticipos sin recibir el viaje.",
-   "e": [
-    "Detenido un hombre en Logroño",
-    "Otros dos investigados en Barcelona y Girona",
-    "Viajes de hasta 12.000 euros por persona",
-    "Miles de euros defraudados"
-   ],
-   "izq": "elDiario.es destaca que el detenido es una persona influyente dentro de su comunidad.",
-   "der": "The Objective se limita a recoger la detención y la investigación.",
-   "co": "La Guardia Civil detiene a un hombre en Logroño por estafar con falsas peregrinaciones a La Meca.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "theobjective"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/la-rioja/cae-logrono-trama-estafo-miles-fieles-musulmanes-falsas-peregrinaciones-meca_1_13749140.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-20/hombre-detenido-miles-musulmanes-la-meca/",
-    "20minutos": "https://www.20minutos.es/larioja/desmantelada-una-trama-que-estafaba-musulmanes-con-falsos-viajes-meca_7075802_0.html"
-   },
-   "ts": 1797760646
-  },
-  {
-   "id": "h16b1f3288f",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Ucrania vuelve a atacar el puente de Crimea con más de 200 drones y misiles",
-   "l": "Ucrania atacó de nuevo el puente de Crimea con más de 200 drones y misiles, según informó una autoridad rusa. El tránsito ferroviario ha quedado suspendido por segunda vez en menos de una semana.",
-   "x": "El Kremlin asegura que Rusia no transporta cargamentos militares por ese puente, algo que Kyiv niega. Según La Vanguardia, Ucrania intenta desde hace meses aislar la península por tierra, mar y aire. Los medios citan a las autoridades locales como fuente del ataque.",
-   "e": [
-    "Más de 200 drones y misiles",
-    "Tránsito ferroviario suspendido",
-    "Segundo ataque en menos de una semana",
-    "Kremlin niega transporte militar"
-   ],
-   "izq": "",
-   "der": "El Mundo, El Confidencial y ABC presentan el ataque como una nueva ofensiva ucraniana.",
-   "co": "Ucrania ataca de nuevo el puente de Crimea y se suspende el tráfico ferroviario.",
-   "o": [
-    "lavanguardia",
-    "elconfidencial",
-    "elmundo",
-    "abc"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/europa/2026-12-20/ataque-puente-crimea-drones-misiles-1tps_4488581/",
-    "abc": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
-   },
-   "ts": 1797752087
-  },
-  {
-   "id": "h56ab18b2ca",
-   "c": "Internacional",
+   "id": "hb1882b786a",
+   "c": "Mundo online",
    "min": 2,
-   "t": "Cuba rechaza que EEUU tenga fundamento militar para una invasión",
-   "l": "El presidente cubano, Miguel Díaz-Canel, afirma que no hay fundamento militar o de seguridad para una invasión. Responde a las amenazas y a los informes sobre posibles operaciones.",
-   "x": "Según elDiario.es, Trump insiste en sus amenazas y asegura que algo muy dramático ocurrirá antes de dos años. El Confidencial recoge que el mandatario cubano denuncia una campaña mediática estadounidense. Libertad Digital cita al embajador ante la ONU, Mike Waltz, que no descarta una operación como la que capturó a Maduro.",
+   "t": "Un ciberataque golpea a Red.es mientras crecen los ataques a servicios esenciales",
+   "l": "El organismo Red.es asegura haber contenido una intrusión informática y descarta el robo de datos personales. Forma parte de una oleada de ciberataques que afecta a empresas y servicios.",
+   "x": "infoLibre recuerda que en el último año se han sucedido brechas en empresas como Iberdrola, Inditex o Renfe, y que la plataforma de pagos Redsys ha caído en las últimas semanas. El Español advierte de que los hackers atacan servicios cada vez más importantes, como bancos, hospitales y aerolíneas, y recomienda desconfiar de enlaces sospechosos por correo, SMS o WhatsApp.",
    "e": [
-    "Díaz-Canel niega amenaza militar",
-    "Trump insiste en sus amenazas",
-    "Waltz no descarta una operación",
-    "Trump: algo dramático antes de dos años"
+    "Red.es asegura haber contenido la intrusión",
+    "Descarta el robo de datos personales",
+    "Brechas en Iberdrola, Inditex, Renfe o Aena en el último año",
+    "Consejo: desconfiar de enlaces sospechosos"
    ],
-   "izq": "elDiario.es enfatiza que Cuba se defiende de la presión de la Casa Blanca.",
-   "der": "Libertad Digital y El Mundo recogen las declaraciones de Waltz y el juego de presiones contra el régimen.",
-   "co": "Cuba rechaza cualquier justificación militar de EEUU mientras crecen las amenazas de Washington.",
+   "izq": "infoLibre incide en cómo la IA facilita el robo de datos y las estafas personalizadas.",
+   "der": "El Español subraya que el ataque afecta a una entidad controlada por el ministro Óscar López.",
+   "co": "Ambos medios coinciden en que hay una oleada de ciberataques contra organismos y empresas.",
    "o": [
-    "eldiario",
-    "elpais",
-    "elconfidencial",
-    "elmundo",
-    "libertaddigital"
+    "infolibre",
+    "elespanol"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b23f8fbfc6c830a7d8b458d.html",
-    "elpais": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/cuba-eeuu-tension-intervencion-1tps_4488590/",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-20/mike-waltz-futuro-portavoz-de-la-casa-blanca-no-descarta-en-cuba-una-operacion-como-la-que-capturo-a-maduro-7507767/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html"
+    "infolibre": "https://www.infolibre.es/economia-y-sociedad/segura-caja-fuerte-digital-contribuye-ia-robo-datos-crear-estafas-personalizadas_1_2242969.html",
+    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html"
    },
-   "ts": 1797766249
+   "ts": 1797739200
   },
   {
    "id": "h47c021fc99",
    "c": "Internacional",
-   "min": 1,
-   "t": "Nuevas protestas en Israel contra el Gobierno de Eisenkot dejan decenas de detenidos",
-   "l": "Las protestas contra el nuevo Gobierno israelí acabaron en enfrentamientos con la Policía. Hay al menos 20 detenidos y decenas de agentes heridos.",
-   "x": "elDiario.es recoge que el ministro de Seguridad Pública responsabilizó a Netanyahu de incitar a sus seguidores. El Confidencial señala que cientos de manifestantes acorralaron durante cuatro horas al presidente de la Knéset. Netanyahu, según El Mundo, promete luchar en las calles hasta derribar a Eisenkot.",
+   "min": 2,
+   "t": "Israel: decenas de detenidos y policías heridos en protestas contra el Gobierno de Eisenkot",
+   "l": "Las protestas contra el nuevo Gobierno israelí han terminado en enfrentamientos, con al menos 20 detenidos y decenas de agentes heridos. Netanyahu, según varios medios, ha animado a seguir protestando.",
+   "x": "Los manifestantes rodearon durante cuatro horas en su domicilio de Bnei Dekalim al presidente de la Knéset, Matan Kahane, según El Confidencial. El nuevo ministro de Seguridad Pública responsabilizó a Netanyahu de incitar a sus seguidores contra la Policía. ABC informa de que las protestas se repitieron durante la noche en Tel Aviv con graves disturbios.",
    "e": [
-    "Al menos 20 detenidos",
-    "Entre 29 y 43 agentes heridos",
-    "Netanyahu promete seguir luchando",
-    "Presidente de la Knéset acorralado"
+    "Al menos 20 detenidos y 29 agentes heridos",
+    "Cuatro horas de acoso al presidente de la Knéset",
+    "El ministro de Seguridad acusa a Netanyahu de incitar",
+    "Las protestas se repitieron en Tel Aviv"
    ],
-   "izq": "elDiario.es responsabiliza a Netanyahu de incitar a las protestas.",
-   "der": "El Mundo y ABC recogen el llamamiento de Netanyahu a seguir luchando.",
-   "co": "Protestas contra el nuevo Gobierno de Eisenkot terminan con detenidos y agentes heridos.",
+   "izq": "elDiario.es destaca la responsabilidad atribuida a Netanyahu y los muertos en Gaza bajo el nuevo Gobierno.",
+   "der": "El Mundo y El Español recogen que Netanyahu prometió luchar \"en las calles\" hasta derribar a Eisenkot.",
+   "co": "Todos informan de las protestas, los enfrentamientos y el elevado número de detenidos y agentes heridos.",
    "o": [
     "eldiario",
     "elconfidencial",
@@ -233,188 +285,79 @@
    "ts": 1797758030
   },
   {
-   "id": "h19370283ae",
-   "c": "Internacional",
-   "min": 1,
-   "t": "JD Vance, abucheado en un foro de jóvenes conservadores en EEUU",
-   "l": "El vicepresidente de EEUU, JD Vance, fue abucheado en un acto de Turning Point USA, la organización fundada por Charlie Kirk. Vance respondió a los manifestantes.",
-   "x": "Vance retó a los manifestantes a subir al escenario: ¿Por qué no subes el trasero aquí y hablas por ti mismo? 20minutos recoge que reconoció que hay mucha gente frustrada. La Vanguardia indica que los que protestaban se oponen a las guerras. El Español incluye en su información una noticia sobre la CIA y Silicon Valley.",
+   "id": "h02be0abf95",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "Una borrasca obliga a poner en alerta a 16 comunidades y deja avisos rojos en cuatro",
+   "l": "La borrasca Diane mantiene en alerta a 16 comunidades autónomas y a Melilla por lluvia, viento, nevadas y oleaje. Cuatro comunidades están en aviso rojo y hay rachas de hasta 120 km/h.",
+   "x": "Las autoridades han suspendido la búsqueda de un hombre caído al río Urumea en San Sebastián, según El Mundo y Libertad Digital. En Andalucía, el 112 ha coordinado 119 incidencias sin daños personales, según The Objective. La Vanguardia recoge rachas de 132 km/h en Xodos y temperaturas cercanas a cero. La alta velocidad entre Madrid y Andalucía ha recuperado la normalidad tras la retirada de un obstáculo.",
    "e": [
-    "Acto de Turning Point USA",
-    "Vance responde a los manifestantes",
-    "Los manifestantes se oponen a las guerras"
+    "16 comunidades y Melilla en alerta",
+    "Cuatro comunidades en aviso rojo",
+    "Rachas de hasta 120 km/h y nevadas",
+    "Búsqueda en el río Urumea suspendida"
    ],
    "izq": "",
-   "der": "El Español y El Mundo presentan el episodio con las palabras de Vance al público.",
-   "co": "Vance es abucheado en un foro conservador y responde desafiando a los manifestantes.",
+   "der": "",
+   "co": "Todos informan de la borrasca Diane, de las alertas por viento, lluvia y nevadas, y de incidencias sin víctimas graves.",
    "o": [
-    "20minutos",
     "lavanguardia",
-    "elespanol"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713289/j-d-vance-recibe-abucheos-foro-jovenes-conservadores-responde-subes-trasero-hablas-ti.html",
-    "20minutos": "https://www.20minutos.es/internacional/jd-vance-fuertemente-abucheado-evento-conservador-arizona-se-mucha-gente-frustrada_7075805_0.html",
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261220/jd-vance-recibido-abucheos-gritos-foro-jovenes-organizacion-fundada-charlie-kirk/1003744501423_0.html"
-   },
-   "ts": 1797766475
-  },
-  {
-   "id": "h133e5417d5",
-   "c": "Política",
-   "min": 2,
-   "t": "El Gobierno prepara el indulto al exfiscal general García Ortiz",
-   "l": "El Gobierno tiene preparados los argumentos jurídicos para indultar al exfiscal general García Ortiz, a la espera de la decisión de Pedro Sánchez. El Consejo de Ministros del lunes prorrogará medidas sociales.",
-   "x": "El País recoge la frase Todo listo para el indulto: No podemos no hacerlo. El Español cita un informe del Gobierno de 2023 que sólo menciona denegaciones de indulto estando en funciones, y Moncloa lo atribuye a una interpretación errónea de la ley. Según El Español, la doctrina jurisprudencial indica que las denegaciones no condicionan a un nuevo Gobierno.",
-   "e": [
-    "Decisión final en manos de Sánchez",
-    "Consejo de Ministros el lunes",
-    "Informe de 2023 citado por El Español",
-    "Gobierno en funciones"
-   ],
-   "izq": "El País y elDiario.es se centran en los argumentos jurídicos que prepara el Gobierno.",
-   "der": "El Español subraya la interpretación que atribuye Moncloa al informe de 2023.",
-   "co": "El Gobierno en funciones prepara el indulto a García Ortiz pendiente de la decisión de Sánchez.",
-   "o": [
-    "infolibre",
-    "elpais",
-    "elespanol"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/como-lo-ve/mateo-balin-gobierno-funciones-no-le-queda-conceder-indulto-alvaro-garcia-ortiz_1_2242986.html",
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261220/gobierno-dijo-informe-congreso-solo-resuelto-denegaciones-indulto-funciones/1003744499340_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
-   },
-   "ts": 1797741001
-  },
-  {
-   "id": "h0963491396",
-   "c": "Política",
-   "min": 2,
-   "t": "PP y Vox ultiman el reparto de poder en las Cortes y negocian el programa de Gobierno",
-   "l": "El PP y Vox ultiman el reparto de las mesas del Congreso y el Senado y mantienen en secreto las negociaciones sobre el programa y el Gobierno. Se discute la prioridad nacional y la remigración.",
-   "x": "El País señala que los populares dan por hecho que cerrarán el acuerdo para las mesas antes del miércoles. El Mundo advierte que la Constitución y las leyes europeas frenan la remigración y la prioridad nacional de Vox. La ministra Sira Rego, según Europa Press, calificó la remigración de concepto obsceno y acusó a Feijóo de blanquearlo. Libertad Digital y ABC recogen el papel de Vox en la negociación.",
-   "e": [
-    "Acuerdo sobre mesas antes del miércoles",
-    "Negociaciones secretas sobre programa",
-    "Remigración y prioridad nacional en debate",
-    "Rego acusa a Feijóo de blanquearla"
-   ],
-   "izq": "El País y elDiario.es centran la información en las contradicciones de Vox y en el reparto de poder.",
-   "der": "El Mundo cuestiona que la remigración y la prioridad nacional encajen con la Constitución.",
-   "co": "PP y Vox negocian el reparto de poder en las Cortes y el programa de Gobierno.",
-   "o": [
-    "eldiario",
-    "elpais",
+    "elconfidencial",
     "elmundo",
-    "abc",
+    "theobjective",
+    "libertaddigital"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/economia/transporte/2026-12-20/alta-veloicdad-madrid-andalucia-normalidad-temporal/",
+    "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-20/continua-desaparecido-el-hombre-que-cayo-al-rio-urumea-en-san-sebastian-7507779/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
+    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261220/11713305/temporal-deja-rachas-viento-132-km-h-xodos-temperaturas-rozando-cero.html",
+    "elmundo": "https://www.elmundo.es/pais-vasco/2026/12/20/6b27afadfdddff95678b45a2.html"
+   },
+   "ts": 1797764751
+  },
+  {
+   "id": "h11c432ac76",
+   "c": "Política",
+   "min": 2,
+   "t": "Vox pide prioridad nacional y remigración, y la Constitución y el Derecho europeo las frenan",
+   "l": "El Mundo analiza que la Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" propuestas por Vox. La portavoz socialista Rego las califica de conceptos \"racistas\" y \"fascistas\".",
+   "x": "El Mundo señala que la influencia de Abascal en las negociaciones con el PP diluye algunas barreras, pero no todas. Europa Press recoge que Rego acusa a Feijóo de \"blanquear\" la remigración y pide rigor al PP sobre el retorno de menores. Las negociaciones entre PP y Vox siguen abiertas para el reparto de poder en las Cortes y el futuro Gobierno.",
+   "e": [
+    "Vox propone la prioridad nacional y la remigración",
+    "El Mundo cita la Constitución y el Derecho europeo como límites",
+    "Rego acusa a Feijóo de blanquear el concepto",
+    "PP y Vox negocian el reparto de poder en las Cortes"
+   ],
+   "izq": "",
+   "der": "El Mundo analiza los límites jurídicos a las propuestas de Vox sobre extranjeros.",
+   "co": "Ambos medios sitúan la polémica sobre remigración y prioridad nacional en el marco de la negociación PP-Vox.",
+   "o": [
+    "elmundo",
     "europapress"
    ],
    "links": {
     "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
-    "abc": "https://www.abc.es/espana/montse-lluis-legionaria-abascal-resuelve-vox-20261220025611-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
-    "eldiario": "https://www.eldiario.es/blog/politica-para-supervivientes/negociando-perseguir-inmigrantes_132_13747308.html",
     "europapress": "https://www.europapress.es/epsocial/migracion/noticia-rego-tacha-remigracion-concepto-obsceno-racista-fascista-acusa-feijoo-blanquearlo-20261220123258.html"
    },
    "ts": 1797766378
   },
   {
-   "id": "h384d55e6f2",
-   "c": "Política",
-   "min": 2,
-   "t": "El juez Pedraz recibe anotaciones de Pérez Dolset sobre la trama de Leire",
-   "l": "La UCO ha remitido al juez Pedraz un oficio con el contenido de dos anotaciones del empresario Pérez Dolset, imputado en el caso Leire. Las anotaciones mencionan a Antonio Hernando.",
-   "x": "20minutos recoge la frase Destruir el procedimiento del hermano. El Español relata que mensajes, llamadas y audios reconstruyen cómo Moncloa y Ferraz impulsaron una campaña. Según El Español, Dolset sitúa a Antonio Hernando como eslabón clave en la trama.",
-   "e": [
-    "Oficio de la UCO al juez Pedraz",
-    "Dos anotaciones de Pérez Dolset",
-    "Antonio Hernando citado como eslabón",
-    "Empresario imputado en el caso Leire"
-   ],
-   "izq": "",
-   "der": "El Español centra la información en el papel de Hernando y de Moncloa en la trama.",
-   "co": "La UCO entrega al juez Pedraz las anotaciones de Pérez Dolset en el caso Leire.",
-   "o": [
-    "20minutos",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/20261220/dias-cloaca-prorrogo-sanchismo-perez-dolset-convierte-antonio-hernando-eslabon-clave/1003744500623_0.html",
-    "20minutos": "https://www.20minutos.es/nacional/destruir-procedimiento-hermano-las-anotaciones-empresario-perez-dolset-poder-uco_7075824_0.html"
-   },
-   "ts": 1797765540
-  },
-  {
-   "id": "h5a1922681a",
-   "c": "Política",
-   "min": 1,
-   "t": "Page pide que sean los militantes quienes elijan al nuevo líder del PSOE",
-   "l": "El presidente de Castilla-La Mancha, García-Page, sostiene que los barones no deben intervenir en la elección del nuevo secretario general del PSOE. Descarta dejar la presidencia regional.",
-   "x": "elDiario.es y 20minutos recogen que Page defiende que sean los militantes quienes decidan. El Mundo indica que aboga por no precipitar el relevo para hacer la digestión de lo sucedido. Libertad Digital señala que ve difícil un candidato de consenso en un congreso exprés.",
-   "e": [
-    "Los militantes deben elegir al líder",
-    "Page descarta dejar la presidencia regional",
-    "Congreso exprés del PSOE",
-    "Relevo tras la dimisión de Sánchez"
-   ],
-   "izq": "",
-   "der": "El Mundo y Libertad Digital destacan la advertencia de Page sobre los candidatos de consenso.",
-   "co": "García-Page defiende que los militantes del PSOE elijan al nuevo líder y que los barones no intervengan.",
-   "o": [
-    "20minutos",
-    "elmundo",
-    "libertaddigital"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-20/garcia-page-sobre-el-nuevo-lider-del-psoe-los-barones-en-esto-no-tenemos-que-pintar-nada-7507765/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/castilla-la-mancha/garcia-page-los-barones-no-debemos-pintar-nada-eleccion-nuevo-secretario-general-psoe_7075834_0.html"
-   },
-   "ts": 1797767319
-  },
-  {
-   "id": "h6b6c64f3e7",
-   "c": "Mundo online",
-   "min": 2,
-   "t": "Una oleada de ciberataques golpea a entidades públicas y privadas",
-   "l": "Red.es asegura que ha contenido una intrusión y descarta el robo de datos personales en plena oleada de ciberataques. GLS denuncia un ataque que expone datos de destinatarios.",
-   "x": "El Español relaciona la oleada con bancos, hospitales y aerolíneas, y señala que los hackers atacan servicios cada vez más importantes. eldiario.es recoge que en las últimas dos semanas cayó la plataforma de pagos Redsys. El mismo medio indica que varias empresas españolas sufrieron brechas en 2026.",
-   "e": [
-    "Red.es contiene una intrusión",
-    "GLS denuncia exposición de datos",
-    "Caída de la plataforma Redsys",
-    "Bancos, hospitales y aerolíneas afectados"
-   ],
-   "izq": "elDiario.es y infoLibre vinculan la oleada con la falta de seguridad de la caja fuerte digital.",
-   "der": "El Español pone el foco en el organismo que controla Óscar López.",
-   "co": "Crece la oleada de ciberataques contra organismos, empresas y servicios en España.",
-   "o": [
-    "infolibre",
-    "elespanol"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/economia-y-sociedad/segura-caja-fuerte-digital-contribuye-ia-robo-datos-crear-estafas-personalizadas_1_2242969.html",
-    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html"
-   },
-   "ts": 1797742856
-  },
-  {
    "id": "h3c7dc88c35",
    "c": "Economía",
-   "min": 1,
-   "t": "Los precios de la cesta de Navidad suben y el consumo de las familias se frena",
-   "l": "La cena de Navidad cuesta un 9% más que en 2025, según El Español. La OCU señala que el precio de las almejas ha subido un 51% en un año.",
-   "x": "El Español recoge que las familias pagarán un 70% más que en 2015 y que la subida interanual es la mayor desde 2018. Según el mismo medio, el gasto de las familias lleva cuatro semanas cayendo y se deja un 3% anual, según el Banco de España. AS recoge el análisis de precios de la OCU, que sitúa a la pularda y la lubina entre los alimentos más encarecidos.",
+   "min": 2,
+   "t": "El precio de la cena de Navidad sube casi un 9% en el último año",
+   "l": "Llenar la mesa de Navidad con productos típicos cuesta casi un 9 % más que en 2025, según El Español. La OCU señala que el precio de uno de los alimentos estrella, como el marisco, se ha disparado un 51 % en un año.",
+   "x": "El Español indica que las familias pagarán este año un 70 % más que en 2015 y que es la mayor subida interanual desde 2018. Su análisis recoge que el cordero sube un 84 %, el marisco un 20 % y el turrón un 42 % desde que gobierna Sánchez. AS recoge el análisis de precios de la OCU, que destaca las almejas, la pularda y la lubina como los alimentos más encarecidos. El consumo de las familias lleva cuatro semanas cayendo, según el Banco de España.",
    "e": [
-    "Cena de Navidad un 9% más cara que en 2025",
-    "Familias gastan un 70% más que en 2015",
-    "Gasto cae cuatro semanas seguidas",
-    "Almejas suben un 51% en un año"
+    "Cena de Navidad un 9 % más cara que en 2025",
+    "Subida de un 70 % respecto a 2015",
+    "La OCU sitúa el marisco un 51 % más caro en un año",
+    "El consumo lleva cuatro semanas cayendo"
    ],
    "izq": "",
-   "der": "El Español destaca la subida de precios y la relación con el Gobierno de Sánchez.",
-   "co": "Los alimentos de Navidad se encarecen y el consumo de las familias se debilita.",
+   "der": "",
+   "co": "Ambos informan de que los productos navideños se han encarecido de forma notable este año.",
    "o": [
     "elespanol",
     "as"
@@ -426,106 +369,85 @@
    "ts": 1797765478
   },
   {
-   "id": "h5f8d81006a",
-   "c": "Ciencia",
+   "id": "h80ace88089",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Un estudio español identifica el mecanismo que permite a las plantas crecer",
-   "l": "Un estudio de científicos españoles identifica unas proteínas que actúan como sensores del azúcar. Permiten a las plantas activar su crecimiento cuando las condiciones son favorables.",
-   "x": "Según elDiario.es, las plantas necesitan azúcar para crecer, desarrollar sus raíces y crear nuevos tejidos. La investigación describe el papel de estas proteínas como sensores. El mismo medio relaciona el hallazgo con otras investigaciones de científicos españoles sobre nutrientes de las plantas.",
+   "t": "Mueren una mujer de 82 años y diez personas son trasladadas en un incendio en Pamplona",
+   "l": "Una mujer de 82 años ha fallecido en un incendio en una vivienda de Pamplona. Diez personas han sido trasladadas al Hospital Universitario de Navarra, una de ellas con pronóstico grave.",
+   "x": "El fuego se declaró en una vivienda de Pamplona la madrugada del domingo. Según El Confidencial, causó intoxicaciones por humo entre vecinos del edificio mientras los bomberos rescataban a varios residentes. elDiario.es recoge los datos del traslado de los heridos al hospital navarro.",
    "e": [
-    "Proteínas sensoras del azúcar",
-    "Activan el crecimiento de la planta",
-    "Autores: científicos españoles"
+    "Una mujer de 82 años fallecida",
+    "Diez personas trasladadas al hospital",
+    "Una de ellas con pronóstico grave",
+    "Intoxicaciones por humo entre vecinos"
    ],
    "izq": "",
    "der": "",
-   "co": "Un estudio español explica cómo las plantas detectan el azúcar para activar su crecimiento.",
+   "co": "Ambos medios coinciden en la muerte de una mujer de 82 años y en el traslado de varias personas tras el incendio.",
    "o": [
-    "eldiario"
+    "eldiario",
+    "elconfidencial"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/spin/plantas-deben-crecer-estudio-espanol-descubre-mecanismo-molecular-posible-pm_1_13745910.html"
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
+    "eldiario": "https://www.eldiario.es/navarra/fallece-mujer-82-anos-incendio-vivienda-pamplona_1_13749328.html"
    },
-   "ts": 1797748238
+   "ts": 1797761401
   },
   {
-   "id": "ha3dfa4044c",
-   "c": "Deportes",
+   "id": "h905ad04fa5",
+   "c": "Política",
    "min": 1,
-   "t": "Los pitos a Marc Márquez en el Camp Nou reabren el debate sobre el público",
-   "l": "Un sector del público del Camp Nou abucheó a Marc Márquez durante el saque de honor antes del partido ante la Real Sociedad. Hubo gritos de independencia.",
-   "x": "The Objective y MARCA recogen que el campeón de MotoGP fue abucheado mientras Puigdemont fue recibido con aplausos por Laporta en el palco. AS señala que Márquez celebró su último título con la bandera de España y el grito de Yo soy español. Los tres medios sitúan el episodio en el partido de LaLiga.",
+   "t": "El Senado tendrá un presidente que cobrará hasta 207.304 euros al año",
+   "l": "La próxima persona que presida el Senado tras las elecciones del 29N percibirá un salario de hasta 207.304 euros brutos al año. Los vicepresidentes cobrarán entre 129.787 y 145.850 euros.",
+   "x": "The Objective y Europa Press coinciden en la cifra del salario del presidente, que varía según sea de fuera de Madrid o de la circunscripción madrileña. Europa Press precisa que los vicepresidentes cobrarán entre 129.787 y 145.850 euros según el caso.",
    "e": [
-    "Saque de honor de Marc Márquez",
-    "Abucheos y gritos de independencia",
-    "Puigdemont aplaudido en el palco",
-    "Partido de LaLiga ante la Real Sociedad"
+    "Hasta 207.304 euros brutos anuales para el presidente",
+    "191.240 euros si es de la circunscripción madrileña",
+    "Vicepresidentes entre 129.787 y 145.850 euros"
    ],
    "izq": "",
-   "der": "The Objective destaca el contraste entre los abucheos a Márquez y los aplausos a Puigdemont.",
-   "co": "Márquez es abucheado en el Camp Nou durante el saque de honor previo al partido ante la Real Sociedad.",
+   "der": "",
+   "co": "Ambos medios publican el salario máximo del presidente del Senado tras las elecciones del 29N.",
    "o": [
     "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-proximo-presidente-senado-cobrara-207303-euros-ano-vicepresidentes-145850-euros-20261220103948.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/presidencia-senado-salario-elecciones/"
+   },
+   "ts": 1797761609
+  },
+  {
+   "id": "h5839064ffb",
+   "c": "Deportes",
+   "min": 2,
+   "t": "El Barça gana 3-0 a la Real Sociedad con Gerard Martín expulsado y Joan García lesionado",
+   "l": "El Barça ha ganado 3-0 a la Real Sociedad y encadena 12 victorias consecutivas, pese a la expulsión de Gerard Martín y la retirada lesionado de Joan García. La Real confirma una fractura nasal de Gorrotxa por una patada del defensor.",
+   "x": "El País destaca que el Barça consiguió tres partidos seguidos con la portería a cero. Flick valoró que defender así diez contra once ha sido increíble. La Vanguardia señala que Joan García se rompió la nariz y no está descartado para el Espanyol. AS indica que a Gerard Martín pueden caerle hasta tres partidos de sanción, y MARCA publica el audio del VAR en la expulsión.",
+   "e": [
+    "Barça 3-0 Real Sociedad",
+    "12 victorias consecutivas",
+    "Expulsión de Gerard Martín y lesión de Joan García",
+    "Gorrotxa con fractura nasal"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en el resultado 3-0, la expulsión de Gerard Martín y la lesión de Joan García.",
+   "o": [
+    "elpais",
+    "lavanguardia",
     "marca",
     "as"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/barcelona/2026/12/20/silbidos-marc-marquez-aplausos-puigdemont-camp-nou.html",
-    "as": "https://as.com/futbol/primera/que-hay-detras-de-los-pitos-a-marquez-en-el-camp-nou-f202612-n/",
-    "theobjective": "https://theobjective.com/deportes/futbol/laliga/2026-12-20/contraste-camp-nou-abucheos-gritos-marquez-aplausos-puigdemont/"
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-20/un-barca-de-flick-de-record-con-12-victorias-consecutivas-y-tres-partidos-seguidos-con-la-porteria-a-cero-para-acabar-2026.html",
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/20/audio-var-roja-gerard-martin-perdonad-habia-vist-video.html",
+    "as": "https://as.com/futbol/primera/gorrotxategi-sufre-una-fractura-nasal-tras-el-golpe-recibido-en-el-camp-nou-f202612-n/",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/fc-barcelona/20261220/11713313/joan-garcia-fractura-nasal-cornella-espanyol-mascara.html"
    },
-   "ts": 1797767940
-  },
-  {
-   "id": "h208544f4e9",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Pogacar, multado por la Guardia Civil tras batir el récord del Coll de Rates",
-   "l": "La Guardia Civil multa a Tadej Pogacar por superar el límite de velocidad en el Coll de Rates de Alicante. El corredor había batido el récord de la subida.",
-   "x": "20minutos informa de que la Guardia Civil habría parado a varios integrantes del UAE en esa subida por superar el límite de 30 kilómetros por hora. MARCA señala que el incidente reabre el debate sobre la convivencia entre ciclistas y conductores en la Costa Blanca.",
-   "e": [
-    "Multa de la Guardia Civil",
-    "Límite de 30 km/h en la subida",
-    "Récord del Coll de Rates",
-    "Varios integrantes del UAE parados"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "La Guardia Civil multa a Pogacar tras batir el récord del Coll de Rates de Alicante.",
-   "o": [
-    "20minutos",
-    "marca"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/ciclismo/2026/12/20/pogacar-guardia-civil-guerra-coll-rates-records-multas-chinchetas-paraiso-ciclismo.html",
-    "20minutos": "https://www.20minutos.es/deportes/guardia-civil-multa-pogacar-tras-batir-record-coll-rates-alicante-durante-un-polemico-entrenamiento_7075795_0.html"
-   },
-   "ts": 1797759918
-  },
-  {
-   "id": "hab08ccb002",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Scariolo regresa a los banquillos y firma con el Hapoel Tel Aviv hasta 2030",
-   "l": "El técnico italiano Sergio Scariolo firma con el Hapoel Tel Aviv hasta 2030. Vuelve a la élite europea tras su salida del Real Madrid el pasado verano.",
-   "x": "El País recoge que el técnico italiano firma tras su salida del Real Madrid. MARCA informa de que el club israelí hace oficial el fichaje. Ambos medios coinciden en la fecha de vencimiento del contrato.",
-   "e": [
-    "Contrato hasta 2030",
-    "Hapoel Tel Aviv",
-    "Salida del Real Madrid el pasado verano"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Scariolo firma con el Hapoel Tel Aviv hasta 2030 tras salir del Real Madrid.",
-   "o": [
-    "elpais",
-    "marca"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/20/scariolo-regresa-banquillos.html",
-    "elpais": "https://elpais.com/deportes/baloncesto/2026-12-20/scariolo-regresa-a-la-elite-europea-con-el-hapoel-tel-aviv.html"
-   },
-   "ts": 1797764700
+   "ts": 1797764758
   }
  ]
 }
