@@ -1,63 +1,261 @@
 {
- "actualizado": "2026-12-20T17:47:39+00:00",
+ "actualizado": "2026-12-20T18:02:51+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h0667da38ca",
+   "id": "h09d2f96861",
    "c": "Política",
    "min": 2,
-   "t": "PP y Vox denuncian el traspaso de poderes y rechazan el posible indulto al ex fiscal general",
-   "l": "PP y Vox han denunciado que la mayoría de la documentación entregada por el Gobierno en funciones ya estaba en internet. Ambos partidos rechazan el posible indulto al ex fiscal general García Ortiz.",
-   "x": "El Gobierno en funciones entregó al PP y a Vox documentación del traspaso de poderes, que los partidos califican de insuficiente. El PP afirma que solo 24 de las 2.200 páginas tienen valor y que el resto está en internet. Según El País, el Gobierno tiene preparados los argumentos jurídicos para indultar a García Ortiz, condenado como ex fiscal general, y el PP pide que quien lo haga asuma las consecuencias.",
+   "t": "PP y Vox denuncian que el Gobierno en funciones les entregó documentos ya disponibles en internet",
+   "l": "PP y Vox denuncian que la mayoría de la documentación entregada en el traspaso de poderes ya era pública. Acusan al Gobierno en funciones de ocultar información, en medio del debate sobre un posible indulto al ex fiscal general.",
+   "x": "El Gobierno en funciones de Pedro Sánchez entregó a PP y Vox unos 2.200 folios en el proceso de traspaso de poderes. Según los dos partidos, el 98,9% de esa documentación está en internet, según The Objective, y solo 24 de las 2.200 páginas tendrían valor, según El Español. El PP sostiene que la falta de documentación afecta a la seguridad nacional y pone en riesgo 1.550 millones de fondos europeos, según El País. Ambos partidos temen que Sánchez indulte al ex fiscal general García Ortiz en su último Consejo de Ministros. El Ejecutivo responde que cumplió con todas las exigencias planteadas.",
    "e": [
-    "Gobierno en funciones: 2.200 páginas entregadas en el traspaso",
-    "PP: solo 24 páginas tienen valor, según su denuncia",
-    "Vox califica la entrega de \"tomadura de pelo\"",
-    "El PP exige a los socialistas que se pronuncien sobre el indulto"
+    "Gobierno en funciones entregó unos 2.200 folios a PP y Vox",
+    "PP y Vox dicen que el 98,9% de la documentación está en internet",
+    "PP cita 1.550 millones en fondos europeos en riesgo"
    ],
-   "izq": "infoLibre y elDiario.es destacan la oposición de PP y Vox al indulto y su queja por la información recibida.",
-   "der": "El Español y El Mundo subrayan que Sánchez oculta información clave y que el resto está en internet.",
-   "co": "Todos coinciden en que PP y Vox denuncian la información recibida en el traspaso y rechazan el posible indulto a García Ortiz.",
+   "izq": "infoLibre y elDiario.es destacan la reacción del PP y Vox y su oposición al posible indulto a García Ortiz.",
+   "der": "El Español, La Razón y El Mundo destacan que el PP reduce la entrega a 24 páginas y un Excel y lo califican de tomadura de pelo.",
+   "co": "PP y Vox critican la documentación recibida del Gobierno en funciones y temen un indulto al ex fiscal general.",
    "o": [
-    "infolibre",
     "eldiario",
     "elpais",
+    "lavanguardia",
     "elespanol",
     "elmundo",
     "theobjective",
+    "abc",
     "larazon",
     "libertaddigital",
     "europapress"
    ],
    "links": {
-    "elpais": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/pp-gobierno-garcia-ortiz-consecuencias/",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/el-pp-avisa-al-gobierno-de-que-quien-indulte-a-garcia-ortiz-tendra-que-asumir-las-consecuencias-7507895/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elespanol": "https://www.elespanol.com/espana/politica/20261220/pp-denuncia-solo-paginas-moncloa-dio-traspaso-poder-valor-resto-sale-webs/1003744501541_0.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html",
     "larazon": "https://www.larazon.es/espana/voz-alarma-traspaso-denuncia-que-sanchez-cuenta-todo-que-sabe-dice-que-documentacion-remitida-esta-internet_202612206b28064aa7447d0a78c6b57b.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/traspaso-poderes-documentos/",
     "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-denuncian-mayoria-informacion-recibida-traspaso-ya-era-publica-tomadura-pelo-20261220180135.html",
-    "infolibre": "https://www.infolibre.es/politica/pp-vox-revuelven-posible-indulto-consejo-ministros-ex-fiscal-general_1_2243021.html",
-    "eldiario": "https://www.eldiario.es/politica/pp-vox-oponen-indulto-ex-fiscal-general-tachan-tomadura-pelo-informacion-oficial-ejecutivo_1_13749801.html"
+    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11713420/pp-vox-denuncian-falta-transparencia-gobierno-98-9-paginas-entregado-esta-internet.html",
+    "abc": "https://www.abc.es/espana/pp-reafirma-desconfianza-sanchez-documentacion-dado-internet-20261220182408-nt.html",
+    "eldiario": "https://www.eldiario.es/politica/pp-vox-oponen-indulto-ex-fiscal-general-tachan-tomadura-pelo-informacion-oficial-ejecutivo_1_13749801.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/pp-y-vox-denuncian-la-tomadura-de-pelo-del-gobierno-en-funciones-al-remitir-documentos-que-estan-en-internet-7507907/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
    "ts": 1797788611
   },
   {
+   "id": "h0667da38ca",
+   "c": "Política",
+   "min": 2,
+   "t": "PP advierte de que quien indulte a García Ortiz deberá asumir las consecuencias",
+   "l": "El PP pide al Gobierno en funciones que no conceda el indulto al ex fiscal general del Estado y advierte de que quien lo decida deberá asumir sus consecuencias. El Ejecutivo tiene preparados los argumentos jurídicos para aplicar la medida.",
+   "x": "La vicesecretaria del PP, Carmen Fúnez, reclama a los dirigentes socialistas que se pronuncien sobre el posible indulto. Según El País, el Gobierno tiene a punto los argumentos jurídicos para aplicar la medida a García Ortiz, a la espera de la decisión de Sánchez, y el Consejo de Ministros del lunes prorrogará medidas sociales. El Español recoge una respuesta de Moncloa que atribuye a una interpretación errónea de la ley de 2023 la idea de que no se pueden conceder indultos en funciones.",
+   "e": [
+    "Carmen Fúnez, vicesecretaria del PP, pide que los socialistas se pronuncien",
+    "El Consejo de Ministros del lunes podría decidir el indulto",
+    "Moncloa atribuye a interpretación errónea la doctrina sobre indultos en funciones"
+   ],
+   "izq": "infoLibre y elDiario.es destacan la oposición del PP y Vox al posible indulto.",
+   "der": "La Razón, Libertad Digital y The Objective destacan la advertencia del PP sobre las consecuencias del indulto.",
+   "co": "Todos los medios recogen que el Gobierno podría indultar a García Ortiz y que PP y Vox se oponen.",
+   "o": [
+    "infolibre",
+    "elpais",
+    "20minutos",
+    "elespanol",
+    "theobjective",
+    "libertaddigital"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261220/gobierno-dijo-informe-congreso-solo-resuelto-denegaciones-indulto-funciones/1003744499340_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/pp-gobierno-garcia-ortiz-consecuencias/",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/el-pp-avisa-al-gobierno-de-que-quien-indulte-a-garcia-ortiz-tendra-que-asumir-las-consecuencias-7507895/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/nacional/pp-dice-que-quien-indulte-ex-fiscal-general-garcia-ortiz-debe-asumir-las-consecuencias_7075886_0.html",
+    "infolibre": "https://www.infolibre.es/politica/pp-vox-revuelven-posible-indulto-consejo-ministros-ex-fiscal-general_1_2243021.html"
+   },
+   "ts": 1797787066
+  },
+  {
+   "id": "h0e193c699c",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "Borrasca Diane deja alertas en varias comunidades, daños en el litoral y más de 300 vehículos dañados en Gijón",
+   "l": "La borrasca Diane mantiene avisos rojos en el norte y cientos de incidencias por viento, lluvia y oleaje. En el puerto de Gijón, el temporal y un incendio dañaron más de 300 vehículos eléctricos e híbridos.",
+   "x": "La borrasca Diane ha provocado olas de hasta 12 metros y rachas de viento de más de 150 km/h en el norte peninsular, según Libertad Digital. La Aemet mantenía el aviso rojo en Galicia, Asturias, Cantabria y País Vasco, y naranja en Cataluña, Baleares y Canarias, según El Español. En Gijón, el oleaje arrancó unos 60 metros del dique norte del puerto del Musel y un incendio afectó a vehículos almacenados. El temporal también derribó parte de la pasarela de La Maruca en Santander, según El Mundo. El fenómeno se prolongaría hasta el martes y amenazaba la feria de Santo Tomás en Bilbao y Donostia.",
+   "e": [
+    "Aemet mantiene aviso rojo en Galicia, Asturias, Cantabria y País Vasco",
+    "Olas de hasta 12 metros y rachas de más de 150 km/h",
+    "Entre 255 y 320 vehículos dañados en el puerto de Gijón según las fuentes"
+   ],
+   "izq": "elDiario.es destaca el riesgo para la costa y la búsqueda de una persona en Donostia.",
+   "der": "El Mundo y El Confidencial destacan los daños en árboles, carreteras y pasarelas y el número de comunidades en alerta.",
+   "co": "Todos cuentan que la borrasca Diane causa avisos, daños en el litoral norte y cientos de incidencias.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "larazon",
+    "libertaddigital"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
+    "elpais": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
+    "eldiario": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
+    "elespanol": "https://www.elespanol.com/espana/20261220/borrasca-diane-deja-cientos-incidencias-cantabrico-atlantico-danos-coches-electricos-olas-metros/1003744501442_0.html",
+    "abc": "https://www.abc.es/espana/asturias/arden-cientos-coches-electricos-puerto-gijon-causa-20261220124509-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-20/el-temporal-azota-el-norte-peninsular-con-olas-de-doce-metros-y-rachas-de-mas-de-150-kmh-7507882/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "larazon": "https://www.larazon.es/sociedad/borrasca-diane-comienza-alejarse-este-lunes-pero-deja-diez-comunidades-aviso-viento-lluvia-oleaje-nieve_202612206b280aeba7447d0a78c6b754.html"
+   },
+   "ts": 1797786347
+  },
+  {
+   "id": "h0570db1b4e",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un muerto y un desaparecido tras volcar una planeadora que huía de la Guardia Civil en la costa de Lugo",
+   "l": "Una planeadora volcó frente a la costa de Burela, en Lugo, mientras huía de la Guardia Civil. Un tripulante ha muerto y el otro sigue desaparecido durante el temporal.",
+   "x": "La embarcación había salido del muelle de mercantes de Alcoa, en San Cibrao, y se estaba intentando localizar al segundo ocupante. Según La Vanguardia, en el momento del siniestro estaba vigente una alerta roja en todo el litoral lucense. El cuerpo de uno de los tripulantes fue recuperado por el helicóptero Pesca 2 de Gardacostas, según Europa Press. Según El Mundo, la planeadora era una de las embarcaciones que huían del muelle al acercarse la Guardia Civil. La búsqueda se centra ahora en localizar al desaparecido.",
+   "e": [
+    "Un tripulante muerto y otro desaparecido",
+    "Planeadora salió del muelle de Alcoa en San Cibrao",
+    "Alerta roja por temporal en el litoral de Lugo"
+   ],
+   "izq": "elDiario.es y El País se centran en la huida de la Guardia Civil y el dispositivo de búsqueda.",
+   "der": "El Español y Libertad Digital destacan el helicóptero de rescate y la búsqueda del desaparecido.",
+   "co": "Un tripulante ha muerto y otro sigue desaparecido tras volcar la planeadora en Burela.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/galicia/noticia-buscan-dos-tripulantes-planeadora-volco-burela-huir-antes-muelle-alcoa-20261220134157.html",
+    "eldiario": "https://www.eldiario.es/galicia/muerto-volcar-costa-lugo-planeadora-huia-guardia-civil_1_13749587.html",
+    "elpais": "https://elpais.com/espana/2026-12-20/un-muerto-y-un-desaparecido-al-volcar-una-planeadora-en-la-costa-de-lugo-cuando-huia-de-la-guardia-civil.html",
+    "elespanol": "https://www.elespanol.com/espana/20261220/muerto-desaparecido-volcar-planeadora-costa-lugo-huia-guardia-civil/1003744501480_0.html",
+    "elmundo": "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html",
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-20/muerto-desaparecido-planeadora-puerto-lugo/",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/un-muerto-y-un-desaparecido-tras-volcar-un-planeadora-que-huia-de-la-guardia-civil-en-lugo-7507884/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "lavanguardia": "https://www.lavanguardia.com/sucesos/20261220/11713385/muerto-desaparecido-volcar-planeadora-huia-guardia-civil-lugo.html",
+    "20minutos": "https://www.20minutos.es/galicia/lugo/un-muerto-un-desaparecido-tras-volcar-un-planeadora-que-huia-guardia-civil-lugo_7075872_0.html",
+    "abc": "https://www.abc.es/espana/galicia/buscan-dos-desaparecidos-tras-volcar-planeadora-huyo-20261220141820-nt.html"
+   },
+   "ts": 1797787746
+  },
+  {
+   "id": "h00e0c38c3b",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Cinco heridos por disparos en un bar del distrito de Latina en Madrid",
+   "l": "Cinco personas han resultado heridas, una de ellas de gravedad, en un bar de la calle Carpesa en Latina. La Policía Nacional investiga el suceso.",
+   "x": "Según El Mundo y Europa Press, la agresión se registró poco antes de las 23.00 del sábado, cuando dos hombres entraron en el local y dispararon contra los clientes antes de huir. Entre los heridos hay tres hombres y dos mujeres. El País indica que un joven recibió un disparo en la cara y está grave, y una mujer recibió un impacto en el pecho. Los servicios de Emergencias atendieron a varias víctimas y dos requirieron traslado hospitalario. La Policía Nacional se ha hecho cargo de la investigación para esclarecer lo sucedido.",
+   "e": [
+    "Cinco heridos, tres hombres y dos mujeres",
+    "Hechos poco antes de las 23.00 del sábado",
+    "Dos agresores que huyeron tras disparar"
+   ],
+   "izq": "elDiario.es y El País describen el tiroteo sin diferencias relevantes en el enfoque.",
+   "der": "El Confidencial y El Mundo describen el suceso y la investigación policial.",
+   "co": "Cinco personas heridas, una de ellas grave, en un bar de Latina y la Policía investiga.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "lavanguardia",
+    "elconfidencial",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/madrid/noticia-cinco-heridos-ellos-grave-presunta-arma-fuego-agresion-bar-distrito-latina-20261220025306.html",
+    "elmundo": "https://www.elmundo.es/madrid/2026/12/20/6b276b87fdddffe1218b4571.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/madrid/2026-12-20/cinco-heridos-disparo-bar-latina-1tna-1tps_4488587/",
+    "lavanguardia": "https://www.lavanguardia.com/local/madrid/20261220/11713275/cinco-heridos-grave-agresion-bar-distrito-latina-madrid.html",
+    "eldiario": "https://www.eldiario.es/madrid/cinco-personas-heridas-bala-grave-tiroteo-bar-madrid_1_13749433.html",
+    "elpais": "https://elpais.com/espana/madrid/2026-12-20/seis-heridos-al-abrir-fuego-dos-hombres-con-una-escopeta-de-perdigones-en-un-bar-de-madrid.html"
+   },
+   "ts": 1797766303
+  },
+  {
+   "id": "h6820c22930",
+   "c": "Economía",
+   "min": 1,
+   "t": "Crédit Mutuel Arkéa cifra en 220 millones las pérdidas por un ciberataque y hay nueve procesados",
+   "l": "El banco francés Crédit Mutuel Arkéa ha sufrido pérdidas de 220 millones de euros por un ciberataque. La Fiscalía de París ha procesado a nueve personas.",
+   "x": "La entidad valoró inicialmente los daños en 100 millones tras un robo ocurrido hace un mes, según La Vanguardia, pero la Fiscalía de París duplicó después el impacto a 220 millones. Según El País, la investigación incluye ciberataque, robo en banda organizada y blanqueo. Cinco de los procesados están en prisión. 20minutos señala que la entidad admite que es el primer ataque fraudulento exitoso contra un banco europeo.",
+   "e": [
+    "Pérdidas de 220 millones de euros",
+    "Nueve personas procesadas, cinco en prisión",
+    "Investigación por ciberataque, robo organizado y blanqueo"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "El ciberataque causó pérdidas de 220 millones y hay nueve personas procesadas por la Fiscalía de París.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "larazon"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
+    "20minutos": "https://www.20minutos.es/internacional/ciberataque-banco-frances-credit-mutuel-arkea-provoca-perdidas-millones-euros_7075871_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11713399/fiscalia-francesa-duplica-220-millones-euros-impacto-ciberataque-banco-credit-mutuel-arkea.html",
+    "larazon": "https://www.larazon.es/economia/el-banco-frances-credit-mutuel-arkea-pierde-220-millones-de-euros-por-un-ciberataque_202612206b280314a7447d0a78c6b466.html"
+   },
+   "ts": 1797784378
+  },
+  {
+   "id": "h05df6d50af",
+   "c": "Mundo online",
+   "min": 2,
+   "t": "Se multiplican los ciberataques contra grandes empresas y servicios en España antes de Navidad",
+   "l": "Una sucesión de ciberataques afecta a empresas y organismos en España, entre ellos Redsys, la AEAT, Renfe o GLS. Expertos prevén un 2027 difícil por la irrupción de la IA en los ataques.",
+   "x": "20minutos recoge que los datos expuestos incluyen nombres, teléfonos, correos, contraseñas, datos bancarios e historiales médicos. Según El Español, la ola golpea también a Red.es, que dice haber contenido la intrusión y descarta robo de datos personales. Los expertos citados por 20minutos atribuyen el aumento a sistemas de IA capaces de dirigir ataques de forma autónoma y advierten de que el año que viene será muy duro.",
+   "e": [
+    "Afectados Redsys, AEAT, Renfe, GLS y Red.es",
+    "Datos expuestos incluyen contraseñas y datos bancarios",
+    "Expertos anticipan un aumento de ataques potenciados por IA"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Hay una oleada de ciberataques contra grandes empresas y organismos en España, vinculada en parte a la IA.",
+   "o": [
+    "20minutos",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
+    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html"
+   },
+   "ts": 1797786000
+  },
+  {
    "id": "h09cd3144e4",
    "c": "Internacional",
-   "min": 1,
+   "min": 2,
    "t": "Ucrania ataca de nuevo el puente de Crimea y dice haber inutilizado su tramo ferroviario",
-   "l": "Ucrania asegura haber dejado inutilizado el tramo ferroviario del puente de Crimea tras un ataque con más de 200 drones y misiles. Es la segunda vez en menos de una semana que se suspende el tren.",
-   "x": "El ataque nocturno, según los textos, incluyó más de 200 drones y misiles contra el puente que une Crimea con Rusia. Rusia contabiliza el ataque y dice que sus técnicos inspeccionan la infraestructura, inaugurada por Putin en 2018. Los medios coinciden en que el tren ha quedado suspendido por segunda vez en pocos días. Según El Español, el último arco en pie quedó parcialmente destruido.",
+   "l": "Ucrania lanza más de 200 drones y misiles contra el puente de Crimea y asegura haber inutilizado la vía férrea. Es el segundo ataque en menos de una semana.",
+   "x": "Según El Español, el transporte ferroviario quedó suspendido por segunda vez en menos de una semana tras resultar parcialmente destruido el último arco en pie. Libertad Digital cita al responsable local, que afirma que técnicos rusos evalúan el estado de la estructura. Rusia contabiliza más de 200 drones y misiles en la nueva ofensiva, según La Vanguardia. El puente fue inaugurado por Putin en 2018. El País y elDiario.es recogen también la ofensiva nocturna con más de 400 drones contra seis regiones rusas, que deja dos muertos.",
    "e": [
-    "Más de 200 drones y misiles, según Rusia",
+    "Más de 200 drones y misiles contra el puente de Crimea",
     "Segunda suspensión del tren en menos de una semana",
-    "Puente inaugurado por Putin en 2018",
-    "Rusia bombardea Zaporiyia con cuatro muertos y 65 heridos"
+    "Puente inaugurado por Putin en 2018"
    ],
-   "izq": "elDiario.es sitúa el ataque en la ofensiva nocturna de Kiev con más de 400 drones en seis regiones rusas.",
-   "der": "El Confidencial y El Español destacan la nueva ofensiva y la suspensión de los trenes.",
-   "co": "Todos informan de un nuevo ataque ucraniano contra el puente de Crimea y de la suspensión del tráfico ferroviario.",
+   "izq": "elDiario.es y El País recogen el ataque junto a otras ofensivas en territorio ruso.",
+   "der": "El Español y The Objective subrayan la inutilización del tramo ferroviario.",
+   "co": "Ucrania ataca de nuevo el puente de Crimea y el tren queda suspendido.",
    "o": [
     "eldiario",
     "elpais",
@@ -82,18 +280,17 @@
    "id": "h1dce7e71cf",
    "c": "Internacional",
    "min": 1,
-   "t": "Trump promete un informe sobre fraude electoral e injerencia extranjera en las elecciones",
-   "l": "Donald Trump ha anunciado un informe sobre fraude electoral e injerencia extranjera en las elecciones de medio mandato. Aún no ha dicho cuándo se hará público.",
-   "x": "Trump anunció el domingo que el documento se presentará dentro del plazo establecido. Según El Confidencial, llega después de que el Departamento de Justicia imputara a principios de noviembre a 63 personas por emisión ilegal de votos. Su partido republicano perdió el control del Congreso en las elecciones de medio mandato.",
+   "t": "Trump anuncia un informe sobre fraude electoral e injerencia extranjera en las elecciones de medio mandato",
+   "l": "Donald Trump anuncia que desclasificará un informe sobre fraude electoral e injerencia extranjera, aunque no concreta cuándo. Su partido sufrió una debacle en los comicios de medio mandato.",
+   "x": "Según El Confidencial, el anuncio llega después de que el Departamento de Justicia imputara en noviembre a 63 personas por emisión ilegal de votos. El País señala que el republicano sufrió una debacle en los comicios de medio mandato. El Español recoge que las elecciones certifican la pérdida de popularidad de Trump. The Objective indica que el informe se presentará dentro del plazo establecido. Libertad Digital precisa que el documento está clasificado de forma temporal.",
    "e": [
-    "Informe sobre fraude e injerencia extranjera",
-    "El documento aún no tiene fecha de publicación",
-    "63 personas imputadas por el Departamento de Justicia en noviembre",
-    "Los republicanos perdieron el control del Congreso"
+    "Informe sobre fraude electoral e injerencia extranjera",
+    "63 imputados por emisión ilegal de votos",
+    "Pérdida del control del Congreso por los republicanos"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Trump anuncia un informe sobre fraude electoral que aún no ha sido publicado.",
+   "co": "Trump promete un informe sobre fraude e injerencia extranjera, sin fecha concreta.",
    "o": [
     "elpais",
     "elconfidencial",
@@ -113,209 +310,70 @@
   {
    "id": "h56ab18b2ca",
    "c": "Internacional",
-   "min": 1,
-   "t": "Cuba rechaza que EEUU tenga \"fundamento militar\" para una invasión",
-   "l": "El presidente cubano, Miguel Díaz-Canel, dice que no hay \"fundamento militar o de seguridad\" para una invasión de EEUU. Trump insiste en sus amenazas contra la isla.",
-   "x": "Díaz-Canel responde a una oleada de informes de prensa sobre posibles operaciones militares estadounidenses. Según elDiario.es, Trump asegura que algo \"muy dramático\" ocurrirá antes de dos años. El Confidencial recoge que el mandatario cubano denuncia una campaña mediática y condiciona cualquier acercamiento al respeto de la soberanía.",
+   "min": 2,
+   "t": "Cuba rechaza que existan motivos militares para una invasión de EEUU y Trump lanza nuevas amenazas",
+   "l": "El presidente cubano Miguel Díaz-Canel afirma que no hay fundamento militar o de seguridad para una intervención estadounidense. Trump insiste en sus amenazas y asegura que algo dramático ocurrirá en menos de dos años.",
+   "x": "Según elDiario.es, Díaz-Canel responde a una oleada de informes de prensa sobre posibles operaciones militares en la isla. El Confidencial recoge que el mandatario denuncia una campaña mediática estadounidense y condiciona cualquier acercamiento al respeto de la soberanía. elDiario.es indica que Trump asegura que algo muy dramático ocurrirá antes de dos años. El País describe un año muy duro para los cubanos, con alimentos más caros y una mayor dependencia de Estados Unidos.",
    "e": [
-    "Díaz-Canel: \"No somos una amenaza para nadie\"",
-    "Trump asegura que algo \"muy dramático\" ocurrirá antes de dos años",
-    "Cuba condiciona cualquier acercamiento al respeto de su soberanía"
+    "Díaz-Canel niega fundamento militar o de seguridad",
+    "Trump asegura que algo dramático ocurrirá antes de dos años",
+    "Alimentos encarecidos y dependencia de la diáspora"
    ],
-   "izq": "elDiario.es destaca las amenazas de Trump y la respuesta de Díaz-Canel.",
-   "der": "El Confidencial destaca la denuncia de Cuba de una campaña mediática estadounidense.",
-   "co": "Ambos medios recogen que Cuba niega una amenaza militar y que Trump mantiene sus amenazas.",
+   "izq": "elDiario.es y El País describen la presión sobre Cuba y la situación de la población.",
+   "der": "El Confidencial recoge la respuesta cubana y su denuncia de campaña mediática.",
+   "co": "Cuba rechaza cualquier justificación militar a las amenazas estadounidenses.",
    "o": [
     "eldiario",
+    "elpais",
     "elconfidencial"
    ],
    "links": {
+    "elpais": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/cuba-eeuu-tension-intervencion-1tps_4488590/",
     "eldiario": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html"
    },
    "ts": 1797766249
   },
   {
-   "id": "h1d51831a53",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "La borrasca Diane deja avisos en varias comunidades, olas de 12 metros y cientos de incidencias",
-   "l": "La borrasca Diane deja avisos rojos en el norte y cientos de incidencias por viento, lluvia y oleaje. Las rachas alcanzan los 120 a 156 km/h según la zona.",
-   "x": "Diane afecta a varias comunidades del norte y el sur, con avisos rojos de la Aemet en Galicia, Asturias, Cantabria y Euskadi. Según El Mundo, derribó parte de la pasarela de La Maruca en Santander. Los textos recogen caídas de árboles, cortes de carreteras y tres heridos en Galicia. El temporal se alejaría a partir del lunes, aunque el aviso se mantiene en varias comunidades.",
-   "e": [
-    "Avisos rojos en Galicia, Asturias, Cantabria y Euskadi",
-    "Olas de hasta 12 metros",
-    "Rachas de hasta 120 km/h o más de 150 km/h según el medio",
-    "Pasarela de La Maruca dañada en Santander"
-   ],
-   "izq": "elDiario.es destaca el oleaje, las alertas y la búsqueda de una persona en el río Urumea.",
-   "der": "El Mundo y El Confidencial centran la información en árboles caídos, cortes de carreteras y avisos en las comunidades.",
-   "co": "Todos informan de avisos por el temporal, oleaje fuerte y numerosas incidencias por caídas de árboles.",
-   "o": [
-    "eldiario",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "larazon",
-    "libertaddigital"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
-    "elespanol": "https://www.elespanol.com/espana/20261220/borrasca-diane-deja-cientos-incidencias-cantabrico-atlantico-danos-coches-electricos-olas-metros/1003744501442_0.html",
-    "eldiario": "https://www.eldiario.es/euskadi/vientos-156-kilometros-hora-olas-12-metros-euskadi-paso-borrasca-diane_1_13749561.html",
-    "libertaddigital": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-20/el-temporal-azota-el-norte-peninsular-con-olas-de-doce-metros-y-rachas-de-mas-de-150-kmh-7507882/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
-    "larazon": "https://www.larazon.es/sociedad/borrasca-diane-comienza-alejarse-este-lunes-pero-deja-diez-comunidades-aviso-viento-lluvia-oleaje-nieve_202612206b280aeba7447d0a78c6b754.html"
-   },
-   "ts": 1797786347
-  },
-  {
-   "id": "h0570db1b4e",
-   "c": "Sociedad",
+   "id": "h0542828954",
+   "c": "Internacional",
    "min": 1,
-   "t": "Muere un hombre y otro está desaparecido tras volcar una planeadora que huía de la Guardia Civil en Lugo",
-   "l": "Una planeadora volcó frente a la costa de Lugo cuando huía de la Guardia Civil. Un tripulante ha muerto y el otro sigue desaparecido.",
-   "x": "La embarcación salió del muelle de mercantes de Alcoa, en San Cibrao, y volcó cerca de Burela durante un temporal. Según La Vanguardia, había vigente una alerta roja en el litoral lucense. El cuerpo de uno de los tripulantes fue recuperado por el helicóptero Pesca 2, y el dispositivo de búsqueda continúa para localizar al segundo ocupante.",
+   "t": "Un despliegue policial en Francia deja cientos de detenidos en protestas con menor movilización",
+   "l": "Francia despliega unos 70.000 agentes para unas protestas con menos participantes de lo esperado. Las cifras de detenidos superan los 350 o los 600 según la fuente.",
+   "x": "elDiario.es recoge que las fuerzas de seguridad desplegaron 70.000 agentes para manifestaciones que, según Interior, contabilizaron 73.000 participantes en todo el país. Las autoridades volvieron a prohibir las movilizaciones en los grandes centros urbanos. ABC indica que grupos de internautas vinculados a las protestas de los últimos meses habían llamado a la Navidad del pueblo y se habían organizado en grupos secretos en Telegram o Signal para causar destrozos.",
    "e": [
-    "Un muerto y un desaparecido",
-    "La planeadora huía de la Guardia Civil",
-    "Volcó cerca de Burela, Lugo",
-    "Alerta roja por temporal en el litoral lucense"
+    "70.000 agentes desplegados",
+    "73.000 participantes según Interior",
+    "Más de 350 o más de 600 detenidos según la fuente"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que una planeadora volcó en Lugo tras huir de la Guardia Civil, con un muerto y un desaparecido.",
+   "co": "Las protestas en Francia tienen menor movilización y acaban con numerosos detenidos.",
    "o": [
     "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/galicia/noticia-buscan-dos-tripulantes-planeadora-volco-burela-huir-antes-muelle-alcoa-20261220134157.html",
-    "eldiario": "https://www.eldiario.es/galicia/muerto-volcar-costa-lugo-planeadora-huia-guardia-civil_1_13749587.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/un-muerto-y-un-desaparecido-al-volcar-una-planeadora-en-la-costa-de-lugo-cuando-huia-de-la-guardia-civil.html",
-    "elespanol": "https://www.elespanol.com/espana/20261220/muerto-desaparecido-volcar-planeadora-costa-lugo-huia-guardia-civil/1003744501480_0.html",
-    "elmundo": "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-20/muerto-desaparecido-planeadora-puerto-lugo/",
-    "abc": "https://www.abc.es/espana/galicia/buscan-dos-desaparecidos-tras-volcar-planeadora-huyo-20261220141820-nt.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/un-muerto-y-un-desaparecido-tras-volcar-un-planeadora-que-huia-de-la-guardia-civil-en-lugo-7507884/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "lavanguardia": "https://www.lavanguardia.com/sucesos/20261220/11713385/muerto-desaparecido-volcar-planeadora-huia-guardia-civil-lugo.html",
-    "20minutos": "https://www.20minutos.es/galicia/lugo/un-muerto-un-desaparecido-tras-volcar-un-planeadora-que-huia-guardia-civil-lugo_7075872_0.html"
-   },
-   "ts": 1797780080
-  },
-  {
-   "id": "h00e0c38c3b",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Cinco heridos a tiros o por arma de fuego en un bar del distrito de Latina, uno de ellos grave",
-   "l": "Cinco personas resultaron heridas en un bar de la calle Carpesa, en el distrito madrileño de Latina. Una de ellas está grave por herida de bala.",
-   "x": "Según Europa Press, la agresión se registró poco antes de las 23.00 del sábado. Los testigos describen que dos hombres entraron y dispararon contra los clientes antes de huir. La Policía Nacional investiga los hechos y busca a los responsables. Los servicios de Emergencias atendieron a varias víctimas y dos requirieron traslado hospitalario.",
-   "e": [
-    "Cinco heridos, tres hombres y dos mujeres",
-    "Uno de los heridos está grave por herida de bala en la cara",
-    "Hecho en la calle Carpesa, sábado poco antes de las 23.00",
-    "La Policía Nacional investiga"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que cinco personas resultaron heridas en un bar de Latina y que la Policía investiga.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elconfidencial",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/madrid/noticia-cinco-heridos-ellos-grave-presunta-arma-fuego-agresion-bar-distrito-latina-20261220025306.html",
-    "elmundo": "https://www.elmundo.es/madrid/2026/12/20/6b276b87fdddffe1218b4571.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/madrid/2026-12-20/cinco-heridos-disparo-bar-latina-1tna-1tps_4488587/",
-    "lavanguardia": "https://www.lavanguardia.com/local/madrid/20261220/11713275/cinco-heridos-grave-agresion-bar-distrito-latina-madrid.html",
-    "eldiario": "https://www.eldiario.es/madrid/cinco-personas-heridas-bala-grave-tiroteo-bar-madrid_1_13749433.html",
-    "elpais": "https://elpais.com/espana/madrid/2026-12-20/seis-heridos-al-abrir-fuego-dos-hombres-con-una-escopeta-de-perdigones-en-un-bar-de-madrid.html"
-   },
-   "ts": 1797766303
-  },
-  {
-   "id": "h0e193c699c",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Muere el cuerpo de la planta de Gijón con 320 coches eléctricos dañados por el temporal",
-   "l": "Un incendio en el puerto de El Musel, en Gijón, ha dañado unos 320 vehículos híbridos o eléctricos. El temporal arrancó 60 metros del dique norte.",
-   "x": "El temporal marítimo afectó al dique norte del puerto del Musel y abrió un hueco en el espaldón. Según El Mundo, en la zona había 4.400 vehículos. Los textos señalan que el incendio afectó a 255 de los coches dañados y que las autoridades portuarias han hecho un primer balance.",
-   "e": [
-    "320 vehículos dañados, según El Mundo",
-    "255 de ellos por el incendio",
-    "60 metros del dique norte afectados",
-    "4.400 vehículos en la zona"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el temporal y un incendio dañaron cientos de vehículos eléctricos en el puerto de Gijón.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elmundo",
     "abc"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
-    "eldiario": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
-    "abc": "https://www.abc.es/espana/asturias/arden-cientos-coches-electricos-puerto-gijon-causa-20261220124509-nt.html"
+    "eldiario": "https://www.eldiario.es/internacional/francia-frena-nuevo-sabado-negro-600-detenidos-menor-movilizacion-calles_1_13749142.html",
+    "abc": "https://www.abc.es/internacional/350-detenidos-protestas-poco-multitudinarias-francia-20261219203231-nt.html"
    },
-   "ts": 1797774898
-  },
-  {
-   "id": "h05df6d50af",
-   "c": "Mundo online",
-   "min": 2,
-   "t": "Oleada de ciberataques a empresas y organismos públicos antes de Navidad",
-   "l": "Varias entidades españolas y portuguesas han sufrido ciberataques en las últimas semanas. Redsys, la AEAT, Renfe y Red.es figuran entre los afectados según los medios.",
-   "x": "20minutos recoge una avalancha de ciberataques antes de Navidad que afecta a entidades como Redsys, la AEAT, Renfe y GLS. Según El Español, Red.es asegura haber contenido la intrusión y descarta el robo de datos personales. Los expertos citados prevén un 2027 difícil por el aumento de ataques potenciados con IA.",
-   "e": [
-    "Afectados: Redsys, AEAT, Renfe, GLS y Red.es",
-    "Red.es descarta robo de datos personales",
-    "Expertos prevén un 2027 muy duro"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Los medios coinciden en que se ha producido una oleada de ciberataques contra organismos y empresas.",
-   "o": [
-    "20minutos",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
-    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/avalancha-ciberataques-puertas-navidad-donde-todos-son-objetivos-redsys-agencia-tributaria-renfe-gls_7075845_0.html"
-   },
-   "ts": 1797784978
+   "ts": 1797783153
   },
   {
    "id": "h9af5a7d287",
    "c": "Ciencia",
    "min": 1,
-   "t": "OpenAI anuncia una prueba de la conjetura de Birch y Swinnerton-Dyer",
+   "t": "OpenAI anuncia una prueba de la conjetura de Birch y Swinnerton-Dyer, aún pendiente de verificación",
    "l": "OpenAI afirma haber resuelto la conjetura de Birch y Swinnerton-Dyer, uno de los Problemas del Milenio. La prueba aún debe ser verificada.",
-   "x": "La tecnológica, creadora de ChatGPT, anunció la prueba en el marco de sus avances en inteligencia artificial. Según El Mundo, si se verifica tendría un impacto profundo en la teoría de números y en aplicaciones de ciberseguridad. Los Problemas del Milenio son siete retos matemáticos con un premio de un millón de dólares cada uno.",
+   "x": "Según The Objective, la tecnológica creadora de ChatGPT afirma haber resuelto la conjetura, uno de los Problemas matemáticos del Milenio que siguen sin resolverse. El Mundo señala que la prueba, si se verifica, tendría un impacto profundo en la teoría de números y en aplicaciones de ciberseguridad.",
    "e": [
     "Conjetura de Birch y Swinnerton-Dyer",
     "Uno de los Problemas del Milenio",
-    "Pendiente de verificación",
-    "Impacto potencial en ciberseguridad"
+    "Pendiente de verificación"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios informan de que OpenAI afirma haber resuelto la conjetura, pendiente de verificación.",
+   "co": "OpenAI anuncia que ha resuelto la conjetura y la prueba debe verificarse.",
    "o": [
     "elmundo",
     "theobjective"
@@ -327,54 +385,109 @@
    "ts": 1797784245
   },
   {
-   "id": "hb4c1a2c837",
+   "id": "ha3730531d0",
    "c": "Cultura",
-   "min": 1,
-   "t": "Forqué: el cine español alerta de un Gobierno del PP con Vox en Cultura",
-   "l": "En la gala de los Premios Forqué, varios cineastas advierten del riesgo de que Vox controle el Ministerio de Cultura. Sorogoyen se declara a la expectativa.",
-   "x": "La gala coronó a Bardem y Victoria Luengo por 'El ser querido'. Según elDiario.es, Victoria Luengo reivindicó que el cine español se ha convertido en \"identidad de país\". Sorogoyen llevaba una chapa en favor de la educación pública.",
+   "min": 2,
+   "t": "El sector cultural alerta ante la posibilidad de que Vox entre en el Ministerio de Cultura",
+   "l": "El cine y las artes escénicas expresan inquietud por la posible llegada de Vox al Gobierno. En los Premios Forqué, Sorogoyen y Victoria Luengo advirtieron sobre un posible gobierno del PP con la ultraderecha.",
+   "x": "En los Premios Forqué, según elDiario.es, Sorogoyen afirmó que estaba a la expectativa y Victoria Luengo reivindicó que el cine español se ha convertido en identidad de país. La Vanguardia recoge cancelaciones de teatro, retirada de libros y censura previa en varias comunidades autónomas, que provocan inquietud en la industria de las artes escénicas.",
    "e": [
-    "Gala de los Premios Forqué",
-    "Bardem y Victoria Luengo premiados por 'El ser querido'",
-    "Advertencia sobre un posible Ministerio de Cultura en manos de Vox"
+    "Premios Forqué: Sorogoyen y Victoria Luengo",
+    "Cancelaciones de teatro y retirada de libros en varias CC. AA.",
+    "Preocupación por el posible control de Cultura por Vox"
+   ],
+   "izq": "elDiario.es recoge la alerta del cine español ante un posible gobierno con Vox.",
+   "der": "",
+   "co": "El sector cultural expresa inquietud por la posible entrada de Vox en el Gobierno.",
+   "o": [
+    "eldiario",
+    "lavanguardia"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/cultura/cine-espanol-alerta-forque-gobierno-pp-ultraderecha-llevar-gran-disgusto-si-cultura-recae-manos-vox_1_13749116.html",
+    "lavanguardia": "https://www.lavanguardia.com/gente/20261220/11713379/bardem-tosar-querejeta-sorogoyen-mundo-cultura-alerta-llegada-ultraderecha.html"
+   },
+   "ts": 1797774342
+  },
+  {
+   "id": "h4cf1b5c032",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Muere una mujer de 82 años en un incendio en una vivienda de Pamplona",
+   "l": "Una mujer de 82 años ha muerto en un incendio en una vivienda de Pamplona. Diez personas fueron trasladadas al hospital y una de ellas está grave.",
+   "x": "El fuego se declaró de madrugada en una habitación de un primer piso de la calle Monasterio de Fitero, según Libertad Digital. Diez personas fueron trasladadas al Hospital Universitario de Navarra, una de ellas con pronóstico grave, según elDiario.es. El Confidencial indica que los bomberos rescataron a varios residentes y que siete personas fueron atendidas en Urgencias por intoxicación.",
+   "e": [
+    "Una mujer de 82 años fallecida",
+    "Diez personas trasladadas al hospital",
+    "Incendio declarado de madrugada en un primer piso"
    ],
    "izq": "",
    "der": "",
-   "co": "",
+   "co": "Una mujer de 82 años muere en un incendio en Pamplona y varias personas son atendidas.",
    "o": [
-    "eldiario"
+    "eldiario",
+    "elconfidencial",
+    "libertaddigital"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/cultura/cine-espanol-alerta-forque-gobierno-pp-ultraderecha-llevar-gran-disgusto-si-cultura-recae-manos-vox_1_13749116.html"
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
+    "eldiario": "https://www.eldiario.es/navarra/fallece-mujer-82-anos-incendio-vivienda-pamplona_1_13749328.html",
+    "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-20/muere-una-mujer-de-82-anos-en-un-incendio-de-madrugada-en-pamplona-y-un-hombre-de-56-sigue-grave-en-la-uci-7507872/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797752684
+   "ts": 1797772837
+  },
+  {
+   "id": "h38228e5bab",
+   "c": "Política",
+   "min": 1,
+   "t": "Armengol asume la Gestora del PSOE y promete defender el legado de Sánchez con una oposición firme",
+   "l": "Francina Armengol, presidenta de la Junta Gestora del PSOE, promete defender el legado del Gobierno de Sánchez y preparar una oposición firme. Prepara la Conferencia Política y las municipales de 2027.",
+   "x": "Según The Objective, Armengol asume la Gestora del PSOE con el objetivo de defender el legado de Sánchez y ejercer una oposición firme. El Español recoge que propone preparar una buena Conferencia Política, construir candidaturas sólidas y movilizar la militancia. La Razón señala que sitúa las elecciones municipales y autonómicas de 2027 como la gran prioridad del partido.",
+   "e": [
+    "Armengol preside la Junta Gestora del PSOE",
+    "Prioridad: municipales y autonómicas de 2027",
+    "Propone una Conferencia Política y movilizar la militancia"
+   ],
+   "izq": "",
+   "der": "El Español, La Razón y The Objective recogen el mensaje de Armengol sin matices, con énfasis en la oposición.",
+   "co": "Armengol asume la Gestora del PSOE y promete defender el legado de Sánchez con una oposición firme.",
+   "o": [
+    "elespanol",
+    "theobjective",
+    "larazon"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/20261220/armengol-compromete-defender-legado-gobierno-sanchez-preparar-oposicion-firme-contundente/1003744501534_0.html",
+    "larazon": "https://www.larazon.es/espana/armengol-cierra-filas-pedro-sanchez-defiende-legado-prepara-oposicion-firme_202612206b27fe0d182d56027db56b15.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/armengol-legado-sanchez-oposicion-firme/"
+   },
+   "ts": 1797788314
   },
   {
    "id": "h31b003ccd7",
    "c": "Deportes",
    "min": 1,
-   "t": "El Atlético gana 0-2 al Celta con goles de Llorente y Hancko en Vigo",
-   "l": "El Atlético de Madrid vence 0-2 al Celta en Balaídos con goles de Llorente y Hancko. Es su octava victoria liguera a domicilio.",
-   "x": "Según MARCA, el triunfo permite al Atlético cerrar el año con buena cara tras un diciembre complicado. AS destaca la victoria coral pese a las bajas, aunque los delanteros siguen sin marcar. Libertad Digital recuerda que es la undécima victoria de Simeone en Vigo.",
+   "t": "El Atlético gana 0-2 al Celta en Balaídos con goles de Llorente y Hancko",
+   "l": "El Atlético de Madrid vence al Celta a domicilio con goles de Llorente y Hancko. El triunfo le permite cerrar el año con buenas sensaciones.",
+   "x": "Según MARCA y AS, el Atlético recuperó su versión más seria y logró su octava victoria liguera a domicilio. ABC indica que es la única victoria del equipo en un diciembre en el que ha dejado escapar la Liga. Libertad Digital recoge que es la undécima victoria de Simeone en Vigo. El Celta queda cada vez más abajo en la tabla. Simeone dio mucho valor a lo sucedido alrededor del gol de Llorente.",
    "e": [
-    "Celta 0-2 Atlético",
+    "Celta 0-2 Atlético de Madrid",
     "Goles de Llorente y Hancko",
-    "Octava victoria liguera a domicilio",
-    "Undécima victoria de Simeone en Vigo"
+    "Octava victoria a domicilio en Liga"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en la victoria 0-2 del Atlético con goles de Llorente y Hancko.",
+   "co": "El Atlético gana 0-2 al Celta con goles de Llorente y Hancko.",
    "o": [
     "abc",
     "larazon",
     "libertaddigital",
-    "as",
-    "marca"
+    "marca",
+    "as"
    ],
    "links": {
-    "as": "https://as.com/futbol/simeone-recupera-el-cholismo-f202612-n/",
     "marca": "https://www.marca.com/futbol/primera-division/cronica/2026/12/20/atletico-vuelve-solia.html",
+    "as": "https://as.com/opinion/atletico-vuelven-los-gladiadores-del-cholo-f202612-n/",
     "abc": "https://www.abc.es/deportes/atletico-madrid/atletico-recupera-pulso-20261220180908-nt.html",
     "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-20/simeone-sigue-en-racha-en-vigo-0-2-del-atletico-al-celta-7507905/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "larazon": "https://www.larazon.es/deportes/futbol/atletico-vuelve-ganar-defensa_202612206b2813ce182d56027db57465.html"
@@ -382,55 +495,56 @@
    "ts": 1797788626
   },
   {
-   "id": "h628519ba9e",
+   "id": "h02193fe6e4",
    "c": "Deportes",
    "min": 1,
-   "t": "El Castilla gana al Huesca y vuelve a marcar tras 464 minutos sin gol",
-   "l": "El Castilla vence al Huesca con un golazo de Diego Aguado. El filial madridista ponía fin a una sequía de 464 minutos sin marcar.",
-   "x": "MARCA describe que los madridistas fueron muy superiores y confirman el mal año del Huesca. AS subraya que el Huesca solo inquietó al final, cuando ya tenía el partido perdido.",
+   "t": "Mario Gila se rompe el tendón rotuliano y será operado con éxito",
+   "l": "El defensa del Real Madrid Mario Gila sufrió la rotura del tendón rotuliano contra el Como. Ha sido operado con éxito y la temporada ha terminado para él.",
+   "x": "Según MARCA, el canterano se rompió el tendón rotuliano y estará cerca de un año de baja. AS informa de que superó con éxito la intervención en la rodilla izquierda y arranca ya el proceso de recuperación. Gila dejó un mensaje a través de sus redes sociales.",
    "e": [
-    "Castilla gana al Huesca",
-    "Diego Aguado marca el primer gol",
-    "Fin de una sequía de 464 minutos"
+    "Rotura del tendón rotuliano contra el Como",
+    "Baja de cerca de un año según MARCA",
+    "Operado con éxito en la rodilla izquierda"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en la victoria del Castilla y el dominio madridista.",
+   "co": "Mario Gila sufre una lesión de rodilla grave, fue operado con éxito y su temporada ha terminado.",
    "o": [
     "marca",
     "as"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/20/castilla-aumenta-pesadillas-navidad-huesca.html",
-    "as": "https://as.com/futbol/primera-rfef/el-castilla-vuelve-a-marcar-y-el-castilla-vuelve-a-ganar-f202612-n/"
+    "marca": "https://www.marca.com/futbol/liga-italiana/2026/12/20/confirman-peores-presagios-mario-gila.html",
+    "as": "https://as.com/futbol/internacional/gila-operado-con-exito-voy-a-afrontarlo-con-positividad-f202612-n/"
    },
-   "ts": 1797787678
+   "ts": 1797788359
   },
   {
-   "id": "h8b4d62321b",
+   "id": "h5839064ffb",
    "c": "Deportes",
    "min": 1,
-   "t": "El Rayo vence al Málaga 3-2 con un doblete de Adrián Niño",
-   "l": "El Rayo Vallecano vence al Málaga 3-2. Adrián Niño marca un doblete y el Málaga cierra el año sin ganar.",
-   "x": "MARCA indica que el empate parcial llegó con un gol en propia puerta de Herrero, y que dos tantos en dos minutos al inicio de la segunda parte sentenciaron el partido. AS destaca el error de Alfonso Herrero y la situación cada vez más complicada del Málaga.",
+   "t": "El Barça gana 3-0 a la Real Sociedad con diez hombres y acumula 12 victorias seguidas",
+   "l": "El Barça de Flick supera a la Real Sociedad por 3-0 pese a la expulsión de Gerard Martín y la lesión de Joan García. Suma 12 victorias consecutivas.",
+   "x": "Según El País, el equipo azulgrana acabó 2026 con su récord de 12 victorias consecutivas y tres partidos seguidos con la portería a cero. El Español destaca el doblete de Raphinha en cinco minutos. La Vanguardia indica que Lamine Yamal viajó a Dubai tras el partido. Flick valoró que defender así diez contra once ha sido increíble.",
    "e": [
-    "Rayo Vallecano 3-2 Málaga",
-    "Doblete de Adrián Niño",
-    "Error de Alfonso Herrero",
-    "El Málaga cierra el año sin ganar"
+    "Barça 3-0 Real Sociedad",
+    "Expulsión de Gerard Martín y lesión de Joan García",
+    "12 victorias consecutivas"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en la victoria del Rayo y el doblete de Adrián Niño.",
+   "co": "El Barça gana 3-0 a la Real Sociedad con diez hombres y encadena 12 victorias.",
    "o": [
-    "marca",
-    "as"
+    "elpais",
+    "lavanguardia",
+    "elespanol"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/primera-division/cronica/2026/12/20/rayo-gana-regalo.html",
-    "as": "https://as.com/futbol/el-rayo-echa-mas-sal-en-la-herida-del-malaga-f202612-n/"
+    "lavanguardia": "https://www.lavanguardia.com/deportes/fc-barcelona/20261220/11713294/lamine-yamal-navidad-dubai-globe-soccer-awards.html",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-20/un-barca-de-flick-de-record-con-12-victorias-consecutivas-y-tres-partidos-seguidos-con-la-porteria-a-cero-para-acabar-2026.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261220/laporta-celebra-visita-puigdemont-camp-nou-emocionante-abrazar-amigo-anos-exilio/1003744501565_0.html"
    },
-   "ts": 1797780138
+   "ts": 1797786269
   }
  ]
 }
