@@ -1,26 +1,85 @@
 {
- "actualizado": "2026-12-20T14:16:27+00:00",
+ "actualizado": "2026-12-20T14:33:37+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h0e193c699c",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Borrasca Diane causa daños en más de 300 vehículos eléctricos en el puerto de Gijón",
-   "l": "El temporal marítimo y un incendio han dañado 320 vehículos híbridos y eléctricos almacenados en el puerto de El Musel, en Gijón. El fuerte oleaje arrancó unos 60 metros del dique norte.",
-   "x": "Los daños se produjeron durante el paso de la borrasca Diane, que dejó olas de más de 12 metros en la costa cantábrica y mantuvo activo el aviso rojo en Galicia, Asturias, Cantabria y Euskadi. Según el primer balance de las autoridades portuarias, en la zona había 4.400 vehículos, y los medios coinciden en que el agua rebasó la estructura a través del hueco abierto en el espaldón. Los medios difieren en la cifra exacta, que oscila entre 255 y 320 vehículos afectados por el incendio. El Principado desactivó después el plan territorial de emergencias al quedar controlado el fuego.",
+   "id": "h098aa39639",
+   "c": "Política",
+   "min": 2,
+   "t": "PP y Vox negocian el reparto de poder en las Cortes y el Gobierno",
+   "l": "PP y Vox ultiman el reparto de las mesas del Congreso y el Senado y negocian en secreto el programa y la composición del Gobierno. El PP da por hecho que cerrará el acuerdo de las mesas antes del miércoles.",
+   "x": "Las negociaciones se producen tras las elecciones del 29 de noviembre. El País destaca que las conversaciones siguen abiertas en secreto. El Mundo señala que han sido más accidentadas de lo previsto tras el caso Kitchen y el caso Buxadé, aunque el PP asegura que ningún obstáculo va a desestabilizar la negociación. Europa Press informa de que el PP retoma el martes el traspaso de poderes y ya baraja nombres de posibles ministrables como Marta Varela, Alma Ezcurra o Juan Bravo.",
    "e": [
-    "Entre 300 y 320 vehículos afectados, la mayoría eléctricos o híbridos",
-    "El oleaje arrancó unos 60 metros del dique norte del puerto de El Musel",
-    "El Principado desactivó el plan de emergencias tras controlar el incendio"
+    "Acuerdo sobre las mesas del Congreso y el Senado previsto antes del miércoles",
+    "Traspaso de poderes retomado el martes",
+    "Ministrables citados: Marta Varela, Alma Ezcurra, Juan Bravo, Ildefonso Castro y Alberto Nadal"
    ],
-   "izq": "elDiario.es y El País destacan el temporal y los daños a los vehículos eléctricos almacenados en el puerto.",
-   "der": "El Confidencial no cubre este hecho; Libertad Digital y El Mundo centran la noticia en el incendio y en los coches eléctricos chinos.",
-   "co": "Todos coinciden en que el temporal y un incendio dañaron cientos de vehículos eléctricos en el puerto de Gijón.",
+   "izq": "El País pone el foco en el control de las Cortes y en la negociación secreta sobre el programa y el Gobierno.",
+   "der": "El Mundo destaca que el PP blinda el diálogo con Vox pese a los sobresaltos de Kitchen y el caso Buxadé.",
+   "co": "Todos coinciden en que PP y Vox negocian el reparto de poder tras el 29-N.",
+   "o": [
+    "elpais",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/espana/2026/12/19/6b26cd45fdddff29138b456e.html",
+    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-pp-retoma-martes-traspaso-poderes-gobierno-destapando-ministrables-20261220092956.html"
+   },
+   "ts": 1797755396
+  },
+  {
+   "id": "h16b1f3288f",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Ucrania ataca de nuevo el puente de Crimea con más de 200 drones y misiles",
+   "l": "Ucrania atacó con más de 200 drones y misiles el puente que une Rusia con la península de Crimea, y el tránsito ferroviario quedó suspendido por segunda vez en menos de una semana. El Kremlin asegura que Rusia no transporta cargamentos militares por esa vía, algo que Kyiv niega.",
+   "x": "El Español informa de que el último arco en pie del tramo ferroviario ha quedado parcialmente destruido. El Confidencial recoge que las autoridades locales denuncian una nueva ofensiva y suspenden los trenes que cruzan la infraestructura. La Vanguardia explica que Kyiv intenta desde hace meses aislar la península por tierra, mar y aire.",
+   "e": [
+    "Más de 200 drones y misiles",
+    "Suspensión ferroviaria por segunda vez en menos de una semana",
+    "Último arco del tramo ferroviario parcialmente destruido"
+   ],
+   "izq": "",
+   "der": "El Español destaca la destrucción parcial del último arco y El Confidencial la denuncia de las autoridades locales.",
+   "co": "Todos recogen el ataque con más de 200 drones y misiles y la suspensión de los trenes.",
+   "o": [
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "abc"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/europa/2026-12-20/ataque-puente-crimea-drones-misiles-1tps_4488581/",
+    "abc": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261220/ucrania-inutiliza-puente-une-anexionada-crimea-rusia-ataque-drones-misiles/1003744501479_0.html"
+   },
+   "ts": 1797775853
+  },
+  {
+   "id": "h02be0abf95",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "La borrasca Diane deja avisos en 16 comunidades, olas de 12 metros y cientos de incidencias",
+   "l": "La borrasca Diane mantiene avisos en 16 comunidades y Melilla, con cuatro en aviso rojo, y rachas de viento de hasta 120 km/h. En el Cantábrico y el Atlántico hay olas de hasta 12 metros y cientos de incidencias.",
+   "x": "El Confidencial informa de rachas de hasta 120 km/h, nevadas y oleaje mientras bajan los termómetros. Libertad Digital cifra en tres los heridos en Galicia y menciona el colapso de una pasarela en Cantabria. La Vanguardia recoge rachas de 132 km/h en Xodos. En Gijón, el temporal y un incendio dañaron más de 300 vehículos eléctricos o híbridos en el puerto de El Musel, según El País y elDiario.es. Aemet mantiene el aviso rojo en Galicia, Asturias, Cantabria y Euskadi.",
+   "e": [
+    "16 comunidades y Melilla con avisos",
+    "Aviso rojo en Galicia, Asturias, Cantabria y Euskadi",
+    "Más de 300 vehículos dañados en El Musel",
+    "Rachas de hasta 132 km/h en Cataluña"
+   ],
+   "izq": "elDiario.es vincula el temporal con la alerta roja en Euskadi y con la búsqueda de una persona caída al río Urumea.",
+   "der": "Libertad Digital destaca los heridos en Galicia, el colapso de una pasarela y los árboles caídos.",
+   "co": "Todos informan del paso de la borrasca Diane con avisos y daños en el norte peninsular.",
    "o": [
     "eldiario",
     "elpais",
     "lavanguardia",
+    "elconfidencial",
+    "elespanol",
     "elmundo",
     "theobjective",
     "abc",
@@ -28,37 +87,145 @@
    ],
    "links": {
     "lavanguardia": "https://www.lavanguardia.com/vida/20261220/11713270/temporal-provoca-incendio-puerto-gijon-miles-coches-electricos-chinos.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
     "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
     "elpais": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html",
     "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-20/el-temporal-rompe-el-dique-del-puerto-de-gijon-y-provoca-el-incendio-de-255-coches-electricos-7507832/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-20/temporal-maritimo-coches-electricos-gijon/",
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-20/andalucia-incidencias-viento-borrasca-diane/",
     "eldiario": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
+    "elespanol": "https://www.elespanol.com/espana/20261220/borrasca-diane-deja-cientos-incidencias-cantabrico-atlantico-danos-coches-electricos-olas-metros/1003744501442_0.html",
     "abc": "https://www.abc.es/espana/asturias/arden-cientos-coches-electricos-puerto-gijon-causa-20261220124509-nt.html"
    },
-   "ts": 1797774898
+   "ts": 1797776009
+  },
+  {
+   "id": "h05df6d50af",
+   "c": "Mundo online",
+   "min": 2,
+   "t": "Avalancha de ciberataques antes de la Navidad a Redsys, la AEAT, Renfe y Red.es",
+   "l": "Varias entidades españolas han sufrido ciberataques en las semanas previas a la Navidad, entre ellas Redsys, la AEAT, Renfe, GLS y Red.es. Según 20minutos, los datos expuestos incluyen nombres, contraseñas y datos bancarios.",
+   "x": "20minutos recoge que la lista de datos afectados incluye teléfonos, correos electrónicos e incluso historiales médicos. El Español informa de que Red.es ha logrado contener la intrusión y descarta el robo de datos personales, y explica que bancos, hospitales y aerolíneas son cada vez más atacados. La comandante de la Guardia Civil Rosalía Machín asegura, en 20minutos, que un 31% de los ciberataques son a administraciones públicas. infoLibre cita al primer ministro canadiense Mark Carney, que sostiene que los ciberataques se han multiplicado por diez en los últimos meses.",
+   "e": [
+    "Redsys, AEAT, Renfe, GLS y Red.es entre los afectados",
+    "Red.es descarta el robo de datos personales",
+    "El 31% de los ciberataques son a administraciones públicas, según la Guardia Civil"
+   ],
+   "izq": "infoLibre enmarca los ciberataques como un desafío estructural de la infraestructura de internet.",
+   "der": "El Español pone el foco en Red.es, entidad controlada por Óscar López, y en el peligro para servicios cada vez más importantes.",
+   "co": "Todos presentan los ciberataques como un problema creciente.",
+   "o": [
+    "infolibre",
+    "20minutos",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
+    "infolibre": "https://www.infolibre.es/opinion/plaza-publica/ia-amenaza-seguridad-nivel-mundial_129_2242839.html",
+    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/rosalia-machin-responsable-guardia-civil-ciberseguridad-un-31-los-ciberataques-son-administraciones-publicas_7075842_0.html"
+   },
+   "ts": 1797775917
+  },
+  {
+   "id": "h133e5417d5",
+   "c": "Política",
+   "min": 2,
+   "t": "El Gobierno prepara el indulto al exfiscal general García Ortiz",
+   "l": "El Gobierno tiene preparados los argumentos jurídicos para aplicar el indulto al exfiscal general del Estado, a la espera de la decisión de Pedro Sánchez. El Consejo de Ministros del lunes prorrogará medidas sociales.",
+   "x": "El País recoge que el Ejecutivo considera que no puede dejar de hacerlo. El Español recuerda que un informe del Gobierno de 2023 sostenía que sólo se habían resuelto denegaciones de indulto por estar en funciones. Moncloa atribuye esa postura a una interpretación errónea de la ley en la etapa de Pilar Llop, y El Español señala que la doctrina jurisprudencial no condiciona a un nuevo Gobierno.",
+   "e": [
+    "Decisión final en manos de Pedro Sánchez",
+    "Informe del Gobierno de 2023 sobre denegaciones de indulto",
+    "Consejo de Ministros del lunes con medidas sociales"
+   ],
+   "izq": "El País subraya que el Gobierno tiene listos los argumentos jurídicos para aplicar la medida.",
+   "der": "El Español subraya el informe de 2023 y el debate sobre los límites de un Gobierno en funciones.",
+   "co": "Ambos informan de que el Gobierno estudia aplicar el indulto a García Ortiz.",
+   "o": [
+    "elpais",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261220/gobierno-dijo-informe-congreso-solo-resuelto-denegaciones-indulto-funciones/1003744499340_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
+   },
+   "ts": 1797741001
+  },
+  {
+   "id": "h56ab18b2ca",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Cuba rechaza que EEUU tenga fundamento militar para una invasión",
+   "l": "El presidente cubano, Miguel Díaz-Canel, afirma que no hay fundamento militar o de seguridad para una invasión y que Cuba no es una amenaza para nadie. Responde a informes de prensa sobre posibles operaciones militares y a las amenazas de Trump.",
+   "x": "elDiario.es recoge que Trump insiste en sus amenazas y asegura que algo muy dramático ocurrirá antes de dos años. El Confidencial informa de que Díaz-Canel denuncia una campaña mediática estadounidense y condiciona cualquier acercamiento al respeto de la soberanía nacional. Ambos medios sitúan la respuesta en el marco de una oleada de informes sobre posibles intervenciones.",
+   "e": [
+    "Declaraciones de Miguel Díaz-Canel",
+    "Trump asegura que algo muy dramático ocurrirá antes de dos años",
+    "Campaña mediática denunciada por La Habana"
+   ],
+   "izq": "elDiario.es enfatiza las amenazas desde la Casa Blanca y la oleada de informes sobre operaciones militares.",
+   "der": "El Confidencial subraya la denuncia de una campaña mediática y la condición de respeto a la soberanía.",
+   "co": "Ambos recogen la negativa cubana a una intervención militar estadounidense.",
+   "o": [
+    "eldiario",
+    "elconfidencial"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/cuba-eeuu-tension-intervencion-1tps_4488590/",
+    "eldiario": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html"
+   },
+   "ts": 1797766249
+  },
+  {
+   "id": "h2c3d75a38c",
+   "c": "Cultura",
+   "min": 2,
+   "t": "Los Premios Forqué 2026 coronan a La bola negra, El castillo y El ser querido",
+   "l": "La bola negra y El ser querido se han llevado premios en la 32ª edición de los Premios Forqué, y El castillo ha sido elegida mejor serie de ficción. Bardem y Victoria Luengo han sido premiados por El ser querido.",
+   "x": "elDiario.es informa de que Raúl Arévalo recibió un galardón por El castillo y Carmen Machi el de mejor intérprete femenina en serie por Celeste. El Mundo destaca que La bola negra, de Javier Calvo y Javier Ambrossi, se hizo con el premio de los productores junto a El castillo. Durante la gala, Sorogoyen se mostró a la expectativa ante un posible Gobierno del PP con Vox en Cultura, según elDiario.es.",
+   "e": [
+    "32ª edición de los Premios Forqué",
+    "El castillo, mejor serie de ficción",
+    "Bardem y Victoria Luengo, premiados por El ser querido"
+   ],
+   "izq": "elDiario.es se centra en la advertencia de Sorogoyen sobre un Gobierno del PP con Vox en Cultura.",
+   "der": "El Mundo se centra en el triunfo de La bola negra en los premios.",
+   "co": "Todos recogen los premios a La bola negra, El castillo y El ser querido.",
+   "o": [
+    "eldiario",
+    "elmundo",
+    "libertaddigital"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
+    "eldiario": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html",
+    "libertaddigital": "https://www.libertaddigital.com/chic/corazon/2026-12-20/de-mar-saura-juana-acosta-o-ariadne-artiles-la-espectacular-alfombra-roja-de-los-premios-forque-7507797/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797759981
   },
   {
    "id": "h0570db1b4e",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un muerto y un desaparecido tras volcar una planeadora que huía de la Guardia Civil en Lugo",
-   "l": "Una planeadora volcó frente a la playa de Burela (Lugo) tras huir del muelle de mercantes de Alcoa, en San Cibrao. Uno de los dos ocupantes ha muerto y el otro sigue desaparecido.",
-   "x": "La embarcación se había alejado del muelle en pleno temporal marítimo y habría esquivado los controles de la Guardia Civil, que pidió la intervención de Salvamento Marítimo. Salvamento movilizó la Salvamar Alioth y un helicóptero de Gardacostas recuperó el cuerpo de uno de los tripulantes. El dispositivo de búsqueda sigue activo para localizar al segundo ocupante. Los medios sitúan el suceso en la costa de Lugo, aunque algunos lo ubican en Cervo o en Burela.",
+   "t": "Un muerto y un desaparecido tras volcar una planeadora que huía de la Guardia Civil",
+   "l": "Una planeadora volcó frente a una playa de Burela (Lugo) tras huir del muelle de mercantes de Alcoa. Uno de sus dos tripulantes ha muerto y el otro sigue desaparecido.",
+   "x": "Salvamento Marítimo movilizó la Salvamar Alioth a petición de la Guardia Civil, y el cuerpo de uno de los tripulantes fue recuperado por el helicóptero Pesca 2. El Confidencial cuenta que la embarcación había esquivado previamente los controles del muelle. El País señala que la lancha estaba parada frente a la playa cuando escapó al acercarse. Europa Press indica que la búsqueda sigue centrada en localizar a la segunda persona.",
    "e": [
     "Un fallecido y un desaparecido",
-    "La planeadora huía del muelle de mercantes de Alcoa, en San Cibrao",
-    "Intervinieron Salvamento Marítimo y el helicóptero Pesca 2"
+    "Salvamar Alioth y helicóptero Pesca 2 en la búsqueda",
+    "Huida del muelle de mercantes de Alcoa"
    ],
-   "izq": "",
+   "izq": "elDiario.es y El País ponen el foco en la huida de la Guardia Civil en pleno temporal marítimo.",
    "der": "",
-   "co": "Coinciden en que una planeadora volcó tras huir de la Guardia Civil, con un muerto y un desaparecido.",
+   "co": "Todos informan de un muerto y un desaparecido tras volcar la planeadora que huía de la Guardia Civil.",
    "o": [
     "eldiario",
     "elpais",
     "elconfidencial",
     "elespanol",
+    "elmundo",
     "theobjective",
     "larazon",
+    "libertaddigital",
     "europapress"
    ],
    "links": {
@@ -67,26 +234,124 @@
     "elconfidencial": "https://www.elconfidencial.com/espana/galicia/2026-12-20/buscan-personas-planeadora-volcada-burela-1tna-1tps_4488722/",
     "elpais": "https://elpais.com/espana/2026-12-20/un-muerto-y-un-desaparecido-al-volcar-una-planeadora-en-la-costa-de-lugo-cuando-huia-de-la-guardia-civil.html",
     "elespanol": "https://www.elespanol.com/espana/20261220/muerto-desaparecido-volcar-planeadora-costa-lugo-huia-guardia-civil/1003744501480_0.html",
+    "elmundo": "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html",
     "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-20/muerto-desaparecido-planeadora-puerto-lugo/",
-    "larazon": "https://www.larazon.es/sociedad/menos-muerto-herido-burela-lugo-volcar-planeadora_202612206b27e302a7447d0a78c6a58a.html"
+    "larazon": "https://www.larazon.es/sociedad/menos-muerto-herido-burela-lugo-volcar-planeadora_202612206b27e302a7447d0a78c6a58a.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/un-muerto-y-un-desaparecido-tras-volcar-un-planeadora-que-huia-de-la-guardia-civil-en-lugo-7507884/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797776130
+   "ts": 1797777043
+  },
+  {
+   "id": "h384d55e6f2",
+   "c": "Política",
+   "min": 2,
+   "t": "Dolset y las anotaciones de la UCO sobre Antonio Hernando en la causa del caso Leire",
+   "l": "La Guardia Civil ha remitido al juez Pedraz un nuevo oficio con el contenido de dos anotaciones del empresario Pérez Dolset, imputado en el caso Leire. El Español sostiene que los mensajes reconstruyen el papel de Antonio Hernando en la trama.",
+   "x": "20minutos recoge que una de las anotaciones dice Destruir el procedimiento del hermano. El Español cuenta que mensajes, llamadas y audios muestran cómo Moncloa y Ferraz impulsaron una campaña que alargó el mandato de Sánchez. El mismo medio informa de que Dolset ha dicho al juez que pidió la presencia de Sánchez en una cita clave, y que Antonio Hernando asistió en cambio.",
+   "e": [
+    "Nuevo oficio de la Guardia Civil al juez Pedraz",
+    "Empresario Pérez Dolset imputado en el caso Leire",
+    "Antonio Hernando, director adjunto del Gabinete de Presidencia"
+   ],
+   "izq": "",
+   "der": "El Español centra la información en el papel de Hernando y en la presencia de Sánchez en la cita clave.",
+   "co": "Todos citan las anotaciones de Pérez Dolset que obran en poder de la UCO.",
+   "o": [
+    "20minutos",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/20261220/dias-cloaca-prorrogo-sanchismo-perez-dolset-convierte-antonio-hernando-eslabon-clave/1003744500623_0.html",
+    "20minutos": "https://www.20minutos.es/nacional/destruir-procedimiento-hermano-las-anotaciones-empresario-perez-dolset-poder-uco_7075824_0.html"
+   },
+   "ts": 1797765540
+  },
+  {
+   "id": "hf61f81209b",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "OpenAI anuncia la prueba de la conjetura de Birch y Swinnerton-Dye",
+   "l": "OpenAI ha anunciado la prueba de la conjetura de Birch y Swinnerton-Dye, uno de los grandes enigmas matemáticos. El Mundo informa de que la IA habría resuelto ya tres de los Problemas del Milenio en el último trimestre.",
+   "x": "El Mundo explica que, si se verifica, la conjetura tendría un impacto profundo en la teoría de números y en aplicaciones tecnológicas como la ciberseguridad. Los textos recibidos solo incluyen esta cobertura, así que no hay datos de verificación independiente.",
+   "e": [
+    "Conjetura de Birch y Swinnerton-Dye",
+    "Tres Problemas del Milenio resueltos por IA en el último trimestre, según El Mundo",
+    "Impacto en teoría de números y ciberseguridad si se verifica"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Solo El Mundo cubre la noticia.",
+   "o": [
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/ciencia/2026/12/20/6b279158e85ece6a088b457f.html"
+   },
+   "ts": 1797756059
+  },
+  {
+   "id": "h10ad0236ca",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "La Tierra lleva 500 años girando de forma más irregular",
+   "l": "La diferencia de duración de los días entre invierno y verano aumenta, según un estudio que reconstruye cinco siglos del giro terrestre con registros de crecimiento arbóreo. elDiario.es recoge que los océanos podrían explicar parte de la variación.",
+   "x": "El estudio usa registros del crecimiento de los árboles para reconstruir las fluctuaciones estacionales del giro planetario durante cinco siglos. elDiario.es explica que también explora la posible influencia de las transformaciones climáticas sobre la duración del día. Solo hay una fuente en los textos recibidos.",
+   "e": [
+    "Registros de crecimiento arbóreo de cinco siglos",
+    "Aumenta la diferencia de duración de los días entre invierno y verano",
+    "Posible papel de los océanos y del clima"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Solo elDiario.es cubre la noticia.",
+   "o": [
+    "eldiario"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/tierra-lleva-500-anos-girar-forma-irregular-diferencias-duracion-dias-invierno-verano-aumentando-pm_1_13745450.html"
+   },
+   "ts": 1797750061
+  },
+  {
+   "id": "h47c021fc99",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Israel: protestas con decenas de policías heridos contra el nuevo Gobierno",
+   "l": "Al menos 43 agentes resultaron heridos en las protestas contra el nuevo Gobierno de Israel, según elDiario.es. El nuevo ministro de Seguridad Pública responsabilizó a Netanyahu de incitar a sus seguidores contra la Policía.",
+   "x": "El Confidencial informa de que cientos de manifestantes acorralaron durante casi cuatro horas en su domicilio de Bnei Dekalim al presidente de la Knéset, Matan Kahane. Según El Confidencial, los manifestantes advierten de que no permitirán que Netanyahu arrastre al país a una guerra civil. Ambos medios coinciden en el clima de tensión en las calles israelíes.",
+   "e": [
+    "Al menos 43 agentes heridos",
+    "Ministro de Seguridad Pública culpa a Netanyahu",
+    "Asedio de casi cuatro horas al presidente de la Knéset"
+   ],
+   "izq": "elDiario.es se centra en la violencia de las protestas y en la acusación del ministro contra Netanyahu.",
+   "der": "El Confidencial se centra en el asedio a Matan Kahane y en el temor a una guerra civil.",
+   "co": "Ambos recogen protestas contra el Gobierno israelí con presión sobre sus responsables.",
+   "o": [
+    "eldiario",
+    "elconfidencial"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
+    "eldiario": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html"
+   },
+   "ts": 1797758030
   },
   {
    "id": "h00e0c38c3b",
    "c": "Sociedad",
    "min": 1,
-   "t": "Seis personas heridas por disparos en un bar del distrito de Latina, en Madrid",
-   "l": "Cinco o seis personas han resultado heridas en un bar de la calle Carpesa, en Latina, tras una agresión con arma de fuego. Uno de los heridos, un joven, presenta una herida de bala en la cara y está grave.",
-   "x": "La agresión se registró poco antes de las 23.00 del sábado, según los servicios de Emergencias Madrid. Los medios describen que dos hombres entraron en el local y dispararon contra los clientes antes de huir. Dos heridos requirieron traslado hospitalario. La Policía Nacional investiga lo sucedido y busca a los responsables. El número de heridos varía según el medio, entre cinco y seis.",
+   "t": "Cinco heridos, uno grave, en un bar del distrito de Latina en Madrid",
+   "l": "Cinco personas, entre ellas tres hombres y dos mujeres, han resultado heridas en un bar de la calle Carpesa, en el distrito madrileño de Latina, poco antes de las 23.00 del sábado. Una de ellas está grave por presunta arma de fuego.",
+   "x": "elDiario.es recoge que dos hombres entraron en el local y dispararon contra los clientes antes de huir. El País señala que el herido más grave es un joven con una herida de bala en la cara. La Policía Nacional se ha hecho cargo de la investigación para localizar a los responsables, según La Vanguardia. Los servicios de Emergencias atendieron a varias víctimas y dos requirieron traslado hospitalario, según El Confidencial.",
    "e": [
-    "Entre cinco y seis heridos, uno de ellos grave",
-    "La agresión ocurrió en un bar de la calle Carpesa, en Latina",
+    "Cinco heridos por arma de fuego",
+    "Uno de ellos grave, con herida en la cara",
     "La Policía Nacional investiga el suceso"
    ],
-   "izq": "",
+   "izq": "elDiario.es y El País describen la huida de los agresores y el herido grave.",
    "der": "",
-   "co": "Coinciden en que hubo varios heridos por arma de fuego en un bar del distrito de Latina y que la Policía investiga.",
+   "co": "Todos cuentan cinco heridos en un bar de Latina, uno de ellos grave por disparo.",
    "o": [
     "eldiario",
     "elpais",
@@ -110,288 +375,45 @@
    "ts": 1797766303
   },
   {
-   "id": "h161cba2023",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Muere una mujer de 82 años en un incendio en una vivienda de Pamplona",
-   "l": "Una mujer de 82 años ha muerto en un incendio que se declaró de madrugada en una vivienda de Pamplona. Diez personas fueron trasladadas al hospital, una de ellas, un hombre de 56 años, con pronóstico grave.",
-   "x": "El fuego se declaró de madrugada en una habitación de un primer piso de la calle Monasterio de Fitero. Los bomberos rescataron a varios residentes del edificio, y siete personas fueron atendidas en Urgencias por intoxicación por humo, según la información de algunos medios. El herido grave permanece en la UCI con quemaduras. Los medios coinciden en la muerte de la mujer y en el número de heridos, aunque varía la cifra de atendidos.",
-   "e": [
-    "Una mujer de 82 años fallecida",
-    "Diez personas trasladadas al Hospital Universitario de Navarra",
-    "Un hombre de 56 años en la UCI con pronóstico grave"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coinciden en la muerte de una mujer de 82 años y en el herido grave en el incendio de un piso en Pamplona.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "elconfidencial",
-    "elmundo",
-    "libertaddigital"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
-    "eldiario": "https://www.eldiario.es/navarra/fallece-mujer-82-anos-incendio-vivienda-pamplona_1_13749328.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27cb40fc6c832f3e8b457b.html",
-    "20minutos": "https://www.20minutos.es/navarra/muere-una-mujer-82-anos-otras-diez-personas-resultan-heridas-incendio-un-piso-pamplona_7075843_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-20/muere-una-mujer-de-82-anos-en-un-incendio-de-madrugada-en-pamplona-y-un-hombre-de-56-sigue-grave-en-la-uci-7507872/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797772837
-  },
-  {
-   "id": "h16b1f3288f",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Ucrania vuelve a atacar el puente de Crimea con más de 200 drones y misiles",
-   "l": "Ucrania ha atacado de nuevo el puente de Crimea con más de 200 drones y misiles, según informó una autoridad rusa. El ataque ha obligado a suspender por segunda vez en menos de una semana el tránsito ferroviario.",
-   "x": "El Kremlin asegura que Rusia no transporta cargamentos militares por esa vía, algo que Kyiv niega, y que intenta aislar la península por tierra, mar y aire desde hace meses. Las autoridades locales denuncian una nueva ofensiva y la suspensión de los trenes que cruzan la infraestructura. Es el segundo ataque de esta semana contra el puente.",
-   "e": [
-    "Más de 200 drones y misiles según las autoridades rusas",
-    "Suspensión del tránsito ferroviario por segunda vez en una semana",
-    "Kyiv intenta aislar Crimea por tierra, mar y aire"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coinciden en que Ucrania atacó el puente de Crimea con más de 200 drones y misiles y que el tren quedó suspendido.",
-   "o": [
-    "lavanguardia",
-    "elconfidencial",
-    "elmundo",
-    "abc"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/europa/2026-12-20/ataque-puente-crimea-drones-misiles-1tps_4488581/",
-    "abc": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
-   },
-   "ts": 1797752087
-  },
-  {
-   "id": "h56ab18b2ca",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Cuba rechaza que EEUU tenga fundamento militar para una invasión de la isla",
-   "l": "El presidente cubano, Miguel Díaz-Canel, ha afirmado que EEUU no tiene fundamento militar o de seguridad para una invasión: No somos una amenaza para nadie. Lo dice en medio de informes de prensa sobre posibles operaciones militares.",
-   "x": "Las declaraciones responden a amenazas desde la Casa Blanca, donde Trump insiste en que algo muy dramático ocurrirá antes de dos años. Díaz-Canel denuncia una campaña mediática estadounidense y condiciona cualquier acercamiento al respeto de la soberanía nacional. Según El Mundo, EEUU combina la guerra psicológica con la oferta de exilio a jerarcas del régimen. Los medios recogen también el deterioro económico de la isla.",
-   "e": [
-    "Díaz-Canel rechaza cualquier fundamento militar o de seguridad",
-    "Trump asegura que algo muy dramático ocurrirá antes de dos años",
-    "Cuba condiciona cualquier acercamiento al respeto de su soberanía"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coinciden en que Cuba responde a las amenazas de EEUU de una posible intervención militar y rechaza justificarla.",
-   "o": [
-    "eldiario",
-    "elconfidencial",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b23f8fbfc6c830a7d8b458d.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/cuba-eeuu-tension-intervencion-1tps_4488590/",
-    "eldiario": "https://www.eldiario.es/internacional/cuba-defiende-eeuu-no-fundamento-militar-seguridad-invasion-no-amenaza-nadie_1_13749416.html"
-   },
-   "ts": 1797766249
-  },
-  {
-   "id": "h47c021fc99",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Protestas violentas en Israel contra el nuevo Gobierno, con decenas de policías heridos",
-   "l": "Las protestas contra el nuevo Gobierno de Israel han dejado al menos 43 policías heridos. El ministro de Seguridad Pública responsabiliza a Netanyahu de incitar a sus seguidores.",
-   "x": "Cientos de manifestantes acorralaron durante casi cuatro horas en su domicilio de Bnei Dekalim, en el sur del país, al presidente de la Knéset, Matan Kahane. Los manifestantes afirman que no permitirán que Netanyahu arrastre al país a una guerra civil. El ministro de Seguridad Pública denuncia que se ha puesto en peligro la vida de los agentes.",
-   "e": [
-    "Al menos 43 policías heridos",
-    "Netanyahu acusado de incitar a sus seguidores",
-    "Presidente de la Knéset acorralado durante casi cuatro horas"
-   ],
-   "izq": "elDiario.es destaca la violencia en las protestas y la responsabilidad que atribuye a Netanyahu.",
-   "der": "El Confidencial subraya el cerco al presidente de la Knéset y la advertencia sobre una guerra civil.",
-   "co": "Coinciden en las protestas violentas contra el Gobierno israelí y en el papel de Netanyahu en la movilización.",
-   "o": [
-    "eldiario",
-    "elconfidencial"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
-    "eldiario": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html"
-   },
-   "ts": 1797758030
-  },
-  {
-   "id": "h1c31c427e2",
+   "id": "h11c432ac76",
    "c": "Política",
    "min": 2,
-   "t": "El PP y Vox ultiman el reparto de poder en las Cortes y negocian el Gobierno",
-   "l": "El PP y Vox preparan su primer reparto de poder con el control de las mesas del Congreso y el Senado. Los populares dan por hecho que cerrarán el acuerdo antes del miércoles.",
-   "x": "Mientras se cierran las mesas, las negociaciones sobre el programa y la composición del Gobierno siguen en secreto. El Mundo describe las conversaciones como más accidentadas de lo previsto, tras episodios como el caso Kitchen y el caso Buxadé. El PP insiste en que ningún obstáculo va a desestabilizar la negociación. El AS sitúa el debate en el traspaso de poderes y en los posibles ministros de Feijóo.",
+   "t": "La remigración y la prioridad nacional de Vox abren debate en la negociación con el PP",
+   "l": "La propuesta de Vox de remigración y prioridad nacional abre un debate sobre su encaje en la Constitución y en el derecho europeo. Rego acusa a Feijóo de blanquear el concepto, según Europa Press.",
+   "x": "El Mundo recoge que la Constitución y las leyes europeas frenan estas propuestas porque discriminan entre españoles y extranjeros. Europa Press informa de que Rego califica la remigración de concepto obsceno, racista y fascista y advierte de que la prioridad nacional esconde una hoja de ruta autoritaria. El debate llega en plena negociación entre PP y Vox para un pacto de Gobierno.",
    "e": [
-    "Acuerdo previsto antes del miércoles para las mesas del Congreso y el Senado",
-    "Negociaciones secretas sobre programa y Gobierno",
-    "El PP descarta que obstáculos desestabilicen el pacto"
+    "Propuestas de remigración y prioridad nacional de Vox",
+    "Rego pide rigor al PP sobre el retorno de menores",
+    "Negociación PP-Vox en curso"
    ],
-   "izq": "El País insiste en que las negociaciones sobre el programa y el Gobierno siguen en secreto.",
-   "der": "El Mundo destaca que las conversaciones están resultando más accidentadas de lo previsto.",
-   "co": "Coinciden en que PP y Vox negocian el reparto de poder en las Cortes y la formación del nuevo Gobierno.",
+   "izq": "",
+   "der": "El Mundo subraya que la Constitución y el derecho europeo limitan algunos planes de Vox en materia de extranjeros.",
+   "co": "Ambos sitúan la remigración en el centro del debate político sobre Vox.",
    "o": [
-    "elpais",
     "elmundo",
-    "as"
+    "europapress"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/19/6b26cd45fdddff29138b456e.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
-    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-d/"
+    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+    "europapress": "https://www.europapress.es/epsocial/migracion/noticia-rego-tacha-remigracion-concepto-obsceno-racista-fascista-acusa-feijoo-blanquearlo-20261220123258.html"
    },
-   "ts": 1797774835
-  },
-  {
-   "id": "h0eb09cf575",
-   "c": "Política",
-   "min": 1,
-   "t": "Otegi denuncia una operación de Estado para devolver al PSOE al régimen del 78",
-   "l": "El líder de EH Bildu, Arnaldo Otegi, asegura que hay una operación de Estado para devolver al PSOE al régimen del 78. Hace un balance muy positivo de la etapa de Sánchez en política penitenciaria.",
-   "x": "Otegi sostiene que la ventana de oportunidad se ha cerrado con la salida de Sánchez del Gobierno. Según El Español, considera que la operación busca acabar con cualquier experiencia plurinacional. Libertad Digital señala que cree que el próximo congreso socialista decidirá si el PSOE se enfrenta a PP y Vox o vuelve al régimen. Las declaraciones llegan tras el 29-N y la dimisión de Sánchez como líder del PSOE.",
-   "e": [
-    "Otegi habla de una operación de Estado contra el PSOE",
-    "Hace un balance muy positivo de la era Sánchez",
-    "Sostiene que la ventana de oportunidad se ha cerrado"
-   ],
-   "izq": "",
-   "der": "El Español, The Objective y Libertad Digital recogen las declaraciones de Otegi con tono crítico y destacan la operación de Estado que denuncia.",
-   "co": "Coinciden en que Otegi denuncia una operación de Estado para devolver al PSOE al régimen del 78.",
-   "o": [
-    "elespanol",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/otegi-denuncia-operacion-psoe-regimen/",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-20/otegi-lider-de-eh-bildu-hay-una-operacion-de-estado-para-devolver-al-psoe-al-regimen-del-78-7507839/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261220/otegi-hacemos-balance-positivo-sanchez-no-puede-negar-enorme-avance-politica-penitenciaria/1003744501435_0.html"
-   },
-   "ts": 1797773261
-  },
-  {
-   "id": "h384d55e6f2",
-   "c": "Política",
-   "min": 2,
-   "t": "Dolset y Antonio Hernando, en el centro de la investigación sobre la trama de Leire",
-   "l": "Los mensajes y anotaciones del empresario Pérez Dolset reconstruyen una campaña impulsada desde Moncloa y Ferraz. La UCO ha remitido al juez Pedraz nuevos documentos sobre su contenido.",
-   "x": "Según El Español, Dolset relata que pidió la presencia de Sánchez en una cita clave y que asistió Antonio Hernando, director adjunto del Gabinete de Presidencia. La Guardia Civil ha enviado al juez Pedraz un oficio con el contenido completo de dos anotaciones del empresario, imputado en el caso Leire. El Español vincula a Hernando con una red de nombres del caso. Ninguna de estas informaciones ha sido confirmada judicialmente.",
-   "e": [
-    "Dolset es imputado en el caso Leire",
-    "La UCO remite al juez Pedraz un nuevo oficio",
-    "Antonio Hernando aparece en la versión de Dolset"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coinciden en que las anotaciones de Pérez Dolset y su relato sobre la campaña del caso Leire están en manos de la UCO y del juez.",
-   "o": [
-    "20minutos",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/20261220/dias-cloaca-prorrogo-sanchismo-perez-dolset-convierte-antonio-hernando-eslabon-clave/1003744500623_0.html",
-    "20minutos": "https://www.20minutos.es/nacional/destruir-procedimiento-hermano-las-anotaciones-empresario-perez-dolset-poder-uco_7075824_0.html"
-   },
-   "ts": 1797765540
-  },
-  {
-   "id": "h2c3d75a38c",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Los premios Forqué 2026 reúnen críticas del cine español sobre un posible Gobierno con Vox",
-   "l": "En la gala de los Premios Forqué, el cine español ha alertado de un posible Gobierno del PP con Vox. Sorogoyen ha dicho que se llevarían un gran disgusto si Cultura recae en Vox.",
-   "x": "La bola negra, de Javier Calvo y Javier Ambrossi, se llevó el premio de los productores, mientras que Bardem y Victoria Luengo fueron coronados por El ser querido. La serie El castillo y Raúl Arévalo triunfaron entre las series. Victoria Luengo reivindicó que el cine español se ha convertido en identidad de país. Varios medios recogen también el debate político de la gala.",
-   "e": [
-    "La bola negra gana el premio de los productores",
-    "Bardem y Victoria Luengo, premiados por El ser querido",
-    "El castillo, mejor serie de ficción"
-   ],
-   "izq": "elDiario.es enfatiza la alerta del cine español ante un posible Gobierno con Vox.",
-   "der": "El Mundo se centra en el triunfo de La bola negra en los premios.",
-   "co": "Coinciden en los premios a La bola negra, El ser querido y El castillo en la gala de los Forqué.",
-   "o": [
-    "eldiario",
-    "elmundo",
-    "libertaddigital"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
-    "eldiario": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html",
-    "libertaddigital": "https://www.libertaddigital.com/chic/corazon/2026-12-20/de-mar-saura-juana-acosta-o-ariadne-artiles-la-espectacular-alfombra-roja-de-los-premios-forque-7507797/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797759981
-  },
-  {
-   "id": "hb1882b786a",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "La ola de ciberataques golpea a Red.es y a varias administraciones públicas",
-   "l": "Red.es asegura que ha logrado contener una intrusión informática y descarta el robo de datos personales en plena oleada de ciberataques. La Guardia Civil indica que el 31% de los ataques van contra administraciones públicas.",
-   "x": "El organismo controlado por Óscar López, que impulsa el uso seguro de internet, sufrió la intrusión en plena oleada de ciberataques. Según El Español, bancos, hospitales y aerolíneas empiezan a ser atacados también. La comandante de la Guardia Civil Rosalía Machín, en el canal 24 horas, asegura que no están acostumbrados a que se ataquen infraestructuras públicas. Los medios no detallan el origen de los ataques.",
-   "e": [
-    "Red.es contiene la intrusión y descarta robo de datos personales",
-    "El 31% de los ciberataques van contra administraciones públicas",
-    "Bancos, hospitales y aerolíneas también son objetivo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coinciden en que la ciberseguridad y los ataques a organismos públicos están en el centro de la actualidad.",
-   "o": [
-    "20minutos",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
-    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/rosalia-machin-responsable-guardia-civil-ciberseguridad-un-31-los-ciberataques-son-administraciones-publicas_7075842_0.html"
-   },
-   "ts": 1797773695
-  },
-  {
-   "id": "h10900039f9",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Barça de Flick encadena 12 victorias seguidas y tres partidos con la portería a cero",
-   "l": "El Barça ha ganado 3-0 a la Real Sociedad pese a la expulsión de Gerard Martín. Con esta victoria el equipo de Flick suma 12 triunfos consecutivos.",
-   "x": "El partido se jugó en el Camp Nou y el Barça tuvo que defender con diez durante gran parte del encuentro tras la expulsión de Gerard Martín. Joan García salió lesionado tras una fractura nasal. Flick valoró que defender así con diez contra once ha sido increíble. El equipo azulgrana acumula tres partidos seguidos con la portería a cero.",
-   "e": [
-    "Victoria por 3-0 ante la Real Sociedad",
-    "Doce victorias consecutivas",
-    "Expulsión de Gerard Martín y lesión de Joan García"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coinciden en la victoria del Barça ante la Real Sociedad y en la expulsión de Gerard Martín.",
-   "o": [
-    "elpais",
-    "as"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/primera/tiene-el-barca-encarrilada-ya-laliga-f202612-n/",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-20/un-barca-de-flick-de-record-con-12-victorias-consecutivas-y-tres-partidos-seguidos-con-la-porteria-a-cero-para-acabar-2026.html"
-   },
-   "ts": 1797760586
+   "ts": 1797766378
   },
   {
    "id": "hab08ccb002",
    "c": "Deportes",
    "min": 1,
-   "t": "Scariolo ficha por el Hapoel Tel Aviv hasta 2030 tras su salida del Real Madrid",
-   "l": "El técnico italiano Sergio Scariolo firma con el Hapoel Tel Aviv hasta 2030. Llega al equipo israelí tras su salida el pasado verano del Real Madrid.",
-   "x": "El club israelí hizo oficial el fichaje del técnico italiano, que vuelve así a la élite europea de baloncesto. Scariolo dejó el Real Madrid el pasado verano. Ambos medios recogen la noticia del fichaje sin más detalles sobre el contrato.",
+   "t": "Scariolo firma con el Hapoel Tel Aviv hasta 2030",
+   "l": "El técnico italiano Sergio Scariolo ficha por el Hapoel Tel Aviv hasta 2030, tras su salida del Real Madrid el pasado verano. Vuelve así a la élite europea.",
+   "x": "El País informa de la firma del técnico italiano con el equipo israelí y recuerda su salida del Real Madrid el pasado verano. MARCA lo recoge como el regreso de Scariolo a los banquillos tras esa salida y confirma el contrato hasta 2030.",
    "e": [
-    "Firma hasta 2030",
-    "Llega desde el Real Madrid, que dejó el pasado verano",
-    "Regresa a la élite europea"
+    "Contrato hasta 2030",
+    "Salida del Real Madrid el pasado verano",
+    "Regreso a la élite europea"
    ],
-   "izq": "",
+   "izq": "El País destaca el regreso del técnico a la élite europea.",
    "der": "",
-   "co": "Coinciden en que Scariolo ficha por el Hapoel Tel Aviv hasta 2030.",
+   "co": "Ambos informan de la firma de Scariolo con el Hapoel Tel Aviv hasta 2030.",
    "o": [
     "elpais",
     "marca"
@@ -403,20 +425,47 @@
    "ts": 1797764700
   },
   {
-   "id": "h5e052b468b",
+   "id": "h1dcb23ad49",
    "c": "Deportes",
    "min": 1,
-   "t": "Joan García sufre una fractura nasal y espera llegar al partido ante el Espanyol",
-   "l": "El portero del Barça se rompió la nariz ante la Real Sociedad. Según Marca, todos esperan que esté recuperado para el partido del día 2 ante el Espanyol.",
-   "x": "La fractura se produjo en el partido ante la Real Sociedad, en el Camp Nou. La Vanguardia recoge que, pese a la lesión, no está descartado para el derbi ante el Espanyol y que lleva una máscara. Los precedentes de otros porteros alimentan su ilusión por volver.",
+   "t": "Arbeloa ironiza sobre los árbitros tras otra derrota del Fulham",
+   "l": "El entrenador del Fulham, Álvaro Arbeloa, ironizó sobre los árbitros tras la derrota ante el Leeds, en la que su equipo encadena ocho partidos sin ganar. Dijo que son perfectos y que no cometen errores.",
+   "x": "20minutos recoge la derrota del sábado ante los Leeds. MARCA señala que la expulsión de Robinson provocó el malestar del técnico. AS destaca que Arbeloa estaba muy contento con los árbitros pese a la nueva derrota de su equipo.",
    "e": [
-    "Fractura nasal ante la Real Sociedad",
-    "Duda para el partido ante el Espanyol",
-    "Podría jugar con máscara"
+    "Derrota ante el Leeds",
+    "Ocho partidos sin ganar",
+    "Expulsión de Robinson"
    ],
    "izq": "",
    "der": "",
-   "co": "Coinciden en la fractura nasal de Joan García y en que podría estar disponible para el derbi ante el Espanyol.",
+   "co": "Los tres medios citan la ironía de Arbeloa sobre los árbitros.",
+   "o": [
+    "20minutos",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "as": "https://as.com/futbol/internacional/arbeloa-estalla-arbitros-perfectos-y-sin-errores-los-mejores-f202612-n/",
+    "marca": "https://www.marca.com/futbol/premier-league/2026/12/20/arbeloa-sobre-arbitros-bache-negro-son-perfectos-cometen-errores-son-mejores.html",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/alvaro-arbeloa-ironiza-sobre-los-arbitros-tras-una-nueva-derrota-son-perfectos-no-cometen-errores-son-los-mejores_7075848_0.html"
+   },
+   "ts": 1797773865
+  },
+  {
+   "id": "h5e052b468b",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Joan García, con una fractura nasal, podría estar ante el Espanyol",
+   "l": "El portero del Barça se rompió la nariz ante la Real Sociedad, pero no está descartado para el partido ante el Espanyol. MARCA cuenta que todos esperan que esté recuperado el día 2.",
+   "x": "La Vanguardia explica que el portero se rompió la nariz ante la Real Sociedad y recuerda los precedentes que alimentan su ilusión por volver con una máscara. MARCA señala que la fractura no le impide, en principio, estar disponible salvo sorpresa.",
+   "e": [
+    "Fractura nasal ante la Real Sociedad",
+    "Posible vuelta ante el Espanyol",
+    "Uso de máscara"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos sitúan al portero cerca de volver ante el Espanyol.",
    "o": [
     "lavanguardia",
     "marca"
