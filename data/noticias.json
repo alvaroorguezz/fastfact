@@ -1,23 +1,49 @@
 {
- "actualizado": "2026-12-20T05:44:57+00:00",
+ "actualizado": "2026-12-20T06:14:08+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
+  {
+   "id": "h345dd4e505",
+   "c": "Política",
+   "min": 2,
+   "t": "PP y Vox ultiman el reparto de poder en las Cortes y negocian el programa del Gobierno",
+   "l": "El PP da por hecho que cerrará antes del miércoles el acuerdo para las mesas del Congreso y el Senado. Las negociaciones sobre el programa y la composición del Gobierno siguen abiertas en secreto.",
+   "x": "Tras las elecciones generales del 29N, PP y Vox negocian el reparto de poder en las Cortes, con la presidencia de las mesas como primer paso. Según El País, los populares esperan cerrar el acuerdo antes del miércoles. La Vanguardia recoge la presión sobre la negociación, mientras AS sigue en directo los traspasos de poderes y los posibles ministros de Feijóo. Las conversaciones sobre el programa y el Gobierno se mantienen en secreto.",
+   "e": [
+    "Acuerdo previsto antes del miércoles para las mesas del Congreso y el Senado",
+    "Negociaciones abiertas sobre programa y composición del Gobierno",
+    "Surge tras las elecciones generales del 29N"
+   ],
+   "izq": "El País destaca que las negociaciones sobre el programa y el Gobierno siguen en secreto.",
+   "der": "",
+   "co": "Todos coinciden en que PP y Vox negocian el reparto de poder en las Cortes y el futuro Gobierno.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "as"
+   ],
+   "links": {
+    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-n/",
+    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html"
+   },
+   "ts": 1797742800
+  },
   {
    "id": "h133e5417d5",
    "c": "Política",
    "min": 2,
-   "t": "El Gobierno prepara el indulto al ex fiscal general García Ortiz",
-   "l": "El Gobierno tiene preparados los argumentos jurídicos para aplicar el indulto al ex fiscal general del Estado, Álvaro García Ortiz, a la espera de la decisión de Sánchez. El debate se centra también en un informe de 2023 sobre indultos en funciones.",
-   "x": "El País recoge que el Gobierno ve necesario conceder la medida y que el Consejo de Ministros del lunes prorrogará medidas sociales. infoLibre sostiene que el Gobierno en funciones no tiene otra salida que conceder el indulto. El País señala que los efectos prácticos son escasos y que la medida solo agilizaría la cancelación de antecedentes penales. El Español recoge que Moncloa atribuye a una interpretación errónea de la ley en la etapa de Pilar Llop el informe de 2023 que decía que solo se habían resuelto denegaciones por estar en funciones, y subraya que el PP también ve legal dar medidas de gracia tras las elecciones.",
+   "t": "El Gobierno prepara el indulto al exfiscal general García Ortiz a la espera de Sánchez",
+   "l": "El Gobierno tiene preparados los argumentos jurídicos para indultar a García Ortiz, a la espera de la decisión de Sánchez. Medios de izquierda defienden la medida, mientras El Español recuerda un informe de 2023 sobre indultos en funciones.",
+   "x": "El Gobierno en funciones estudia conceder el indulto al exfiscal general del Estado Álvaro García Ortiz. El País informa de que el Ejecutivo tiene listos los argumentos jurídicos y que el Consejo de Ministros del lunes prorrogará medidas sociales. infoLibre sostiene que el Gobierno en funciones no tiene otra opción que conceder el indulto. El Español recoge que un informe de 2023 al Congreso decía que solo se habían resuelto denegaciones de indulto por estar en funciones, y que Moncloa lo atribuye a una interpretación errónea de la ley.",
    "e": [
-    "La decisión final depende de Pedro Sánchez",
+    "El Gobierno en funciones estudia el indulto a García Ortiz",
     "El Consejo de Ministros del lunes prorrogará medidas sociales",
-    "El efecto principal sería agilizar la cancelación de antecedentes penales",
-    "Moncloa habla de una interpretación errónea de la ley en la etapa de Pilar Llop"
+    "Un informe de 2023 sobre indultos en funciones es citado por El Español"
    ],
-   "izq": "infoLibre y El País destacan que el Gobierno tiene los argumentos jurídicos listos para conceder el indulto.",
-   "der": "El Español destaca el informe de 2023 que decía que solo se habían resuelto denegaciones de indulto por estar en funciones.",
-   "co": "Todos coinciden en que el Gobierno en funciones estudia conceder el indulto a García Ortiz y que la decisión depende de Sánchez.",
+   "izq": "infoLibre y El País defienden que el Gobierno no tiene otra opción que conceder el indulto.",
+   "der": "El Español pone el foco en el informe de 2023 que hablaba de denegaciones de indulto en funciones.",
+   "co": "Todos informan de que el Gobierno estudia conceder el indulto a García Ortiz.",
    "o": [
     "infolibre",
     "elpais",
@@ -31,253 +57,47 @@
    "ts": 1797741001
   },
   {
-   "id": "h47c021fc99",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Protestas pro Netanyahu contra el Gobierno de Eisenkot acaban con agentes heridos",
-   "l": "Miles de personas convocadas por Netanyahu protestaron en Israel contra el nuevo Gobierno de Eisenkot y provocaron altercados. Las cifras de agentes heridos varían según el medio: seis en 20minutos y El Confidencial, 29 en El Mundo.",
-   "x": "Según El Confidencial, manifestantes acorralaron durante horas al presidente de la Knéset en su casa, y el ministro de Seguridad Pública acusó a Netanyahu de querer arrastrar a Israel a una guerra civil. Netanyahu aseguró que la existencia de Israel está en peligro por el nuevo Ejecutivo y prometió luchar en las calles hasta derribar a Eisenkot. El Mundo informa de más de 20 detenidos. La Vanguardia recoge la carga policial contra una multitud en Tel Aviv.",
-   "e": [
-    "Al menos seis policías heridos según 20minutos y El Confidencial",
-    "29 agentes heridos y más de 20 detenidos según El Mundo",
-    "Netanyahu asegura que la existencia de Israel está en peligro",
-    "Carga policial en Tel Aviv según La Vanguardia"
-   ],
-   "izq": "",
-   "der": "El Confidencial, El Español y El Mundo destacan la movilización alentada por Netanyahu y su promesa de luchar en las calles.",
-   "co": "Todos coinciden en que las manifestaciones contra el nuevo Gobierno de Eisenkot acabaron con agentes heridos.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "elconfidencial",
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/20261219/cientos-manifestantes-afines-netanyahu-acorralan-horas-presidente-parlamento-israeli/1003744501287_0.html",
-    "20minutos": "https://www.20minutos.es/internacional/miles-personas-acuden-llamada-netanyahu-causan-disturbios-protestas-contra-eisenkot-israel-esta-peligro_7075775_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html"
-   },
-   "ts": 1797723361
-  },
-  {
-   "id": "h051d0ad282",
-   "c": "Mundo online",
-   "min": 2,
-   "t": "Una oleada de ciberataques expone datos de la Agencia Tributaria, Renfe y Redsys",
-   "l": "Una oleada de ciberataques ha afectado a organismos y empresas como Redsys, Renfe, la Agencia Tributaria o LaLiga. Expertos advierten de que los datos robados pueden alimentar estafas y suplantaciones.",
-   "x": "La Vanguardia informa de que los hackers han conseguido robar datos de la Agencia Tributaria. El Español recoge que Red.es asegura haber contenido una intrusión y descarta el robo de datos personales, y que GLS denuncia un ciberataque en plena campaña de Navidad. infoLibre apunta que entre abril y mayo sufrieron brechas Basic-Fit, Booking, Inditex, Iberdrola o Naturgy, y en noviembre y diciembre Quirónsalud, Sanitas, SEUR, Aena o Renfe. elDiario.es critica la opacidad y los eufemismos con que se maquillan los ataques. El País advierte de que la información sustraída abre la puerta a futuros fraudes.",
-   "e": [
-    "Afectados según los textos: Redsys, Renfe, Agencia Tributaria y LaLiga",
-    "Red.es asegura que contuvo la intrusión y descarta robo de datos personales",
-    "infoLibre cita brechas en Inditex, Iberdrola, Naturgy, Aena y Renfe",
-    "Redsys sufrió una caída en las últimas dos semanas"
-   ],
-   "izq": "infoLibre y elDiario.es se centran en el papel de la inteligencia artificial y en la falta de transparencia.",
-   "der": "El Español pone el foco en Red.es, entidad controlada por Óscar López, y en su negativa a reconocer el robo de datos.",
-   "co": "Todos coinciden en que hay una oleada de ciberataques que pone en riesgo datos personales.",
-   "o": [
-    "infolibre",
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elespanol"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/economia-y-sociedad/segura-caja-fuerte-digital-contribuye-ia-robo-datos-crear-estafas-personalizadas_1_2242969.html",
-    "eldiario": "https://www.eldiario.es/opinion/plaga_131_13748806.html",
-    "lavanguardia": "https://www.lavanguardia.com/opinion/20261220/11712826/ladron-esta-ordenador.html",
-    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
-    "elpais": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html"
-   },
-   "ts": 1797741001
-  },
-  {
-   "id": "h2a4628e89b",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La borrasca Diane mantiene avisos en 16 comunidades y olas de hasta 12 metros",
-   "l": "La borrasca Diane se aleja, pero sigue bajo aviso a 16 comunidades y Melilla. El aviso rojo afecta a País Vasco, Asturias, Cantabria y Galicia, donde se esperan olas que podrían alcanzar los 12 metros.",
-   "x": "Según La Razón, la AEMET prevé lluvias fuertes, nevadas por encima de los 1.000 metros y rachas muy fuertes de viento en el Cantábrico oriental y el Pirineo occidental. Libertad Digital señala que los embates marítimos y las ráfagas violentas paralizan la actividad en puertos de cuatro comunidades. El País recoge que el aviso rojo se suma a los de Asturias, Cantabria y Galicia.",
-   "e": [
-    "Aviso rojo en País Vasco, Asturias, Cantabria y Galicia",
-    "Olas que podrían alcanzar los 12 metros",
-    "16 comunidades y Melilla siguen bajo aviso",
-    "Nevadas por encima de los 1.000 metros según la AEMET"
-   ],
-   "izq": "El País destaca que la borrasca se aleja, pero mantiene avisos en 16 comunidades.",
-   "der": "Libertad Digital y La Razón se centran en los avisos rojos costeros, las ráfagas de viento y las nevadas.",
-   "co": "Todos coinciden en que la borrasca Diane mantiene avisos por fenómenos costeros, viento y lluvias.",
-   "o": [
-    "elpais",
-    "larazon",
-    "libertaddigital"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/el-tiempo/2026-12-20/la-borrasca-diane-se-aleja-pero-aun-mantiene-bajo-aviso-a-16-comunidades-y-melilla.html",
-    "larazon": "https://www.larazon.es/el-tiempo/continua-aviso-especial-aemet-borrasca-diane-domingo-20-diciembre-lluvias-fuertes-nevadas-importantes-rachas-fuertes-viento-temporal-costero-b50m_202612206b2760e1187d0d4959bbd52e.html",
-    "libertaddigital": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-20/la-borrasca-diane-mantiene-el-temporal-en-el-norte-con-avisos-rojos-por-fenomenos-costeros-en-cuatro-comunidades-7507226/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797742829
-  },
-  {
    "id": "h514c31fe66",
    "c": "Política",
    "min": 2,
-   "t": "La Audiencia Nacional condena a Fernández Díaz y Martínez por el sabotaje del caso Gürtel",
-   "l": "La Audiencia Nacional condenó el 15 de diciembre al exministro del Interior Jorge Fernández Díaz y a su secretario de Estado de Seguridad, Francisco Martínez, a doce años y tres meses de prisión cada uno. El País vincula la sentencia al sabotaje del caso Gürtel.",
-   "x": "infoLibre recuerda la condena y la relaciona con la impunidad en la trama de Kitchen. El País sitúa el sabotaje de Gürtel como una pieza de las maniobras urdidas en el ministerio durante la etapa de Fernández Díaz como hombre de confianza de Rajoy. Libertad Digital recoge que la Audiencia Nacional acredita que el exministro conocía la crucial misión y no hizo nada para evitarla, citando los pagos al Sr. Ríos.",
+   "t": "Avanza la causa del caso Kitchen tras la condena de Fernández Díaz en la Audiencia Nacional",
+   "l": "La Audiencia Nacional condenó el 15 de diciembre al exministro Jorge Fernández Díaz y a Francisco Martínez a doce años y tres meses de prisión. Medios de izquierda vinculan la condena con el caso Kitchen.",
+   "x": "La Audiencia Nacional condenó al exministro del Interior Jorge Fernández Díaz y a su secretario de Estado de Seguridad, Francisco Martínez, por el sabotaje del caso Gürtel, según infoLibre. El País sitúa esta sentencia dentro de las maniobras atribuidas al ministerio durante la etapa de Fernández Díaz como hombre de confianza de Rajoy. La Vanguardia compara el trato dado al caso Kitchen con el del caso Leire.",
    "e": [
-    "Condena de 12 años y 3 meses de prisión para cada uno",
-    "Sentencia del 15 de diciembre",
-    "Fernández Díaz fue ministro del Interior con Rajoy",
-    "La Audiencia acredita que conocía la misión sobre los pagos al Sr. Ríos"
+    "Condena de doce años y tres meses para Fernández Díaz y Francisco Martínez",
+    "Sentencia dictada el 15 de diciembre",
+    "Relacionada con el sabotaje del caso Gürtel"
    ],
-   "izq": "infoLibre y El País destacan la impunidad y las maniobras en el Ministerio del Interior durante la etapa de Fernández Díaz.",
-   "der": "Libertad Digital subraya que la Audiencia acredita el conocimiento del exministro y su falta de actuación.",
-   "co": "Todos recogen la condena de Fernández Díaz y su papel en las maniobras del Ministerio del Interior.",
+   "izq": "infoLibre y El País subrayan la impunidad y las maniobras del ministerio en la etapa de Fernández Díaz.",
+   "der": "",
+   "co": "Todos coinciden en que la Audiencia Nacional ha condenado a Fernández Díaz y Francisco Martínez.",
    "o": [
     "infolibre",
     "elpais",
-    "libertaddigital"
+    "lavanguardia"
    ],
    "links": {
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/la-an-acredita-el-papel-de-fernandez-diaz-en-kitchen-conocia-la-crucial-mision-y-no-hizo-nada-para-evitarlo-7507290/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elpais": "https://elpais.com/espana/2026-12-20/los-oscuros-anos-de-jorge-fernandez-diaz-en-interior-dios-patria-y-kitchen.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11712921/kitchen-leire-dos-varas-medir.html",
     "infolibre": "https://www.infolibre.es/opinion/ideas-propias/gurtel-kitchen-impunidad-metodo_129_2242936.html"
    },
    "ts": 1797742855
   },
   {
-   "id": "h1e804c0876",
-   "c": "Cultura",
-   "min": 1,
-   "t": "La bola negra gana el Forqué a mejor película y El ser querido triunfa en interpretación",
-   "l": "La bola negra, de Javier Calvo y Javier Ambrossi, se llevó el Forqué a mejor largometraje en la 32ª edición. Javier Bardem y Victoria Luengo ganaron los premios de interpretación por El ser querido.",
-   "x": "Según AS, la gala se celebró en el Palacio de IFEMA y estuvo presentada por Gorka Otxoa y Rocío Muñoz. El Español recoge que la serie El castillo también se impuso en su categoría. Europa Press informa de que la gala recordó a Manolo Solo, fallecido en julio, y de que el cine español acudió con incertidumbre por el futuro de la cultura con PP y Vox. La Vanguardia señala que los premios abren la temporada.",
-   "e": [
-    "Mejor largometraje: La bola negra",
-    "Interpretación: Javier Bardem y Victoria Luengo por El ser querido",
-    "Serie: El castillo",
-    "Gala en el Palacio de IFEMA"
-   ],
-   "izq": "",
-   "der": "El Mundo destaca que La bola negra vuelve a imponerse en otro premio y sigue monopolizando la gala.",
-   "co": "Todos coinciden en que La bola negra fue la gran triunfadora y que Bardem y Luengo ganaron los premios de interpretación.",
-   "o": [
-    "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "as",
-    "europapress"
-   ],
-   "links": {
-    "as": "https://as.com/tikitakas/fotorrelato/la-alfombra-roja-de-los-premios-forque-2026-f202612-f/",
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
-    "europapress": "https://www.europapress.es/cultura/cine-00128/noticia-bola-negra-alza-forque-mejor-largometraje-noche-consagra-bardem-ser-querido-20261219235133.html",
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
-    "lavanguardia": "https://www.lavanguardia.com/cultura/cine/20261220/11713094/bola-negra-gana-forque-mejor-pelicula-querido-lleva-interpretaciones.html"
-   },
-   "ts": 1797722839
-  },
-  {
-   "id": "h4e96138959",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Francia despliega 70.000 policías ante las protestas y registra cientos de detenidos",
-   "l": "Hasta 73.000 personas salieron a la calle en Francia en una jornada de protestas pese a la prohibición de concentraciones. Las cifras de detenidos varían: 660 según 20minutos y 370 según El Confidencial y El Español.",
-   "x": "El Confidencial recoge que el Gobierno había calificado la jornada de alto riesgo por mensajes que llamaban al saqueo de comercios y al asalto de edificios públicos. 20minutos cita al ministro del Interior francés, que afirmó que se evitaron disturbios, saqueos y actos de violencia. El Español habla de cargas policiales y barricadas, y de un país blindado por 70.000 agentes.",
-   "e": [
-    "Entre 70.000 y 73.000 manifestantes según las fuentes",
-    "70.000 agentes desplegados en todo el país",
-    "370 detenidos según El Confidencial y El Español",
-    "660 detenciones según 20minutos"
-   ],
-   "izq": "",
-   "der": "El Confidencial y El Español resaltan el carácter de alto riesgo de la jornada, con cargas y barricadas.",
-   "co": "Todos coinciden en una gran movilización con despliegue masivo de policías y numerosos detenidos.",
-   "o": [
-    "20minutos",
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/francia-blinda-ciudades-70-000-agentes-arresta-a-370-personas-protestas_4488419/",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/jornada-protestas-alto-riesgo-francia-blindada-cargas-policiales-barricadas-detenidos/1003744501121_0.html",
-    "20minutos": "https://www.20minutos.es/internacional/personas-manifiestan-toda-francia-jornada-salda-detenciones_7075773_0.html"
-   },
-   "ts": 1797715669
-  },
-  {
-   "id": "h7c4d61e480",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Sigue la polémica por el Gordo de Villamanín: papeletas de más y quita a los premiados",
-   "l": "Vecinos de Villamanín critican la gestión y la opacidad del comité que vendió papeletas de más, lo que propició una quita entre los premiados. Según El País, las sospechas continúan.",
-   "x": "El Gordo de la Lotería de Navidad de 2025 se ganó en esta localidad leonesa. ABC recoge que una de las agraciadas habla de un bendito error y reconoce que nadie quiere que pase algo así. El País explica que el comité vendió más papeletas de las debidas y que los hechos prescriben en cuatro años.",
-   "e": [
-    "Gordo de Villamanín, Navidad de 2025",
-    "El comité vendió papeletas de más",
-    "Quita entre los premiados",
-    "Plazo de prescripción de cuatro años según El País"
-   ],
-   "izq": "El País se centra en la gestión y la opacidad del comité y en las sospechas que siguen abiertas.",
-   "der": "ABC recoge el ambiente en el pueblo y el bendito error que reconocen las agraciadas.",
-   "co": "Ambos coinciden en que el Gordo de Villamanín está marcado por un error en la venta de papeletas.",
-   "o": [
-    "elpais",
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/espana/castilla-leon/fiebre-lotera-villamanin-tras-bendito-error-pasada-20261220023942-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/el-ano-de-sombras-sobre-el-gordo-de-villamanin-cuatro-anos-para-que-todo-prescriba-mientras-continuan-las-sospechas.html"
-   },
-   "ts": 1797741001
-  },
-  {
-   "id": "hd18e3b6049",
-   "c": "Política",
-   "min": 1,
-   "t": "PP y Vox ultiman el reparto de las mesas del Congreso y el Senado",
-   "l": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado. Mientras, las negociaciones sobre el programa y la composición del Gobierno siguen en secreto.",
-   "x": "El País recoge que el acuerdo para el reparto de poder incluye el control de las Cortes, mientras las conversaciones sobre el programa y el Gobierno se mantienen en secreto. Europa Press informa de que la sesión constitutiva del nuevo Congreso, surgido de las elecciones del 29 de noviembre, estará dirigida por una Mesa de Edad presidida por el diputado de Vox Alberto Asarta, general retirado de 75 años.",
-   "e": [
-    "Acuerdo previsto antes del miércoles",
-    "Mesas del Congreso y el Senado",
-    "Mesa de Edad presidida por Alberto Asarta, de Vox, con 75 años",
-    "Sesión constitutiva tras las elecciones del 29 de noviembre"
-   ],
-   "izq": "El País subraya que las negociaciones sobre el programa y la composición del Gobierno siguen en secreto.",
-   "der": "",
-   "co": "Ambos informan del nuevo escenario de las Cortes tras las elecciones del 29 de noviembre.",
-   "o": [
-    "elpais",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html"
-   },
-   "ts": 1797741001
-  },
-  {
    "id": "h18c6ef472a",
    "c": "Internacional",
-   "min": 1,
-   "t": "EEUU atribuye al espionaje militar ruso las explosiones de una fábrica de Serbia",
-   "l": "La inteligencia estadounidense culpa a la GRU rusa de las explosiones en una fábrica de explosivos de Serbia, según The New York Times. Las cifras de víctimas varían: 14 muertos según 20minutos y 16 según El Confidencial.",
-   "x": "El Mundo explica que el GRU habría destruido una de las mayores fábricas de explosivos de Europa, en un país que suministra munición a Ucrania a través de intermediarios. 20minutos cita 1.700 heridos. El Confidencial recoge que Rusia rechaza las especulaciones que la vinculan con la tragedia y que Serbia abre una investigación con fiscales europeos sin descartar un sabotaje.",
+   "min": 2,
+   "t": "Serbia: EEUU atribuye al espionaje militar ruso las explosiones de una fábrica de explosivos",
+   "l": "Estados Unidos atribuye a la inteligencia militar rusa (GRU) las explosiones de una fábrica de explosivos en Serbia. Los medios citan 14 o 16 muertos y más de 1.700 heridos según la cifra recogida.",
+   "x": "Según The New York Times, citado por 20minutos, la inteligencia estadounidense culpa a la GRU de las deflagraciones en la fábrica. El Confidencial recoge que Rusia rechaza las especulaciones que la vinculan con la tragedia y que Serbia abre una investigación con fiscales europeos sin descartar un sabotaje. El Mundo señala que la fábrica suministraba munición a Ucrania a través de intermediarios.",
    "e": [
-    "Responsable atribuido: GRU, servicio de inteligencia militar ruso",
-    "14 muertos y 1.700 heridos según 20minutos",
-    "16 muertos según El Confidencial",
-    "Serbia no descarta un sabotaje"
+    "Explosiones en una fábrica de explosivos en Serbia",
+    "Cifras de muertos citadas: 14 o 16",
+    "Serbia abre investigación con fiscales europeos"
    ],
    "izq": "",
-   "der": "El Confidencial y El Mundo se centran en la atribución a Rusia y en el papel de la fábrica en el suministro de munición a Ucrania.",
-   "co": "Todos coinciden en que EEUU atribuye las explosiones al espionaje militar ruso.",
+   "der": "",
+   "co": "Todos señalan a Rusia, según la inteligencia de EEUU, como responsable de las explosiones.",
    "o": [
     "20minutos",
     "elconfidencial",
@@ -291,62 +111,221 @@
    "ts": 1797713569
   },
   {
-   "id": "h01a218a4aa",
-   "c": "Política",
-   "min": 2,
-   "t": "Dolset sitúa a Antonio Hernando en el centro de la trama de las cloacas investigada por la UCO",
-   "l": "Mensajes, llamadas y audios reconstruyen la campaña que alargó dos años y medio el mandato de Sánchez, según El Español. La versión de Dolset sitúa a Antonio Hernando como eslabón clave de la trama.",
-   "x": "El Español explica que Hernando, amigo, rival y de nuevo aliado de Sánchez, tejió durante dos décadas una red que conecta a nombres del caso que investiga la UCO. La Razón recoge que la estrategia de defensa de Pérez Dolset pone el foco en la participación de Hernando en la trama. Libertad Digital publica nuevos audios de Leire Díez a Villalba que confirman intentos de Ferraz para frenar las pesquisas. El Español añade que Dolset ha revelado al juez que pidió la presencia de Sánchez en una cita clave.",
+   "id": "h4e96138959",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Más de 70.000 manifestantes en Francia con cientos de detenidos y 70.000 policías desplegados",
+   "l": "Decenas de miles de personas se manifiestan en Francia en una jornada con cientos de detenciones. El Gobierno había desplegado unos 70.000 agentes ante la amenaza de disturbios.",
+   "x": "Las protestas en Francia reunieron a entre 70.000 y 73.000 personas según las cifras recogidas. El ministro del Interior destacó que se evitaron los disturbios y los saqueos. El Confidencial explica que el Gobierno había calificado la jornada de alto riesgo por mensajes en redes sociales que llamaban al saqueo. El Español describe cargas policiales y barricadas en varias ciudades.",
    "e": [
-    "Protagonistas: Antonio Hernando y Pérez Dolset",
-    "Investigación de la UCO",
-    "Audios de Leire Díez a Villalba según Libertad Digital",
-    "Dolset ha revelado al juez que pidió la presencia de Sánchez en una cita clave"
+    "Entre 70.000 y 73.000 manifestantes",
+    "Entre 370 y 660 detenidos según el medio",
+    "70.000 agentes desplegados"
    ],
    "izq": "",
-   "der": "El Español, La Razón y Libertad Digital sitúan la trama en el entorno de Moncloa y Ferraz.",
-   "co": "Todos recogen que la investigación apunta a la trama de Ferraz y Moncloa en torno a Dolset y Hernando.",
+   "der": "",
+   "co": "Todos informan de una jornada de protestas con cientos de detenidos y un fuerte despliegue policial.",
    "o": [
-    "elespanol",
-    "larazon",
-    "libertaddigital"
+    "20minutos",
+    "elconfidencial",
+    "elespanol"
    ],
    "links": {
-    "larazon": "https://www.larazon.es/espana/indicios-que-apuntan-hernando-que-acercan-juez_202612206b273d5ae379b114e4e0ede4.html",
-    "elespanol": "https://www.elespanol.com/espana/20261220/dias-cloaca-prorrogo-sanchismo-dolset-convierte-antonio-hernando-eslabon-clave/1003744500623_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-20/leire-diez-a-villalba-la-directora-de-la-guardia-civil-esta-perpleja-por-la-uco-y-no-sabe-como-meterle-mano-7507455/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/francia-blinda-ciudades-70-000-agentes-arresta-a-370-personas-protestas_4488419/",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/jornada-protestas-alto-riesgo-francia-blindada-cargas-policiales-barricadas-detenidos/1003744501121_0.html",
+    "20minutos": "https://www.20minutos.es/internacional/personas-manifiestan-toda-francia-jornada-salda-detenciones_7075773_0.html"
    },
-   "ts": 1797739225
+   "ts": 1797715669
   },
   {
-   "id": "h50c0b5a70e",
-   "c": "Deportes",
+   "id": "h47c021fc99",
+   "c": "Internacional",
    "min": 2,
-   "t": "El Barça gana 3-0 a la Real Sociedad con diez tras la expulsión de Gerard Martín",
-   "l": "Raphinha marcó un doblete en los primeros cinco minutos y Cancelo sentenció el 3-0 frente al líder de LaLiga. El Barça jugó con diez desde el minuto 38 por la roja a Gerard Martín.",
-   "x": "Europa Press recoge que el Barça despidió el año con el 3-0 de este sábado en el Spotify Camp Nou, en la jornada 17 de LaLiga. AS señala que Joan García sufrió una fractura nasal tras chocar con Cubarsí y que el Barça cierra el año dejando a 11 puntos al Madrid. MARCA y El Mundo destacan que el equipo se impuso pese a jugar muchos minutos con diez hombres. Flick dijo estar enamorado de su equipo, según AS.",
+   "t": "Netanyahu convoca protestas contra Eisenkot con heridos entre los agentes y la Knéset acorralada",
+   "l": "Miles de personas acuden a la convocatoria de Netanyahu contra el nuevo Gobierno israelí de Eisenkot. Al menos seis o 29 agentes resultan heridos según la fuente.",
+   "x": "Las manifestaciones convocadas por Netanyahu contra el nuevo Ejecutivo derivaron en disturbios en Israel. El Confidencial cuenta que manifestantes acorralaron durante horas al presidente de la Knéset en su casa. El Mundo recoge que Netanyahu promete luchar en las calles hasta derribar a Eisenkot. El Español señala que Netanyahu asegura que la existencia de Israel está en peligro.",
    "e": [
-    "Resultado: Barcelona 3-0 Real Sociedad",
-    "Raphinha marcó un doblete en los primeros cinco minutos",
-    "Cancelo marcó el tercer gol",
-    "Gerard Martín expulsado en el minuto 38",
-    "Joan García sufrió una fractura nasal"
+    "Protestas convocadas por Netanyahu contra el Gobierno de Eisenkot",
+    "Entre 6 y 29 agentes heridos según la fuente",
+    "Presidente de la Knéset acorralado durante horas"
    ],
    "izq": "",
-   "der": "El Mundo destaca que el Barça gana contra viento y marea pese a jugar muchos minutos con diez.",
-   "co": "Todos coinciden en el 3-0, el doblete de Raphinha y la expulsión de Gerard Martín.",
+   "der": "",
+   "co": "Todos coinciden en que las protestas contra el nuevo Gobierno israelí acabaron con agentes heridos.",
+   "o": [
+    "20minutos",
+    "elconfidencial",
+    "elespanol",
+    "elmundo"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/20261219/cientos-manifestantes-afines-netanyahu-acorralan-horas-presidente-parlamento-israeli/1003744501287_0.html",
+    "20minutos": "https://www.20minutos.es/internacional/miles-personas-acuden-llamada-netanyahu-causan-disturbios-protestas-contra-eisenkot-israel-esta-peligro_7075775_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html"
+   },
+   "ts": 1797722850
+  },
+  {
+   "id": "h1aa86184a7",
+   "c": "Economía",
+   "min": 2,
+   "t": "El nuevo Gobierno hereda un desvío presupuestario y un déficit que puede llegar al 3%",
+   "l": "La Vanguardia informa de un desvío presupuestario de 20.000 millones que el nuevo Gobierno hereda. El Mundo recoge que Hacienda confirma que no cumple la regla de gasto.",
+   "x": "La Vanguardia señala que Bruselas ya avisó de un posible expediente a España por el aumento del gasto público. Según el mismo medio, el envejecimiento, la defensa y otros intereses amenazan con elevar el déficit al 3%. El Mundo explica que el Ministerio de Hacienda reconoce, tras el 29N, que no cumple la regla de gasto, como tampoco las comunidades ni los ayuntamientos.",
+   "e": [
+    "Desvío presupuestario de 20.000 millones",
+    "Posible expediente de Bruselas a España",
+    "Déficit en riesgo de llegar al 3%"
+   ],
+   "izq": "",
+   "der": "El Mundo destaca que Hacienda confirma el incumplimiento de la regla de gasto.",
+   "co": "Todos coinciden en que el gasto público supera las reglas fiscales europeas.",
+   "o": [
+    "lavanguardia",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
+   },
+   "ts": 1797742800
+  },
+  {
+   "id": "h3aafc7a077",
+   "c": "Mundo online",
+   "min": 2,
+   "t": "Los robos masivos de datos alimentan estafas cada vez más sofisticadas en España",
+   "l": "Ciberataques a Redsys, Renfe, la Agencia Tributaria o LaLiga han expuesto datos de usuarios. Expertos advierten del riesgo de fraudes y suplantaciones.",
+   "x": "Una ola de ciberataques ha afectado a empresas y organismos como Redsys, Renfe, la Agencia Tributaria o LaLiga, según El País. infoLibre recoge que entre abril y mayo sufrieron brechas Basic-Fit, Booking, Inditex e Iberdrola, y en noviembre y diciembre Quirónsalud, Sanitas, SEUR, Aena y Renfe. El Español informa de que el organismo Red.es ha sufrido una intrusión y que GLS denuncia un ciberataque en plena campaña de Navidad. Según LV, ocho de cada diez españoles temen sufrir un ciberataque el próximo año.",
+   "e": [
+    "Ciberataques a Redsys, Renfe, Agencia Tributaria y LaLiga",
+    "Brechas en Inditex, Iberdrola, Aena y Sanitas, entre otros",
+    "Ocho de cada diez españoles temen un ciberataque"
+   ],
+   "izq": "infoLibre y elDiario.es denuncian opacidad y critican que la IA facilita estafas personalizadas.",
+   "der": "El Español pone el foco en Red.es y en consejos para evitar estafas.",
+   "co": "Todos coinciden en que se han multiplicado los ciberataques y el riesgo de fraudes.",
+   "o": [
+    "infolibre",
+    "elpais",
+    "lavanguardia",
+    "elespanol"
+   ],
+   "links": {
+    "infolibre": "https://www.infolibre.es/economia-y-sociedad/segura-caja-fuerte-digital-contribuye-ia-robo-datos-crear-estafas-personalizadas_1_2242969.html",
+    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
+    "elpais": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11712926/ocho-diez-espanoles-temen-sufrir-ciberataque-proximo-ano.html"
+   },
+   "ts": 1797742800
+  },
+  {
+   "id": "h1026ce1fee",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Más de 200 participaciones de Lotería de Navidad invalidadas en Guardo por error",
+   "l": "La Asociación de Familiares de Enfermos de Alzheimer de Guardo ha anulado papeletas a partir del número 521 por no contar con el respaldo de un décimo. Otro caso de Villamanín sigue con sospechas.",
+   "x": "20minutos informa de que la asociación anuló 234 participaciones vendidas en Guardo al detectar el fallo antes del sorteo. El País recuerda el caso del Gordo de Villamanín, con sospechas sobre la gestión del comité que vendió papeletas de más. ABC recoge la fiebre lotera en Villamanín tras lo que los afectados llaman un bendito error.",
+   "e": [
+    "234 participaciones invalidadas en Guardo",
+    "Fallo detectado antes del sorteo",
+    "Caso del Gordo de Villamanín con sospechas"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de problemas con las papeletas de Lotería de Navidad en pueblos de Castilla y León.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "abc"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/castilla-y-leon/palencia/invalidan-234-participaciones-loteria-navidad-vendidas-un-pueblo-palencia-nos-hemos-dado-cuenta-antes-sorteo_7075589_0.html",
+    "abc": "https://www.abc.es/espana/castilla-leon/fiebre-lotera-villamanin-tras-bendito-error-pasada-20261220023942-nt.html",
+    "elpais": "https://elpais.com/espana/2026-12-20/el-ano-de-sombras-sobre-el-gordo-de-villamanin-cuatro-anos-para-que-todo-prescriba-mientras-continuan-las-sospechas.html"
+   },
+   "ts": 1797741001
+  },
+  {
+   "id": "habf6e41cb9",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Científicos españoles proponen que el agujero negro central de la Vía Láctea acelere partículas",
+   "l": "Investigadores españoles han identificado señales energéticas que podrían ser la primera evidencia observacional del proceso de Penrose. Lo publica elDiario.es.",
+   "x": "Según elDiario.es, los investigadores han identificado señales energéticas en el entorno del agujero negro central de la Vía Láctea. Podrían ser la primera evidencia observacional del proceso magnético de Penrose, por el que un agujero negro en rotación puede liberar energía. El mismo medio recoge en la misma noticia el hallazgo de la estrella más rápida conocida de la galaxia.",
+   "e": [
+    "Señales energéticas en el agujero negro central de la Vía Láctea",
+    "Podría ser la primera evidencia del proceso de Penrose",
+    "Investigación de científicos españoles"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Los medios describen el hallazgo como una posible primera evidencia del proceso de Penrose.",
+   "o": [
+    "eldiario"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/cientificos-espanoles-descubren-agujero-negro-centro-via-lactea-actuar-gran-acelerador-particulas-pm_1_13745905.html"
+   },
+   "ts": 1797746358
+  },
+  {
+   "id": "h1e804c0876",
+   "c": "Cultura",
+   "min": 1,
+   "t": "La bola negra y El castillo triunfan en los Premios Forqué 2026",
+   "l": "La película La bola negra se alza con el Forqué a mejor largometraje y Bardem gana el premio de interpretación con El ser querido. La serie El castillo también triunfa.",
+   "x": "La gala de los Premios Forqué 2026 se celebró en el Palacio de IFEMA y fue presentada por Gorka Otxoa y Rocío Muñoz, según AS. Europa Press recoge que la gala se dio entre el miedo y la incertidumbre del sector ante el futuro de las ayudas con el nuevo escenario político. El Mundo y El Español coinciden en el triunfo de La bola negra y El castillo. Bardem y Victoria Luengo ganaron los premios de interpretación.",
+   "e": [
+    "La bola negra gana el Forqué a mejor largometraje",
+    "Bardem gana en interpretación por El ser querido",
+    "Gala celebrada en IFEMA"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que La bola negra y El castillo fueron los grandes triunfadores de la noche.",
    "o": [
     "elespanol",
     "elmundo",
     "as",
+    "europapress"
+   ],
+   "links": {
+    "as": "https://as.com/tikitakas/fotorrelato/la-alfombra-roja-de-los-premios-forque-2026-f202612-f/",
+    "europapress": "https://www.europapress.es/cultura/cine-00128/noticia-cine-espanol-llega-forque-miedo-incertidumbre-futuro-cultura-pp-vox-20261219214500.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html"
+   },
+   "ts": 1797720896
+  },
+  {
+   "id": "h50c0b5a70e",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Barça de Flick gana 3-0 a la Real Sociedad con dobletes de Raphinha y un gol de Cancelo",
+   "l": "El líder goleó a la Real Sociedad en el Spotify Camp Nou con Raphinha marcando dos goles en cinco minutos. Gerard Martín fue expulsado y el Barça jugó casi una hora con diez.",
+   "x": "Según Europa Press, el FC Barcelona venció 3-0 a la Real Sociedad en la jornada 17 de LaLiga. Raphinha firmó un doblete en los primeros cinco minutos y Cancelo marcó el tercero, mientras el equipo jugaba con uno menos desde el minuto 38. AS y El Mundo destacan la solidez del equipo incluso en inferioridad. Joan García se retiró lesionado tras chocar con Cubarsí.",
+   "e": [
+    "Resultado: Barcelona 3-0 Real Sociedad",
+    "Dobletes de Raphinha en los primeros cinco minutos",
+    "Gerard Martín expulsado en el minuto 38"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la victoria azulgrana, el doblete de Raphinha y la expulsión de Gerard Martín.",
+   "o": [
+    "elespanol",
+    "elmundo",
     "europapress",
+    "as",
     "marca"
    ],
    "links": {
-    "as": "https://as.com/futbol/primera/joan-garcia-ko-por-una-fractura-nasal-f202612-n/",
     "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/raphinha-desata-barca-doblete-minutos-lider-resiste-real-sociedad-impotente/1003744501160_0.html",
     "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26f3fafc6c83010f8b4575.html",
     "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-barca-despide-ano-sobrado-20261219231503.html",
+    "as": "https://as.com/futbol/primera/hasta-en-inferioridad-son-superiores-f202612-n/",
     "marca": "https://www.marca.com/futbol/2026/12/20/barcelona-3-0-real-sociedad-resumen-video.html"
    },
    "ts": 1797723317
@@ -355,18 +334,17 @@
    "id": "h4d4e7d0ed2",
    "c": "Deportes",
    "min": 1,
-   "t": "Mario Gila sufre una grave lesión de rodilla en el Milan-Como y se pierde la temporada",
-   "l": "El central español fue retirado en camilla y entre lágrimas en el Milan-Como de este sábado. AS informa de una luxación de rótula y una rotura completa del tendón rotuliano, con baja hasta final de temporada.",
-   "x": "20minutos recoge que Gila salió en camilla con gestos de mucho dolor tras lesionarse en el choque entre el Milan y el Como de Cesc Fábregas. MARCA señala que la lesión tiene en vilo al Milan. AS recuerda que Pulisic había adelantado al Milan antes de que Nico Paz restableciera el empate para el Como.",
+   "t": "Mario Gila sufre una grave lesión de rodilla en el Como-Milan y se pierde la temporada",
+   "l": "El central español fue retirado en camilla tras lesionarse en el Como-Milan. AS informa de una luxación de rótula y rotura completa del tendón rotuliano.",
+   "x": "Mario Gila se lesionó en el encuentro entre el Milan y el Como. 20minutos y MARCA recogen que salió en camilla y entre lágrimas. AS detalla que sufre una luxación de rótula y una rotura completa del tendón rotuliano y que se pierde el resto de la temporada. El Milan, según MARCA, sigue en vilo por la lesión del central.",
    "e": [
-    "Lesión durante el Milan-Como",
-    "AS: luxación de rótula y rotura completa del tendón rotuliano",
-    "Se pierde la temporada según AS",
-    "Nico Paz marcó el empate para el Como"
+    "Lesión en el Como-Milan",
+    "Luxación de rótula y rotura del tendón rotuliano",
+    "Se pierde la temporada"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Mario Gila sufrió una lesión grave y tuvo que abandonar el partido en camilla.",
+   "co": "Todos coinciden en que Gila se lesionó gravemente y tuvo que ser retirado en camilla.",
    "o": [
     "20minutos",
     "marca",
@@ -383,18 +361,17 @@
    "id": "h4559846345",
    "c": "Deportes",
    "min": 2,
-   "t": "Endrick reta a Mourinho en un pulso por su salida del Real Madrid",
-   "l": "El agente Pena, de Roc Nation Sports, retó a Mourinho desde Instagram por la situación de Endrick. Mourinho blinda al jugador y acusa al Milan, según El Español.",
-   "x": "El Español recoge que Pena es fundador de TFM y máximo responsable de Roc Nation Sports en Brasil, y que también lleva a Vinicius y Diomande. MARCA plantea si Endrick podría forzar su salida del Real Madrid. AS afirma que Mourinho sabe que atraviesa una temporada complicada y que las declaraciones de Endrick tras el partido de Copa en Ávila le hacen más daño del que piensa.",
+   "t": "Mourinho y Endrick: el pulso del brasileño con el Real Madrid tras las declaraciones de su agente",
+   "l": "El agente de Endrick retó a Mourinho desde Instagram frente a un club que cierra las puertas. Mourinho responde que la situación está ahora más cerrada todavía.",
+   "x": "El Español informa de que Pena, agente de Endrick, retó a Mourinho desde Instagram. Según El Español, Mourinho blinda al jugador y acusa al Milan de haber cerrado la puerta. AS cuestiona las declaraciones del brasileño, que le hacen más daño de lo que piensa, y MARCA se pregunta si Endrick podría forzar su salida del Real Madrid.",
    "e": [
-    "Pena: fundador de TFM y responsable de Roc Nation Sports en Brasil",
-    "Mourinho acusa al Milan en la negociación",
-    "Endrick habló tras el partido de Copa en Ávila",
-    "MARCA plantea que podría forzar su salida"
+    "Pulso entre Pena (agente) y Mourinho",
+    "Mourinho blinda a Endrick",
+    "Posible salida del jugador del Real Madrid"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos sitúan a Endrick en el centro de un pulso con el Real Madrid y Mourinho por su futuro.",
+   "co": "Todos coinciden en que Endrick y su entorno chocan con Mourinho y el Real Madrid.",
    "o": [
     "elespanol",
     "marca",
