@@ -1,5 +1,5 @@
 {
- "ultima_lectura": 1797748110,
+ "ultima_lectura": 1797749908,
  "noticias_leidas": 348,
  "medios_con_noticias": [
   "20minutos",
@@ -23,9 +23,10 @@
   "https://www.publico.es/rss/portada": "HTTP Error 404: Not Found",
   "https://www.elperiodico.com/es/rss/rss_portada.xml": "HTTP Error 403: WAF Forbidden",
   "https://www.elperiodico.com": "HTTP Error 403: WAF Forbidden",
-  "https://efe.com/feed/": "HTTP Error 500: Internal Server Error"
+  "https://efe.com/feed/": "HTTP Error 403: Forbidden",
+  "https://efe.com": "HTTP Error 403: Forbidden"
  },
- "ultima_ia": 1797748110,
+ "ultima_ia": 1797749908,
  "ids": [
   "32764b3925",
   "6b6c64f3e7",
@@ -41,6 +42,7 @@
   "17ffc8149f",
   "d0633251af",
   "47bce55cbf",
+  "5f8d81006a",
   "abf6e41cb9",
   "06c335496c",
   "5e22085e0e",
@@ -65,7 +67,6 @@
   "80cc9bedeb",
   "ea6572b21d",
   "17c76a0054",
-  "e42346c274",
   "437073be03",
   "ea659123ce",
   "05e23579de",
@@ -205,6 +206,9 @@
   "eb44d093fa",
   "d15d757214",
   "a12fa87967",
+  "344537e7ae",
+  "73a6fe00a5",
+  "ac7b4a12cf",
   "767db739a5",
   "3ad4f68c9e",
   "5009217a42",
@@ -222,9 +226,6 @@
   "413cd79194",
   "0fcd15b35c",
   "28f431836b",
-  "7f56413392",
-  "446413b0b7",
-  "2f47a5d64a",
   "106f855a8d",
   "51d305770b",
   "f50f306ac8",
@@ -250,6 +251,7 @@
   "18236e5395",
   "278b0b88f6",
   "d693f54105",
+  "a501f1bfe2",
   "8722ef40fc",
   "8b7c56a9b5",
   "fbd8e530c5",
@@ -274,7 +276,6 @@
   "18efeb6307",
   "bfcfd8e5cd",
   "ae4ce417ea",
-  "8a3f2825a1",
   "eb1b995ed6",
   "757dd61e14",
   "8bd4e107d6",
@@ -341,9 +342,14 @@
   "df1b6586e6",
   "ed439015a4",
   "4122c64c0e",
+  "4b050fb203",
+  "627377b683",
+  "9085046937",
+  "91e73dc64d",
+  "e87e8fbdff",
   "5f0e3aa424",
-  "4fdf2dafb9",
   "cf715c1226",
+  "4fdf2dafb9",
   "0d28cb0656",
   "84a14067ed",
   "5c96d3a02f",
@@ -363,22 +369,17 @@
   "b6af1b2b6d",
   "abca8a38e7",
   "dc13fa4bca",
-  "6402f44e60",
   "a5c5089ace",
   "0677a2c49d",
   "666ee1bd8c",
-  "ac589df9b9",
   "c0b65a62db",
-  "ef6bb13d77",
   "03d5b9844a",
   "886c1df0a7",
-  "8ca4b2b8c9",
-  "04e8846d28",
-  "285dc6a217"
+  "8ca4b2b8c9"
  ],
  "uso_ultima_ia": {
-  "entrada": 47752,
-  "salida": 25579
+  "entrada": 47811,
+  "salida": 9211
  },
  "ultimo_error": null
 }
