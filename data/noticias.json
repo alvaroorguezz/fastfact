@@ -1,22 +1,49 @@
 {
- "actualizado": "2026-12-20T10:16:30+00:00",
+ "actualizado": "2026-12-20T10:31:25+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
+  {
+   "id": "h012e694553",
+   "c": "Política",
+   "min": 2,
+   "t": "PP y Vox ultiman el reparto de poder con el control de las Cortes",
+   "l": "El PP da por hecho que cerrará antes del miércoles el acuerdo para las mesas del Congreso y el Senado. Las negociaciones sobre el programa y la composición del Gobierno siguen abiertas en secreto.",
+   "x": "Tras las elecciones del 29N, PP y Vox negocian el primer reparto de poder en las Cámaras. Los medios sitúan el traspaso de poderes con el Gobierno en funciones para el martes, con nombres de posibles ministrables del PP como Marta Varela, Alma Ezcurra, Juan Bravo, Ildefonso Castro y Alberto Nadal. Las informaciones coinciden en que el acuerdo sobre las mesas es el paso previo a la negociación del Gobierno.",
+   "e": [
+    "Acuerdo previsto para las mesas del Congreso y el Senado antes del miércoles",
+    "Traspaso de poderes retomado el martes",
+    "Nombres citados como posibles ministrables del PP: Varela, Ezcurra, Bravo, Castro y Nadal"
+   ],
+   "izq": "El País subraya que las negociaciones sobre el programa y el Gobierno siguen en secreto.",
+   "der": "La Razón y Europa Press se centran en los perfiles de ministrables que el PP destapa.",
+   "co": "PP y Vox negocian el reparto de las Cortes y el traspaso de poderes se retoma el martes.",
+   "o": [
+    "elpais",
+    "larazon",
+    "europapress"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-pp-retoma-martes-traspaso-poderes-gobierno-destapando-ministrables-20261220092956.html",
+    "larazon": "https://www.larazon.es/espana/gobierno-retoman-martes-traspaso-poderes-ministrables-feijoo-negociar-cuerpo-albares-espana_202612206b27a74fa7447d0a78c6897d.html"
+   },
+   "ts": 1797760862
+  },
   {
    "id": "h133e5417d5",
    "c": "Política",
    "min": 2,
    "t": "El Gobierno prepara el indulto al exfiscal general García Ortiz",
-   "l": "El Gobierno tiene preparados los argumentos jurídicos para aplicar el indulto al exfiscal general Álvaro García Ortiz, a la espera de la decisión de Pedro Sánchez. Varios medios recuerdan que el Ejecutivo está en funciones.",
-   "x": "El Gobierno, según El País, tiene a punto los argumentos jurídicos para conceder la medida y dice que \"no podemos no hacerlo\". infoLibre sostiene que al Gobierno en funciones no le queda otra que concederlo, mientras El Español recoge que un informe del Gobierno al Congreso en 2023 afirmaba que \"sólo se han resuelto denegaciones de indulto\" por estar en funciones, y que Moncloa atribuye esa postura a una interpretación errónea de la ley. El Español añade que la doctrina jurisprudencial no impide que un nuevo Gobierno revise esas resoluciones.",
+   "l": "El Gobierno tiene preparados los argumentos jurídicos para aplicar el indulto a García Ortiz, a la espera de la decisión de Sánchez. Algunos medios sostienen que un Gobierno en funciones puede concederlo.",
+   "x": "El Ejecutivo en funciones estudia conceder el indulto al exfiscal general del Estado, según recogen los medios. El Español recuerda un informe del Gobierno de 2023 que hablaba de denegaciones de indulto por estar en funciones, y Moncloa lo atribuye a una interpretación errónea de la ley. infoLibre sostiene que el Gobierno en funciones no tiene otra opción que concederlo.",
    "e": [
-    "El Gobierno decidirá a partir de la posición de Pedro Sánchez",
-    "El Consejo de Ministros del lunes prorrogará medidas sociales",
-    "Un informe del Gobierno de 2023 habla de denegaciones de indulto en funciones"
+    "Decisión final en manos de Pedro Sánchez",
+    "Informe de 2023 citado por El Español sobre indultos en funciones",
+    "Moncloa atribuye aquel criterio a una interpretación errónea"
    ],
-   "izq": "infoLibre y El País subrayan que el indulto es la única salida jurídica viable y que el Gobierno tiene los argumentos listos.",
-   "der": "El Español pone el foco en la contradicción con el informe de 2023 y en la interpretación que hizo el Gobierno anterior.",
-   "co": "Todos coinciden en que el Gobierno en funciones estudia conceder el indulto a García Ortiz.",
+   "izq": "infoLibre y El País plantean que el Gobierno no tiene otra opción que conceder el indulto.",
+   "der": "El Español recuerda el informe de 2023 y el criterio que negaba indultos en funciones.",
+   "co": "El Gobierno en funciones estudia conceder el indulto a García Ortiz.",
    "o": [
     "infolibre",
     "elpais",
@@ -30,194 +57,163 @@
    "ts": 1797741001
   },
   {
-   "id": "h16b1f3288f",
+   "id": "h0ef6862105",
    "c": "Internacional",
    "min": 1,
    "t": "Ucrania vuelve a atacar el puente de Crimea con más de 200 drones y misiles",
-   "l": "Ucrania atacó de nuevo con drones y misiles el puente de Crimea, lo que obligó a suspender el tránsito ferroviario por segunda vez en menos de una semana. Según una autoridad rusa, el ataque incluyó más de 200 drones y misiles.",
-   "x": "La Vanguardia y ABC citan una declaración de las autoridades rusas que habla de más de 200 drones y misiles, y el Kremlin insiste en que Rusia no transporta cargamentos militares por esa vía, algo que Kyiv niega. La Vanguardia recuerda que Ucrania intenta desde hace meses aislar la península por tierra, mar y aire. El Confidencial y El Mundo señalan que la suspensión ferroviaria se repite en menos de una semana.",
+   "l": "Ucrania atacó de nuevo el puente de Crimea con más de 200 drones y misiles. El transporte ferroviario quedó suspendido por segunda vez en menos de una semana.",
+   "x": "Según las autoridades rusas, el ataque lanzó más de 200 drones y misiles contra la infraestructura que une Rusia con la península anexada. El Kremlin insiste en que no transporta cargamentos militares por esa vía, algo que Kyiv niega. Ucrania intenta desde hace meses aislar la península por tierra, mar y aire, según la prensa.",
    "e": [
-    "Más de 200 drones y misiles según fuentes rusas",
-    "Suspensión del tránsito ferroviario por segunda vez en menos de una semana",
-    "Kyiv intenta aislar Crimea por tierra, mar y aire desde hace meses"
+    "Más de 200 drones y misiles",
+    "Trenes suspendidos por segunda vez en menos de una semana",
+    "El Kremlin niega el uso militar del puente"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan el nuevo ataque con drones y misiles y la suspensión del tránsito ferroviario en el puente.",
+   "co": "Ucrania ataca de nuevo el puente de Crimea y el tren queda suspendido.",
    "o": [
     "lavanguardia",
     "elconfidencial",
     "elmundo",
-    "abc"
+    "abc",
+    "larazon"
    ],
    "links": {
     "elmundo": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/europa/2026-12-20/ataque-puente-crimea-drones-misiles-1tps_4488581/",
     "abc": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html"
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
+    "larazon": "https://www.larazon.es/internacional/putin-advierte-que-rusia-respondera-intentos-extranjeros-minar-soberania_202612206b27ae36a7447d0a78c68caa.html"
    },
-   "ts": 1797752087
+   "ts": 1797762614
   },
   {
-   "id": "h0845998383",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La borrasca Diane deja alertas en 16 comunidades y rachas de viento de hasta 120 km/h",
-   "l": "La borrasca Diane mantiene en alerta a 16 comunidades autónomas y a Melilla por lluvia, viento y nevadas, con cuatro en aviso rojo. Se registran rachas de hasta 120 km/h.",
-   "x": "El Confidencial informa de que dieciséis autonomías y Melilla afrontan avisos por precipitaciones, rachas de hasta 120 km/h, nevadas y oleaje mientras bajan los termómetros. La Razón señala que en Cantabria se registraron rachas de más de 100 km/h y algunas de las mayores precipitaciones del país, y que el temporal seguirá durante la jornada del domingo. Europa Press detalla que en Baleares se esperan rachas de hasta 120 km/h en cumbres y cabos. La Razón también informa de nivel rojo en el Puerto de San Glorio, donde se exigen cadenas.",
-   "e": [
-    "16 comunidades y Melilla en alerta, cuatro en aviso rojo",
-    "Rachas de hasta 120 km/h",
-    "Nivel rojo en el Puerto de San Glorio"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de la borrasca Diane, con rachas de viento fuertes, lluvias y avisos en varias comunidades.",
-   "o": [
-    "elconfidencial",
-    "larazon",
-    "europapress"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
-    "europapress": "https://www.europapress.es/illes-balears/noticia-borrasca-diane-pone-domingo-aviso-baleares-rachas-pueden-llegar-120-kilometros-hora-20261220103347.html",
-    "larazon": "https://www.larazon.es/sociedad/borrasca-diane-deja-cantabria-rachas-mas-100-kmh-tres-mayores-precipitaciones-pais_202612206b27a3b8187d0d4959bbeedd.html"
-   },
-   "ts": 1797761713
-  },
-  {
-   "id": "h3aafc7a077",
-   "c": "Mundo online",
-   "min": 2,
-   "t": "Ciberataques masivos: los datos robados alimentan estafas cada vez más sofisticadas",
-   "l": "Una serie de ciberataques ha afectado a empresas y organismos como Redsys, Renfe, Agencia Tributaria o LaLiga. Los expertos advierten de que los datos sustraídos abren la puerta a fraudes personalizados.",
-   "x": "El País explica que la información sustraída en los ciberataques a Redsys, Renfe, Agencia Tributaria o LaLiga abre la puerta a futuros intentos de fraude. infoLibre señala que en enero Endesa sufrió un ciberataque y que entre abril y mayo lo sufrieron Basic-Fit, Booking, Inditex, Iberdrola o Naturgy, y que en noviembre y diciembre le ocurrió a Quirónsalud, Sanitas, SEUR, Aena o Renfe. El Español recoge que la entidad Red.es asegura haber contenido una intrusión y descarta el robo de datos personales. El Español también advierte de que los mensajes sospechosos por correo, SMS o WhatsApp son la vía habitual de fraude.",
-   "e": [
-    "Ataques a Redsys, Renfe, Agencia Tributaria y LaLiga",
-    "infoLibre cita ataques a Endesa, Iberdrola, Inditex, Aena y Renfe en 2025 y 2026",
-    "Red.es asegura haber contenido una intrusión sin robo de datos personales"
-   ],
-   "izq": "infoLibre y El País insisten en el riesgo de fraude personalizado y en la inseguridad de los datos de usuarios.",
-   "der": "El Español se centra en la oleada de ciberataques a organismos públicos y en cómo protegerse de estafas.",
-   "co": "Todos coinciden en que la oleada de ciberataques expone datos y facilita estafas.",
-   "o": [
-    "infolibre",
-    "elpais",
-    "elespanol"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/economia-y-sociedad/segura-caja-fuerte-digital-contribuye-ia-robo-datos-crear-estafas-personalizadas_1_2242969.html",
-    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
-    "elpais": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html"
-   },
-   "ts": 1797741001
-  },
-  {
-   "id": "h3558cc45ff",
+   "id": "h4e96138959",
    "c": "Internacional",
    "min": 2,
-   "t": "Más de 600 detenidos en Francia en una jornada de protestas con menor movilización",
-   "l": "Francia desplegó 70.000 agentes para unas protestas que reunieron a unas 73.000 personas en todo el país, según Interior. Las autoridades dan cuenta de 662 detenidos y prohibieron las movilizaciones en los grandes centros urbanos.",
-   "x": "elDiario.es explica que el dispositivo policial fue masivo y que la movilización fue menor de lo esperado, y recuerda que la protesta arranca de una rebelión en un instituto de la periferia parisina. Europa Press indica que las protestas se convocaron contra el alto coste de la vida y la falta de futuro para la juventud, y que se evitaron grandes altercados. El Español habla de cargas policiales y barricadas, mientras El Confidencial recoge que la difusión en redes sociales de mensajes que llamaban al saqueo motivó la calificación de alto riesgo.",
+   "t": "Un despliegue de 70.000 agentes en Francia deja más de 600 detenidos",
+   "l": "Francia desplegó 70.000 agentes ante las protestas, que reunieron a 73.000 participantes según Interior. Las autoridades volvieron a prohibir las movilizaciones en las grandes ciudades.",
+   "x": "El Gobierno francés había calificado la jornada de alto riesgo por mensajes en redes sociales que llamaban al saqueo y al asalto de edificios públicos. Hubo cargas policiales y barricadas, según los medios. Las protestas se enmarcan en un otoño de cólera social que comenzó con una rebelión en un instituto de la periferia parisina.",
    "e": [
     "70.000 agentes desplegados",
     "73.000 participantes según Interior",
-    "662 detenidos según las autoridades"
+    "Más de 600 detenidos"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en el despliegue de 70.000 agentes y en que hubo cientos de detenidos.",
+   "izq": "elDiario.es explica el origen de la protesta en un instituto de la periferia parisina.",
+   "der": "El Confidencial y El Español destacan el riesgo de violencia y el despliegue policial.",
+   "co": "Francia despliega 70.000 agentes y registra cientos de detenidos en las protestas.",
    "o": [
     "eldiario",
     "elconfidencial",
-    "elespanol",
-    "europapress"
+    "elespanol"
    ],
    "links": {
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/francia-blinda-ciudades-70-000-agentes-arresta-a-370-personas-protestas_4488419/",
-    "europapress": "https://www.europapress.es/internacional/noticia-mas-70000-personas-manifiestan-toda-francia-jornada-salda-casi-400-detenciones-20261219192154.html",
     "elespanol": "https://www.elespanol.com/mundo/europa/20261219/jornada-protestas-alto-riesgo-francia-blindada-cargas-policiales-barricadas-detenidos/1003744501121_0.html",
     "eldiario": "https://www.eldiario.es/internacional/francia-frena-nuevo-sabado-negro-600-detenidos-menor-movilizacion-calles_1_13749142.html"
    },
    "ts": 1797756995
   },
   {
-   "id": "h012e694553",
-   "c": "Política",
+   "id": "h47c021fc99",
+   "c": "Internacional",
    "min": 2,
-   "t": "PP y Vox ultiman el reparto de poder con el control de las Cortes",
-   "l": "El PP da por hecho que cerrará antes del miércoles el acuerdo para las mesas del Congreso y el Senado. Las negociaciones sobre el programa y la composición del Gobierno continúan en secreto.",
-   "x": "El País explica que los populares dan por hecho que el acuerdo sobre las mesas de ambas cámaras se cerrará antes del miércoles, mientras siguen abiertas las negociaciones sobre el programa y el Gobierno. La Razón y Europa Press informan de que el PP retoma el martes el traspaso de poderes con el Gobierno, y citan a posibles ministrables como Marta Varela, Alma Ezcurra, Juan Bravo, Ildefonso Castro y Alberto Nadal. El Español recoge el perfil de Montse Lluis, a quien Vox ha situado en la negociación. El País también subraya que las investigaciones sobre la financiación de Vox y Alvise Pérez contradicen el discurso populista de la formación.",
+   "t": "Protestas en Israel contra el nuevo Gobierno de Eisenkot dejan decenas de detenidos",
+   "l": "Las protestas contra el nuevo Gobierno israelí acabaron en enfrentamientos y disturbios. Más de 20 personas fueron detenidas y varios agentes resultaron heridos.",
+   "x": "Manifestantes afines a Netanyahu acorralaron durante horas al presidente de la Knéset en su domicilio del sur de Israel. Netanyahu ha afirmado que la existencia de Israel está en peligro por el nuevo Ejecutivo y ha prometido seguir luchando en las calles. El ministro de Seguridad Pública le responsabilizó de incitar a los seguidores contra la Policía.",
    "e": [
-    "Acuerdo sobre las mesas del Congreso y el Senado antes del miércoles",
-    "Traspaso de poderes retomado el martes",
-    "Negociaciones sobre programa y composición del Gobierno en secreto"
+    "Entre 20 y 45 detenidos según el medio",
+    "Al menos 29 a 43 agentes heridos según el medio",
+    "Netanyahu promete luchar en las calles"
    ],
-   "izq": "El País pone el foco en las contradicciones de Vox en plena negociación y en las investigaciones sobre su financiación.",
-   "der": "",
-   "co": "Todos coinciden en que PP y Vox negocian el reparto de poder y la composición del nuevo Gobierno.",
+   "izq": "elDiario.es atribuye las protestas a la incitación de Netanyahu.",
+   "der": "El Confidencial y El Español recogen el acoso al presidente de la Knéset y el mensaje de Netanyahu.",
+   "co": "Las protestas contra el Gobierno de Eisenkot terminan con detenidos y agentes heridos.",
    "o": [
-    "elpais",
-    "larazon",
-    "europapress",
+    "eldiario",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/20261219/cientos-manifestantes-afines-netanyahu-acorralan-horas-presidente-parlamento-israeli/1003744501287_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
+    "abc": "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
+    "eldiario": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html"
+   },
+   "ts": 1797758030
+  },
+  {
+   "id": "h15571c8e94",
+   "c": "Internacional",
+   "min": 2,
+   "t": "EEUU y Cuba: Rubio habla de un cambio que no llegará de la noche a la mañana",
+   "l": "Marco Rubio asegura que Washington acelerará los cambios en Cuba, aunque no concreta medidas. La Habana responde que no hay fundamento militar para una intervención.",
+   "x": "Los medios recogen una campaña de presión de EEUU sobre Cuba, con menciones a una posible operación militar. La Habana responde que no existe fundamento militar o de seguridad para justificarla y condiciona cualquier acercamiento al respeto de su soberanía. AS informa de movilizaciones de reservistas en la isla.",
+   "e": [
+    "Rubio evita pronunciarse sobre una intervención militar",
+    "Cuba rechaza cualquier fundamento militar",
+    "Movilización de reservistas en la isla según AS"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "EEUU presiona sobre Cuba y La Habana rechaza una intervención militar.",
+   "o": [
+    "20minutos",
+    "elconfidencial",
+    "libertaddigital",
     "as"
    ],
    "links": {
-    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-pp-retoma-martes-traspaso-poderes-gobierno-destapando-ministrables-20261220092956.html",
-    "larazon": "https://www.larazon.es/espana/gobierno-retoman-martes-traspaso-poderes-ministrables-feijoo-negociar-cuerpo-albares-espana_202612206b27a74fa7447d0a78c6897d.html",
-    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-d/"
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/cuba-eeuu-tension-intervencion-1tps_4488590/",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-20/mike-waltz-futuro-portavoz-de-la-casa-blanca-no-descarta-en-cuba-una-operacion-como-la-que-capturo-a-maduro-7507767/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/internacional/marco-rubio-sobre-cambio-cuba-no-va-ocurrir-noche-manana_7075794_0.html",
+    "as": "https://as.com/actualidad/politica/alerta-en-cuba-ante-el-inminente-operativo-de-eeuu-f202612-n/"
    },
-   "ts": 1797761400
+   "ts": 1797760877
   },
   {
-   "id": "h1e804c0876",
-   "c": "Cultura",
+   "id": "h80ace88089",
+   "c": "Sociedad",
    "min": 1,
-   "t": "'La bola negra' y 'El castillo' triunfan en los Premios Forqué 2026",
-   "l": "'La bola negra' se alzó con el Forqué a mejor película y 'El castillo' con el de mejor serie de ficción. Bardem y Victoria Luengo ganaron los premios de interpretación por 'El ser querido'.",
-   "x": "El Español y Europa Press informan de que 'La bola negra' inauguró la temporada de premios con el galardón más importante de la noche, y que Bardem y Luengo triunfaron en interpretación. Europa Press recoge que la gala recordó a Manolo Solo, fallecido en julio. Varios medios señalan que la gala se celebró entre el temor del sector por el futuro de la cultura con PP y Vox, y que elDiario.es recoge la advertencia de Sorogoyen y Luengo sobre un posible Ministerio de Cultura en manos de Vox.",
+   "t": "Muere una mujer de 82 años en un incendio en una vivienda de Pamplona",
+   "l": "Una mujer de 82 años murió en la madrugada del domingo en un incendio en una vivienda de Pamplona. Diez personas fueron trasladadas al hospital, una de ellas con pronóstico grave.",
+   "x": "El fuego se declaró en una vivienda de Pamplona y provocó intoxicaciones por humo entre vecinos del edificio. Los bomberos rescataron a varios residentes. Los medios no aportan causas del incendio.",
    "e": [
-    "'La bola negra' gana el premio a mejor película",
-    "'El castillo' gana el premio a mejor serie de ficción",
-    "Bardem y Victoria Luengo, premios de interpretación por 'El ser querido'"
+    "Una mujer de 82 años fallecida",
+    "Diez trasladados al Hospital Universitario de Navarra",
+    "Una persona con pronóstico grave"
    ],
-   "izq": "elDiario.es destaca la advertencia del cine español ante un posible Gobierno con Vox en Cultura.",
+   "izq": "",
    "der": "",
-   "co": "Todos coinciden en los premios principales de la noche para 'La bola negra' y 'El castillo'.",
+   "co": "Un incendio en una vivienda de Pamplona causa una muerte y varios heridos.",
    "o": [
     "eldiario",
-    "20minutos",
-    "elespanol",
-    "elmundo",
-    "libertaddigital",
-    "europapress"
+    "elconfidencial"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/cultura/cine-00128/noticia-cine-espanol-llega-forque-miedo-incertidumbre-futuro-cultura-pp-vox-20261219214500.html",
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
-    "eldiario": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html",
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-20/premios-forque-la-bola-negra-gana-el-de-mejor-pelicula-y-bardem-y-luengo-triunfan-con-el-ser-querido-7507760/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/cinemania/noticias/empieza-dominio-carrera-premios-los-javis-con-triunfo-bola-negra-los-premios-forque_7075782_0.html"
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/incendio-vivienda-pamplona-diez-hospitalizados-1tna-1tps_4488601/",
+    "eldiario": "https://www.eldiario.es/navarra/fallece-mujer-82-anos-incendio-vivienda-pamplona_1_13749328.html"
    },
-   "ts": 1797753600
+   "ts": 1797761401
   },
   {
    "id": "h00e0c38c3b",
    "c": "Sociedad",
    "min": 1,
-   "t": "Detenidos cinco heridos en un bar de Latina, uno grave por un posible disparo",
-   "l": "Cinco personas, tres hombres y dos mujeres, resultaron heridas en una agresión en un bar de la calle Carpesa, en Latina. Una de ellas, un joven de 22 años, presenta una herida grave en la cara por un posible disparo.",
-   "x": "Europa Press informa de que la agresión se registró poco antes de las 23.00 del sábado y que los servicios de Emergencias Madrid atendieron a las víctimas. El Confidencial señala que dos heridos fueron trasladados a hospitales y que la Policía Nacional investiga el suceso. Libertad Digital precisa que la víctima más grave es un joven de 22 años. Ninguno de los textos aporta detenidos ni móvil.",
+   "t": "Cinco heridos, uno grave, en un bar del distrito de Latina en Madrid",
+   "l": "Cinco personas resultaron heridas en una agresión en un bar de la calle Carpesa, en Latina. Un joven de 22 años tiene una herida grave en la cara por un posible disparo.",
+   "x": "La agresión se registró poco antes de las 23.00 del sábado. Los servicios de Emergencias atendieron a varias víctimas y dos requirieron traslado hospitalario. La Policía Nacional investiga lo sucedido.",
    "e": [
-    "Cinco heridos en un bar de la calle Carpesa",
-    "Herida grave en la cara de un joven de 22 años por un posible disparo",
-    "La Policía Nacional investiga lo ocurrido"
+    "Cinco heridos: tres hombres y dos mujeres",
+    "Un joven de 22 años con herida grave",
+    "Calle Carpesa, distrito de Latina"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan la agresión con cinco heridos y la investigación policial.",
+   "co": "Cinco heridos en un bar de Latina, uno grave por un posible disparo, y la Policía investiga.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -239,51 +235,47 @@
    "ts": 1797758542
   },
   {
-   "id": "h47c021fc99",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Israel: cientos de manifestantes contra el nuevo Gobierno de Eisenkot acaban con detenidos",
-   "l": "Las protestas contra el nuevo Gobierno israelí de Eisenkot acabaron con más de 40 detenidos y decenas de policías heridos. Netanyahu, según los textos, incita a sus seguidores a movilizarse.",
-   "x": "elDiario.es informa de que el nuevo ministro de Seguridad Pública responsabilizó a Netanyahu de incitar a sus seguidores contra la Policía, y que al menos 43 agentes resultaron heridos. El Confidencial recoge que cientos de manifestantes acorralaron durante casi cuatro horas en su casa al presidente de la Knéset, Matan Kahane, con más de 20 detenidos y seis policías heridos. El Mundo cita a Netanyahu prometiendo luchar \"en las calles\" hasta derribar a Eisenkot. ABC y El Español añaden que el Ejecutivo se ha formado en medio de tensión y que Netanyahu habla de que la existencia de Israel \"está en peligro\".",
+   "id": "h0845998383",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "La borrasca Diane activa alertas en 16 comunidades y cuatro en aviso rojo",
+   "l": "La borrasca Diane afecta a 16 comunidades y a Melilla con avisos por lluvia, viento y nevadas. Cuatro comunidades están en aviso rojo.",
+   "x": "Las rachas de viento llegan hasta los 120 km/h en algunos puntos, según los avisos recogidos. Cantabria registra precipitaciones de las mayores del país y en Baleares se esperan rachas de hasta 120 km/h en cumbres y cabos. Los termómetros bajan mientras continúa el temporal.",
    "e": [
-    "Más de 40 detenidos según elDiario.es",
-    "Al menos 29 a 43 agentes heridos según las fuentes",
-    "Netanyahu promete luchar \"en las calles\" contra Eisenkot"
+    "16 comunidades y Melilla en alerta",
+    "Cuatro comunidades en aviso rojo",
+    "Rachas de hasta 120 km/h"
    ],
-   "izq": "elDiario.es responsabiliza a Netanyahu de azuzar las protestas contra la Policía.",
-   "der": "El Mundo y El Confidencial recogen el mensaje de Netanyahu y la presión de los manifestantes sobre el presidente de la Knéset.",
-   "co": "Todos coinciden en las protestas, los enfrentamientos con la Policía y los detenidos tras la formación del Gobierno de Eisenkot.",
+   "izq": "",
+   "der": "",
+   "co": "La borrasca Diane deja alertas por viento, lluvia y nevadas en buena parte de España.",
    "o": [
-    "eldiario",
     "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "abc"
+    "larazon",
+    "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/mundo/20261219/cientos-manifestantes-afines-netanyahu-acorralan-horas-presidente-parlamento-israeli/1003744501287_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
-    "abc": "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
-    "eldiario": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html"
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
+    "europapress": "https://www.europapress.es/illes-balears/noticia-borrasca-diane-pone-domingo-aviso-baleares-rachas-pueden-llegar-120-kilometros-hora-20261220103347.html",
+    "larazon": "https://www.larazon.es/sociedad/borrasca-diane-deja-cantabria-rachas-mas-100-kmh-tres-mayores-precipitaciones-pais_202612206b27a3b8187d0d4959bbeedd.html"
    },
-   "ts": 1797758030
+   "ts": 1797759928
   },
   {
    "id": "h1aa86184a7",
    "c": "Economía",
-   "min": 1,
-   "t": "El Gobierno hereda un desvío presupuestario de 20.000 millones y la regla de gasto incumplida",
-   "l": "El nuevo Gobierno hereda un desvío presupuestario de unos 20.000 millones, según La Vanguardia. El Mundo informa de que Hacienda confirma que tampoco cumple la regla de gasto.",
-   "x": "La Vanguardia señala que Bruselas ya avisó de un posible expediente a España por el aumento del gasto público. El Mundo recoge que el Ministerio de Hacienda ha concluido su análisis sobre la regla de gasto, que tampoco cumplen las comunidades autónomas ni las corporaciones locales. Ambas informaciones coinciden en que la situación de las cuentas públicas condiciona el margen del nuevo Ejecutivo.",
+   "min": 2,
+   "t": "El Gobierno hereda un desvío presupuestario de 20.000 millones",
+   "l": "El nuevo Gobierno hereda un desvío presupuestario de 20.000 millones. Bruselas ya avisó de un posible expediente a España por el aumento del gasto público.",
+   "x": "Según La Vanguardia, la Comisión Europea advirtió de un posible expediente por el crecimiento del gasto. El Ministerio de Hacienda confirmó tras el 29N que no cumple la regla de gasto, según El Mundo, que añade que tampoco la cumplen las comunidades ni los ayuntamientos.",
    "e": [
-    "Desvío presupuestario de unos 20.000 millones",
-    "Bruselas avisa de un posible expediente a España",
-    "Hacienda no cumple la regla de gasto, como tampoco las comunidades ni las corporaciones locales"
+    "Desvío presupuestario de 20.000 millones",
+    "Bruselas avisa de un posible expediente",
+    "Hacienda reconoce que no cumple la regla de gasto"
    ],
    "izq": "",
-   "der": "El Mundo destaca que ni el propio Ministerio de Hacienda cumple la regla de gasto.",
-   "co": "Ambos cuentan que las cuentas públicas incumplen la regla de gasto y que Bruselas ha advertido sobre el gasto.",
+   "der": "El Mundo destaca que Hacienda confirma que no cumple la regla de gasto.",
+   "co": "El desvío de gasto público y el aviso de Bruselas marcan la herencia económica del nuevo Gobierno.",
    "o": [
     "lavanguardia",
     "elmundo"
@@ -295,150 +287,160 @@
    "ts": 1797742800
   },
   {
-   "id": "h514c31fe66",
-   "c": "Política",
+   "id": "h3aafc7a077",
+   "c": "Mundo online",
    "min": 2,
-   "t": "La Audiencia Nacional condena a Fernández Díaz y Martínez por el caso Kitchen y Gürtel",
-   "l": "La Audiencia Nacional condenó al exministro del Interior Jorge Fernández Díaz y a su secretario de Estado de Seguridad a doce años y tres meses de prisión cada uno. La sentencia se refiere al sabotaje del caso Gürtel y a la trama Kitchen.",
-   "x": "infoLibre recoge que el 15 de diciembre la Audiencia Nacional condenó, entre otros, a Fernández Díaz y a Francisco Martínez por revelación de secretos. El País explica que el sabotaje del caso Gürtel es solo una pieza de las maniobras atribuidas al ministerio durante la etapa de Fernández Díaz como hombre de confianza de Rajoy, y que la sentencia del caso Kitchen forma parte de ese contexto. infoLibre plantea que la sentencia habla de impunidad, mientras El País destaca la dimensión de las maniobras.",
+   "t": "Una ola de ciberataques golpea a empresas, hospitales y servicios públicos",
+   "l": "Una ola de ciberataques afecta a Redsys, Renfe, Agencia Tributaria, LaLiga y otras entidades. Los expertos advierten del riesgo de fraude con los datos robados.",
+   "x": "Según los medios, en los últimos meses se han sucedido brechas en Iberdrola, Naturgy, Inditex, Aena y Quirónsalud, entre otras. Red.es asegura haber contenido una intrusión sin robo de datos personales. Los expertos recomiendan desconfiar de llamadas y enlaces sospechosos.",
    "e": [
-    "Condena de 12 años y 3 meses para Fernández Díaz y Francisco Martínez",
-    "Sentencia de la Audiencia Nacional el 15 de diciembre",
-    "Condena por revelación de secretos en la trama Kitchen"
+    "Ciberataques a Redsys, Renfe, Agencia Tributaria o LaLiga",
+    "Caída de la plataforma de pagos Redsys",
+    "Red.es asegura que descarta el robo de datos personales"
    ],
-   "izq": "infoLibre habla de impunidad y de que el crimen no se prohibió, cuestionando la responsabilidad política.",
-   "der": "",
-   "co": "Ambos cuentan la condena a Fernández Díaz y Martínez por revelación de secretos, y el sabotaje del caso Gürtel.",
+   "izq": "infoLibre y El País insisten en el riesgo de fraude con los datos robados.",
+   "der": "El Español detalla la intrusión en Red.es y consejos para prevenir estafas.",
+   "co": "Se multiplican los ciberataques contra servicios públicos y empresas, con riesgo de estafas.",
    "o": [
     "infolibre",
-    "elpais"
+    "elpais",
+    "elespanol"
    ],
    "links": {
-    "elpais": "https://elpais.com/espana/2026-12-20/los-oscuros-anos-de-jorge-fernandez-diaz-en-interior-dios-patria-y-kitchen.html",
-    "infolibre": "https://www.infolibre.es/opinion/ideas-propias/gurtel-kitchen-impunidad-metodo_129_2242936.html"
+    "infolibre": "https://www.infolibre.es/economia-y-sociedad/segura-caja-fuerte-digital-contribuye-ia-robo-datos-crear-estafas-personalizadas_1_2242969.html",
+    "elespanol": "https://www.elespanol.com/invertia/20261220/ola-ciberataques-golpea-redes-entidad-controlada-oscar-lopez-impulsa-uso-seguro-internet/1003744501185_0.html",
+    "elpais": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html"
    },
-   "ts": 1797742855
+   "ts": 1797741001
   },
   {
-   "id": "h15571c8e94",
-   "c": "Internacional",
-   "min": 2,
-   "t": "EEUU amenaza con una intervención en Cuba mientras Rubio pide cambios lentos",
-   "l": "Cuba rechaza que haya un \"fundamento militar o de seguridad\" para una intervención de EEUU, mientras Marco Rubio asegura que el cambio en la isla no llegará de la noche a la mañana. Cuba se prepara con movilizaciones militares.",
-   "x": "20minutos recoge que Rubio asegura que Washington hará todo lo posible para acelerar los cambios en la isla, sin concretar medidas ni descartar una intervención militar. El Confidencial cita la respuesta del mandatario cubano, que denuncia una campaña mediática estadounidense. AS informa de que la isla moviliza reservistas y realiza 1.762 ejercicios militares. Libertad Digital recoge que el embajador ante la ONU, Mike Waltz, no descarta una operación como la que capturó a Maduro.",
+   "id": "h31d3462578",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Un controlador aéreo alerta de riesgos en una herramienta de IA de la FAA",
+   "l": "El controlador Michael Rejent denuncia ante el Congreso de EEUU que el programa SMART, que sugiere rutas aéreas con IA, supone un peligro para los pasajeros.",
+   "x": "Rejent asegura que el sistema hace recomendaciones poco claras y cita incidentes en Chicago, Salt Lake City y Orlando. El programa usa inteligencia artificial para sugerir mejores rutas. Los medios no informan de una respuesta oficial de la FAA.",
    "e": [
-    "Cuba niega fundamento militar o de seguridad para una intervención",
-    "Rubio habla de un cambio que no será de la noche a la mañana",
-    "Cuba moviliza reservistas y realiza 1.762 ejercicios militares"
+    "Programa SMART de la FAA con ayuda de IA",
+    "Denuncia ante el Congreso de EEUU",
+    "Incidentes citados en Chicago, Salt Lake City y Orlando"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que EEUU mantiene la presión sobre Cuba y que La Habana rechaza una intervención.",
+   "co": "Un controlador aéreo denuncia que la herramienta de IA de la FAA entraña riesgos para la seguridad.",
    "o": [
     "20minutos",
-    "elconfidencial",
-    "libertaddigital",
-    "as"
+    "libertaddigital"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/cuba-eeuu-tension-intervencion-1tps_4488590/",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-20/mike-waltz-futuro-portavoz-de-la-casa-blanca-no-descarta-en-cuba-una-operacion-como-la-que-capturo-a-maduro-7507767/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/internacional/marco-rubio-sobre-cambio-cuba-no-va-ocurrir-noche-manana_7075794_0.html",
-    "as": "https://as.com/actualidad/politica/alerta-en-cuba-ante-el-inminente-operativo-de-eeuu-f202612-n/"
+    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-20/michael-rejent-controlador-aereo-alerta-al-congreso-la-ia-de-la-faa-es-un-peligro-sustancial-y-especifico-7507766/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/internacional/un-controlador-aereo-denuncia-los-riesgos-viajar-avion-por-una-nueva-herramienta-ia-estados-unidos_7075803_0.html"
    },
-   "ts": 1797760877
+   "ts": 1797761097
   },
   {
-   "id": "h90fa6ac5e3",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un temporal en el puerto de Gijón daña más de 300 coches eléctricos",
-   "l": "El fuerte oleaje arrancó unos 60 metros del espaldón de hormigón del puerto de Gijón y dejó un hueco por el que entró el agua. Más de 200 o 300 coches eléctricos chinos resultaron dañados en el incendio posterior.",
-   "x": "El País explica que el oleaje abrió un hueco en el espaldón de hormigón y que el agua rebasó la estructura, causando daños en más de 300 coches eléctricos. La Vanguardia informa de que el incendio que se declaró entre los vehículos quedó controlado y que el Principado desactivó el plan territorial de emergencias en situación 1. Las cifras difieren entre los dos medios, que hablan de más de 300 y de más de 200 coches.",
-   "e": [
-    "Unos 60 metros del espaldón de hormigón arrancados por el oleaje",
-    "Entre 200 y 300 coches eléctricos dañados según las cifras de los medios",
-    "Plan territorial de emergencias desactivado en situación 1"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos cuentan que el temporal dañó el puerto de Gijón y que hubo un incendio de coches eléctricos.",
-   "o": [
-    "elpais",
-    "lavanguardia"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261220/11713270/temporal-provoca-incendio-puerto-gijon-miles-coches-electricos-chinos.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/mas-de-300-coches-electricos-danados-por-el-temporal-maritimo-en-el-puerto-de-gijon.html"
-   },
-   "ts": 1797759238
-  },
-  {
-   "id": "he3f4952098",
+   "id": "habf6e41cb9",
    "c": "Ciencia",
    "min": 1,
-   "t": "Un telescopio detecta posibles primeras lunas fuera del sistema solar en Orión",
-   "l": "Se han encontrado indicios de la posible existencia de tres satélites naturales alrededor de un planeta gigante en la nebulosa de Orión. El hallazgo, según La Vanguardia, ofrece una oportunidad para estudiar el origen de las lunas.",
-   "x": "La Vanguardia informa de que la posible existencia de tres satélites naturales alrededor de un planeta gigante en la nebulosa de Orión abre la posibilidad de estudiar el origen de las lunas. La Razón recoge una revisión publicada en Science que reconstruye más de 2.000 millones de años de cambios climáticos en Marte y plantea que podrían existir refugios para vida microbiana bajo su superficie.",
+   "t": "Un estudio identifica señales de un posible acelerador de partículas en la Vía Láctea",
+   "l": "Científicos españoles han identificado señales energéticas en el agujero negro del centro de la Vía Láctea que podrían ser la primera evidencia del proceso de Penrose.",
+   "x": "Los investigadores describen el agujero negro central de la galaxia como un posible acelerador natural de partículas. Según el texto, los agujeros negros en rotación pueden almacenar gran cantidad de energía. El mismo medio recoge el descubrimiento de la estrella más rápida conocida de la galaxia.",
    "e": [
-    "Posibles tres satélites alrededor de un planeta gigante en Orión",
-    "Oportunidad para estudiar el origen de las lunas"
+    "Señales energéticas en el centro de la Vía Láctea",
+    "Posible evidencia del proceso de Penrose",
+    "Estrella más rápida conocida, a 25.000 km/s"
    ],
    "izq": "",
    "der": "",
    "co": "",
    "o": [
-    "lavanguardia"
+    "eldiario"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/ciencia/20261220/11709404/hallados-indicios-primeras-lunas-fuera-sistema-solar-nebulosa-orion.html"
+    "eldiario": "https://www.eldiario.es/spin/cientificos-espanoles-descubren-agujero-negro-centro-via-lactea-actuar-gran-acelerador-particulas-pm_1_13745905.html"
    },
-   "ts": 1797746033
+   "ts": 1797746358
+  },
+  {
+   "id": "h1e804c0876",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Los Premios Forqué 2026 coronan a La bola negra y a El castillo",
+   "l": "La bola negra gana el premio a mejor película en la 32ª edición de los Premios Forqué y El castillo, el de mejor serie de ficción. Bardem y Victoria Luengo triunfan por El ser querido.",
+   "x": "La gala, celebrada en Madrid, dejó también premios a Raúl Arévalo y Carmen Machi en el apartado de series. Varios medios apuntan que Movistar Plus+ hizo pleno con La bola negra, El ser querido, El castillo y Celeste. Europa Press recoge que el sector del cine teme por el futuro de la cultura con PP y Vox.",
+   "e": [
+    "La bola negra, mejor película",
+    "El castillo, mejor serie de ficción",
+    "Bardem y Victoria Luengo, interpretación por El ser querido"
+   ],
+   "izq": "elDiario.es destaca la advertencia del cine español sobre un Gobierno con Vox en Cultura.",
+   "der": "El Mundo y El Español centran la noche en el triunfo de La bola negra.",
+   "co": "La bola negra y El castillo se imponen en los Premios Forqué 2026.",
+   "o": [
+    "eldiario",
+    "20minutos",
+    "elespanol",
+    "elmundo",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/cultura/cine-00128/noticia-cine-espanol-llega-forque-miedo-incertidumbre-futuro-cultura-pp-vox-20261219214500.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
+    "eldiario": "https://www.eldiario.es/cultura/bola-negra-reina-premios-forque-coronan-bardem-victoria-luengo-querido_1_13749095.html",
+    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-20/premios-forque-la-bola-negra-gana-el-de-mejor-pelicula-y-bardem-y-luengo-triunfan-con-el-ser-querido-7507760/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/cinemania/noticias/empieza-dominio-carrera-premios-los-javis-con-triunfo-bola-negra-los-premios-forque_7075782_0.html"
+   },
+   "ts": 1797753600
   },
   {
    "id": "h5839064ffb",
    "c": "Deportes",
    "min": 2,
-   "t": "El Barça logra su 12ª victoria seguida y mantiene la portería a cero ante la Real Sociedad",
-   "l": "El FC Barcelona ganó 3-0 a la Real Sociedad pese a jugar buena parte del partido con diez hombres tras la expulsión de Gerard Martín. Joan García salió lesionado tras chocar con Cubarsí.",
-   "x": "El País señala que el equipo de Flick suma 12 victorias consecutivas y tres partidos seguidos con la portería a cero para cerrar 2026. El Español recoge que Raphinha firmó un doblete en cinco minutos y que Cancelo marcó tras el descanso. Ambos medios destacan que Gerard Martín dejó a su equipo en inferioridad y que Joan García cayó lesionado tras chocar con Cubarsí. El Español añade que la Fiscalía se querella contra el Barça por un presunto delito fiscal de 2,7 millones de euros.",
+   "t": "El Barça gana 3-0 a la Real Sociedad con diez tras la expulsión de Gerard Martín",
+   "l": "El Barça venció 3-0 a la Real Sociedad y encadenó su 12.ª victoria consecutiva. Gerard Martín fue expulsado y Joan García se lesionó tras chocar con Cubarsí.",
+   "x": "El equipo de Flick jugó casi toda la segunda mitad con diez jugadores. MARCA publica el audio del VAR sobre la roja a Gerard Martín y AS informa de que Joan García tiene una fractura de nariz y necesitará una máscara para jugar. 20minutos describe la patada involuntaria en la cara de Gorrotxategi que provocó la expulsión.",
    "e": [
-    "Barça 3-0 a la Real Sociedad",
-    "12 victorias consecutivas",
-    "Expulsión de Gerard Martín y lesión de Joan García"
+    "Barça 3-0 Real Sociedad",
+    "Doce victorias consecutivas",
+    "Expulsión de Gerard Martín",
+    "Joan García con fractura de nariz"
    ],
-   "izq": "El País centra la información en el récord de victorias y la portería a cero.",
-   "der": "El Español destaca el doblete de Raphinha y la querella de la Fiscalía contra el club.",
-   "co": "Ambos cuentan la victoria por 3-0 del Barça ante la Real Sociedad con diez hombres en el campo y la lesión de Joan García.",
+   "izq": "El País destaca el récord de Flick y la defensa con diez jugadores.",
+   "der": "El Español subraya el doblete de Raphinha en cinco minutos.",
+   "co": "El Barça gana a la Real con diez por la expulsión de Gerard Martín y la lesión de Joan García.",
    "o": [
     "elpais",
     "20minutos",
     "elespanol",
-    "as"
+    "as",
+    "marca"
    ],
    "links": {
     "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/raphinha-desata-barca-doblete-minutos-lider-resiste-real-sociedad-impotente/1003744501160_0.html",
     "as": "https://as.com/futbol/joan-garcia-quiere-jugar-el-derbi-con-una-mascara-transparente-f202612-n/",
     "20minutos": "https://www.20minutos.es/deportes/futbol/brutal-patada-gerard-martin-cara-gorrotxategi-que-provoco-su-expulsion-jugador-fue-trasladado-hospital_7075786_0.html",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-20/un-barca-de-flick-de-record-con-12-victorias-consecutivas-y-tres-partidos-seguidos-con-la-porteria-a-cero-para-acabar-2026.html"
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-20/un-barca-de-flick-de-record-con-12-victorias-consecutivas-y-tres-partidos-seguidos-con-la-porteria-a-cero-para-acabar-2026.html",
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/20/audio-var-roja-gerard-martin-perdonad-habia-vist-video.html"
    },
-   "ts": 1797760586
+   "ts": 1797760940
   },
   {
    "id": "h208544f4e9",
    "c": "Deportes",
    "min": 1,
-   "t": "Pogacar supera el récord del Coll de Rates y la Guardia Civil lo multa",
-   "l": "Tadej Pogacar batió el récord del Coll de Rates en Alicante durante un entrenamiento. La Guardia Civil habría parado a varios integrantes del UAE por superar el límite de 30 km/h en la subida.",
-   "x": "20minutos informa de que la Guardia Civil multó a Pogacar tras el polémico entrenamiento, en el que varios integrantes del UAE habrían sido parados por superar el límite de velocidad. MARCA recoge que el esloveno volvió a pulverizar su marca en el emblemático puerto alicantino y que la intervención de los agentes reabrió el debate sobre la convivencia entre ciclistas y conductores en la Costa Blanca.",
+   "t": "Pogacar bate el récord del Coll de Rates y la Guardia Civil le multa",
+   "l": "Pogacar batió el récord de la subida al Coll de Rates en Alicante durante un entrenamiento. La Guardia Civil habría parado a varios integrantes del UAE por superar el límite de velocidad.",
+   "x": "Según 20minutos, los agentes detectaron exceso de velocidad frente al límite de 30 km/h en la subida. MARCA titula que el esloveno desata la polémica en el santuario mundial del ciclismo y reabre el debate sobre la convivencia entre ciclistas y conductores en la Costa Blanca.",
    "e": [
-    "Récord del Coll de Rates batido por Pogacar",
+    "Récord en el Coll de Rates",
     "Límite de 30 km/h en la subida",
-    "Debate sobre la convivencia entre ciclistas y conductores"
+    "Multa de la Guardia Civil al UAE"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos cuentan que Pogacar batió el récord en el Coll de Rates y que la Guardia Civil intervino.",
+   "co": "Pogacar bate el récord del Coll de Rates y la Guardia Civil interviene por exceso de velocidad.",
    "o": [
     "20minutos",
     "marca"
@@ -453,17 +455,17 @@
    "id": "h1dcb23ad49",
    "c": "Deportes",
    "min": 1,
-   "t": "Arbeloa ironiza sobre los árbitros tras la expulsión de Robinson ante el Leeds",
-   "l": "El entrenador del Fulham, que encadena ocho partidos sin ganar, criticó la actuación arbitral tras la expulsión de Robinson. Dijo que los árbitros son perfectos y no cometen errores.",
-   "x": "MARCA informa de que Arbeloa mostró su malestar tras la expulsión de Robinson ante el Leeds, en una racha de ocho partidos sin ganar. AS recoge las palabras del técnico, que ironizó sobre los árbitros y afirmó estar muy contento con ellos. Ambos medios coinciden en que el técnico lo dijo con ironía tras otra derrota de su equipo.",
+   "t": "Arbeloa critica a los árbitros tras la expulsión de Robinson ante el Leeds",
+   "l": "El entrenador del Fulham, Arbeloa, ironizó sobre los árbitros tras la expulsión de Robinson en una nueva derrota de su equipo, que encadena ocho partidos sin ganar.",
+   "x": "MARCA y AS recogen las palabras de Arbeloa, que afirmó que los árbitros son perfectos y no cometen errores. El técnico mostró su malestar por la expulsión de Robinson ante el Leeds y su equipo acumula ocho encuentros sin ganar.",
    "e": [
     "Expulsión de Robinson ante el Leeds",
-    "Ocho partidos sin ganar en el Fulham",
-    "Ironía de Arbeloa sobre los árbitros"
+    "Ocho partidos sin ganar",
+    "Declaraciones irónicas sobre los árbitros"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos cuentan la crítica irónica de Arbeloa a los árbitros tras la expulsión de Robinson.",
+   "co": "Arbeloa ironiza sobre los árbitros tras la expulsión de Robinson y la mala racha del Fulham.",
    "o": [
     "as",
     "marca"
