@@ -1,22 +1,22 @@
 {
- "actualizado": "2026-12-20T00:12:40+00:00",
+ "actualizado": "2026-12-20T00:27:43+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h051d0ad282",
    "c": "Mundo online",
    "min": 2,
-   "t": "Red.es, GLS y LaLiga sufren ciberataques en plena oleada de brechas de datos",
-   "l": "Red.es, GLS y Renfe han informado de accesos no autorizados a sus sistemas en pocos días. Red.es asegura que no detecta filtración de datos personales, mientras GLS confirma la extracción de nombres, direcciones y teléfonos de destinatarios.",
-   "x": "Las notificaciones de brechas de datos se han triplicado en el último año, según elDiario.es, en parte por el uso de la IA, aunque los expertos avisan de que muchas se habrían evitado con medidas básicas. GLS ha comunicado la brecha a Protección de Datos y pide a sus clientes desconfiar de mensajes que pidan dinero o datos personales. Red.es, entidad dependiente del Ministerio para la Transformación Digital, notificó el incidente a la Policía Nacional y al Centro Criptológico. Los medios señalan que el ataque coincide con la campaña de compras de Navidad.",
+   "t": "Red.es, GLS y Renfe sufren ciberataques en plena oleada de brechas de datos",
+   "l": "Red.es, la empresa de paquetería GLS y Renfe han sufrido accesos no autorizados a sus sistemas en los últimos días. GLS confirma la extracción de nombres, direcciones, correos y teléfonos de destinatarios.",
+   "x": "Red.es, entidad dependiente del Ministerio para la Transformación Digital, detectó un acceso no autorizado a determinados sistemas y asegura que no hay constancia de filtración de datos personales. GLS ha comunicado la brecha a Protección de Datos y pide a sus clientes que desconfíen de mensajes que pidan dinero o datos. Según elDiario.es, las notificaciones de brechas se han triplicado en el último año, en parte por el uso de la IA, aunque los expertos creen que muchas se habrían evitado con medidas básicas.",
    "e": [
     "GLS: nombres, direcciones, correos y teléfonos extraídos",
-    "Red.es: acceso no autorizado a determinados sistemas",
-    "Renfe también confirma robo de datos de clientes"
+    "Red.es descarta filtración de datos personales",
+    "Las notificaciones de brechas se triplican en el último año"
    ],
-   "izq": "elDiario.es subraya la opacidad de las empresas y la cifra de brechas que se triplican.",
-   "der": "El Español y Libertad Digital centran el foco en la ola de ciberataques y en la negación de filtraciones por parte de Red.es.",
-   "co": "Red.es, GLS y Renfe han sufrido accesos no autorizados que afectan a sus sistemas en la misma semana.",
+   "izq": "elDiario.es subraya la opacidad de las entidades y que muchas brechas se habrían evitado con medidas básicas.",
+   "der": "",
+   "co": "Red.es y GLS han sufrido accesos no autorizados en plena campaña de Navidad.",
    "o": [
     "eldiario",
     "elpais",
@@ -43,20 +43,21 @@
    "id": "h36cc0f1a6b",
    "c": "Internacional",
    "min": 2,
-   "t": "Netanyahu convoca protestas contra el Gobierno de Eisenkot con heridos entre los agentes",
-   "l": "Miles de manifestantes se concentran en Israel contra el nuevo Gobierno de Eisenkot tras una llamada de Netanyahu. Al menos seis policías resultan heridos y hay arrestados.",
-   "x": "Netanyahu ha prometido manifestaciones hasta tumbar el Ejecutivo y ha afirmado que la existencia de Israel está en peligro. Los manifestantes acorralaron durante horas al presidente de la Knéset en su casa, según El Confidencial. Los medios cifran los arrestados entre 11 y más de 20, y los agentes heridos entre seis y 29 según la crónica. El nuevo Gobierno, que incluye a Yair Golán, es el contexto de la protesta.",
+   "t": "Netanyahu convoca protestas contra el nuevo Gobierno de Eisenkot con disturbios",
+   "l": "Miles de personas se manifiestan en Israel convocadas por Netanyahu contra el nuevo Gobierno de Eisenkot. Al menos seis policías resultan heridos y hay decenas de arrestos.",
+   "x": "Netanyahu ha pedido seguir luchando en las calles hasta derribar al Gobierno, al que dice que la existencia de Israel está en peligro. Los medios describen manifestantes que acorralaron durante horas al presidente de la Knéset en su casa. El ministro Yair Golán, sucesor de Ben Gvir, fue llamado fascista por Netanyahu. Los medios sitúan la protesta en el contexto de un nuevo Gobierno de coalición.",
    "e": [
-    "Al menos seis agentes heridos según la mayoría de medios",
-    "Netanyahu habla de un peligro para la existencia de Israel",
-    "Protestas en Tel Aviv y en la casa del presidente de la Knéset"
+    "Al menos seis agentes heridos, según varios medios; El Mundo habla de 29",
+    "Entre 11 y más de 20 detenidos según la cifra de cada medio",
+    "Netanyahu dice que la existencia de Israel 'está en peligro'"
    ],
-   "izq": "elDiario.es informa de que el nuevo Gobierno admite abusos de colonos y de la muerte de civiles en Gaza.",
-   "der": "El Confidencial y El Mundo destacan el acoso al presidente de la Knéset y la acusación de guerra civil.",
-   "co": "Protestas contra el Gobierno de Eisenkot dejan agentes heridos y arrestados.",
+   "izq": "El País destaca las amenazas de Netanyahu de tumbar el Gobierno y la llamada a la protesta.",
+   "der": "El Confidencial y El Español destacan el acoso al presidente de la Knéset y que la protesta está alentada por Netanyahu.",
+   "co": "Protestas contra el nuevo Gobierno israelí, con enfrentamientos y agentes heridos.",
    "o": [
     "elpais",
     "20minutos",
+    "lavanguardia",
     "elconfidencial",
     "elespanol",
     "elmundo",
@@ -72,25 +73,26 @@
     "20minutos": "https://www.20minutos.es/internacional/miles-personas-acuden-llamada-netanyahu-causan-disturbios-protestas-contra-eisenkot-israel-esta-peligro_7075775_0.html",
     "larazon": "https://www.larazon.es/internacional/cientos-manifestantes-pro-netanyahu-acorralan-presidente-parlamento-israeli_202612196b270b55e379b114e4e0de65.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html"
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html"
    },
-   "ts": 1797722850
+   "ts": 1797723361
   },
   {
    "id": "h18c6ef472a",
    "c": "Internacional",
-   "min": 1,
-   "t": "EE UU atribuye a Rusia las explosiones mortales en una fábrica de Serbia",
-   "l": "Según The New York Times, los servicios de inteligencia de EE UU responsabilizan al espionaje militar ruso de las explosiones en una fábrica de explosivos en Serbia. Las cifras de muertos varían entre 14 y 16.",
-   "x": "Las explosiones en la fábrica Prva Iskra, en Baric, dejaron más de 1.700 heridos según algunos medios. Rusia rechaza las especulaciones que la vinculan con la tragedia. El Gobierno serbio investiga un posible sabotaje y ha pedido asistencia internacional, mientras una misión de Eurojust llegará a Serbia el lunes. Serbia suministra munición a Ucrania a través de intermediarios, dato que recoge El Mundo.",
+   "min": 2,
+   "t": "Rusia, señalada por EEUU por las explosiones mortales de una fábrica en Serbia",
+   "l": "Según The New York Times, los servicios de inteligencia de EEUU atribuyen a la inteligencia militar rusa (GRU) las explosiones en una fábrica de explosivos en Serbia. Las explosiones causaron entre 14 y 16 muertos y más de 1.700 heridos.",
+   "x": "La información procede de The New York Times, que cita a funcionarios estadounidenses. Rusia rechaza las especulaciones que la vinculan con la tragedia. Serbia investiga un posible sabotaje y ha abierto la investigación a fiscales europeos, y una misión de Eurojust llega a Serbia el lunes. Los medios sitúan la fábrica como uno de los centros de suministro de munición relacionados con Ucrania.",
    "e": [
-    "Atribución a la GRU, según The New York Times",
-    "Entre 14 y 16 muertos en la fábrica",
-    "Más de 1.700 heridos según algunos medios"
+    "14 a 16 muertos según el medio y más de 1.700 heridos",
+    "Atribuida a la GRU, según The New York Times",
+    "Eurojust llega a Serbia el lunes"
    ],
    "izq": "",
    "der": "",
-   "co": "EE UU atribuye las explosiones en la fábrica serbia al espionaje militar ruso, según The New York Times.",
+   "co": "EEUU atribuye a Rusia, a través de su inteligencia militar, las explosiones de la fábrica serbia.",
    "o": [
     "elpais",
     "20minutos",
@@ -116,109 +118,51 @@
    "ts": 1797714339
   },
   {
-   "id": "h0542828954",
-   "c": "Internacional",
+   "id": "h569ed27423",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Francia moviliza a 70.000 policías ante una jornada de protestas con cientos de detenidos",
-   "l": "Hasta 73.000 personas se manifiestan en Francia contra el alto coste de la vida. El Gobierno despliega unos 70.000 agentes y las cifras de detenidos rondan entre 370 y 660.",
-   "x": "La jornada, calificada de alto riesgo por el Gobierno tras la difusión en redes de llamadas al saqueo, tuvo manifestaciones dispersas según El País. El ministro del Interior destacó que se evitaron disturbios y saqueos. Los medios no coinciden en el número de detenidos.",
+   "t": "Un temporal marítimo activa alertas rojas en Galicia, Asturias, Cantabria y Euskadi",
+   "l": "La Aemet activa el aviso rojo por el temporal marítimo provocado por la borrasca Diane, con olas de hasta 12 metros. Todo el país excepto Canarias y Navarra está bajo algún aviso.",
+   "x": "La borrasca Diane ha dejado olas que superan los 20 metros según una boya frente a Galicia, y la Aemet prevé que las condiciones más extremas persistan el domingo. Se han visto delfines varados en la costa gallega, seis de ellos en la ría de Vigo. El temporal ha afectado también a la alta velocidad entre Madrid y Andalucía, interrumpida varias horas por la caída de un árbol en Toledo.",
    "e": [
-    "Entre 73.000 manifestantes según Interior",
-    "70.000 agentes desplegados",
-    "Detenidos entre 370 y 660 según medios"
+    "Avisos rojos en Galicia, Asturias, Cantabria y Euskadi",
+    "Olas de hasta 12 metros según la Aemet",
+    "Una decena de delfines varados en Galicia"
    ],
    "izq": "",
-   "der": "El Español y El Confidencial hablan de una Francia blindada y de cargas y barricadas.",
-   "co": "Miles de manifestantes en Francia y cientos de detenidos en una jornada de alto dispositivo policial.",
+   "der": "",
+   "co": "El temporal de la borrasca Diane activa alertas rojas en el norte peninsular.",
    "o": [
+    "eldiario",
     "elpais",
     "20minutos",
     "elconfidencial",
-    "elespanol",
-    "theobjective",
-    "abc"
+    "larazon"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/francia-blinda-ciudades-70-000-agentes-arresta-a-370-personas-protestas_4488419/",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261219/jornada-protestas-alto-riesgo-francia-blindada-cargas-policiales-barricadas-detenidos/1003744501121_0.html",
-    "abc": "https://www.abc.es/internacional/350-detenidos-protestas-poco-multitudinarias-francia-20261219203231-nt.html",
-    "elpais": "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html",
-    "20minutos": "https://www.20minutos.es/internacional/personas-manifiestan-toda-francia-jornada-salda-detenciones_7075773_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-19/calma-relativa-choques-protestas-francia/"
+    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/aemet-activa-aviso-rojo-asturias-cantabria-galicia-fuerte-temporal-maritimo_1_13748359.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/galicia-cantabria-alerta-roja-comunidades-espana-1qrt_4488390/",
+    "elpais": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
+    "20minutos": "https://www.20minutos.es/galicia/pontevedra/aparecen-decena-delfines-varados-costa-gallega-seis-ria-vigo_7075770_0.html",
+    "larazon": "https://www.larazon.es/ciencia/temporal-cantabrico-boya-registra-olas-mas-21-metros-frente-galicia_202612196b26fc15e379b114e4e0d863.html"
    },
-   "ts": 1797716265
+   "ts": 1797718090
   },
   {
-   "id": "h09f6f2d20a",
+   "id": "h78e6b21291",
    "c": "Internacional",
-   "min": 1,
-   "t": "Ataques de drones contra buques en el mar Negro y Rumanía derriba uno de ellos",
-   "l": "Rumanía derriba un dron que violó su espacio aéreo sobre el mar Negro, un día después de ataques contra tres buques mercantes. Bucarest atribuye los drones a Rusia.",
-   "x": "Las Fuerzas Aéreas rumanas derribaron el dron con ayuda de cazas F-16 y de dos cazas turcos desplegados en territorio rumano. El presidente rumano asegura que los drones salieron de Crimea y pide una respuesta conjunta a la OTAN y la UE. Polonia informó de la caída de misiles y drones rusos en su territorio sin víctimas.",
+   "min": 2,
+   "t": "Trump insiste en las amenazas a Cuba y la Casa Blanca no descarta una intervención",
+   "l": "Trump asegura que algo 'muy trascendental' ocurrirá en menos de dos años en Cuba. CNN y ABC informan de reuniones militares de alto nivel para una posible operación.",
+   "x": "Según CNN, Washington prepara una operación militar para cambiar la cúpula dirigente de la isla, y una reunión presidida por el jefe de Gabinete del secretario de Defensa habría tenido lugar esta semana. Trump ha dicho que 'todavía' no contempla una acción militar, aunque sí 'en un futuro no muy lejano'. Díaz-Canel responde que EEUU no tiene fundamento militar o de seguridad para invadir la isla.",
    "e": [
-    "Dron derribado el sábado",
-    "Tres buques mercantes atacados el día anterior",
-    "Bucarest atribuye los drones a Rusia desde Crimea"
+    "Trump: algo 'muy trascendental' en menos de dos años",
+    "Reuniones militares de alto nivel según CNN",
+    "Díaz-Canel niega fundamento para una invasión"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Rumanía derriba un dron sobre el mar Negro tras los ataques a buques mercantes.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "elconfidencial",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-19/rumania-derriba-un-dron-con-cazas-f-16-sobre-el-mar-negro-tras-el-ataque-a-tres-mercantes-que-atribuye-a-rusia-7507694/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/internacional/rumania-derriba-dron-habia-violado-espacio-aereo-mar-negro_1_13748687.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/rumania-derriba-dron-habia-violado-su-espacio-aereo-sobre-el-mar-negro_4488402/",
-    "theobjective": "https://theobjective.com/internacional/2026-12-19/cazas-rumanos-dron-ataque-mercantes/",
-    "20minutos": "https://www.20minutos.es/internacional/rumania-ue-senalan-rusia-su-guerra-hibrida-tras-los-ataques-contra-buques-mar-negro-moscu-no-piensa-parar_7075747_0.html"
-   },
-   "ts": 1797707265
-  },
-  {
-   "id": "ha0415bc7ba",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Naufragio en Lampedusa eleva a 19 los muertos entre ellos ocho niños",
-   "l": "El hallazgo de cuatro cuerpos más eleva a 19 la cifra de muertos en el naufragio de Lampedusa. Hay varias personas desaparecidas y 32 supervivientes atendidos por la Cruz Roja.",
-   "x": "Los equipos de búsqueda recuperaron cuerpos de mujeres y niños. El Gobierno italiano defiende que su política migratoria va por buen camino, mientras ONG y asociaciones piden vías seguras y legales. Según medios italianos, hay al menos cinco personas en paradero desconocido.",
-   "e": [
-    "19 muertos según El País",
-    "Ocho niños entre los fallecidos según elDiario.es",
-    "32 supervivientes atendidos por la Cruz Roja"
-   ],
-   "izq": "elDiario.es vincula el naufragio a la ruta canaria y a la identificación de los muertos.",
-   "der": "",
-   "co": "Un naufragio en Lampedusa deja decenas de muertos y varios desaparecidos.",
-   "o": [
-    "eldiario",
-    "elpais"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/desalambre/17-muertos-incluidos-ocho-ninos-naufragio-lampedusa-temen-desaparecidos_1_13748318.html",
-    "elpais": "https://elpais.com/internacional/2026-12-19/el-hallazgo-de-otros-cuatro-cuerpos-entre-ellos-los-de-dos-ninos-eleva-la-cifra-de-muertos-en-el-naufragio-de-lampedusa.html"
-   },
-   "ts": 1797707375
-  },
-  {
-   "id": "h5ce177c96a",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "El rey emérito Juan Carlos I se reúne con el papa León XIV en audiencia privada",
-   "l": "Juan Carlos I se reúne con el papa León XIV en el Vaticano en una audiencia privada no incluida en la agenda. Es su primer encuentro con un papa desde su abdicación en 2014.",
-   "x": "La audiencia fue a petición del rey emérito y no se difundieron imágenes. El Vaticano no incluyó la visita en la agenda y el vehículo cruzó la Puerta del Perugino. Libertad Digital sitúa la reunión en algo más de una hora.",
-   "e": [
-    "Primer encuentro con un papa desde 2014",
-    "Audiencia privada sin imágenes oficiales",
-    "Visita de algo más de una hora"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Juan Carlos I se reúne en privado con el papa León XIV, primer encuentro desde su abdicación.",
+   "izq": "El País subraya que la Casa Blanca agita la idea de una intervención y que los cubanos estarían 'mejor'.",
+   "der": "El Español y Libertad Digital recogen las declaraciones de Trump y la respuesta de Díaz-Canel.",
+   "co": "Trump mantiene las amenazas contra el Gobierno cubano y se habla de una posible acción militar.",
    "o": [
     "eldiario",
     "elpais",
@@ -227,29 +171,60 @@
     "libertaddigital"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/corazon/casas-reales/20261219/rey-emerito-juan-carlos-reune-papa-leon-xiv-vaticano-audiencia-privada-sin-foto-oficial/1003744500414_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html",
-    "eldiario": "https://www.eldiario.es/sociedad/papa-leon-xiv-recibio-audiencia-privada-juan-carlos-i_1_13748627.html",
-    "abc": "https://www.abc.es/espana/vaticano-incluye-visita-juan-carlos-agenda-leon-20261219135420-nt.html",
-    "libertaddigital": "https://www.libertaddigital.com/chic/casas-reales/2026-12-19/juan-carlos-i-se-reune-con-leon-xiv-en-el-vaticano-en-su-primer-encuentro-con-un-papa-desde-la-abdicacion-7507707/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261219/trump-vuelve-senalar-gobierno-cubano-apunta-trascendental-sucedera-anos/1003744500803_0.html",
+    "eldiario": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
+    "abc": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+    "elpais": "https://elpais.com/us/2026-12-19/la-casa-blanca-agita-la-idea-de-una-intervencion-militar-en-cuba-y-afirma-que-los-cubanos-estarian-mejor.html",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-19/diaz-canel-ante-las-amenazas-de-eeuu-cuba-no-es-una-amenaza-para-nadie-7507728/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797700358
+   "ts": 1797715875
+  },
+  {
+   "id": "h09f6f2d20a",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Un ataque ruso y un dron derribado en Ucrania y el mar Negro",
+   "l": "Rumanía derriba un dron que violó su espacio aéreo sobre el mar Negro, un día después de ataques contra tres buques mercantes que Bucarest atribuye a Rusia. Un ataque ruso en Ucrania deja dos muertos.",
+   "x": "Las Fuerzas Aéreas rumanas derribaron el dron con cazas F-16 y Rumanía y la UE señalan a Rusia, cuyos drones, según el presidente rumano, saldrían de Crimea. Bucarest pide una respuesta conjunta a la OTAN y la UE. Polonia dice que misiles y drones rusos han caído en su territorio. Por otro lado, un ataque ruso en el sureste y centro de Ucrania ha dejado dos muertos y más de diez heridos.",
+   "e": [
+    "Rumanía derriba un dron sobre el mar Negro",
+    "Tres buques mercantes atacados un día antes",
+    "Dos muertos en un ataque ruso en Ucrania"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Rumanía ha derribado un dron en el mar Negro y atribuye los ataques a Rusia.",
+   "o": [
+    "eldiario",
+    "20minutos",
+    "elconfidencial",
+    "theobjective",
+    "libertaddigital"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/europa/2026-12-19/ataques-rusos-ucrania-zaporiyia-1tps_4488264/",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-19/rumania-derriba-un-dron-con-cazas-f-16-sobre-el-mar-negro-tras-el-ataque-a-tres-mercantes-que-atribuye-a-rusia-7507694/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/internacional/rumania-derriba-dron-habia-violado-espacio-aereo-mar-negro_1_13748687.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-19/cazas-rumanos-dron-ataque-mercantes/",
+    "20minutos": "https://www.20minutos.es/internacional/rumania-ue-senalan-rusia-su-guerra-hibrida-tras-los-ataques-contra-buques-mar-negro-moscu-no-piensa-parar_7075747_0.html"
+   },
+   "ts": 1797707265
   },
   {
    "id": "h1e804c0876",
    "c": "Cultura",
    "min": 1,
-   "t": "El Gobierno y la oposición pierden el Forqué: La bola negra gana el premio a mejor película",
-   "l": "La bola negra gana el premio a mejor película en los Premios Forqué 2026, mientras Javier Bardem y Victoria Luengo triunfan en interpretación por El ser querido.",
-   "x": "La gala, en su 32 edición, inaugura la temporada de premios. Raúl Arévalo y Carmen Machi ganaron los premios de interpretación en televisión. Europa Press recoge el miedo y la incertidumbre del sector ante el futuro de la cultura con PP y Vox.",
+   "t": "La Bola Negra gana el Forqué a mejor película; Bardem y Luengo, mejores intérpretes",
+   "l": "'La bola negra' se lleva el premio a mejor película en los Premios Forqué 2026. Javier Bardem y Victoria Luengo triunfan por 'El ser querido'.",
+   "x": "La gala, celebrada en Madrid, abre la temporada de premios del cine español. Varios medios señalan que el Forqué de producción se repartió entre 'La bola negra' y la serie 'El castillo'. La temporada llega con miedo e incertidumbre por el futuro de las ayudas al sector ante el posible gobierno con Vox en el Ministerio de Cultura.",
    "e": [
-    "La bola negra, mejor película",
-    "Bardem y Luengo, interpretación",
-    "El castillo, premio de serie"
+    "Mejor película: La bola negra",
+    "Interpretación: Javier Bardem y Victoria Luengo por El ser querido",
+    "Premios de la 32ª edición"
    ],
    "izq": "",
-   "der": "El Mundo y The Objective destacan el dominio de La bola negra en la gala.",
-   "co": "La bola negra gana el premio a mejor película en los Forqué y Bardem y Luengo triunfan en interpretación.",
+   "der": "",
+   "co": "'La bola negra' gana el premio a mejor película y Bardem y Luengo triunfan.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -271,51 +246,160 @@
    "ts": 1797723051
   },
   {
-   "id": "h569ed27423",
+   "id": "h5ce177c96a",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un temporal marítimo activa alertas rojas en el norte de España y Galicia",
-   "l": "La borrasca Diane activa el aviso rojo en Galicia, Asturias, Cantabria y Euskadi por olas de hasta 12 metros. Hay alertas en casi toda España salvo Canarias y Navarra.",
-   "x": "Aemet prevé que las condiciones más extremas persistan el domingo y remitan a partir del lunes. Han aparecido delfines varados en la costa gallega, seis de ellos en la ría de Vigo, según la Cemma. El tráfico de alta velocidad entre Madrid y Andalucía se interrumpió por la borrasca.",
+   "t": "Juan Carlos I se reúne con el papa León XIV en una audiencia privada en el Vaticano",
+   "l": "El papa León XIV recibió este sábado en audiencia privada al rey emérito Juan Carlos I, sin imágenes oficiales. Es su primer encuentro con un pontífice desde su abdicación en 2014.",
+   "x": "La visita, a petición del propio Juan Carlos I, no estaba incluida en la agenda del pontífice y el Vaticano no difundió imágenes. Según ABC, el vehículo con banderas de España cruzó la Puerta del Perugino. Libertad Digital la sitúa en algo más de una hora en la Santa Sede. Los medios coinciden en que es el primer encuentro del emérito con un papa desde su abdicación.",
    "e": [
-    "Avisos rojos en Galicia, Asturias, Cantabria y Euskadi",
-    "Olas de hasta 12 metros",
-    "Diez delfines varados en Galicia"
+    "Audiencia privada sin imágenes oficiales",
+    "Primer encuentro con un papa desde 2014",
+    "Libertad Digital: algo más de una hora en la Santa Sede"
    ],
    "izq": "",
    "der": "",
-   "co": "La borrasca Diane deja alertas rojas por temporal marítimo en el norte y Galicia.",
+   "co": "Juan Carlos I fue recibido en audiencia privada por León XIV, sin imágenes.",
    "o": [
     "eldiario",
     "elpais",
-    "20minutos",
-    "elconfidencial",
-    "larazon"
+    "elespanol",
+    "abc",
+    "libertaddigital"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/aemet-activa-aviso-rojo-asturias-cantabria-galicia-fuerte-temporal-maritimo_1_13748359.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/galicia-cantabria-alerta-roja-comunidades-espana-1qrt_4488390/",
-    "elpais": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
-    "20minutos": "https://www.20minutos.es/galicia/pontevedra/aparecen-decena-delfines-varados-costa-gallega-seis-ria-vigo_7075770_0.html",
-    "larazon": "https://www.larazon.es/ciencia/temporal-cantabrico-boya-registra-olas-mas-21-metros-frente-galicia_202612196b26fc15e379b114e4e0d863.html"
+    "elespanol": "https://www.elespanol.com/corazon/casas-reales/20261219/rey-emerito-juan-carlos-reune-papa-leon-xiv-vaticano-audiencia-privada-sin-foto-oficial/1003744500414_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html",
+    "eldiario": "https://www.eldiario.es/sociedad/papa-leon-xiv-recibio-audiencia-privada-juan-carlos-i_1_13748627.html",
+    "abc": "https://www.abc.es/espana/vaticano-incluye-visita-juan-carlos-agenda-leon-20261219135420-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/chic/casas-reales/2026-12-19/juan-carlos-i-se-reune-con-leon-xiv-en-el-vaticano-en-su-primer-encuentro-con-un-papa-desde-la-abdicacion-7507707/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797718090
+   "ts": 1797700358
+  },
+  {
+   "id": "h345dd4e505",
+   "c": "Política",
+   "min": 1,
+   "t": "Un militar de Vox dirigirá la Mesa de Edad del nuevo Congreso",
+   "l": "La sesión constitutiva del Congreso del próximo miércoles estará dirigida por una Mesa de Edad presidida por el diputado de Vox Alberto Asarta, de 75 años.",
+   "x": "Asarta, general retirado, estará asistido por las dos parlamentarias más jóvenes de la Cámara. El nuevo Congreso surge de las elecciones generales del 29 de noviembre. En paralelo, Feijóo se perfila como próximo presidente del Gobierno y las negociaciones PP-Vox avanzan.",
+   "e": [
+    "Sesión constitutiva el próximo miércoles",
+    "Mesa de Edad presidida por Alberto Asarta (Vox)",
+    "Elecciones generales del 29 de noviembre"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "La sesión constitutiva del Congreso la dirigirá una Mesa de Edad con un diputado de Vox.",
+   "o": [
+    "europapress",
+    "as"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
+    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-n/"
+   },
+   "ts": 1797713591
+  },
+  {
+   "id": "h43e8973cda",
+   "c": "Política",
+   "min": 1,
+   "t": "Illa condiciona su colaboración con el futuro Gobierno de Feijóo al respeto a Cataluña",
+   "l": "Salvador Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si respeta a Cataluña. Advierte de que, en caso contrario, actuará con firmeza.",
+   "x": "Illa habla como presidente de la Generalitat y primer secretario del PSC. Libertad Digital destaca sus críticas a las negociaciones con Vox. Mientras tanto, Puigdemont ha sido recibido por Illa en el Palau y ha visitado el Camp Nou tras regresar a Cataluña el 12 de diciembre con la amnistía aplicada.",
+   "e": [
+    "Condición: que el Gobierno 'respete a Catalunya'",
+    "Advertencia de actuar con firmeza",
+    "Puigdemont recibido en el Palau de la Generalitat"
+   ],
+   "izq": "",
+   "der": "Libertad Digital destaca las críticas de Illa a las negociaciones con Vox.",
+   "co": "Illa condiciona su relación con el futuro Gobierno al respeto a Cataluña.",
+   "o": [
+    "eldiario",
+    "theobjective",
+    "libertaddigital"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/catalunya/illa-muestra-dispuesto-colaborar-futuro-gobierno-feijoo-si-respeta-catalunya_1_13748590.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-19/illa-normalizacion-cataluna-puigdemont/",
+    "libertaddigital": "https://www.libertaddigital.com/cataluna/2026-12-19/el-aviso-de-illa-al-futuro-gobierno-de-feijoo-si-no-respeta-a-cataluna-7507716/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797707209
+  },
+  {
+   "id": "h051d0ad282",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Un ciberataque y brechas de datos: qué dice la Agencia Tributaria",
+   "l": "La Vanguardia informa de que hackers han robado datos de la Agencia Tributaria, en un contexto de ola de ciberataques en España.",
+   "x": "La Vanguardia recoge el robo de datos de la Agencia Tributaria en el marco de la ola de ciberataques que afecta a varias entidades. Los textos disponibles no detallan el alcance.",
+   "e": [
+    "Robo de datos de la Agencia Tributaria según La Vanguardia"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "lavanguardia"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/opinion/20261220/11712826/ladron-esta-ordenador.html"
+   },
+   "ts": 1797723000
+  },
+  {
+   "id": "h0d8437ba67",
+   "c": "Deportes",
+   "min": 2,
+   "t": "El Barça vence 3-0 a la Real Sociedad con dos goles de Raphinha pese a jugar con diez",
+   "l": "El FC Barcelona gana 3-0 a la Real Sociedad en el Spotify Camp Nou y cierra el año como líder de LaLiga, con 11 puntos sobre el Real Madrid. Raphinha marca un doblete en los primeros cinco minutos.",
+   "x": "El equipo azulgrana jugó con diez desde el minuto 38 por la expulsión de Gerard Martín. Cancelo marcó el tercer gol tras el descanso. Joan García sufrió una fractura nasal tras chocar con Cubarsí y abandonó el campo. Los medios destacan la solidez del equipo de Flick en inferioridad numérica.",
+   "e": [
+    "Barcelona 3-0 Real Sociedad",
+    "Doblete de Raphinha en cinco minutos",
+    "Gerard Martín expulsado en el minuto 38",
+    "Joan García, fractura nasal"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "El Barça gana 3-0 con dos goles de Raphinha y el tercero de Cancelo, con diez jugadores desde el minuto 38.",
+   "o": [
+    "elpais",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "libertaddigital",
+    "as",
+    "europapress"
+   ],
+   "links": {
+    "as": "https://as.com/futbol/primera/joan-garcia-ko-por-una-fractura-nasal-f202612-n/",
+    "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26f3fafc6c83010f8b4575.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/raphinha-desata-barca-doblete-minutos-lider-resiste-real-sociedad-impotente/1003744501160_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-19/festival-de-raphinha-para-afianzar-el-dominio-del-barcelona-3-0-7507733/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-barca-despide-ano-sobrado-20261219231503.html",
+    "theobjective": "https://theobjective.com/deportes/futbol/laliga/2026-12-19/ni-la-expulsion-frena-barca-azulgranas-derrotan-real-sociedad/",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-19/el-barcelona-firma-una-victoria-record-ante-la-real-sociedad-para-celebrar-el-fin-de-ano.html"
+   },
+   "ts": 1797720106
   },
   {
    "id": "h348913754a",
    "c": "Deportes",
    "min": 1,
-   "t": "Mario Gila sufre una grave lesión de rodilla en el Milan y se pierde la temporada",
-   "l": "El central Mario Gila se lesionó en el Milan-Como y salió en camilla. AS informa de luxación de rótula y rotura completa del tendón rotuliano.",
-   "x": "Gila, formado en la cantera del Real Madrid, sufrió la lesión tras una entrada. Nico Paz había igualado el partido para el Como. MARCA informa de que la lesión tiene en vilo al Milan.",
+   "t": "Mario Gila sufre una gravísima lesión de rodilla en el Como-Milan",
+   "l": "El defensor español Mario Gila se lesionó en el choque entre el Milan y el Como y tuvo que salir en camilla. Según AS, sufre luxación de rótula y rotura del tendón rotuliano.",
+   "x": "Gila, formado en la cantera del Real Madrid, se lesionó tras una entrada del partido de Serie A. MARCA lo describe como una lesión que tiene en vilo al Milan. AS informa de que se pierde la temporada. El Como empató con gol de Nico Paz.",
    "e": [
-    "Luxación de rótula y rotura del tendón rotuliano según AS",
-    "Se pierde la temporada según AS",
+    "Lesión de rodilla de Mario Gila en Milan-Como",
+    "Según AS, se pierde la temporada",
     "Nico Paz marcó el empate para el Como"
    ],
    "izq": "",
    "der": "",
-   "co": "Mario Gila se lesiona gravemente en el Milan-Como y sale en camilla.",
+   "co": "Mario Gila se lesionó gravemente de rodilla y tuvo que salir en camilla.",
    "o": [
     "20minutos",
     "marca",
@@ -329,55 +413,20 @@
    "ts": 1797713232
   },
   {
-   "id": "h499b176a58",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Barça gana 3-0 a la Real Sociedad pese a jugar con diez desde el minuto 38",
-   "l": "El Barcelona derrota 3-0 a la Real Sociedad en el Camp Nou con dos goles de Raphinha y uno de Cancelo. Gerard Martín fue expulsado y Joan García se retiró lesionado.",
-   "x": "La victoria amplía a once puntos la ventaja sobre el Real Madrid, según Libertad Digital. Joan García sufrió una fractura nasal tras chocar con Cubarsí, según AS. MARCA y AS coinciden en el marcador y en la expulsión de Gerard Martín.",
-   "e": [
-    "Marcador 3-0 en el Camp Nou",
-    "Dos goles de Raphinha en cinco minutos",
-    "Expulsión de Gerard Martín en el minuto 38"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "El Barça gana 3-0 a la Real Sociedad con dos goles de Raphinha y uno de Cancelo, con un jugador menos.",
-   "o": [
-    "elpais",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "as",
-    "marca",
-    "europapress"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/primera/joan-garcia-ko-por-una-fractura-nasal-f202612-n/",
-    "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26f3fafc6c83010f8b4575.html",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/raphinha-desata-barca-doblete-minutos-lider-resiste-real-sociedad-impotente/1003744501160_0.html",
-    "marca": "https://www.marca.com/futbol/primera-division/cronica/2026/12/19/raphinha-subio-moto-marquez.html",
-    "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-barca-despide-ano-sobrado-20261219231503.html",
-    "theobjective": "https://theobjective.com/deportes/futbol/laliga/2026-12-19/ni-la-expulsion-frena-barca-azulgranas-derrotan-real-sociedad/",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-19/el-barcelona-firma-una-victoria-record-ante-la-real-sociedad-para-celebrar-el-fin-de-ano.html"
-   },
-   "ts": 1797723317
-  },
-  {
    "id": "h47f3e697a1",
    "c": "Deportes",
    "min": 1,
-   "t": "El Villarreal gana al Osasuna 3-1 y sube en la tabla de LaLiga",
-   "l": "El Villarreal vence 3-1 a Osasuna con doblete de Mikautadze y gol de Carlos Romero. Osasuna marcó con Aimar.",
-   "x": "Es el cuarto triunfo consecutivo del Villarreal en Liga, según MARCA. Europa Press incluye al Villarreal junto al Sevilla y al Espanyol entre los equipos que persiguen los puestos europeos.",
+   "t": "El Villarreal gana al Osasuna 3-1 y sigue subiendo en la clasificación",
+   "l": "El Villarreal gana 3-1 al Osasuna en LaLiga con dobletes de Mikautadze y tanto de Carlos Romero, su cuarto triunfo consecutivo en la competición.",
+   "x": "Osasuna se adelantó con gol de Aimar, pero acabó jugando 45 minutos con diez jugadores. MARCA destaca que el Villarreal sigue persiguiendo puestos europeos.",
    "e": [
-    "Osasuna 1-3 Villarreal",
-    "Doblete de Mikautadze",
-    "Cuarto triunfo consecutivo en Liga"
+    "Villarreal 3-1 Osasuna",
+    "Cuarto triunfo consecutivo en LaLiga",
+    "Osasuna jugó 45 minutos con diez"
    ],
    "izq": "",
    "der": "",
-   "co": "El Villarreal gana 3-1 a Osasuna y encadena cuatro triunfos en Liga.",
+   "co": "El Villarreal gana 3-1 a Osasuna y sigue escalando posiciones.",
    "o": [
     "marca",
     "europapress"
@@ -387,33 +436,6 @@
     "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-sevilla-villarreal-espanyol-aumentan-puja-puestos-europa-20261219203408.html"
    },
    "ts": 1797709920
-  },
-  {
-   "id": "h3f491d7aa8",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Coudet nuevo entrenador del Elche hasta 2028",
-   "l": "El técnico argentino Coudet firma con el Elche hasta 2028. Será su tercera experiencia en España tras Celta y Alavés.",
-   "x": "MARCA indica que Pepe Contreras dirigirá al equipo este domingo ante el Alavés. AS precisa que hay opción a una temporada adicional sujeta a objetivos.",
-   "e": [
-    "Contrato hasta 2028",
-    "Tercera aventura en España",
-    "Pepe Contreras dirigirá al Elche ante el Alavés"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coudet firma como entrenador del Elche con contrato hasta 2028.",
-   "o": [
-    "elpais",
-    "as",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/primera/coudet-nuevo-entrenador-del-elche-f202612-n/",
-    "marca": "https://www.marca.com/futbol/elche/2026/12/19/eduardo-coudet-nuevo-entrenador-elche.html",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-19/coudet-nuevo-entrenador-del-elche.html"
-   },
-   "ts": 1797715068
   }
  ]
 }
