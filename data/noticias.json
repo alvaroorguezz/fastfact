@@ -1,22 +1,22 @@
 {
- "actualizado": "2026-12-20T02:12:39+00:00",
+ "actualizado": "2026-12-20T02:57:51+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h051d0ad282",
    "c": "Mundo online",
    "min": 2,
-   "t": "Red.es, GLS y Renfe sufren ciberataques en plena campaña de Navidad",
-   "l": "Red.es, la empresa de paquetería GLS y Renfe han denunciado incidentes de seguridad informática en los últimos días. Red.es asegura que no ha detectado filtración de datos personales.",
-   "x": "Red.es, entidad pública dependiente del Ministerio para la Transformación Digital, ha detectado un acceso no autorizado a determinados sistemas y lo ha notificado a la Policía Nacional y al Centro Criptológico. GLS denuncia un ciberataque que ha extraído direcciones, teléfonos y nombres de destinatarios de envíos, y ha comunicado la brecha a Protección de Datos. Los medios relacionan la oleada con el aumento de notificaciones de brechas, que según elDiario.es se han triplicado en el último año, en parte por el uso de la IA. GLS pide a sus clientes que desconfíen de mensajes que pidan dinero o datos personales.",
+   "t": "Red.es, GLS y Renfe sufren ciberataques en plena oleada de brechas de seguridad",
+   "l": "La entidad pública Red.es, la paquetera GLS y Renfe han informado de ciberataques en los últimos días. Red.es asegura que no ha detectado filtración de datos personales, mientras GLS admite la extracción de direcciones, teléfonos y nombres de destinatarios.",
+   "x": "Los medios cuentan que las notificaciones de brechas de datos se han triplicado en el último año, en parte por el uso de la IA, según expertos citados por elDiario.es. Red.es, dependiente del Ministerio para la Transformación Digital, notificó el incidente a la Policía Nacional y al Centro Criptológico. GLS ha comunicado la brecha a Protección de Datos y pide a sus clientes que desconfíen de mensajes que pidan dinero o datos personales, en plena campaña de Navidad. Según El Español, el ataque alcanza también por segunda vez a LaLiga.",
    "e": [
-    "Red.es notifica un acceso no autorizado a sus sistemas",
-    "GLS confirma robo de direcciones, teléfonos y nombres de destinatarios",
-    "Las notificaciones de brechas de datos se triplican en el último año"
+    "Red.es: acceso no autorizado a determinados sistemas, sin filtración confirmada de datos personales",
+    "GLS: extraídos teléfonos, direcciones y nombres de destinatarios",
+    "Renfe confirma el robo de datos personales de clientes en un ciberataque posterior"
    ],
-   "izq": "elDiario.es enmarca la ola de ciberataques en la opacidad de las entidades y en el papel de la IA.",
-   "der": "El Español y Libertad Digital destacan la extensión de la ola de ciberataques y la descarte de filtraciones en Red.es.",
-   "co": "Red.es, GLS y Renfe han sufrido ataques informáticos en los últimos días.",
+   "izq": "elDiario.es centra el foco en la opacidad y los eufemismos con que se describen las brechas de seguridad.",
+   "der": "El Español y Libertad Digital subrayan la extensión de la ola de ciberataques y el acceso a datos de usuarios.",
+   "co": "Varias entidades públicas y privadas han sufrido accesos no autorizados a sus sistemas en los últimos días.",
    "o": [
     "eldiario",
     "elpais",
@@ -36,20 +36,55 @@
    "ts": 1797723000
   },
   {
-   "id": "h2eb6ebc4c9",
+   "id": "h47c021fc99",
    "c": "Internacional",
    "min": 2,
-   "t": "Francia: más de 70.000 manifestantes y cientos de detenidos en una jornada de protestas",
-   "l": "Unas 73.000 personas se han manifestado en Francia contra el coste de la vida y la falta de futuro, con un fuerte despliegue de 70.000 policías. Las cifras de detenidos varían entre 370 y 660 según el medio.",
-   "x": "Las movilizaciones se han producido pese a la prohibición de concentraciones en varias ciudades y tras la difusión en redes de mensajes que llamaban al saqueo de comercios y al asalto de edificios públicos. El ministro del Interior destacó que se evitaron disturbios y saqueos. Algunos medios hablan de cargas policiales y barricadas. Macron desplegó a los agentes en todo el país.",
+   "t": "Netanyahu convoca protestas contra el nuevo Gobierno de Eisenkot con heridos entre los agentes",
+   "l": "Miles de personas han protestado en Israel contra el nuevo Gobierno de Eisenkot, convocadas por Netanyahu. Varios agentes han resultado heridos y hay detenidos.",
+   "x": "Netanyahu ha prometido manifestaciones hasta tumbar el Gobierno y ha afirmado que la existencia de Israel está en peligro. Las protestas incluyeron el acorralamiento durante horas del presidente de la Knéset en su casa, según El Confidencial. El ministro de Seguridad Pública acusa a Netanyahu de querer arrastrar al país a una guerra civil. Las cifras de heridos varían según los medios.",
    "e": [
-    "73.000 manifestantes según Interior",
-    "Entre 370 y 660 detenidos según el medio",
-    "70.000 agentes desplegados"
+    "Entre 6 y 29 agentes heridos según la fuente",
+    "Entre 11 y más de 20 detenidos según los medios",
+    "Yair Golán sucede a Ben Gvir en el ministerio"
    ],
-   "izq": "",
-   "der": "El Español destaca la Francia blindada con cargas y barricadas; The Objective subraya el alto coste de la vida como causa de las protestas.",
-   "co": "Hubo una jornada de protestas en Francia con un fuerte dispositivo policial y cientos de detenidos.",
+   "izq": "El País destaca las promesas de Netanyahu de manifestaciones hasta tumbar el Gobierno y su llamada a Golán 'fascista'.",
+   "der": "El Mundo y The Objective recogen los enfrentamientos y los heridos entre los agentes.",
+   "co": "Las manifestaciones contra el Gobierno de Eisenkot acabaron con agentes heridos y detenidos.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "theobjective"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
+    "elespanol": "https://www.elespanol.com/mundo/20261219/cientos-manifestantes-afines-netanyahu-acorralan-horas-presidente-parlamento-israeli/1003744501287_0.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-19/seis-heridos-altercados-manifestaciones-eisenkot/",
+    "20minutos": "https://www.20minutos.es/internacional/miles-personas-acuden-llamada-netanyahu-causan-disturbios-protestas-contra-eisenkot-israel-esta-peligro_7075775_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html"
+   },
+   "ts": 1797723361
+  },
+  {
+   "id": "h2eb6ebc4c9",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Francia registra protestas con más de 70.000 manifestantes y cientos de detenidos",
+   "l": "Unas 73.000 personas se han manifestado en Francia en una jornada de movilizaciones bajo fuerte dispositivo policial. Interior cifra en más de 600 los detenidos.",
+   "x": "Las protestas, convocadas contra el alto coste de la vida y la falta de futuro según The Objective, se produjeron pese a la prohibición de concentraciones en algunas zonas. El Gobierno había calificado la jornada de alto riesgo por mensajes en redes que llamaban al saqueo. El ministro del Interior destacó que se evitaron disturbios y saqueos.",
+   "e": [
+    "Interior cuenta 73.000 manifestantes",
+    "Entre 370 y 660 detenidos según la fuente",
+    "Despliegue de 70.000 agentes"
+   ],
+   "izq": "El País subraya las manifestaciones dispersas y el elevado número de detenidos.",
+   "der": "El Español y El Confidencial enfatizan el blindaje policial y el carácter de alto riesgo de la jornada.",
+   "co": "Hubo más de 70.000 manifestantes y cientos de detenidos en una jornada de protestas.",
    "o": [
     "elpais",
     "20minutos",
@@ -67,20 +102,45 @@
    "ts": 1797716265
   },
   {
+   "id": "ha0415bc7ba",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un naufragio en Lampedusa deja al menos 19 muertos, entre ellos ocho niños",
+   "l": "El naufragio de una embarcación de migrantes en Lampedusa ha dejado al menos 19 muertos y varios desaparecidos. Los 32 supervivientes están siendo atendidos por la Cruz Roja.",
+   "x": "Los equipos de búsqueda recuperaron cuerpos de mujeres y niños. El Gobierno italiano defiende que su política migratoria va por buen camino, mientras ONG y asociaciones piden vías seguras y legales. El País cuenta que el hallazgo de cuatro cuerpos más elevó la cifra de muertos a 19.",
+   "e": [
+    "Al menos 17 muertos inicialmente, luego 19 según El País",
+    "Ocho niños entre las víctimas",
+    "32 supervivientes atendidos por la Cruz Roja"
+   ],
+   "izq": "elDiario.es vincula el naufragio a la ruta canaria y cita la identificación de las víctimas.",
+   "der": "",
+   "co": "El naufragio en Lampedusa causó decenas de víctimas y deja desaparecidos.",
+   "o": [
+    "eldiario",
+    "elpais"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/desalambre/17-muertos-incluidos-ocho-ninos-naufragio-lampedusa-temen-desaparecidos_1_13748318.html",
+    "elpais": "https://elpais.com/internacional/2026-12-19/el-hallazgo-de-otros-cuatro-cuerpos-entre-ellos-los-de-dos-ninos-eleva-la-cifra-de-muertos-en-el-naufragio-de-lampedusa.html"
+   },
+   "ts": 1797707375
+  },
+  {
    "id": "h18c6ef472a",
    "c": "Internacional",
-   "min": 2,
-   "t": "Estados Unidos atribuye a la inteligencia militar rusa la explosión en una fábrica de Serbia",
-   "l": "Según 'The New York Times', Estados Unidos cree que el espionaje militar ruso (GRU) está detrás de la explosión que causó al menos 14 muertos en una fábrica de munición en Serbia. Rusia rechaza las especulaciones.",
-   "x": "Las explosiones en la fábrica Prva Iskra provocaron al menos 14 muertos y más de 1.700 heridos según los medios. El Gobierno serbio investiga un posible sabotaje, y una misión de Eurojust llega a Serbia el lunes. La fábrica suministra munición a Ucrania a través de intermediarios, dato que recoge El Mundo. Rusia rechaza las especulaciones que la vinculan con la tragedia.",
+   "min": 1,
+   "t": "Estados Unidos atribuye al espionaje militar ruso la explosión de una fábrica en Serbia",
+   "l": "La inteligencia estadounidense considera que el GRU ruso está detrás de las explosiones en una fábrica de explosivos en Serbia. Rusia rechaza las especulaciones.",
+   "x": "Según The New York Times, citado por varios medios, Washington atribuye la tragedia al espionaje militar ruso. Las explosiones en la fábrica Prva Iskra causaron entre 14 y 16 muertos y más de 1.700 heridos. Serbia investiga un posible sabotaje con fiscales europeos. Una misión de Eurojust llega a Serbia el lunes.",
    "e": [
-    "Al menos 14 muertos y más de 1.700 heridos",
-    "Atribución al GRU según 'The New York Times'",
-    "Misión de Eurojust llega a Serbia el lunes"
+    "14 a 16 muertos según la fuente",
+    "Más de 1.700 heridos",
+    "Eurojust llega a Serbia el lunes"
    ],
    "izq": "",
-   "der": "El Confidencial, El Mundo y The Objective destacan la atribución directa al GRU y el papel de la fábrica en el suministro a Ucrania.",
-   "co": "Estados Unidos señala al espionaje militar ruso como responsable de las explosiones en Serbia.",
+   "der": "",
+   "co": "EEUU atribuye al GRU ruso las explosiones en la fábrica serbia que causaron decenas de heridos y víctimas mortales.",
    "o": [
     "elpais",
     "20minutos",
@@ -102,115 +162,80 @@
    "ts": 1797714339
   },
   {
-   "id": "h36cc0f1a6b",
+   "id": "h09f6f2d20a",
    "c": "Internacional",
-   "min": 2,
-   "t": "Protestas en Israel contra el Gobierno de Eisenkot con seis o más policías heridos",
-   "l": "Netanyahu ha convocado manifestaciones contra el nuevo Gobierno de Eisenkot, que han acabado con agentes heridos y detenidos. Netanyahu asegura que la existencia de Israel está en peligro.",
-   "x": "Las protestas se celebraron este sábado en Tel Aviv y ante la casa del presidente de la Knéset, a quien los manifestantes acorralaron durante horas. El ministro de Seguridad Pública acusa a Netanyahu de querer arrastrar a Israel a una guerra civil. Según los medios, el número de agentes heridos varía entre seis y 29, y hay entre 11 y más de 20 detenidos. Netanyahu ha prometido seguir manifestándose hasta derribar al Gobierno.",
+   "min": 1,
+   "t": "Rumanía derriba un dron ruso sobre el mar Negro tras ataques a tres buques mercantes",
+   "l": "La Fuerza Aérea rumana ha derribado un dron que había violado su espacio aéreo sobre el mar Negro, un día después de ataques a tres barcos comerciales. Bucarest atribuye los ataques a Rusia.",
+   "x": "El presidente rumano asegura que los drones salieron de Crimea y pide una respuesta conjunta a la OTAN y la UE. Dos cazas F-16 turcos estacionados en Rumanía fueron movilizados según El Confidencial. Polonia informa de que dos misiles rusos y un dron cayeron en su territorio.",
    "e": [
-    "Al menos seis agentes heridos según varios medios",
-    "Acoso de horas al presidente de la Knéset",
-    "Netanyahu promete seguir con las protestas"
+    "Un dron derribado por cazas F-16",
+    "Tres buques mercantes atacados el día anterior",
+    "Bucarest pide respuesta conjunta a OTAN y UE"
    ],
    "izq": "",
-   "der": "El Confidencial y El Español subrayan la acusación del ministro sobre una posible guerra civil y el acoso al presidente de la Knéset.",
-   "co": "Las manifestaciones pro Netanyahu terminaron con agentes heridos y detenidos.",
+   "der": "Libertad Digital y El Confidencial destacan la atribución a Rusia y la respuesta de la OTAN.",
+   "co": "Rumanía derribó un dron sobre el mar Negro tras ataques contra buques mercantes.",
    "o": [
-    "elpais",
+    "eldiario",
     "20minutos",
-    "lavanguardia",
     "elconfidencial",
-    "elespanol",
-    "elmundo",
     "theobjective",
-    "larazon"
+    "libertaddigital"
    ],
    "links": {
-    "elpais": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
-    "elespanol": "https://www.elespanol.com/mundo/20261219/cientos-manifestantes-afines-netanyahu-acorralan-horas-presidente-parlamento-israeli/1003744501287_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-19/seis-heridos-altercados-manifestaciones-eisenkot/",
-    "20minutos": "https://www.20minutos.es/internacional/miles-personas-acuden-llamada-netanyahu-causan-disturbios-protestas-contra-eisenkot-israel-esta-peligro_7075775_0.html",
-    "larazon": "https://www.larazon.es/internacional/cientos-manifestantes-pro-netanyahu-acorralan-presidente-parlamento-israeli_202612196b270b55e379b114e4e0de65.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/manifestantes-contra-eisenkot-acorralan-durante-horas-al-presidente_4488580/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html"
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-19/rumania-derriba-un-dron-con-cazas-f-16-sobre-el-mar-negro-tras-el-ataque-a-tres-mercantes-que-atribuye-a-rusia-7507694/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/internacional/rumania-derriba-dron-habia-violado-espacio-aereo-mar-negro_1_13748687.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-19/rumania-derriba-dron-habia-violado-su-espacio-aereo-sobre-el-mar-negro_4488402/",
+    "theobjective": "https://theobjective.com/internacional/2026-12-19/cazas-rumanos-dron-ataque-mercantes/",
+    "20minutos": "https://www.20minutos.es/internacional/rumania-ue-senalan-rusia-su-guerra-hibrida-tras-los-ataques-contra-buques-mar-negro-moscu-no-piensa-parar_7075747_0.html"
    },
-   "ts": 1797723361
+   "ts": 1797707265
   },
   {
-   "id": "h176f877e8d",
+   "id": "h91933e6e35",
    "c": "Sociedad",
-   "min": 2,
-   "t": "Un temporal marítimo activa avisos rojos en Galicia, Asturias, Cantabria y Euskadi",
-   "l": "La Aemet ha activado el aviso rojo por el temporal marítimo en varias comunidades del norte, con olas de hasta 12 metros. El temporal es el preludio de la borrasca Diane.",
-   "x": "El fenómeno afecta a Galicia, Asturias, Cantabria y Euskadi, mientras el resto de España está en aviso salvo Canarias y Navarra. Los medios hablan de vientos de 110 km/h y de olas de casi 19 metros según elaboraciones distintas. Asturias recibió mensajes Es-Alert y en Euskadi se activó la fase de alerta del LABI. Han aparecido decenas de delfines varados en la costa gallega, según 20minutos. Los trenes de alta velocidad Madrid-Andalucía se interrumpieron tres horas por daños en la electrificación en Toledo.",
+   "min": 1,
+   "t": "Aemet activa alerta roja en Galicia, Asturias, Cantabria y Euskadi por temporal marítimo",
+   "l": "La Aemet ha activado el aviso rojo por el fuerte temporal marítimo en Galicia, Asturias, Cantabria y Euskadi. Casi todo el país está bajo aviso por la borrasca Diane.",
+   "x": "El País señala olas de hasta 12 metros en las zonas de aviso rojo y olas de casi 19 metros en otros puntos, según la borrasca Diane. El Confidencial añade vientos de 110 km/h. Se han registrado delfines varados en la costa gallega y la alta velocidad entre Madrid y Andalucía se ha interrumpido por daños en la electrificación.",
    "e": [
-    "Avisos rojos en Galicia, Asturias, Cantabria y Euskadi",
-    "Olas de hasta 12 metros según la Aemet",
-    "Borrasca Diane con vientos de hasta 110 km/h"
+    "Alerta roja en Galicia, Asturias, Cantabria y Euskadi",
+    "Olas de hasta 12 metros",
+    "Vientos de 110 km/h"
    ],
    "izq": "",
    "der": "",
-   "co": "La Aemet activa el aviso rojo por el temporal marítimo en Galicia, Asturias, Cantabria y Euskadi.",
+   "co": "La borrasca Diane deja alerta roja en el norte peninsular y olas muy altas.",
    "o": [
     "eldiario",
     "elpais",
     "20minutos",
-    "elconfidencial",
-    "elespanol",
-    "theobjective"
+    "elconfidencial"
    ],
    "links": {
     "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/aemet-activa-aviso-rojo-asturias-cantabria-galicia-fuerte-temporal-maritimo_1_13748359.html",
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-19/galicia-cantabria-alerta-roja-comunidades-espana-1qrt_4488390/",
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261219/interrumpida-linea-alta-velocidad-madrid-andalucia-horas-despues-reabrir-accidente-urda/1003744501092_0.html",
-    "theobjective": "https://theobjective.com/economia/transporte/2026-12-19/cortado-trafico-madrid-andalucia-fallo/",
     "elpais": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
     "20minutos": "https://www.20minutos.es/galicia/pontevedra/aparecen-decena-delfines-varados-costa-gallega-seis-ria-vigo_7075770_0.html"
    },
    "ts": 1797713987
   },
   {
-   "id": "ha0415bc7ba",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un naufragio en Lampedusa deja al menos 19 muertos, entre ellos ocho niños",
-   "l": "Al menos 19 personas han muerto en un naufragio frente a Lampedusa, entre ellas ocho niños, según las cifras recogidas en distintos medios. Hay varias personas desaparecidas.",
-   "x": "Los 32 supervivientes son atendidos por la Cruz Roja en la isla. Los equipos de búsqueda recuperaron cuerpos de mujeres y niños, y el hallazgo de otros cuatro cuerpos elevó la cifra. El Gobierno italiano defiende que su política migratoria va por buen camino, mientras ONG y asociaciones piden vías seguras y legales de migración.",
-   "e": [
-    "Al menos 19 muertos, entre ellos ocho niños",
-    "32 supervivientes atendidos por la Cruz Roja",
-    "Varias personas en paradero desconocido"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Un naufragio cerca de Lampedusa ha causado decenas de víctimas mortales y varios desaparecidos.",
-   "o": [
-    "eldiario",
-    "elpais"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/desalambre/17-muertos-incluidos-ocho-ninos-naufragio-lampedusa-temen-desaparecidos_1_13748318.html",
-    "elpais": "https://elpais.com/internacional/2026-12-19/el-hallazgo-de-otros-cuatro-cuerpos-entre-ellos-los-de-dos-ninos-eleva-la-cifra-de-muertos-en-el-naufragio-de-lampedusa.html"
-   },
-   "ts": 1797707375
-  },
-  {
    "id": "h5ce177c96a",
    "c": "Sociedad",
    "min": 1,
-   "t": "Juan Carlos I se reúne en privado con el papa León XIV en el Vaticano",
-   "l": "El papa León XIV recibió este sábado en audiencia privada al rey emérito Juan Carlos I, a petición de este. Es su primer encuentro con un papa desde su abdicación en 2014.",
-   "x": "La audiencia no figuraba en la agenda del pontífice y no se distribuyeron imágenes oficiales. Según los medios, el encuentro duró algo más de una hora. Los textos recuerdan la abdicación de junio de 2014 y que el encuentro es el primero del emérito con un papa desde entonces.",
+   "t": "Juan Carlos I se reúne con el papa León XIV en una audiencia privada en el Vaticano",
+   "l": "El papa León XIV ha recibido en audiencia privada a Juan Carlos I. Es el primer encuentro del rey emérito con un pontífice desde su abdicación en 2014.",
+   "x": "La audiencia, que no figuraba en la agenda del pontífice, se produjo a petición del emérito, según El Español y elDiario.es. El Vaticano no distribuyó imágenes. Libertad Digital precisa que el encuentro duró algo más de una hora.",
    "e": [
-    "Audiencia privada este sábado en el Vaticano",
-    "Primer encuentro con un papa desde la abdicación de 2014",
-    "Sin fotos oficiales"
+    "Primera vez desde la abdicación de 2014",
+    "Audiencia privada sin imágenes oficiales",
+    "Duración de algo más de una hora"
    ],
    "izq": "",
    "der": "",
-   "co": "El papa León XIV recibió en privado a Juan Carlos I, primer encuentro desde su abdicación.",
+   "co": "El papa León XIV recibió en audiencia privada a Juan Carlos I, su primer encuentro desde 2014.",
    "o": [
     "eldiario",
     "elpais",
@@ -226,23 +251,23 @@
    "ts": 1797700358
   },
   {
-   "id": "h345dd4e505",
+   "id": "h29a0ebe714",
    "c": "Política",
    "min": 2,
-   "t": "Vox y el PP negocian el nuevo Gobierno tras las elecciones del 29N",
-   "l": "Feijóo prepara su Gobierno tras la victoria del PP en el 29N, mientras Vox negocia con los populares. Vox no revelará el sentido de las negociaciones hasta el 23 de diciembre.",
-   "x": "Los medios recogen que el PP consolidó una mayoría absoluta en el Senado y que aspira a los tres quintos de la Cámara alta tras las autonómicas de mayo de 2027. Vox sitúa el debate sobre remigración y prioridad nacional en el centro, y Juezas y Jueces para la Democracia advierte de su encaje constitucional. Illa, por su parte, advierte de que su Ejecutivo defenderá el autogobierno si el futuro Gobierno no respeta a Cataluña.",
+   "t": "El Gobierno de Feijóo y la negociación PP-Vox marcan la transición política",
+   "l": "Feijóo se prepara para gobernar y el PP negocia con Vox mientras se produce el traspaso de poderes. Illa pide respeto a Cataluña al futuro Gobierno.",
+   "x": "Tras las elecciones generales del 29N, el PP consolidó una mayoría absoluta en el Senado, según ABC. Vox no revelará el sentido de sus negociaciones hasta que se constituyan las Cortes el 23 de diciembre, según La Razón. El Congreso se constituirá el próximo miércoles con una Mesa de Edad presidida por un diputado de Vox, según Europa Press. Illa advierte de que su Gobierno actuará con firmeza si el futuro Ejecutivo no respeta el autogobierno.",
    "e": [
-    "Negociaciones PP-Vox en curso",
-    "Vox no revelará su postura hasta el 23 de diciembre",
-    "El Congreso se constituye el próximo miércoles"
+    "Elecciones generales del 29 de noviembre",
+    "Sesión constitutiva del Congreso el próximo miércoles",
+    "Vox no revelará sus negociaciones hasta el 23 de diciembre"
    ],
-   "izq": "elDiario.es destaca el compromiso de Illa con el autogobierno frente al futuro Gobierno de Feijóo.",
-   "der": "El Mundo cuestiona que la remigración y la prioridad nacional de Vox encajen en la Constitución y en las leyes europeas.",
-   "co": "El nuevo Gobierno de Feijóo se perfila con la negociación con Vox como una de las claves.",
+   "izq": "elDiario.es recoge la advertencia de Illa al futuro Gobierno si no respeta a Cataluña.",
+   "der": "La Razón y ABC destacan la negociación PP-Vox y la posible renovación del Constitucional.",
+   "co": "El Gobierno de Feijóo se perfila tras el 29N y hay negociaciones con Vox en curso.",
    "o": [
     "eldiario",
-    "elmundo",
+    "abc",
     "larazon",
     "libertaddigital",
     "europapress",
@@ -253,57 +278,29 @@
     "eldiario": "https://www.eldiario.es/catalunya/illa-muestra-dispuesto-colaborar-futuro-gobierno-feijoo-si-respeta-catalunya_1_13748590.html",
     "libertaddigital": "https://www.libertaddigital.com/cataluna/2026-12-19/el-aviso-de-illa-al-futuro-gobierno-de-feijoo-si-no-respeta-a-cataluna-7507716/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-negociaciones-pp-vox-traspaso-de-poderes-posibles-ministros-de-feijoo-f202612-n/",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
-    "larazon": "https://www.larazon.es/espana/vox-revelara-sentido-sus-negociaciones-23-diciembre-ese-dia-vera-mesas_202612206b22f501ca3ee244ee060758.html"
+    "larazon": "https://www.larazon.es/gente/poder/cronica-marta-robles-traspaso-poderes-sentencia-kitchen-investigacion-vox_202612206b26bce4ca3ee244ee07f367.html",
+    "abc": "https://www.abc.es/espana/juristas-proximos-feijoo-aconsejan-renovar-constitucional-20261220025559-nt.html"
    },
-   "ts": 1797732015
-  },
-  {
-   "id": "h78e6b21291",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Trump amenaza con una acción contra Cuba y la Casa Blanca no descarta intervención",
-   "l": "Trump asegura que algo \"muy trascendental\" sucederá en Cuba en menos de dos años, mientras la CNN informa de que Washington prepara una operación militar. La Casa Blanca no descarta una intervención.",
-   "x": "Trump afirmó que el Gobierno cubano \"no tendrá más remedio que caer\", pero dijo que todavía no contempla una acción militar. El nuevo secretario de prensa de la Casa Blanca sostiene que cualquier medida cumpliría la ley estadounidense. El presidente cubano Díaz-Canel responde que EEUU no tiene fundamento militar para una invasión y que la isla refuerza su preparación.",
-   "e": [
-    "Trump habla de algo \"muy trascendental\" en menos de dos años",
-    "CNN informa de una posible operación militar",
-    "Díaz-Canel niega fundamento para una invasión"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Trump mantiene las amenazas contra el Gobierno cubano y Díaz-Canel responde con rechazo.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elespanol",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261219/trump-vuelve-senalar-gobierno-cubano-apunta-trascendental-sucedera-anos/1003744500803_0.html",
-    "eldiario": "https://www.eldiario.es/internacional/trump-insiste-amenazas-cuba-asegura-dramatico-ocurrira-anos_1_13748096.html",
-    "elpais": "https://elpais.com/us/2026-12-19/la-casa-blanca-agita-la-idea-de-una-intervencion-militar-en-cuba-y-afirma-que-los-cubanos-estarian-mejor.html",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-19/diaz-canel-ante-las-amenazas-de-eeuu-cuba-no-es-una-amenaza-para-nadie-7507728/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797715875
+   "ts": 1797732214
   },
   {
    "id": "h0d8437ba67",
    "c": "Deportes",
    "min": 1,
-   "t": "El Barça gana 3-0 a la Real Sociedad pese a jugar casi una hora con diez",
-   "l": "El Barcelona venció 3-0 a la Real Sociedad en el Camp Nou con dobletes de Raphinha y un gol de Cancelo, pese a la expulsión de Gerard Martín. Joan García sufrió una fractura nasal.",
-   "x": "El equipo azulgrana se adelantó en los primeros minutos con dos goles de Raphinha, y el partido se complicó tras la expulsión de Gerard Martín en el minuto 38. Cancelo marcó tras el descanso. Joan García abandonó lesionado tras chocar con Cubarsí. El triunfo amplía a once puntos la ventaja sobre el Real Madrid, según Libertad Digital.",
+   "t": "El Barça gana 3-0 a la Real Sociedad y cierra el año como líder con diez hombres",
+   "l": "El Barcelona ha ganado 3-0 a la Real Sociedad en el Camp Nou con dobletes de Raphinha y un gol de Cancelo, pese a jugar casi una hora con diez por la expulsión de Gerard Martín.",
+   "x": "Raphinha marcó dos goles en los primeros cinco minutos. Joan García salió lesionado tras chocar con Cubarsí y AS informa de una fractura nasal. El Barça suma su victoria número 12 y queda once puntos por delante del Real Madrid, según Libertad Digital.",
    "e": [
     "Resultado: Barcelona 3-0 Real Sociedad",
-    "Goles de Raphinha (2) y Cancelo",
+    "Dobletes de Raphinha en los primeros cinco minutos",
     "Expulsión de Gerard Martín en el minuto 38"
    ],
    "izq": "",
    "der": "",
-   "co": "El Barça gana 3-0 a la Real Sociedad con dos goles de Raphinha y uno de Cancelo, pese a la expulsión de Gerard Martín.",
+   "co": "El Barça ganó 3-0 a la Real Sociedad con goles de Raphinha y Cancelo, jugando con diez tras la expulsión de Gerard Martín.",
    "o": [
     "elpais",
+    "elespanol",
     "elmundo",
     "theobjective",
     "libertaddigital",
@@ -314,40 +311,145 @@
    "links": {
     "as": "https://as.com/futbol/primera/joan-garcia-ko-por-una-fractura-nasal-f202612-n/",
     "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26f3fafc6c83010f8b4575.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261219/raphinha-desata-barca-doblete-minutos-lider-resiste-real-sociedad-impotente/1003744501160_0.html",
     "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-19/festival-de-raphinha-para-afianzar-el-dominio-del-barcelona-3-0-7507733/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-barca-despide-ano-sobrado-20261219231503.html",
     "theobjective": "https://theobjective.com/deportes/futbol/laliga/2026-12-19/ni-la-expulsion-frena-barca-azulgranas-derrotan-real-sociedad/",
     "elpais": "https://elpais.com/deportes/futbol/2026-12-19/el-barcelona-firma-una-victoria-record-ante-la-real-sociedad-para-celebrar-el-fin-de-ano.html",
     "marca": "https://www.marca.com/futbol/2026/12/20/barcelona-3-0-real-sociedad-resumen-video.html"
    },
-   "ts": 1797723317
+   "ts": 1797727491
   },
   {
    "id": "h348913754a",
    "c": "Deportes",
    "min": 1,
    "t": "Mario Gila sufre una grave lesión de rodilla en el Milan-Como",
-   "l": "El central español Mario Gila salió en camilla del partido entre el Milan y el Como con una lesión de rodilla. Según AS, sufre luxación de rótula y rotura del tendón rotuliano y se pierde la temporada.",
-   "x": "Gila, formado en la cantera del Real Madrid, se lesionó tras una entrada en el encuentro en San Siro, donde Nico Paz había igualado para el Como. Varios medios difundieron imágenes de la lesión y las reacciones de dolor del jugador.",
+   "l": "El central español Mario Gila ha sido retirado en camilla tras una grave lesión de rodilla durante el Milan-Como. AS informa de luxación de rótula y rotura del tendón rotuliano.",
+   "x": "Mario Gila, formado en la cantera del Real Madrid, se lesionó tras una entrada. Nico Paz marcó el empate del Como en San Siro. AS señala que el jugador se pierde la temporada.",
    "e": [
-    "Lesión durante el Milan-Como",
+    "Lesión durante el Milan-Como de este sábado",
     "Luxación de rótula y rotura del tendón rotuliano según AS",
-    "Se pierde la temporada según AS"
+    "El jugador se pierde la temporada según AS"
    ],
    "izq": "",
    "der": "",
-   "co": "Mario Gila se lesionó gravemente de la rodilla en el choque entre el Milan y el Como.",
+   "co": "Mario Gila sufrió una lesión de rodilla muy grave al ser retirado en camilla en el Milan-Como.",
    "o": [
-    "20minutos",
     "marca",
     "as"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/liga-italiana/2026/12/19/escalofriante-lesion-mario-gila-vilo-milan.html",
-    "as": "https://as.com/futbol/videos/un-ex-del-madrid-se-lesiona-gravemente-de-la-rodilla-en-pleno-partido-las-imagenes-son-escalofriantes-f202612-v/",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/escalofriante-lesion-rodilla-un-exmadridista-con-milan-tuvo-que-salir-camilla-con-preocupantes-gestos-dolor_7075757_0.html"
+    "marca": "https://www.marca.com/futbol/liga-italiana/cronica/2026/12/19/nico-paz-sostiene-san-siro.html",
+    "as": "https://as.com/futbol/videos/un-ex-del-madrid-se-lesiona-gravemente-de-la-rodilla-en-pleno-partido-las-imagenes-son-escalofriantes-f202612-v/"
    },
    "ts": 1797713232
+  },
+  {
+   "id": "h1aa86184a7",
+   "c": "Economía",
+   "min": 1,
+   "t": "El Gobierno liquidado: el Ministerio de Hacienda admite que incumple la regla de gasto",
+   "l": "El Ministerio de Hacienda confirma que no cumple la regla de gasto, la norma clave del euro, y que tampoco la respetan las comunidades ni los ayuntamientos.",
+   "x": "El Mundo recoge que el análisis ministerial se publicó con retraso sobre cómo se cumple la norma en el Estado. El País y La Vanguardia añaden que el déficit público podría subir al 3% por envejecimiento y defensa, y que el futuro Gobierno tendrá que abordarlo.",
+   "e": [
+    "Hacienda, comunidades y ayunmtamientos no cumplen la regla de gasto",
+    "El déficit podría llegar al 3%",
+    "El análisis se publicó este mes"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "La regla de gasto no se cumple y el déficit público es un reto para el próximo Gobierno.",
+   "o": [
+    "lavanguardia",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html"
+   },
+   "ts": 1797721500
+  },
+  {
+   "id": "he689e51315",
+   "c": "Economía",
+   "min": 1,
+   "t": "La cesta de la compra navideña es la más cara de la historia",
+   "l": "Las familias españolas dedican casi 1.900 euros de media por persona y año a la cesta de la compra. Los alimentos típicos navideños se han encarecido un 47% en una década.",
+   "x": "La Razón recoge el dato. La Vanguardia señala que la anticipación de las compras ha reducido el peso del periodo navideño en el comercio, que pierde la batalla contra el Black Friday.",
+   "e": [
+    "Casi 1.900 euros por persona y año en alimentación",
+    "Alimentos navideños un 47% más caros en una década"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Los precios de los alimentos navideños han subido mucho en la última década.",
+   "o": [
+    "lavanguardia",
+    "larazon"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261220/11712888/navidad-pierde-pelea-black-friday.html",
+    "larazon": "https://www.larazon.es/economia/los-hogares-afrontan-la-cesta-de-la-compra-navidena-mas-cara-de-la-historia_202612206b26a0bfa7447d0a78c62113.html"
+   },
+   "ts": 1797732016
+  },
+  {
+   "id": "h1e804c0876",
+   "c": "Cultura",
+   "min": 1,
+   "t": "El Forqué 2026 premia a La bola negra y El castillo",
+   "l": "La bola negra se ha impuesto como mejor película en los Premios Forqué 2026. Javier Bardem y Victoria Luengo han ganado los premios de interpretación por El ser querido.",
+   "x": "Los premios de productores confirman el buen año del audiovisual español, según El País. La Vanguardia señala que los Javis abren la temporada de premios. Europa Press recoge el temor del sector ante el posible cambio de gobierno y la posible asunción de Vox del Ministerio de Cultura.",
+   "e": [
+    "La bola negra: mejor largometraje",
+    "Bardem y Luengo: mejores intérpretes",
+    "El castillo: premio de serie"
+   ],
+   "izq": "",
+   "der": "El Mundo y ABC destacan la presencia de La bola negra en los premios.",
+   "co": "La bola negra fue la gran triunfadora de los Premios Forqué con Bardem y Luengo como intérpretes.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/cultura/cine-00128/noticia-cine-espanol-llega-forque-miedo-incertidumbre-futuro-cultura-pp-vox-20261219214500.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261219/bola-negra-serie-castillo-imponen-premios-forque/1003744501262_0.html",
+    "elpais": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html",
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/19/6b270730e4d4d80a078b457f.html",
+    "lavanguardia": "https://www.lavanguardia.com/cultura/cine/20261220/11713094/bola-negra-gana-forque-mejor-pelicula-querido-lleva-interpretaciones.html",
+    "theobjective": "https://theobjective.com/cultura/cine/2026-12-20/bola-negra-forque-mejor-pelicula/"
+   },
+   "ts": 1797723051
+  },
+  {
+   "id": "h4ccdbd2d3c",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un ciudadano de Nueva York y la Policía vinculan el caso de los pisos patera de Ceuta",
+   "l": "La Policía despliega una gran operación en la barriada del Príncipe de Ceuta para buscar invasores ocultos en pisos patera, bajo investigación.",
+   "x": "El Español cuenta que la Policía mantiene bajo investigación una treintena de viviendas. Según ABC, los cachorros sicarios de Ceuta extienden su actividad a la Costa del Sol.",
+   "e": [
+    "Una treintena de viviendas bajo investigación",
+    "Operación en la barriada del Príncipe"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "La Policía investiga viviendas ocupadas en Ceuta.",
+   "o": [
+    "elespanol",
+    "abc"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/20261219/policia-despliega-gran-operacion-buscar-invasores-ocultos-pisos-patera-barriada-ceuti-principe/1003744500881_0.html",
+    "abc": "https://www.abc.es/espana/falsa-20261220024753-nt.html"
+   },
+   "ts": 1797731339
   }
  ]
 }
