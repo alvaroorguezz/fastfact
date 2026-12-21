@@ -1,23 +1,22 @@
 {
- "actualizado": "2026-12-21T01:05:57+00:00",
+ "actualizado": "2026-12-21T01:21:12+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h106acdfcbc",
    "c": "Política",
    "min": 2,
-   "t": "El Gobierno en funciones indultará a García Ortiz, exfiscal general del Estado",
-   "l": "El Consejo de Ministros aprobará este lunes un indulto parcial a Álvaro García Ortiz, condenado por revelación de datos reservados. El indulto reduce la inhabilitación pendiente, pero no borra el delito.",
-   "x": "El Supremo condenó a García Ortiz a dos años de inhabilitación por revelar datos reservados relacionados con Alberto González Amador, pareja de Isabel Díaz Ayuso. El indulto es parcial porque es el único posible cuando el tribunal sentenciador informa en contra, según recoge infoLibre. Los medios señalan que será la última decisión del Ejecutivo en funciones. El PP lo califica de vergonzoso y acusa a Sánchez de condescendencia con el delito. Libertad Digital y El Mundo destacan que ningún otro alto cargo de la Fiscalía ha sido indultado en la democracia.",
+   "t": "El Gobierno en funciones indulta parcialmente a García Ortiz, ex fiscal general del Estado",
+   "l": "El Consejo de Ministros aprueba este lunes un indulto parcial para Álvaro García Ortiz, condenado por el Supremo por revelación de datos reservados. El indulto perdona la pena, pero no borra el delito.",
+   "x": "El Supremo condenó a García Ortiz a dos años de inhabilitación por revelar datos reservados en el caso del empresario Alberto González Amador, entonces pareja de Isabel Díaz Ayuso. El indulto es parcial porque el tribunal sentenciador informó desfavorablemente, y 20minutos señala que reduce a un mes la inhabilitación que le queda por cumplir. Es el último Consejo de Ministros del Gobierno en funciones. El PP lo califica de vergonzoso y dice que la condescendencia de Sánchez con el delito es enfermiza. Vox también se opone.",
    "e": [
-    "Consejo de Ministros del lunes 21 de diciembre",
-    "Condena del Supremo: dos años de inhabilitación",
-    "El indulto reduce a un mes la inhabilitación pendiente, según 20minutos",
-    "El PP y Vox se oponen a la medida"
+    "Pena original: dos años de inhabilitación, según el Supremo",
+    "Indulto parcial incluido en el Consejo de Ministros del lunes 21 de diciembre",
+    "El tribunal sentenciador informó desfavorablemente"
    ],
-   "izq": "elDiario.es sostiene que el indulto corrige una condena injusta y defiende la inocencia del exfiscal.",
-   "der": "El Español y El Mundo subrayan que es un indulto a un alto cargo nombrado por el propio Sánchez y que se aprueba en funciones.",
-   "co": "Todos informan de que el Consejo de Ministros aprobará el indulto este lunes y de la oposición del PP.",
+   "izq": "infoLibre y elDiario.es presentan el indulto como una decisión confirmada y recogen la oposición de PP y Vox.",
+   "der": "El Español y El Mundo destacan que es el primer indulto a un alto cargo nombrado por el propio Sánchez, en funciones, y lo presentan como el último acto de la era Sánchez.",
+   "co": "Todos coinciden en que el Consejo de Ministros aprobará el indulto parcial a García Ortiz este lunes y en que el PP lo critica.",
    "o": [
     "infolibre",
     "eldiario",
@@ -33,37 +32,73 @@
     "europapress"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/opinion/zona-critica/triste-indultar-triste-condenar-injustamente_129_13749848.html",
     "20minutos": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html",
     "elpais": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
+    "eldiario": "https://www.eldiario.es/politica/gobierno-funciones-indultara-lunes-exfiscal-general_1_13749567.html",
     "elespanol": "https://www.elespanol.com/espana/politica/20261220/sanchez-convierte-primer-presidente-indulta-alto-cargo-nombrado-mismo-ademas-funciones/1003744500208_0.html",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html",
     "europapress": "https://www.europapress.es/nacional/noticia-gobierno-indultara-lunes-ex-fiscal-general-garcia-ortiz-20261220223046.html",
     "theobjective": "https://theobjective.com/espana/politica/2026-12-20/gobierno-indulto-garcia-ortiz-pp/",
-    "larazon": "https://www.larazon.es/espana/sanchez-consumara-este-lunes-indulto-garcia-ortiz-gobierno-funciones_202612206b284a79ca3ee244ee08915a.html",
     "infolibre": "https://www.infolibre.es/politica/gobierno-concedera-indulto-parcial-ex-fiscal-general_1_2243024.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b2804dfe9cf4aa5258b4571.html",
     "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/el-gobierno-indultara-a-garcia-ortiz-este-lunes-7507937/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/pp-critica-indulto-garcia-ortiz-1tps_4488826/"
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/pp-critica-indulto-garcia-ortiz-1tps_4488826/",
+    "larazon": "https://www.larazon.es/espana/vergonzosa-decision-indultar-garcia-ortiz-condescendencia-sanchez-delito-enfermiza_202612206b285d0aa7447d0a78c6dac9.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html"
    },
    "ts": 1797811291
+  },
+  {
+   "id": "h1d51831a53",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "La borrasca Diane deja avisos rojos, rachas de viento e incidencias en el norte",
+   "l": "La borrasca Diane mantiene avisos rojos en Galicia, Asturias, Cantabria y Euskadi por temporal marítimo, con olas de 12 metros y rachas de hasta 156 km/h. En Euskadi hay 225 incidencias y se busca a una persona caída al río Urumea.",
+   "x": "El temporal se extenderá hasta el martes y amenaza la feria de Santo Tomás en Bilbao y Donostia, según elDiario.es. Entre diez y dieciséis comunidades estaban en alerta este lunes, según 20minutos y El Confidencial. En el puerto de Gijón, el temporal y un incendio dejaron más de 300 vehículos híbridos dañados, según elDiario.es y MARCA. Los efectos se notarán en la península hasta el martes y a partir del miércoles volverá la estabilidad, según 20minutos.",
+   "e": [
+    "Euskadi: 225 incidencias y rachas de 156 km/h",
+    "Aviso rojo en Galicia, Asturias, Cantabria y Euskadi",
+    "Más de 300 vehículos híbridos dañados en Gijón"
+   ],
+   "izq": "elDiario.es se centra en el oleaje, la búsqueda en el Urumea y los daños en el puerto de Gijón.",
+   "der": "El Confidencial destaca el número de comunidades en alerta y El Español el alcance del temporal en el Cantábrico.",
+   "co": "Todos coinciden en que la borrasca Diane provoca avisos y daños en el norte peninsular.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "larazon",
+    "marca"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
+    "eldiario": "https://www.eldiario.es/asturias/temporal-incendio-dejan-300-vehiculos-electricos-danados-puerto-gijon_1_13749452.html",
+    "elespanol": "https://www.elespanol.com/espana/20261220/borrasca-diane-deja-cientos-incidencias-cantabrico-atlantico-danos-coches-electricos-olas-metros/1003744501442_0.html",
+    "20minutos": "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html",
+    "elpais": "https://elpais.com/espana/catalunya/2026-12-20/el-temporal-de-viento-durara-hasta-el-martes-en-cataluna.html",
+    "marca": "https://www.marca.com/coches-y-motos/2026/12/20/espectacular-incendio-calcina-300-coches-byd-puerto-gijon.html",
+    "lavanguardia": "https://www.lavanguardia.com/local/paisvasco/20261220/11713474/ertzaintza-busca-joven-desaparecido-rio-urumea-borrasca-diane-pais-vasco.html",
+    "larazon": "https://www.larazon.es/sociedad/aviso-naranja-nevadas-pirineo-aragones-amarillo-viento-centro-este-comunidad_202612206b28365ba7447d0a78c6caba.html"
+   },
+   "ts": 1797797467
   },
   {
    "id": "h09cd3144e4",
    "c": "Internacional",
    "min": 2,
-   "t": "Ucrania vuelve a atacar el puente de Crimea con más de 200 drones y misiles",
-   "l": "Ucrania lanzó un nuevo ataque contra el puente que une Crimea con Rusia y las autoridades locales suspendieron de nuevo los trenes. Un bombardeo ruso sobre Zaporiyia dejó cuatro muertos y 65 heridos.",
-   "x": "Según los textos, el ataque ucraniano fue el segundo en menos de una semana y se produjo con más de 200 drones y misiles. El Español informa de que el último arco en pie quedó parcialmente destruido, lo que deja suspendido el transporte ferroviario. Por su parte, elDiario.es describe una ofensiva nocturna con más de 400 drones en seis regiones rusas, con dos muertos. Los medios también recogen que Rumanía derribó un dron que había violado su espacio aéreo sobre el mar Negro.",
+   "t": "Ucrania vuelve a atacar el puente de Crimea con drones y misiles",
+   "l": "Ucrania ataca de nuevo el puente que une Crimea con Rusia con más de 200 drones y misiles. El transporte ferroviario queda suspendido por segunda vez en menos de una semana.",
+   "x": "El Español indica que el último arco en pie del tramo ferroviario ha quedado parcialmente destruido. elDiario.es recoge una ofensiva nocturna con más de 400 drones sobre seis regiones rusas, con dos muertos. Un bombardeo ruso sobre Zaporiyia deja cuatro fallecidos y 65 heridos, según El País. Las autoridades locales denuncian la nueva ofensiva y suspenden los trenes que cruzan la infraestructura.",
    "e": [
-    "Segundo ataque en menos de una semana al puente de Crimea",
-    "Más de 200 drones y misiles, según El País y El Español",
-    "Bombardeo ruso en Zaporiyia: cuatro muertos y 65 heridos",
-    "Rumanía derriba un dron en el mar Negro"
+    "Más de 200 drones y misiles, según El País",
+    "Trenes suspendidos por segunda vez en menos de una semana",
+    "Bombardeo ruso en Zaporiyia: cuatro muertos y 65 heridos"
    ],
-   "izq": "elDiario.es sitúa el ataque dentro de una ofensiva nocturna con más de 400 drones contra seis regiones rusas.",
-   "der": "El Español destaca que el puente ha quedado parcialmente destruido y que el tren está suspendido.",
-   "co": "Todos informan del nuevo ataque ucraniano contra el puente de Crimea y de la suspensión del tránsito ferroviario.",
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Ucrania atacó el puente de Crimea con drones y misiles y que el tren quedó suspendido.",
    "o": [
     "eldiario",
     "elpais",
@@ -79,198 +114,20 @@
    "ts": 1797785492
   },
   {
-   "id": "h1d51831a53",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "Borrasca Diane: avisos en 16 comunidades y vientos de hasta 156 km/h en Euskadi",
-   "l": "La borrasca Diane mantiene en alerta a 16 comunidades y Melilla, con cuatro en aviso rojo. En Euskadi se han registrado rachas de 156 km/h y olas de más de 12 metros.",
-   "x": "Los textos coinciden en que el temporal afecta sobre todo al Cantábrico, Galicia y Euskadi, con 225 incidencias en el País Vasco según elDiario.es. El Confidencial recoge que el fenómeno suma lluvia, viento y nevadas, mientras que 20minutos informa de que los efectos se extenderán hasta el martes y que a partir del miércoles volverá la estabilidad. Adif ha publicado los tramos de vía con mayor riesgo y el único en rojo ha sido León-Gijón. Varias noticias señalan además que se han visto afectados coches eléctricos y el puerto de Gijón.",
-   "e": [
-    "16 comunidades y Melilla en alerta",
-    "Cuatro comunidades en aviso rojo",
-    "Rachas de 156 km/h en Euskadi y 225 incidencias",
-    "El temporal se alargará hasta el martes"
-   ],
-   "izq": "elDiario.es se centra en la búsqueda de una persona caída al río Urumea y en las restricciones de acceso a la costa.",
-   "der": "El Confidencial y El Español ponen el foco en el número de comunidades en alerta y en los daños en coches eléctricos.",
-   "co": "Todos describen un temporal que afecta a la costa Cantábrica y al Atlántico con avisos de viento y oleaje.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "lavanguardia",
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
-    "elespanol": "https://www.elespanol.com/espana/20261220/borrasca-diane-deja-cientos-incidencias-cantabrico-atlantico-danos-coches-electricos-olas-metros/1003744501442_0.html",
-    "eldiario": "https://www.eldiario.es/euskadi/vientos-156-kilometros-hora-olas-12-metros-euskadi-paso-borrasca-diane_1_13749561.html",
-    "20minutos": "https://www.20minutos.es/nacional/diez-comunidades-estaran-este-lunes-alerta-por-borrasca-diane-que-comenzara-alejarse-antes-navidad_7075916_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/local/paisvasco/20261220/11713474/ertzaintza-busca-joven-desaparecido-rio-urumea-borrasca-diane-pais-vasco.html"
-   },
-   "ts": 1797794082
-  },
-  {
-   "id": "h2dce638520",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Un problema matemático del milenio, según OpenAI, con dudas sobre su verificación",
-   "l": "OpenAI anuncia que su inteligencia artificial ha resuelto la conjetura de Birch y Swinnerton-Dyer, uno de los siete problemas del milenio. El avance aún debe pasar el escrutinio del Instituto Clay.",
-   "x": "El País informa de que la herramienta se desarrolló para enfrentarse a la conjetura y que sus aplicaciones podrían afectar a la seguridad de las comunicaciones. Libertad Digital indica que el avance, sobre curvas elípticas, lo anunció Dan Roberts y que afronta dos años de escrutinio antes de optar al millón de dólares del premio. El modelo no se ha hecho público, según la información de Libertad Digital.",
-   "e": [
-    "Conjetura de Birch y Swinnerton-Dyer",
-    "Anuncio de OpenAI con un plazo de tres meses",
-    "Escrutinio de dos años del Instituto Clay",
-    "Premio de un millón de dólares"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios informan de que OpenAI atribuye a su IA la resolución del problema y de que el Instituto Clay debe validarlo.",
-   "o": [
-    "elpais",
-    "libertaddigital"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
-    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/ciencia/2026-12-20/openai-presume-de-resolver-un-problema-del-milenio-con-un-modelo-secreto-y-sin-aval-7507913/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797790946
-  },
-  {
-   "id": "h09d2f96861",
-   "c": "Política",
-   "min": 2,
-   "t": "El PP y Vox acusan al Gobierno en funciones de tomadura de pelo en el traspaso de poderes",
-   "l": "PP y Vox denuncian que la mayor parte de la documentación entregada por el Gobierno en funciones ya era pública en internet. El Gobierno responde que ha enviado exactamente lo solicitado.",
-   "x": "Según los textos, el Ejecutivo entregó 2.200 folios a PP y Vox en el marco del traspaso de poderes. Los dos partidos afirman que el 98,9% de esa información está en internet y que solo 24 páginas y un Excel tienen valor, según El Español y El PP citado por 20minutos. El Gobierno replica que ha remitido los documentos que pidieron y que, si necesitan más información, la proporcionará. Los medios también recogen que el PP reclama saber si Sánchez decidió el indulto antes o después de informar de sus decisiones.",
-   "e": [
-    "Gobierno entrega 2.200 folios según el propio Ejecutivo",
-    "PP y Vox afirman que el 98,9% ya estaba en internet",
-    "Ambos partidos reclaman más información",
-    "El Gobierno responde que envió exactamente lo solicitado"
-   ],
-   "izq": "elDiario.es y El País recogen la respuesta del Gobierno de que entregó exactamente lo pedido.",
-   "der": "El Español y The Objective destacan que la mayoría de documentos ya estaba en internet y que el PP se siente engañado.",
-   "co": "Todos informan de que PP y Vox critican la documentación recibida y de que el Gobierno rechaza las acusaciones.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261220/pp-denuncia-solo-paginas-moncloa-dio-traspaso-poder-valor-resto-sale-webs/1003744501541_0.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-20/traspaso-poderes-documentos/",
-    "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-denuncian-mayoria-informacion-recibida-traspaso-ya-era-publica-tomadura-pelo-20261220180135.html",
-    "elpais": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
-    "eldiario": "https://www.eldiario.es/politica/pp-vox-oponen-indulto-ex-fiscal-general-tachan-tomadura-pelo-informacion-oficial-ejecutivo_1_13749801.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/pp-y-vox-denuncian-la-tomadura-de-pelo-del-gobierno-en-funciones-al-remitir-documentos-que-estan-en-internet-7507907/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/nacional/pp-gobierno-chocan-por-traspaso-poder-genova-afea-moncloa-no-comunicar-su-decision-sobre-indulto-garcia-ortiz_7075912_0.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/21/6b283ca8fdddffbb438b4593.html",
-    "abc": "https://www.abc.es/espana/pp-reafirma-desconfianza-sanchez-documentacion-dado-internet-20261220182408-nt.html"
-   },
-   "ts": 1797813743
-  },
-  {
-   "id": "h56c105035e",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Un ciberataque al banco francés Crédit Mutuel Arkéa provoca pérdidas de 220 millones",
-   "l": "El ciberataque al banco francés Crédit Mutuel Arkéa ha generado pérdidas de 220 millones de euros. La Fiscalía de París ha abierto una investigación y hay nueve imputados.",
-   "x": "Según El País, la investigación incluye ciberataque, robo en banda organizada y blanqueo de capitales. El Español precisa que las personas procesadas se enfrentan a cargos de conspiración criminal y lavado de dinero. El Español también vincula este caso con una ola de ciberataques que ha afectado a Red.es, GLS y LaLiga en España.",
-   "e": [
-    "Pérdidas de 220 millones de euros",
-    "Nueve imputados según la Fiscalía de París",
-    "Cargos de conspiración criminal y lavado de dinero"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en la cifra de pérdidas, en la investigación de la Fiscalía de París y en el número de imputados.",
-   "o": [
-    "elpais",
-    "elespanol"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261220/ciberataque-banco-frances-credit-mutuel-arkea-genera-perdidas-ascienden-millones-euros/1003744501594_0.html"
-   },
-   "ts": 1797791887
-  },
-  {
-   "id": "h72f6bd5b26",
-   "c": "Internacional",
-   "min": 2,
-   "t": "EEUU bombardea otra presunta narcolancha en el Caribe y deja al menos cuatro muertos",
-   "l": "El Ejército de EEUU ha atacado una supuesta narcolancha en el Caribe con al menos cuatro muertos. Es el segundo bombardeo contra embarcaciones pequeñas en menos de 48 horas.",
-   "x": "El País recoge que el ataque es el segundo en menos de dos días contra embarcaciones pequeñas. El Confidencial informa de que el Mando Sur afirma que la lancha seguía rutas del tráfico de drogas. El Confidencial añade que la ofensiva acumula más de 250 fallecidos y que ha suscitado críticas humanitarias.",
-   "e": [
-    "Al menos cuatro muertos",
-    "Segundo bombardeo en menos de 48 horas",
-    "Más de 250 fallecidos en la ofensiva acumulada",
-    "El Mando Sur asegura que la lancha traficaba con drogas"
-   ],
-   "izq": "El País subraya que es el segundo bombardeo en menos de 48 horas contra embarcaciones pequeñas.",
-   "der": "El Confidencial destaca la versión del Mando Sur sobre las rutas de narcotráfico y las críticas humanitarias.",
-   "co": "Ambos informan de al menos cuatro muertos en un nuevo ataque estadounidense a una embarcación en el Caribe.",
-   "o": [
-    "elpais",
-    "elconfidencial"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/southcom-mata-cuatro-narcoterroristas-caribe-1tps_4488583/",
-    "elpais": "https://elpais.com/us/2026-12-20/al-menos-4-personas-muertas-en-un-nuevo-ataque-a-una-supuesta-narcolancha-en-el-caribe.html"
-   },
-   "ts": 1797801675
-  },
-  {
-   "id": "h5d267e2fe5",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Un vuelo de Dunesday y Dune Parte tres bate récords de taquilla en Hollywood",
-   "l": "Las películas Los Vengadores y Dune: Parte tres han recaudado cerca de 1.200 millones de dólares en un solo fin de semana. China ha suspendido las proyecciones anticipadas de Dune.",
-   "x": "La Vanguardia informa de que ambas películas sumaron cerca de 1.200 millones de dólares en todo el mundo en un fin de semana, un hito en ventas. Libertad Digital precisa que Los Vengadores recaudaron 975 millones en su primer fin de semana, por delante de los 181 millones de Dune. El País añade que China canceló varias proyecciones previas tras la polémica por la inspiración del vestuario en una túnica del Dalái Lama.",
-   "e": [
-    "Cerca de 1.200 millones de dólares en el mundo",
-    "Los Vengadores: 975 millones en su primer fin de semana",
-    "Dune: Parte tres: 181 millones",
-    "China suspende las proyecciones anticipadas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recogen el éxito de taquilla de las dos películas en el mismo fin de semana.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "libertaddigital"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/cultura/cine/2026-12-20/china-suspende-la-proyeccion-anticipada-de-dune-parte-tres.html",
-    "lavanguardia": "https://www.lavanguardia.com/cultura/20261220/11713456/batalla-cinematografica-dunesday-bate-record-hollywood.html",
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-20/los-vengadores-se-llevan-el-dunesday-7507926/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797797373
-  },
-  {
    "id": "h0237d92bd5",
    "c": "Sociedad",
    "min": 1,
-   "t": "Muere un periodista en prácticas de 27 años tras caer en La Pedriza por el viento",
-   "l": "Un joven de 27 años murió al caer varios metros en La Pedriza, en Madrid, empujado por una ráfaga de viento. Las malas condiciones impidieron el acceso de helicópteros.",
-   "x": "Los medios identifican al fallecido como Juan Molina Sebastián, periodista en prácticas de El País y alumno del Máster de Periodismo. El accidente ocurrió en la zona de El Yelmo y el equipo de rescate tuvo que acceder a pie. La Vanguardia y El Mundo también informan del suceso. Por la misma zona, el viento dejó rachas de 137 kilómetros por hora en el Montseny, según El País.",
+   "t": "Muere un joven de 27 años al caer por el viento en La Pedriza, en Madrid",
+   "l": "Un joven de 27 años ha muerto al caer varios metros en La Pedriza (Madrid), en la zona de El Yelmo, derribado por una ráfaga de viento. Las malas condiciones meteorológicas impidieron el acceso en helicóptero.",
+   "x": "Según El Mundo y El País, la víctima es Juan Molina Sebastián, periodista en prácticas de EL PAÍS y alumno del Máster de Periodismo, además de ingeniero medioambiental. El País precisa que se golpeó en la cabeza al ser derribado por una ráfaga. Los equipos de rescate accedieron a pie, según La Razón. El Español vincula el suceso al fuerte viento de la borrasca Diane.",
    "e": [
-    "Fallecido de 27 años en La Pedriza",
-    "Zona de El Yelmo, Madrid",
-    "Helicóptero impedido por el viento",
-    "Juan Molina Sebastián, periodista en prácticas de El País"
+    "Edad de la víctima: 27 años",
+    "Zona de El Yelmo, en La Pedriza",
+    "Acceso impedido en helicóptero por el viento"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la muerte de un joven de 27 años en La Pedriza por una caída provocada por el fuerte viento.",
+   "co": "Todos cuentan la muerte de un joven de 27 años en La Pedriza por el fuerte viento.",
    "o": [
     "elpais",
     "20minutos",
@@ -290,45 +147,45 @@
    "ts": 1797800342
   },
   {
-   "id": "h818e2afcc1",
-   "c": "Internacional",
+   "id": "h2dce638520",
+   "c": "Ciencia",
    "min": 1,
-   "t": "Ucrania, Rusia y Europa en la guerra: Rusia anuncia la toma de Bereznoe en Járkov",
-   "l": "El Kremlin anuncia la toma de la localidad ucraniana de Bereznoe, en la región de Járkov. Moscú presenta a Europa y a la OTAN como nueva amenaza.",
-   "x": "The Objective informa de que las Fuerzas Armadas rusas han tomado el control de Bereznoe. Libertad Digital recoge que el Kremlin señala a Europa y a la OTAN como agresores mientras eleva el gasto en defensa al 8% del PIB. La guerra se acerca a los cinco años de duración según la misma fuente.",
+   "t": "OpenAI anuncia la resolución de un Problema del Milenio de las matemáticas",
+   "l": "OpenAI anuncia que su inteligencia artificial ha resuelto la conjetura de Birch y Swinnerton-Dyer, uno de los siete Problemas del Milenio. El avance deberá superar dos años de escrutinio del Instituto Clay.",
+   "x": "Según El País, las herramientas desarrolladas para este problema podrían tener implicaciones en la seguridad de las comunicaciones. Libertad Digital precisa que el avance sobre curvas elípticas, anunciado por Dan Roberts, afronta dos años de escrutinio antes de optar al millón de dólares del premio. El mismo medio señala que el modelo es secreto y no tiene aval.",
    "e": [
-    "Bereznoe, región de Járkov",
-    "Gasto militar ruso del 8% del PIB",
-    "La guerra se acerca a los cinco años"
+    "Conjetura de Birch y Swinnerton-Dyer",
+    "Escrutinio de dos años del Instituto Clay",
+    "Premio de un millón de dólares"
    ],
-   "izq": "",
-   "der": "",
-   "co": "",
+   "izq": "El País destaca las posibles implicaciones en la seguridad de las comunicaciones.",
+   "der": "Libertad Digital destaca que el modelo es secreto y no tiene aval.",
+   "co": "Ambos coinciden en que OpenAI anuncia la resolución de un Problema del Milenio y que el resultado está pendiente de verificación.",
    "o": [
-    "theobjective",
+    "elpais",
     "libertaddigital"
    ],
    "links": {
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-20/el-kremlin-senala-a-europa-como-nueva-amenaza-cuando-la-guerra-en-ucrania-se-acerca-a-los-cinco-anos-7507896/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "theobjective": "https://theobjective.com/internacional/2026-12-20/rusia-toma-bereznoe-region-ucraniana-jarkov/"
+    "elpais": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/ciencia/2026-12-20/openai-presume-de-resolver-un-problema-del-milenio-con-un-modelo-secreto-y-sin-aval-7507913/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797804299
+   "ts": 1797790946
   },
   {
    "id": "h56ab18b2ca",
    "c": "Internacional",
-   "min": 2,
-   "t": "Cuba rechaza una amenaza militar de EEUU: no hay fundamento de seguridad",
-   "l": "El presidente cubano, Miguel Díaz-Canel, afirma que no existe fundamento militar o de seguridad para una invasión de EEUU. Trump insiste en sus amenazas contra la isla.",
-   "x": "elDiario.es recoge que Díaz-Canel responde a una oleada de informes de prensa sobre posibles operaciones militares y a declaraciones de la Casa Blanca. Trump asegura que algo muy dramático ocurrirá en dos años. El Confidencial informa de que el mandatario cubano denuncia una campaña mediática estadounidense y condiciona cualquier acercamiento al respeto de la soberanía.",
+   "min": 1,
+   "t": "Cuba responde a EEUU: no hay fundamento militar para una intervención",
+   "l": "El presidente cubano, Miguel Díaz-Canel, asegura que no hay fundamento militar o de seguridad para una invasión de EEUU y que Cuba no es una amenaza para nadie. La respuesta llega tras las amenazas de Trump.",
+   "x": "elDiario.es recoge que Trump insiste en sus amenazas y asegura que algo muy dramático ocurrirá antes de dos años. Díaz-Canel responde a una oleada de informes de prensa sobre posibles operaciones militares en el país. El Confidencial añade que condiciona cualquier acercamiento al respeto de la soberanía nacional y denuncia una campaña mediática estadounidense.",
    "e": [
-    "Díaz-Canel niega cualquier amenaza militar de Cuba",
-    "Trump asegura que algo muy dramático ocurrirá antes de dos años",
-    "Cuba condiciona el acercamiento a la soberanía"
+    "Declaraciones de Díaz-Canel",
+    "Trump: algo muy dramático antes de dos años",
+    "Cuba condiciona cualquier acercamiento a la soberanía"
    ],
-   "izq": "elDiario.es se centra en la defensa de Cuba de no ser una amenaza para nadie.",
-   "der": "El Confidencial destaca la denuncia de una campaña mediática estadounidense.",
-   "co": "Ambos informan de la respuesta de Cuba a las amenazas militares estadounidenses.",
+   "izq": "elDiario.es pone el foco en las amenazas de Trump.",
+   "der": "El Confidencial pone el foco en la campaña mediática y en la soberanía cubana.",
+   "co": "Ambos recogen que Cuba niega cualquier amenaza militar y responde a las amenazas de EEUU.",
    "o": [
     "eldiario",
     "elconfidencial"
@@ -340,47 +197,72 @@
    "ts": 1797766249
   },
   {
-   "id": "ha6e6429967",
-   "c": "Sociedad",
+   "id": "h72f6bd5b26",
+   "c": "Internacional",
    "min": 1,
-   "t": "Un tiroteo en un bar de Madrid deja cinco o seis heridos por arma de fuego",
-   "l": "Dos hombres dispararon contra los clientes de un bar de Madrid y huyeron. Hay entre cinco y seis heridos, uno de ellos grave.",
-   "x": "elDiario.es explica que el suceso ocurrió poco antes de las 23.00, según el relato de testigos. El País precisa que los autores usaron una escopeta de perdigones y que el herido más grave es un joven con una herida de bala en la cara. Además, una mujer tiene un impacto en el pecho.",
+   "t": "Al menos cuatro muertos en un nuevo bombardeo de EEUU contra una narcolancha",
+   "l": "El Ejército de EEUU bombardea una presunta narcolancha en el Caribe y causa al menos cuatro muertos. Es el segundo ataque en menos de 48 horas contra embarcaciones pequeñas.",
+   "x": "El Mando Sur afirma que la lancha seguía rutas del tráfico de drogas, según El Confidencial. Este medio indica que la ofensiva acumula más de 250 fallecidos y que suscita críticas humanitarias. El País recuerda que es el segundo bombardeo de este tipo en menos de 48 horas.",
    "e": [
-    "Entre cinco y seis heridos",
-    "Ataque poco antes de las 23.00",
-    "Uno de los heridos está grave",
-    "Los autores huyeron del local"
+    "Al menos cuatro muertos",
+    "Segundo bombardeo en menos de 48 horas",
+    "Más de 250 fallecidos en la ofensiva, según El Confidencial"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios informan de un ataque en un bar de Madrid con heridos y dos atacantes que huyeron.",
+   "co": "Ambos coinciden en el nuevo ataque con al menos cuatro muertos contra una embarcación en el Caribe.",
    "o": [
-    "eldiario",
-    "elpais"
+    "elpais",
+    "elconfidencial"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/madrid/cinco-personas-heridas-bala-grave-tiroteo-bar-madrid_1_13749433.html",
-    "elpais": "https://elpais.com/espana/madrid/2026-12-20/seis-heridos-al-abrir-fuego-dos-hombres-con-una-escopeta-de-perdigones-en-un-bar-de-madrid.html"
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/southcom-mata-cuatro-narcoterroristas-caribe-1tps_4488583/",
+    "elpais": "https://elpais.com/us/2026-12-20/al-menos-4-personas-muertas-en-un-nuevo-ataque-a-una-supuesta-narcolancha-en-el-caribe.html"
    },
-   "ts": 1797766303
+   "ts": 1797801675
+  },
+  {
+   "id": "h9d7b8833bd",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Trump anuncia un informe sobre fraude electoral e injerencia extranjera",
+   "l": "Trump asegura que hará público un informe sobre supuesto fraude e injerencia extranjera en las elecciones de medio mandato. Aún no se ha difundido.",
+   "x": "El Confidencial señala que el Departamento de Justicia imputó a principios de noviembre a 63 personas por emisión ilegal de votos. El Español indica que los demócratas arrebataron el control del Congreso a los republicanos. El País recuerda que el partido republicano sufrió una debacle en esos comicios.",
+   "e": [
+    "Elecciones de medio mandato",
+    "63 imputados por emisión ilegal de votos, según El Confidencial",
+    "Informe aún no difundido"
+   ],
+   "izq": "El País pone el foco en la debacle republicana.",
+   "der": "El Confidencial pone el foco en las imputaciones por voto ilegal.",
+   "co": "Todos coinciden en que Trump anuncia un informe sobre fraude electoral que aún no ha publicado.",
+   "o": [
+    "elpais",
+    "elconfidencial",
+    "elespanol"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-20/trump-fraude-electoral-injerencia-extranjera-desclasificara-portuno_4488729/",
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261220/trump-promete-desclasificar-informe-supuesto-fraude-elecciones-medio-mandato-eeuu/1003744501513_0.html"
+   },
+   "ts": 1797779851
   },
   {
    "id": "h0570db1b4e",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un vuelco de una planeadora en Lugo deja un muerto y un desaparecido",
-   "l": "Una planeadora volcó en la costa de Lugo cuando huía de la Guardia Civil. Un ocupante ha muerto y otro sigue desaparecido.",
-   "x": "Según elDiario.es, la embarcación huyó del muelle de mercantes de Alcoa, en San Cibrao, en pleno temporal, y un amplio dispositivo busca al otro ocupante. El País recoge que la lancha estaba parada frente al muelle y escapó al acercarse la Guardia Civil. El Español añade que la búsqueda se extiende a la segunda persona.",
+   "t": "Un muerto y un desaparecido al volcar una planeadora en la costa de Lugo",
+   "l": "Una planeadora ha volcado frente a una playa de Burela (Lugo) cuando huía de la Guardia Civil, en pleno temporal. Una persona ha muerto y otra sigue desaparecida.",
+   "x": "La embarcación estaba parada frente al muelle de mercantes de Alcoa, en San Cibrao, y escapó al acercarse la Guardia Civil, según El País. El dispositivo de búsqueda trata de localizar al otro ocupante, según El Español. El suceso ocurre en plena borrasca Diane, que ha activado avisos rojos en Galicia.",
    "e": [
-    "Un muerto y un desaparecido",
-    "Huida del muelle de mercantes de Alcoa",
-    "Dispositivo de búsqueda en Burela",
-    "Temporal marítimo en la costa"
+    "Costa de Lugo, playa de Burela",
+    "Huyó del muelle de mercantes de Alcoa",
+    "Un fallecido y un desaparecido"
    ],
-   "izq": "elDiario.es y El País detallan la huida de la Guardia Civil y el dispositivo de búsqueda.",
-   "der": "El Español pone el foco en el dispositivo de búsqueda de la segunda persona.",
-   "co": "Todos informan de un muerto y un desaparecido tras volcar la planeadora cuando huía de la Guardia Civil.",
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que la planeadora volcó al huir de la Guardia Civil y en que hay un muerto y un desaparecido.",
    "o": [
     "eldiario",
     "elpais",
@@ -394,30 +276,54 @@
    "ts": 1797775378
   },
   {
-   "id": "h0915a699eb",
-   "c": "Deportes",
+   "id": "h5d267e2fe5",
+   "c": "Cultura",
    "min": 1,
-   "t": "El Real Madrid gana 0-3 en Riazor con dos goles de Mbappé y otro de Bellingham",
-   "l": "El Real Madrid venció 0-3 al Deportivo en Riazor en la jornada 17 de LaLiga. Mbappé marcó un doblete y Bellingham cerró el marcador. Con el triunfo, el equipo queda a ocho puntos del Barcelona.",
-   "x": "Según La Vanguardia y AS, Mbappé celebró su cumpleaños con dos goles, el primero de penalti según El Mundo. Courtois realizó siete paradas, según AS. Mourinho habló tras el partido de una mano negra arbitral que, según él, costó puntos al equipo. El Madrid se va al parón navideño a ocho puntos del Barça.",
+   "t": "Los Vengadores y Dune: Parte tres superan los 1.200 millones de dólares en taquilla",
+   "l": "Dos estrenos, la nueva película de Marvel y la tercera parte de Dune, suman cerca de 1.200 millones de dólares en taquilla mundial en su primer fin de semana. La prensa lo llama Dunesday.",
+   "x": "Libertad Digital recoge que la película de Marvel recaudó 975 millones de dólares, por delante de Dune: Parte tres, con 181 millones. La Vanguardia señala que el resultado es un hito en ventas de entradas en un solo fin de semana. El País informa de que China ha suspendido varias proyecciones anticipadas de Dune: Parte tres tras una polémica por la túnica inspirada en el Dalái Lama.",
    "e": [
-    "Resultado: Deportivo 0-3 Real Madrid",
-    "Doblete de Mbappé y gol de Bellingham",
-    "El Madrid queda a ocho puntos del Barça",
-    "Courtois hizo siete paradas"
+    "Cerca de 1.200 millones de dólares en conjunto",
+    "Marvel: 975 millones; Dune: 181 millones",
+    "China suspende proyecciones anticipadas de Dune"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en el resultado, el doblete de Mbappé y la distancia de ocho puntos con el Barcelona.",
+   "co": "Coinciden en el fuerte resultado de taquilla de ambas películas en su primer fin de semana.",
    "o": [
+    "elpais",
+    "lavanguardia",
+    "libertaddigital"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/cultura/cine/2026-12-20/china-suspende-la-proyeccion-anticipada-de-dune-parte-tres.html",
+    "lavanguardia": "https://www.lavanguardia.com/cultura/20261220/11713456/batalla-cinematografica-dunesday-bate-record-hollywood.html",
+    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-20/los-vengadores-se-llevan-el-dunesday-7507926/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797797373
+  },
+  {
+   "id": "h1bf5a977d5",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Mbappé marca un doblete y el Real Madrid gana 3-0 al Deportivo en Riazor",
+   "l": "El Real Madrid ganó 3-0 al Deportivo en Riazor con dos goles de Mbappé, el primero de penalti, y un tanto de Bellingham. El equipo blanco queda a ocho puntos del Barcelona antes del parón navideño.",
+   "x": "El partido corresponde a la jornada 17 de LaLiga. Según AS, Courtois hizo siete paradas y el Madrid sumó su victoria sin brillar. Europa Press recoge que el Madrid se fue al parón de Navidad a ocho puntos del liderato. El Mundo destaca que Mbappé marcó en su cumpleaños y que Vinicius entró como suplente.",
+   "e": [
+    "Resultado: Deportivo 0-3 Real Madrid",
+    "Dos goles de Mbappé, el primero de penalti",
+    "Bellingham marcó el tercero; ocho puntos de distancia con el Barça"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la victoria 0-3 del Madrid en Riazor con dos goles de Mbappé y uno de Bellingham.",
+   "o": [
+    "elpais",
     "20minutos",
     "lavanguardia",
     "elespanol",
     "elmundo",
     "theobjective",
-    "abc",
-    "larazon",
-    "marca",
     "europapress",
     "as"
    ],
@@ -425,12 +331,10 @@
     "20minutos": "https://www.20minutos.es/deportes/futbol/deportivo-real-madrid-laliga-directo-ultima-hora-goles-resultado-jornada-17_7075704_6.html",
     "elespanol": "https://www.elespanol.com/deportes/futbol/20261220/mbappe-celebra-cumpleanos-goles-depor-madrid-asalta-riazor-cerrando-ano-buenas-sensaciones/1003744501626_0.html",
     "lavanguardia": "https://www.lavanguardia.com/deportes/20261220/11713501/madrid-practico-aprovecha-regalos-deportivo.html",
-    "marca": "https://www.marca.com/futbol/primera-division/cronica/2026/12/20/mbappe-mantiene-ritmo-madrid.html",
     "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/20/6b28525a21efa0e1678b459f.html",
     "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-mbappe-mantiene-pulso-real-madrid-20261220231409.html",
-    "larazon": "https://www.larazon.es/deportes/futbol/deportivo-real-madrid-directo-hoy-jornada-17-laliga-sports_202612206b2817ada7447d0a78c6bcfa.html",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-20/un-madrid-redondo-festeja-con-mbappe-derrotando-al-deportivo.html",
     "theobjective": "https://theobjective.com/deportes/futbol/laliga/2026-12-20/real-madrid-asalta-riazor-doblete-mbappe-gol-bellingham/",
-    "abc": "https://www.abc.es/deportes/real-madrid/cronica-deportivo-real-madrid-jornada-liga-20261220094815-nt.html",
     "as": "https://as.com/audio/podcast/tangana-fc/el-real-madrid-despide-el-2026-con-victoria-pero-sin-luces-f202612-n/"
    },
    "ts": 1797809920
@@ -439,17 +343,17 @@
    "id": "h0c83e3d6dd",
    "c": "Deportes",
    "min": 1,
-   "t": "El Atlético de Madrid gana 0-2 en Balaídos al Celta con goles de Llorente y Hancko",
-   "l": "El Atlético de Madrid venció 0-2 al Celta en Balaídos en la jornada 17 de LaLiga. Llorente marcó al filo del descanso y Hancko en la segunda parte.",
-   "x": "Según Europa Press y The Objective, el triunfo permite al Atlético cortar su mala racha liguera. AS destaca el gran debut de Arcos y que los delanteros siguen sin marcar. Marcos Llorente respondió en zona mixta a los pitos de la afición del Celta.",
+   "t": "El Atlético gana 0-2 en Balaídos al Celta con goles de Llorente y Hancko",
+   "l": "El Atlético de Madrid venció 0-2 al Celta en Balaídos en la jornada 17 de LaLiga, con goles de Marcos Llorente y Dávid Hancko. El triunfo corta una racha de tres pinchazos seguidos.",
+   "x": "Llorente marcó al filo del descanso y Hancko en el tramo final de la segunda parte, según Europa Press. Marcos Llorente criticó después los pitos de la afición celeste en zona mixta, según 20minutos. AS destaca que el Atlético vuelve a su receta de contundencia en las áreas, mientras el Celta cae en la zona de descenso.",
    "e": [
     "Resultado: Celta 0-2 Atlético",
-    "Goles de Marcos Llorente y Dávid Hancko",
-    "El Atlético corta su racha liguera negativa"
+    "Goles de Llorente y Hancko",
+    "Victoria que corta tres pinchazos seguidos, según La Vanguardia"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan del resultado 0-2 y de los goles de Llorente y Hancko.",
+   "co": "Todos coinciden en la victoria 0-2 del Atlético en Balaídos con goles de Llorente y Hancko.",
    "o": [
     "elpais",
     "20minutos",
