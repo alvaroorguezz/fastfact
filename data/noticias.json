@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-21T19:56:40+00:00",
+ "actualizado": "2026-12-21T20:11:33+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h03d32784c6",
    "c": "Política",
    "min": 1,
-   "t": "PP y Vox acuerdan que el PP presida el Congreso y el Senado",
-   "l": "PP y Vox han cerrado un primer acuerdo para que los populares presidan el Congreso y el Senado. Vox tendrá representación en las dos Mesas.",
-   "x": "El pacto se alcanza a menos de 48 horas de la constitución de las Cortes, prevista para el 23 de diciembre, en plena negociación para la investidura de Alberto Núñez Feijóo. ABC indica que todavía no han trascendido los nombres de los candidatos a presidir las Cámaras. El Español apunta a Cuca Gamarra o Cayetana Álvarez de Toledo para el Congreso y a Pedro Rollán para repetir en el Senado. infoLibre recoge que Vox lo presenta como respeto a la tercera fuerza parlamentaria.",
+   "t": "PP y Vox acuerdan que el PP presida el Congreso y el Senado, y Vox tendrá sitio en las Mesas",
+   "l": "PP y Vox han cerrado un primer acuerdo para que los populares presidan el Congreso y el Senado. Vox tendrá representación en ambas Mesas, según confirman los medios.",
+   "x": "El pacto se alcanzó a menos de 48 horas de la constitución de las Cortes, prevista para el 23 de diciembre. Según los textos, el acuerdo sigue a las negociaciones para la investidura de Alberto Núñez Feijóo. infoLibre destaca que el acuerdo pone fin a lo que llama una anomalía de legislaturas anteriores. El Confidencial y El Español señalan que el acuerdo respeta la voluntad de las urnas, y El Mundo añade que las negociaciones sobre el Ejecutivo continúan. Europa Press indica que aún no hay nombres para las presidencias.",
    "e": [
     "El PP presidirá el Congreso y el Senado",
     "Vox tendrá representación en ambas Mesas",
     "Las Cortes se constituyen el 23 de diciembre"
    ],
-   "izq": "infoLibre destaca que el acuerdo pone fin a lo que llama anomalías de legislaturas anteriores.",
-   "der": "El Confidencial y El Español se centran en el reparto de las Mesas y en los posibles nombres para presidirlas.",
+   "izq": "infoLibre subraya que el acuerdo pone fin a la anomalía de legislaturas anteriores para Vox.",
+   "der": "El Confidencial y El Español destacan que el acuerdo respeta la voluntad de las urnas y el peso de Vox en las Mesas.",
    "co": "Todos coinciden en que el PP presidirá ambas Cámaras y que Vox tendrá representación en las Mesas.",
    "o": [
     "infolibre",
@@ -36,55 +36,78 @@
    "ts": 1797878961
   },
   {
-   "id": "h2b038fa5b3",
-   "c": "Política",
-   "min": 2,
-   "t": "El Gobierno en funciones indulta parcialmente al exfiscal general García Ortiz",
-   "l": "El Consejo de Ministros en funciones ha aprobado el indulto parcial al exfiscal general Álvaro García Ortiz. El Gobierno alega razones de justicia, equidad y reparación del daño reputacional.",
-   "x": "El indulto reduce a un mes la inhabilitación que le impuso el Tribunal Supremo, según recogen Europa Press y El Mundo. El Mundo señala que la medida tiene pocas consecuencias prácticas porque García Ortiz ya había abandonado el cargo, y que la víctima, González Amador, la recurrirá. El presidente de la Audiencia de Zaragoza respalda la decisión en elDiario.es, mientras la Asociación de Fiscales la considera preocupante. Feijóo lo critica y habla de desprecio a la Justicia.",
+   "id": "h5b3f2ad097",
+   "c": "Economía",
+   "min": 1,
+   "t": "El Gobierno en funciones prorroga un mes los descuentos en gasolina y diésel",
+   "l": "El Consejo de Ministros en funciones ha prorrogado un mes el descuento en carburantes. También renueva el escudo social, según recogen los medios.",
+   "x": "La prórroga se limita a enero y deja la decisión sobre mantener los descuentos al nuevo Congreso. El Español indica que el descuento es de 15 céntimos por litro de gasolina. El Confidencial señala que las próximas Cortes deberán convalidar o derogar los decretos. Europa Press añade que la medida amplía un mes la prohibición de cortar el suministro de agua, luz y gas a consumidores vulnerables.",
    "e": [
-    "Reduce a un mes la inhabilitación",
-    "El Gobierno habla de preservar el prestigio de la Fiscalía",
-    "González Amador anuncia recurso"
+    "Descuento de 15 céntimos por litro de gasolina según El Español",
+    "Prórroga limitada a enero de 2027",
+    "Las nuevas Cortes deberán convalidar la medida"
    ],
-   "izq": "elDiario.es y El País recogen el respaldo a la medida y la consideran una reparación moral; El País la ve de efectos más simbólicos que prácticos.",
-   "der": "El Español, El Mundo y ABC resaltan las críticas de la Justicia y de Feijóo y el desacuerdo con los hechos probados.",
-   "co": "Todos informan de que el Gobierno indulta parcialmente a García Ortiz y reduce su inhabilitación a un mes.",
+   "izq": "",
+   "der": "El Confidencial destaca que el nuevo Congreso, con mayoría de PP y Vox, decidirá si mantiene los descuentos.",
+   "co": "Todos recogen que el Gobierno en funciones prorroga los descuentos a carburantes durante enero.",
    "o": [
-    "eldiario",
-    "elpais",
+    "elconfidencial",
     "elespanol",
-    "elmundo",
-    "abc",
-    "larazon",
     "europapress"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/21/6b2816a2fc6c830b138b457e.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261221/feijoo-indulto-fiscal-condenado-sanchez-demuestra-primer-ultimo-dia-desprecio-profundo-justicia/1003744501952_0.html",
-    "elpais": "https://elpais.com/opinion/2026-12-21/indulto-en-el-tiempo-de-descuento.html",
-    "eldiario": "https://www.eldiario.es/aragon/politica/presidente-audiencia-zaragoza-respalda-indulto-garcia-ortiz-merece-reparacion-sea-moral_1_13752113.html",
-    "abc": "https://www.abc.es/espana/gobierno-justifica-indulto-garcia-ortiz-motivos-equidad-20261221102301-nt.html",
-    "larazon": "https://www.larazon.es/espana/consejo-ministros-directo-gobierno-preve-aprobar-hoy-indulto-alvaro-garcia-ortiz-anuncia-rechazo_202612216b286998ca3ee244ee089c54.html"
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261221/gobierno-sanchez-aprueba-ultimo-escudo-social-mes-manteniendo-descuentos-combustibles/1003744502033_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-21/gobierno-prorroga-un-mes-descuentos-carburantes-renueva-escudo-antiopas_4489128/",
+    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html"
    },
-   "ts": 1797879863
+   "ts": 1797857400
+  },
+  {
+   "id": "h06779e67c2",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Cadena perpetua para Philip Young por drogar y violar a su exmujer durante años",
+   "l": "Un tribunal británico ha condenado a cadena perpetua al exconcejal conservador Philip Young. Los hechos incluyen drogar, violar y ofrecer a su exmujer a otros hombres.",
+   "x": "Según los textos, los abusos se produjeron durante trece o catorce años, según el medio. Otros cinco hombres han sido condenados a penas de entre 9 y 14 años de cárcel. La exmujer pide un cambio en la ley británica sobre consentimiento sexual y que las plataformas borren este tipo de contenido. El caso se compara con el de Pelicot en Francia.",
+   "e": [
+    "Cadena perpetua para Philip Young",
+    "Otros cinco hombres condenados a entre 9 y 14 años",
+    "Los abusos se prolongaron durante más de una década"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en la cadena perpetua a Young y en las penas para los otros acusados.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elconfidencial",
+    "elespanol",
+    "elmundo"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/sociedad/cadena-perpetua-britanico-philip-young-drogar-violar-ofrecer-exmujer-hombres_1_13751533.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-21/condenado-cadena-perpetua-abuso-sexual-1tps_4489502/",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261221/cadena-perpetua-exconcejal-britanico-drogar-violar-mujer-ofrecerla-internet-hombres/1003744502547_0.html",
+    "elpais": "https://elpais.com/sociedad/2026-12-21/el-exconcejal-britanico-philip-young-condenado-a-cadena-perpetua-por-drogar-violar-y-ofrecer-a-su-exmujer-a-otros-cinco-hombres.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/21/6b29250fe85ecea31c8b4587.html"
+   },
+   "ts": 1797874972
   },
   {
    "id": "h3d3b4a3677",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un joven agrede a Carlos Mazón en plena calle de Alicante",
-   "l": "El expresidente de la Generalitat Valenciana Carlos Mazón ha sido agredido en el centro de Alicante. La Policía busca al agresor, un joven de unos 25 años.",
-   "x": "Según ABC y fuentes de su entorno, el agresor se acercó por la espalda, lo insultó y lo golpeó en la cabeza. Mazón cayó al suelo y fue atendido en un centro sanitario. El Español describe que el expresidente notó algo metálico antes de caer y que la Policía trabaja con imágenes y testimonios de una veintena de testigos. El PP condenó la agresión y afirmó que la violencia no tiene justificación.",
+   "t": "Detenidos los presuntos autores de la agresión a Carlos Mazón en el centro de Alicante",
+   "l": "El expresidente valenciano Carlos Mazón fue agredido este lunes en el centro de Alicante por un joven. La Policía busca al autor de los golpes, según los medios.",
+   "x": "Según los textos, el agresor se acercó por la espalda y golpeó al expresidente en la cabeza al grito de insultos. Mazón fue atendido en un centro sanitario. El Español publica una imagen del agresor incluida en el atestado. El Partido Popular condenó la agresión. ElDiario.es recuerda que Mazón había sido criticado por usar el coche oficial pese a cobrar kilometraje de las Corts.",
    "e": [
     "Agresión el lunes por la mañana en Alicante",
-    "El agresor es un joven de unos 25 años",
-    "La Policía busca al presunto autor"
+    "El agresor tiene unos 25 años y viste chándal oscuro",
+    "Mazón fue atendido en un centro sanitario"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que un joven golpeó a Carlos Mazón en plena calle de Alicante y que la Policía lo busca.",
+   "izq": "elDiario.es recuerda las críticas a Mazón por el uso del coche oficial.",
+   "der": "El Español y El Mundo describen el ataque y la búsqueda del agresor.",
+   "co": "Todos cuentan que Mazón fue golpeado en la calle en Alicante y que la Policía busca al agresor.",
    "o": [
     "eldiario",
     "20minutos",
@@ -105,209 +128,81 @@
     "20minutos": "https://www.20minutos.es/comunidad-valenciana/un-joven-unos-25-anos-con-chandal-oscuro-cuatro-punetazos-cabeza-todo-que-se-sabe-agresion-carlos-mazon_7076384_0.html",
     "abc": "https://www.abc.es/espana/comunidad-valenciana/joven-agrede-golpes-carlos-mazon-plena-calle-20261221151536-nt.html"
    },
-   "ts": 1797881579
+   "ts": 1797882692
   },
   {
-   "id": "h5642be6655",
-   "c": "Economía",
-   "min": 1,
-   "t": "La deuda pública en manos extranjeras alcanza un máximo histórico del 51%",
-   "l": "La deuda pública española en manos internacionales llega al 51%, su nivel más alto. El Tesoro emitirá 60.000 millones más en 2027, hasta 307.000 millones.",
-   "x": "La Vanguardia recoge que los inversores asiáticos ya poseen un 14% de la deuda española. El Mundo añade que el Ministerio de Economía eleva tanto la emisión bruta como la neta en un 7% y que no ha informado al PP de la estrategia por ser un trabajo técnico. 20minutos señala que el Tesoro espera que el inversor extranjero gane protagonismo en 2027.",
-   "e": [
-    "51% de deuda en manos internacionales",
-    "60.000 millones más de emisión en 2027",
-    "Total de 307.000 millones en 2027"
-   ],
-   "izq": "",
-   "der": "El Mundo subraya que el Gobierno deja a Feijóo la necesidad de colocar una deuda récord.",
-   "co": "Todos coinciden en que la emisión de deuda de 2027 sube hasta 307.000 millones y que crece la deuda en manos extranjeras.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "elmundo"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261221/11714263/deuda-publica-espanola-manos-internacionales-marca-maximo-historico-alcanzar-51.html",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/tesoro-estrategia-financiacion-deuda-publica_7076346_0.html"
-   },
-   "ts": 1797876024
-  },
-  {
-   "id": "h06779e67c2",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Cadena perpetua para el exconcejal británico Philip Young por drogar y violar a su mujer",
-   "l": "Un tribunal británico ha condenado a cadena perpetua al exconcejal conservador Philip Young. Su exmujer fue drogada y violada durante años y ofrecida a otros hombres.",
-   "x": "Según elDiario.es y El Español, los hechos se prolongaron durante más de una década. El Confidencial explica que el juez no ha especificado todavía el tiempo mínimo de prisión. El Mundo recoge que otros cuatro acusados han sido condenados a penas de entre 9 y 14 años de cárcel. La exmujer pide un cambio en la ley británica sobre consentimiento sexual.",
-   "e": [
-    "Cadena perpetua para Philip Young",
-    "Los abusos se prolongaron entre 13 y 14 años",
-    "Otros acusados, con penas de 9 a 14 años"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que Philip Young ha sido condenado a cadena perpetua por drogar y violar a su mujer y ofrecerla a otros hombres.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elconfidencial",
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/sociedad/cadena-perpetua-britanico-philip-young-drogar-violar-ofrecer-exmujer-hombres_1_13751533.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-21/condenado-cadena-perpetua-abuso-sexual-1tps_4489502/",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261221/cadena-perpetua-exconcejal-britanico-drogar-violar-mujer-ofrecerla-internet-hombres/1003744502547_0.html",
-    "elpais": "https://elpais.com/sociedad/2026-12-21/el-exconcejal-britanico-philip-young-condenado-a-cadena-perpetua-por-drogar-violar-y-ofrecer-a-su-exmujer-a-otros-cinco-hombres.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/21/6b29250fe85ecea31c8b4587.html"
-   },
-   "ts": 1797874972
-  },
-  {
-   "id": "h0225fdc960",
+   "id": "h2b038fa5b3",
    "c": "Política",
-   "min": 1,
-   "t": "El PSOE mantiene a Patxi López y Juan Espadas como portavoces y Armengol replicará a Feijóo",
-   "l": "El PSOE mantiene a Patxi López como portavoz en el Congreso y a Juan Espadas en el Senado. Francina Armengol replicará a Feijóo en el debate de investidura.",
-   "x": "La decisión se toma en el Consejo de Política Federal, según infoLibre y El Mundo. Armengol, presidenta de la gestora, ocupará la vicepresidencia de la Mesa del Congreso. El debate sobre la sucesión de Pedro Sánchez y la fecha del congreso queda aplazado hasta después de la investidura, según 20minutos y ABC.",
+   "min": 2,
+   "t": "El Gobierno en funciones indulta parcialmente a García Ortiz y reduce su inhabilitación",
+   "l": "El Consejo de Ministros en funciones ha aprobado el indulto parcial al ex fiscal general, Álvaro García Ortiz. La medida reduce a un mes su inhabilitación.",
+   "x": "El Gobierno justifica el indulto por razones de justicia y equidad y dice que García Ortiz actuó para preservar el prestigio de la Fiscalía. La víctima, González Amador, recurrirá la decisión, según El Mundo. La Asociación de Fiscales considera preocupante el indulto. Feijóo lo ha criticado y el Colegio de Abogados de Madrid examinará la medida. El mismo Consejo aprobó el indulto parcial al maquinista del Alvia de Angrois.",
    "e": [
-    "Patxi López portavoz en el Congreso",
-    "Juan Espadas portavoz en el Senado",
-    "Armengol replicará a Feijóo"
+    "Inhabilitación reducida a un mes",
+    "El Gobierno habla de razones de justicia y equidad",
+    "La víctima anuncia que recurrirá"
    ],
-   "izq": "infoLibre y elDiario.es presentan la decisión como una continuidad que busca evitar el debate interno.",
-   "der": "El Español y El Mundo destacan que Armengol verá limitado su papel de líder de la oposición.",
-   "co": "Todos coinciden en que López y Espadas siguen como portavoces y que Armengol replicará a Feijóo en la investidura.",
+   "izq": "elDiario.es recoge el apoyo del presidente de la Audiencia de Zaragoza y El País destaca que el indulto tiene efectos más simbólicos.",
+   "der": "El Español y El Mundo destacan las críticas de Feijóo y de la Asociación de Fiscales.",
+   "co": "Todos cuentan que el Gobierno indulta parcialmente a García Ortiz y que reduce la inhabilitación a un mes.",
    "o": [
-    "infolibre",
     "eldiario",
     "elpais",
-    "20minutos",
     "elespanol",
     "elmundo",
-    "theobjective",
     "abc",
-    "larazon",
-    "libertaddigital"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/politica/armengol-decide-mantener-patxi-lopez-juan-espadas-portavoces-psoe-congreso-senado_1_13751680.html",
-    "elpais": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-21/psoe-portavoces-armengol-vicepresidencia-congreso/",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-    "20minutos": "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
-    "larazon": "https://www.larazon.es/espana/armengol-mantiene-patxi-lopez-situa-maria-jesus-montero-mesa-senado_202612216b297ad5187d0d4959bcfbf2.html",
-    "infolibre": "https://www.infolibre.es/politica/patxi-lopez-seguira-portavoz-psoe-congreso-armengol-estara-mesa_1_2243093.html",
-    "abc": "https://www.abc.es/espana/psoe-continuidad-portavoces-parlamentarios-encalla-fecha-congreso-20261221200724-nt.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-21/el-psoe-apuesta-por-la-continuidad-y-recicla-a-sus-pesos-pesados-para-afrontar-la-legislatura-de-feijoo-7508382/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261221/armengol-dara-replica-feijoo-vera-limitado-rol-lider-oposicion-elegir-puesto-institucional/1003744502995_0.html"
-   },
-   "ts": 1797882131
-  },
-  {
-   "id": "h06dd1c653b",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "La DGT sufre un ciberataque que limita temporalmente algunos de sus servicios",
-   "l": "La Dirección General de Tráfico ha sufrido un ciberataque que limita temporalmente algunos servicios. El organismo advierte de que los problemas pueden repetirse en los próximos días.",
-   "x": "Según El Español, afecta a la aplicación MiDGT y a la sede electrónica. La Vanguardia la sitúa en una lista de instituciones atacadas que incluye Renfe y Redsys. La DGT atribuye las limitaciones a medidas excepcionales para proteger los datos de los ciudadanos. El Mundo informa de que la Diputación de Badajoz también se vio afectada.",
-   "e": [
-    "Afecta a MiDGT y a la sede electrónica",
-    "Problemas posibles durante varios días",
-    "Ola de ciberataques que incluye Renfe y Redsys"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que la DGT ha sufrido un ciberataque que limita temporalmente sus servicios online.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elespanol",
-    "libertaddigital",
     "europapress"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/sociedad/noticia-dgt-sufre-ciberataque-podria-provocar-limitaciones-temporales-determinados-servicios-proximos-dias-20261221164534.html",
-    "eldiario": "https://www.eldiario.es/tecnologia/dgt-sufre-ciberataque-provoca-limitaciones-temporales-servicios_1_13751711.html",
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261221/dgt-interrumpe-temporalmente-servicios-incidente-ciberseguridad/1003744502627_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261221/11714208/dgt-sufre-ciberataque-e-interrumpe-temporalmente-servicios.html",
-    "elpais": "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
-    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-21/la-dgt-avisa-de-limitaciones-temporales-en-su-web-por-un-ciberataque-7508300/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261221/errata-antologica-texto-cita-voto-particular-robles-convirtiendo-momentos-historicos-histericos/1003744501668_0.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/21/6b2816a2fc6c830b138b457e.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
+    "elpais": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
+    "eldiario": "https://www.eldiario.es/aragon/politica/presidente-audiencia-zaragoza-respalda-indulto-garcia-ortiz-merece-reparacion-sea-moral_1_13752113.html",
+    "abc": "https://www.abc.es/espana/gobierno-justifica-indulto-garcia-ortiz-motivos-equidad-20261221102301-nt.html"
    },
-   "ts": 1797870750
+   "ts": 1797879264
   },
   {
-   "id": "h5b3f2ad097",
+   "id": "h0e06e6c782",
    "c": "Economía",
    "min": 1,
-   "t": "El Gobierno prorroga un mes los descuentos en carburantes",
-   "l": "El Gobierno en funciones prorroga un mes los descuentos de 15 céntimos por litro en gasolina y diésel. También amplía la protección del bono social y los suministros básicos.",
-   "x": "Según El Confidencial, el Consejo de Ministros limita la prórroga a enero para no atar al próximo Ejecutivo. El Español recoge que el descuento de gasolina y diésel se mantiene. Europa Press añade que se amplía un mes la prohibición de cortar agua, luz y gas a consumidores vulnerables. El nuevo Congreso deberá convalidar o derogar el decreto.",
+   "t": "Enagás cae en Bolsa un 7% tras la propuesta de la CNMC de recortar su retribución",
+   "l": "La CNMC propone reducir la retribución de Enagás por mejoras de productividad. La compañía cae un 7% en Bolsa.",
+   "x": "La propuesta rebaja el pago por este concepto en 2027 a 12 millones de euros, frente a los 30,75 millones de 2026, según El País. La Vanguardia cifra la pérdida en 28 millones anuales. Ambos medios coinciden en la caída bursátil del 7% tras conocerse la propuesta.",
    "e": [
-    "Descuento de 15 céntimos por litro en gasolina",
-    "Prórroga de un mes, hasta enero",
-    "Protección del bono social ampliada"
+    "Caída del 7% en Bolsa",
+    "Retribución de 12 millones en 2027 frente a 30,75 en 2026",
+    "Propuesta de la CNMC"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que el Gobierno prorroga en enero los descuentos a los carburantes.",
-   "o": [
-    "elconfidencial",
-    "elespanol",
-    "europapress"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261221/gobierno-sanchez-aprueba-ultimo-escudo-social-mes-manteniendo-descuentos-combustibles/1003744502033_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-21/gobierno-prorroga-un-mes-descuentos-carburantes-renueva-escudo-antiopas_4489128/",
-    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html"
-   },
-   "ts": 1797857400
-  },
-  {
-   "id": "h63f7c795fe",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Groenlandia preparó un plan por si EEUU intentaba capturar a su primer ministro",
-   "l": "El primer ministro de Groenlandia, Jens-Frederik Nielsen, revela que su Gobierno preparó un plan de contingencia. Contemplaba una posible captura por parte de EEUU al estilo de Maduro.",
-   "x": "Según El Confidencial, la revelación se hizo en una entrevista con la radiotelevisión pública danesa DR. El Español recoge la frase de Nielsen en la que dice que no le importaría ser llevado. El País señala que el Gobierno groenlandés habló de todo tipo de precauciones para poder gobernar pase lo que pase.",
-   "e": [
-    "Plan de contingencia del Gobierno groenlandés",
-    "Entrevista en la radiotelevisión danesa DR",
-    "Referencia a la captura de Maduro"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que el Gobierno de Groenlandia preparó un plan por si EEUU intentaba capturar a su primer ministro.",
+   "co": "Todos cuentan la caída del 7% en Bolsa tras la propuesta de la CNMC.",
    "o": [
     "elpais",
-    "elconfidencial",
-    "elespanol"
+    "lavanguardia"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261221/groenlandia-preparo-plan-eeuu-intentaba-capturar-lider-maduro-no-importaba-llevasen/1003744502034_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-21/groenlandia-llego-a-preparar-secuestro-estilo-maduro-durante-crisis-eeuu_4489468/",
-    "elpais": "https://elpais.com/us/2026-12-21/el-lider-de-groenlandia-revela-que-trazo-un-plan-de-contingencia-por-si-trump-le-capturaba-al-estilo-de-maduro-para-tomar-la-isla.html"
+    "elpais": "https://cincodias.elpais.com/mercados-financieros/2026-12-21/enagas-cae-en-bolsa-mas-de-un-7-tras-la-propuesta-de-la-cnmc-de-recortar-la-retribucion-gasistica.html",
+    "lavanguardia": "https://www.lavanguardia.com/dinero/20261221/11714341/enagas-cae-7-propuesta-cnmc-recortar-retribucion.html"
    },
-   "ts": 1797878727
+   "ts": 1797881510
   },
   {
    "id": "h57c2a3df01",
    "c": "Cultura",
    "min": 1,
    "t": "Cultura compra el archivo personal de Ana María Matute por 130.000 euros",
-   "l": "El Ministerio de Cultura ha comprado el archivo personal de la escritora Ana María Matute por 130.000 euros. El conjunto incluye cartas, manuscritos y su biblioteca.",
-   "x": "El País precisa que el material incluye más de 5.000 cartas y una biblioteca de más de 1.100 volúmenes. ABC añade que entre las piezas figura el manuscrito original de Paraíso inhabitado, una de sus últimas novelas. La autora nació en Barcelona en 1925 y murió en 2014.",
+   "l": "El Ministerio de Cultura ha adquirido el archivo personal de la escritora Ana María Matute por 130.000 euros. El material incluye cartas, manuscritos y su biblioteca.",
+   "x": "El archivo reúne más de 5.000 cartas y una biblioteca de más de 1.100 volúmenes, según El País. ABC cita el manuscrito original de 'Paraíso inhabitado', una de sus últimas novelas, entre las piezas adquiridas. Matute murió en 2014.",
    "e": [
-    "Precio: 130.000 euros",
-    "Más de 5.000 cartas",
-    "Biblioteca de más de 1.100 volúmenes"
+    "130.000 euros",
+    "Más de 5.000 cartas y 1.100 volúmenes",
+    "Incluye el manuscrito de 'Paraíso inhabitado'"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que Cultura compra el archivo de Ana María Matute por 130.000 euros.",
+   "co": "Todos cuentan que Cultura compra el archivo de Matute por 130.000 euros.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -321,45 +216,43 @@
    "ts": 1797878625
   },
   {
-   "id": "h959eff3cdb",
-   "c": "Sociedad",
+   "id": "h10fd978518",
+   "c": "Ciencia",
    "min": 1,
-   "t": "España registra 1.212 muertes por envenenamiento por psicofármacos y drogas en 2025",
-   "l": "Un total de 1.212 personas murieron en España en 2025 por envenenamiento accidental por psicofármacos y drogas. Es la cifra más alta desde 1980.",
-   "x": "El Español y ABC coinciden en que la cifra supone un aumento del 21,4% respecto a 2024, cuando hubo 998 muertes. El Español señala que el impacto es mayor entre los 45 y los 54 años. ABC lo basa en los datos definitivos de la Estadística de defunciones según la causa de muerte.",
+   "t": "Un satélite europeo con tecnología española mejorará las predicciones del tiempo",
+   "l": "Europa lanzará el satélite MetOp-SG-B1, que incorpora tecnología española. Permitirá mejorar las previsiones meteorológicas.",
+   "x": "Según 20minutos, el satélite también servirá para estudiar el cambio climático. El texto no ofrece fecha concreta de lanzamiento.",
    "e": [
-    "1.212 muertes en 2025",
-    "Aumento del 21,4% respecto a 2024",
-    "Cifra más alta desde 1980"
+    "Satélite MetOp-SG-B1",
+    "Incorpora tecnología española",
+    "Mejora previsiones y estudio del clima"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que las muertes por psicofármacos y drogas en 2025 son las más altas desde 1980.",
+   "co": "",
    "o": [
-    "elespanol",
-    "abc"
+    "20minutos"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/invertia/observatorios/sanidad/20261221/espana-registra-muertes-envenenamiento-psicofarmacos-drogas-mayor-cifra/1003744502680_0.html",
-    "abc": "https://www.abc.es/sociedad/1200-personas-murieron-espana-drogas-psicofarmacos-2025-20261221154503-nt.html"
+    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/europa-lanzara-satelite-tecnologia-espanola-permitira-mejorar-predicciones-tiempo_7076194_0.html"
    },
-   "ts": 1797878082
+   "ts": 1797877800
   },
   {
    "id": "h09bd922607",
    "c": "Internacional",
    "min": 1,
-   "t": "La ONU busca una salida a su crisis con una secretaria general interina",
-   "l": "La ONU busca una solución temporal para sustituir a António Guterres, cuyo mandato termina el 31 de diciembre. El Consejo de Seguridad propone a la guyanesa Catherine Pollard como interina.",
-   "x": "La Vanguardia indica que la organización ha encadenado once votaciones fallidas. El Mundo señala que el bloqueo de las grandes potencias deja a la ONU sin jefe. El País precisa que el Consejo de Seguridad se reúne de urgencia a diez días de que venza el mandato y que después deberá votar la Asamblea General.",
+   "t": "La ONU busca una salida a su crisis con una líder interina tras once votaciones fallidas",
+   "l": "El Consejo de Seguridad no logra elegir sucesor de António Guterres, que deja el cargo el 31 de diciembre. Se baraja a la guyanesa Catherine Pollard como líder interina durante dos meses.",
+   "x": "Según La Vanguardia, el Consejo de Seguridad fracasó en once votaciones. El Mundo atribuye el bloqueo a las grandes potencias y afirma que refuerza el discurso de Trump. El Consejo se reúne de urgencia y luego tendrá que votar la Asamblea General.",
    "e": [
-    "Mandato de Guterres hasta el 31 de diciembre",
+    "Guterres deja el cargo el 31 de diciembre",
     "Once votaciones fallidas",
-    "Propuesta de Catherine Pollard como interina"
+    "Catherine Pollard, interina durante dos meses"
    ],
    "izq": "",
-   "der": "",
-   "co": "Todos cuentan que la ONU busca una secretaria general interina tras los fallos en las votaciones para sustituir a Guterres.",
+   "der": "El Mundo vincula el bloqueo al discurso de Trump.",
+   "co": "Todos cuentan que la ONU busca una secretaria general interina tras los fallos en la votación.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -373,74 +266,235 @@
    "ts": 1797881251
   },
   {
-   "id": "h03e6a17bd0",
+   "id": "h06dd1c653b",
    "c": "Sociedad",
    "min": 1,
-   "t": "Vueling investiga a un piloto que se negó a embarcar a nueve migrantes en Tenerife",
-   "l": "Vueling ha abierto una investigación interna tras la negativa de un piloto a embarcar a nueve migrantes que tenían autorización para viajar. La aerolínea dice que la decisión fue individual.",
-   "x": "Según elDiario.es, la aerolínea asegura que es habitual que en sus rutas viajen pasajeros llegados por vía marítima a Canarias. El Mundo indica que la compañía sostiene que el viaje se realizó al día siguiente. 20minutos señala que la decisión fue adoptada por el comandante de forma individual.",
+   "t": "La DGT suspende temporalmente algunos servicios tras sufrir un ciberataque",
+   "l": "La Dirección General de Tráfico sufre un ciberataque que limita temporalmente varios servicios, como la app MiDGT y la sede electrónica. El organismo avisa de que podrían repetirse problemas en los próximos días.",
+   "x": "La DGT asegura que las limitaciones responden a medidas excepcionales para proteger los sistemas y los datos de la ciudadanía. El Español vincula el episodio a una ola de hackeos, después de Renfe. La Diputación de Badajoz también habría sufrido un ataque, según El Mundo.",
    "e": [
-    "Nueve migrantes con autorización para viajar",
-    "Decisión individual del comandante",
-    "Investigación interna abierta"
+    "Afecta a la app MiDGT y a la sede electrónica",
+    "Los problemas podrían repetirse en los próximos días",
+    "La DGT lo atribuye a medidas de seguridad"
+   ],
+   "izq": "elDiario.es vincula el ataque a una ola de ciberataques y a la opacidad sobre ellos.",
+   "der": "",
+   "co": "Todos cuentan que la DGT sufre un ciberataque y que sus servicios online tienen limitaciones.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elespanol",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/sociedad/noticia-dgt-sufre-ciberataque-podria-provocar-limitaciones-temporales-determinados-servicios-proximos-dias-20261221164534.html",
+    "eldiario": "https://www.eldiario.es/tecnologia/dgt-sufre-ciberataque-provoca-limitaciones-temporales-servicios_1_13751711.html",
+    "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261221/dgt-interrumpe-temporalmente-servicios-incidente-ciberseguridad/1003744502627_0.html",
+    "elpais": "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
+    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-21/la-dgt-avisa-de-limitaciones-temporales-en-su-web-por-un-ciberataque-7508300/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797870750
+  },
+  {
+   "id": "h0225fdc960",
+   "c": "Política",
+   "min": 1,
+   "t": "El PSOE mantiene a Patxi López y Juan Espadas como portavoces y aplaza el debate sucesorio",
+   "l": "Patxi López seguirá como portavoz en el Congreso y Juan Espadas en el Senado. Francina Armengol replicará a Feijóo en el debate de investidura.",
+   "x": "Según los medios, el PSOE aplaza a después de la investidura el debate sobre la sucesión de Pedro Sánchez y la fecha del congreso del partido. El Consejo de Política Federal aprobó la propuesta por unanimidad, según The Objective. Rebeca Torró será portavoz adjunta en el Congreso y Raquel Sánchez en el Senado, según El País.",
+   "e": [
+    "Patxi López portavoz en el Congreso",
+    "Juan Espadas portavoz en el Senado",
+    "El debate sucesorio se aplaza tras la investidura"
+   ],
+   "izq": "infoLibre y elDiario.es destacan que el PSOE aparca el debate sucesorio.",
+   "der": "El Español señala que Armengol verá limitado su rol como líder de la oposición.",
+   "co": "Todos cuentan que López y Espadas siguen como portavoces y que Armengol replicará a Feijóo.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "larazon",
+    "libertaddigital"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/politica/armengol-decide-mantener-patxi-lopez-juan-espadas-portavoces-psoe-congreso-senado_1_13751680.html",
+    "elpais": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261221/11714335/patxi-lopez-continuara-portavoz-psoe-congreso-inicio-nueva-legislatura.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-21/psoe-portavoces-armengol-vicepresidencia-congreso/",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+    "20minutos": "https://www.20minutos.es/nacional/psoe-confia-lopez-espadas-como-portavoces-continuidad-aparca-debate-sucesorio-despues-investidura_7076324_0.html",
+    "larazon": "https://www.larazon.es/espana/armengol-mantiene-patxi-lopez-situa-maria-jesus-montero-mesa-senado_202612216b297ad5187d0d4959bcfbf2.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-21/el-psoe-apuesta-por-la-continuidad-y-recicla-a-sus-pesos-pesados-para-afrontar-la-legislatura-de-feijoo-7508382/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/psoe-continuidad-portavoces-parlamentarios-encalla-fecha-congreso-20261221200724-nt.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261221/armengol-dara-replica-feijoo-vera-limitado-rol-lider-oposicion-elegir-puesto-institucional/1003744502995_0.html",
+    "infolibre": "https://www.infolibre.es/politica/psoe-arma-oposicion-pp-vox-sigue-haber-calendario-suceder-sanchez_1_2243089.html"
+   },
+   "ts": 1797882444
+  },
+  {
+   "id": "h88227659cc",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Una web española permite consultar qué empresas han sufrido brechas de datos",
+   "l": "Un programador español ha creado Brechas.es, una web gratuita para consultar qué empresas han sufrido ciberataques. También muestra qué datos podrían estar expuestos.",
+   "x": "Según 20minutos, la herramienta permite comprobar si los datos de un usuario podrían haber sido filtrados. El texto no detalla su funcionamiento ni el número de empresas registradas.",
+   "e": [
+    "Se llama Brechas.es",
+    "Es gratuita",
+    "Muestra qué datos podrían estar expuestos"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que un piloto de Vueling se negó a embarcar a nueve migrantes en Tenerife y que la aerolínea investiga el caso.",
+   "co": "",
    "o": [
-    "eldiario",
-    "20minutos",
-    "elmundo",
-    "theobjective"
+    "20minutos"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/canariasahora/migraciones/piloto-vueling-niega-embarcar-nueve-migrantes-tenerife-forma-individual-autorizacion_1_13751426.html",
-    "theobjective": "https://theobjective.com/sociedad/2026-12-21/vueling-investigacion-piloto-embarque-inmigrantes/",
-    "20minutos": "https://www.20minutos.es/nacional/un-piloto-vueling-se-niega-embarcar-nueve-migrantes-tenerife-que-contaban-con-autorizacion-para-viajar_7076399_0.html",
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/21/6b296fcffc6c83485d8b459f.html"
+    "20minutos": "https://www.20minutos.es/tecnologia/ciberseguridad/web-consultar-empresas-ciberataques-datos-personales-filtrados-brechas-espana_7076351_0.html"
    },
-   "ts": 1797879410
+   "ts": 1797877800
   },
   {
-   "id": "h3e7f51360a",
-   "c": "Política",
-   "min": 2,
-   "t": "La Guardia Civil ve determinante el papel de altos cargos del PSOE de Aragón en Forestalia",
-   "l": "La Guardia Civil sitúa a dos exdirectores generales del Gobierno aragonés como piezas clave en el avance de los proyectos de Forestalia. Uno de ellos es un concejal detenido en Zaragoza.",
-   "x": "elDiario.es informa de que el fundador de Forestalia agradeció en mensajes de WhatsApp al exdirector de Energía y Minas su intervención directa. ABC señala que la UCOMA atribuye a los dos exdirectores un peso decisivo en la tramitación administrativa desde 2018. El juez de Teruel coloca al concejal en el escalón superior de la presunta trama.",
+   "id": "h63f7c795fe",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Groenlandia preparó un plan por si EEUU intentaba capturar a su primer ministro",
+   "l": "El primer ministro de Groenlandia, Jens-Frederik Nielsen, ha revelado que su Gobierno preparó un plan de contingencia por si Estados Unidos intentaba capturarle. Lo compara con la captura de Maduro.",
+   "x": "Nielsen lo explicó en una entrevista con la radiotelevisión pública danesa DR, según El Confidencial. El Español recoge su afirmación de que no le importaba que le llevasen. El Gobierno groenlandés quería mantener el control del país en cualquier escenario.",
    "e": [
-    "Dos exdirectores generales de Aragón investigados",
-    "Mensajes de WhatsApp con el fundador de Forestalia",
-    "Concejal detenido en Zaragoza"
+    "Plan de contingencia del Gobierno groenlandés",
+    "Referencia a la captura de Maduro",
+    "Entrevista en la radio pública danesa DR"
    ],
-   "izq": "elDiario.es se centra en los mensajes que reconocen la intervención directa en los parques renovables.",
-   "der": "ABC resalta el peso decisivo que la Guardia Civil atribuye a los altos cargos socialistas.",
-   "co": "Todos cuentan que la Guardia Civil sitúa a exaltos cargos del PSOE aragonés como piezas clave en la trama de Forestalia.",
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que Groenlandia preparó un plan por si EEUU intentaba capturar a su primer ministro.",
    "o": [
-    "eldiario",
-    "abc"
+    "elpais",
+    "elconfidencial",
+    "elespanol"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/aragon/politica/guardia-civil-situa-concejal-detenido-zaragoza-pieza-determinante-exito-trama-forestalia_1_13751685.html",
-    "abc": "https://www.abc.es/espana/guardia-civil-determinante-papel-altos-cargos-psoe-20261221191853-nt.html"
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261221/groenlandia-preparo-plan-eeuu-intentaba-capturar-lider-maduro-no-importaba-llevasen/1003744502034_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-21/groenlandia-llego-a-preparar-secuestro-estilo-maduro-durante-crisis-eeuu_4489468/",
+    "elpais": "https://elpais.com/us/2026-12-21/el-lider-de-groenlandia-revela-que-trazo-un-plan-de-contingencia-por-si-trump-le-capturaba-al-estilo-de-maduro-para-tomar-la-isla.html"
    },
-   "ts": 1797879054
+   "ts": 1797878727
+  },
+  {
+   "id": "h05ca4a5ce6",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Roca Rey deja los toros por tiempo indefinido tras una operación de corazón",
+   "l": "El torero Andrés Roca Rey anuncia que deja los ruedos por tiempo indefinido. Lo hace tras una intervención por un problema de corazón.",
+   "x": "Según El Mundo, fue intervenido el pasado 10 de diciembre. Los médicos le recomendaron interrumpir su actividad durante varios meses, según ABC. El torero explicó su decisión en Instagram. Libertad Digital señala que la operación coincide con los pulsos perdidos en Madrid, Valencia y Sevilla.",
+   "e": [
+    "Retirada por tiempo indefinido",
+    "Intervención el 10 de diciembre",
+    "Los médicos recomiendan varios meses de reposo"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que Roca Rey deja los toros por tiempo indefinido tras la operación de corazón.",
+   "o": [
+    "elpais",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "as"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/cultura/toros/2026/12/21/6b26ba51e9cf4a9b4d8b4588.html",
+    "as": "https://as.com/tikitakas/famosos/roca-rey-anuncia-su-retirada-del-toreo-f202612-n/",
+    "elespanol": "https://www.elespanol.com/corazon/famosos/20261221/roca-rey-deja-toros-tiempo-indefinido-operacion-corazon/1003744502678_0.html",
+    "elpais": "https://elpais.com/cultura/2026-12-21/la-retirada-indefinida-de-roca-rey-una-seria-voltereta-envuelta-en-opacidad.html",
+    "abc": "https://www.abc.es/cultura/toros/roca-rey-anuncia-retirada-toreo-tiempo-indefinido-20261221145350-nt.html"
+   },
+   "ts": 1797878645
+  },
+  {
+   "id": "h0e844a65ec",
+   "c": "Política",
+   "min": 1,
+   "t": "El Gobierno en funciones aprueba un decreto sobre el IVA de RTVE que deberá validar el nuevo Congreso",
+   "l": "El Consejo de Ministros en funciones aprueba un real decreto ley para resolver el litigio del IVA de RTVE, valorado en 1.000 millones. Las nuevas Cortes tendrán un mes para convalidarlo.",
+   "x": "El Español recuerda que el Consejo de Estado había rechazado el decreto antes de su aprobación. Europa Press precisa que la norma busca garantizar la prestación del servicio público encomendado a RTVE.",
+   "e": [
+    "Litigio por el IVA de RTVE",
+    "Cerca de 1.000 millones",
+    "Plazo de un mes para convalidar"
+   ],
+   "izq": "",
+   "der": "El Español recuerda el rechazo previo del Consejo de Estado.",
+   "co": "Todos cuentan que el Gobierno en funciones aprueba el decreto y que deberá convalidarlo el nuevo Congreso.",
+   "o": [
+    "elespanol",
+    "europapress"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/invertia/medios/20261221/gobierno-recula-deja-manos-nuevo-congreso-salvavidas-rtve-convertirlo-decreto-ley/1003744501812_0.html",
+    "europapress": "https://www.europapress.es/sociedad/noticia-gobierno-funciones-aprueba-real-decreto-ley-iva-rtve-debera-convalidar-proximo-congreso-20261221125305.html"
+   },
+   "ts": 1797853985
+  },
+  {
+   "id": "h610ea51a15",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Barça, Bartomeu y un hermano de Messi, investigados por presunto delito fiscal",
+   "l": "Un juzgado de Barcelona cita como investigados al Barça, a Josep Maria Bartomeu y a Rodrigo Messi por presunto delito fiscal. La querella la presentó la Fiscalía.",
+   "x": "La Fiscalía atribuye a la anterior directiva delitos contra la Hacienda por comisiones de fichajes y renovaciones, cifradas en hasta 2,7 millones de euros entre 2020 y 2021. Los investigados deberán comparecer el 22 de febrero, según El Mundo y ABC.",
+   "e": [
+    "Citación el 22 de febrero",
+    "Comisiones de hasta 2,7 millones de euros",
+    "Investigados el Barça, Bartomeu y Rodrigo Messi"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que el Barça, Bartomeu y Rodrigo Messi son citados el 22 de febrero por delito fiscal.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elespanol",
+    "abc",
+    "libertaddigital",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/21/bartomeu-hermano-messi-citados-juzgado-barcelona-delito-fiscal.html",
+    "as": "https://as.com/futbol/el-barca-y-bartomeu-imputados-por-delito-fiscal-f202612-n/",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-21/una-juez-investiga-al-barca-al-expresidente-bartomeu-y-a-un-hermano-de-messi-por-fraude-fiscal.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-21/el-barca-bartomeu-y-rodrigo-messi-citados-como-investigados-por-un-presunto-delito-fiscal-7508297/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/20261221/11714221/juez-investiga-barca-expresidente-bartomeu-agentes-delitos-fiscales.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261221/barca-expresidente-bartomeu-hermano-leo-messi-investigados-presuntos-delitos-fiscales/1003744502807_0.html",
+    "abc": "https://www.abc.es/deportes/juzgado-imputa-barca-bartomeu-delito-fiscal-tras-20261221165048-nt.html"
+   },
+   "ts": 1797883368
   },
   {
    "id": "h1ab14a37f7",
    "c": "Deportes",
    "min": 1,
-   "t": "Copa del Rey: el Europa-Real Madrid se jugará el día de Reyes",
-   "l": "La RFEF ha publicado las fechas de los octavos de final de la Copa del Rey. El Europa-Real Madrid se jugará el 6 de enero, Día de Reyes, a las 21.00 horas.",
-   "x": "MARCA y ABC confirman que el encuentro se disputará en el Nou Sardenya. AS detalla que el Rayo Majadahonda-Atlético será el martes y el Sporting-Barça el jueves. La Vanguardia y 20minutos señalan que los dos grandes equipos de la capital disputarán sus partidos durante la festividad.",
+   "t": "El Europa-Real Madrid de Copa se jugará el 6 de enero, Día de Reyes",
+   "l": "La RFEF ha publicado las fechas de los octavos de final de la Copa del Rey. El Europa-Real Madrid se jugará el Día de Reyes a las 21.00 horas.",
+   "x": "El Rayo Majadahonda-Atlético será el día 5, según ABC y AS, y el Sporting-Barça el 7 de enero. El Real Madrid visitará el Nou Sardenya en una jornada festiva.",
    "e": [
     "Europa-Real Madrid el 6 de enero a las 21.00",
-    "Rayo Majadahonda-Atlético el martes",
-    "Sporting-Barça el jueves 7 de enero"
+    "Rayo Majadahonda-Atlético el día 5",
+    "Sporting-Barça el 7 de enero"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan las fechas y horarios de los octavos de final de la Copa del Rey, con el Europa-Real Madrid en Día de Reyes.",
+   "co": "Todos cuentan que el Europa-Real Madrid se juega el Día de Reyes.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -455,7 +509,34 @@
     "20minutos": "https://www.20minutos.es/deportes/futbol/fechas-horarios-los-octavos-final-copa-rey-atletico-juega-plena-noche-reyes-real-madrid-6-enero_7076407_0.html",
     "abc": "https://www.abc.es/deportes/futbol/europareal-madrid-dia-reyes-20261221201142-nt.html"
    },
-   "ts": 1797880901
+   "ts": 1797882142
+  },
+  {
+   "id": "h003d6ec240",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Manchester United arrancará la Navidad como colista de la Premier League",
+   "l": "El Manchester United llegará a la Navidad último clasificado de la Premier League. Es una situación que no vivía desde 1936 y que se repite en 1930 con descenso.",
+   "x": "Marca señala que el equipo de Pochettino arrancará el Boxing Day como colista por primera vez desde 1936. AS habla de una fractura interna y de una amenaza de descenso real. elDiario.es recuerda que en 1930 y 1936 el equipo acabó descendiendo.",
+   "e": [
+    "Colista de la Premier en Navidad",
+    "Posición no vista desde 1936",
+    "Entrenador: Mauricio Pochettino"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que el United llega a Navidad como colista.",
+   "o": [
+    "eldiario",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/deportes/90-anos-despues-manchester-united-llegara-colista-navidad-maxima-categoria-futbol-ingles-pm_1_13751472.html",
+    "as": "https://as.com/futbol/internacional/united-ruina-total-f202612-n/",
+    "marca": "https://www.marca.com/futbol/premier-league/2026/12/21/manchester-united-toca-fondo-estaremos-aqui-final-temporada.html"
+   },
+   "ts": 1797872701
   }
  ]
 }
