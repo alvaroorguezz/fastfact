@@ -1,41 +1,41 @@
 {
- "actualizado": "2026-12-21T18:39:47+00:00",
+ "actualizado": "2026-12-21T18:55:00+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h3d3b4a3677",
    "c": "Política",
    "min": 1,
-   "t": "Un desconocido agrede a Carlos Mazón en el centro de Alicante",
-   "l": "El expresidente de la Generalitat Valenciana Carlos Mazón, del PP, fue golpeado en la cabeza y tirado al suelo por un desconocido este lunes en una calle de Alicante. Fue atendido en un centro sanitario por heridas que, en principio, son leves.",
-   "x": "La agresión se produjo al mediodía mientras Mazón caminaba por el centro de Alicante. Según ABC, el agresor sería un joven de unos 25 años que se acercó por la espalda e insultó al político antes de golpearle. La Policía busca al presunto autor a partir de imágenes y de las declaraciones de testigos. Fuentes de su entorno informaron a EFE de que Mazón se encontraba físicamente bien. El PP condenó la agresión y aseguró que la violencia no tiene cabida ni justificación.",
+   "t": "Un desconocido agrede a Carlos Mazón en una calle de Alicante",
+   "l": "El expresidente valenciano Carlos Mazón (PP) fue golpeado en la cabeza y tirado al suelo este lunes al mediodía en el centro de Alicante. Fue atendido en un centro sanitario por heridas que en principio son leves.",
+   "x": "Según EFE y otras fuentes, el agresor es un hombre desconocido de unos 25 años con chándal oscuro que le atacó por la espalda mientras caminaba. La Policía Nacional busca al autor a partir de imágenes y de testimonios de una veintena de testigos. El PP condenó la agresión y dijo que la violencia no tiene cabida ni justificación. Algunos medios recuerdan que Mazón dejó la presidencia de la Generalitat tras la gestión de la dana.",
    "e": [
-    "Hechos el lunes al mediodía en Alicante",
-    "Heridas en principio leves, atendido en un centro sanitario",
-    "La Policía busca a un joven de unos 25 años",
+    "Agresión al mediodía de este lunes en Alicante",
+    "Heridas en principio leves, atendido en centro sanitario",
+    "La Policía busca a un joven de unos 25 años con chándal oscuro",
     "El PP condena la agresión"
    ],
-   "izq": "infoLibre y elDiario.es informan de la agresión como hecho noticioso, sin añadir valoraciones propias.",
-   "der": "El Español y ABC destacan el retrato del agresor y los detalles de la agresión; The Objective recoge la condena del PP.",
-   "co": "Mazón fue agredido en plena calle en Alicante este lunes, con heridas leves y atención sanitaria.",
+   "izq": "infoLibre y elDiario.es informan del ataque y de la atención sanitaria recibida por el expresidente.",
+   "der": "El Español y El Mundo publican la imagen del presunto agresor y los detalles del ataque por sorpresa.",
+   "co": "Todos coinciden en que un desconocido golpeó a Mazón en la calle, que cayó al suelo y que fue atendido en un centro sanitario.",
    "o": [
     "infolibre",
     "eldiario",
+    "20minutos",
     "elespanol",
     "elmundo",
     "theobjective",
     "abc",
-    "marca",
-    "as"
+    "marca"
    ],
    "links": {
     "eldiario": "https://www.eldiario.es/comunitat-valenciana/alicante/carlos-mazon-sufre-agresion-centro-alicante_1_13751323.html",
     "marca": "https://www.marca.com/tiramillas/politica/2026/12/21/agresion-carlos-mazon-alicante-joven-ataca-plena-via-publica-da-fuga.html",
     "infolibre": "https://www.infolibre.es/politica/desconocido-agrede-carlos-mazon-caminaba-centro-alicante_1_2243071.html",
-    "as": "https://as.com/actualidad/sociedad/agreden-a-carlos-mazon-en-el-centro-de-alicante-f202612-n/",
     "elespanol": "https://www.elespanol.com/espana/politica/20261221/foto-agresor-mazon-busca-policia-ataco-espalda-expresidente-noto-punzante-cayo-suelo/1003744502765_0.html",
     "theobjective": "https://theobjective.com/espana/politica/2026-12-21/pp-condena-agresion-mazon/",
     "elmundo": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b29612021efa06b248b4576.html",
+    "20minutos": "https://www.20minutos.es/comunidad-valenciana/un-joven-unos-25-anos-con-chandal-oscuro-cuatro-punetazos-cabeza-todo-que-se-sabe-agresion-carlos-mazon_7076384_0.html",
     "abc": "https://www.abc.es/espana/comunidad-valenciana/joven-agrede-golpes-carlos-mazon-plena-calle-20261221151536-nt.html"
    },
    "ts": 1797877153
@@ -43,19 +43,19 @@
   {
    "id": "h03d32784c6",
    "c": "Política",
-   "min": 2,
-   "t": "PP y Vox acuerdan presidir Congreso y Senado con representación de Vox en las Mesas",
-   "l": "El PP presidirá el Congreso y el Senado tras alcanzar un primer acuerdo con Vox, que tendrá representación en ambas Mesas. Las Cortes se constituyen el 23 de diciembre.",
-   "x": "El acuerdo se cerró en el ámbito parlamentario durante la negociación para formar Gobierno tras las elecciones generales. Según los medios, Vox tendrá representación en las dos Mesas, como corresponde a la tercera fuerza parlamentaria. Las negociaciones sobre el Gobierno siguen abiertas y no hay un pacto programático todavía. Se mencionan nombres para la presidencia del Senado y del Congreso, aunque Feijóo mantiene el hermetismo sobre sus candidatos.",
+   "min": 1,
+   "t": "El PP presidirá el Congreso y el Senado tras cerrar un primer acuerdo con Vox",
+   "l": "PP y Vox han alcanzado un acuerdo para que los populares presidan el Congreso y el Senado. La formación de Abascal tendrá representación en las mesas de ambas cámaras.",
+   "x": "El pacto se cerró a menos de dos días de la constitución de las Cortes, prevista para el 23 de diciembre de la XVI Legislatura. Los medios señalan que no hay todavía acuerdo programático ni nombres confirmados para las presidencias. Se barajan nombres como Cuca Gamarra o Pedro Rollán. Vox recuerda que obtuvo la tercera fuerza parlamentaria.",
    "e": [
-    "PP preside Congreso y Senado",
-    "Vox tendrá representación en ambas Mesas",
+    "PP presidirá Congreso y Senado",
+    "Vox tendrá representación en ambas mesas",
     "Las Cortes se constituyen el 23 de diciembre",
-    "No hay todavía pacto programático"
+    "No hay todavía acuerdo programático"
    ],
-   "izq": "infoLibre subraya que el acuerdo pone fin a la anomalía de legislaturas anteriores y destaca el pacto con la ultraderecha.",
-   "der": "El Confidencial celebra que el acuerdo respeta la voluntad de las urnas; El Español y El Mundo se centran en los nombres y la negociación del Gobierno.",
-   "co": "PP y Vox pactan que los populares presidan ambas Cámaras y que Vox esté en las Mesas.",
+   "izq": "infoLibre y El País destacan que el acuerdo pone fin a legislaturas anteriores y que no hay pacto programático.",
+   "der": "El Confidencial y El Español subrayan que el PP presidirá las dos Cámaras y que el acuerdo respeta la voluntad de las urnas.",
+   "co": "Todos coinciden en que PP y Vox acordaron el reparto de las mesas del Congreso y del Senado.",
    "o": [
     "infolibre",
     "elpais",
@@ -80,22 +80,21 @@
    "id": "h191f1cbf8e",
    "c": "Política",
    "min": 2,
-   "t": "El Gobierno indulta a García Ortiz y reduce a un mes su inhabilitación",
-   "l": "El Consejo de Ministros en funciones concede el indulto parcial al exfiscal general Álvaro García Ortiz, que reduce a un mes su inhabilitación. El Gobierno sostiene que actuó para preservar el prestigio de la Fiscalía.",
-   "x": "El indulto se aprobó en el último Consejo de Ministros de la legislatura, con los informes favorables del tribunal y la fiscalía según algunos medios. La condena dictada por el Supremo se mantiene, aunque el indulto la acorta de forma simbólica. García Ortiz agradeció la medida y la calificó de reparación simbólica. La Asociación de Fiscales la considera preocupante, y el PP y Vox la critican. Manos Limpias ha recurrido el indulto ante el Supremo y el abogado de González Amador anunció también un recurso.",
+   "t": "El Gobierno en funciones indulta al exfiscal general García Ortiz",
+   "l": "El Consejo de Ministros en funciones ha aprobado el indulto parcial al exfiscal general Álvaro García Ortiz. El Gobierno afirma que actuó para preservar el prestigio de la Fiscalía.",
+   "x": "El indulto reduce la inhabilitación, que ya no afectaba a su cargo porque había dejado la Fiscalía tras la condena. Según los textos, el Gobierno considera que hubo desproporción y daño reputacional. La víctima, González Amador, anunció que recurrirá. Feijóo y Ayuso criticaron la medida, y la Asociación de Fiscales la calificó de preocupante. El Tribunal Constitucional ha dicho que solo él puede anular la sentencia.",
    "e": [
-    "Indulto parcial en el último Consejo de Ministros",
-    "Inhabilitación reducida a un mes",
-    "El Gobierno habla de preservar el prestigio de la Fiscalía",
-    "Manos Limpias recurre ante el Supremo"
+    "Indulto parcial aprobado en el último Consejo de Ministros del año",
+    "Reduce a un mes la inhabilitación",
+    "González Amador recurrirá",
+    "Feijóo lo critica como desprecio a la Justicia"
    ],
-   "izq": "elDiario.es destaca que el presidente de la Audiencia de Zaragoza respalda el indulto y que el procedimiento no debió abrirse; infoLibre habla de perdonar a un inocente.",
-   "der": "El Español y El Confidencial destacan la crítica de Feijóo y Ayuso al indulto como desprecio a la Justicia.",
-   "co": "El Gobierno indulta parcialmente a García Ortiz, reduce su inhabilitación y genera críticas del PP.",
+   "izq": "elDiario.es publica que el presidente de la Audiencia de Zaragoza respalda el indulto y que el procedimiento no debió abrirse.",
+   "der": "El Español y ABC destacan las críticas de Feijóo y Ayuso y la denuncia de la Asociación de Fiscales.",
+   "co": "Todos informan de que el Gobierno indultó parcialmente a García Ortiz y de que la decisión es recurrible.",
    "o": [
     "eldiario",
     "elpais",
-    "20minutos",
     "elconfidencial",
     "elespanol",
     "elmundo",
@@ -108,8 +107,7 @@
     "europapress": "https://www.europapress.es/nacional/noticia-gobierno-ve-razones-justicia-equidad-indultar-garcia-ortiz-reduce-mes-inhabilitacion-20261221094825.html",
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-21/feijoo-critica-indulto-garcia-ortiz-1tps_4489077/",
     "elespanol": "https://www.elespanol.com/espana/politica/20261221/feijoo-indulto-fiscal-condenado-sanchez-demuestra-primer-ultimo-dia-desprecio-profundo-justicia/1003744501952_0.html",
-    "20minutos": "https://www.20minutos.es/nacional/moncloa-pide-respeto-pp-tras-indulto-garcia-ortiz-ya-dijimos-que-acatabamos-sentencia-pero-que-no-compartiamos_7076215_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
+    "elpais": "https://elpais.com/opinion/2026-12-21/indulto-en-el-tiempo-de-descuento.html",
     "theobjective": "https://theobjective.com/espana/tribunales/2026-12-21/manos-limpias-recurre-indulto-garcia-ortiz/",
     "eldiario": "https://www.eldiario.es/escolar/perdonar-inocente_132_13751183.html",
     "abc": "https://www.abc.es/espana/gonzalez-amador-recurrira-indulto-fiscal-general-estado-20261221094212-nt.html"
@@ -120,18 +118,18 @@
    "id": "h03c9f295ec",
    "c": "Sociedad",
    "min": 1,
-   "t": "El Gobierno indulta al maquinista del Alvia de Angrois",
-   "l": "El Consejo de Ministros concede el indulto parcial a Francisco Garzón, maquinista del Alvia que se accidentó en Angrois en 2013, para que no entre en prisión. El accidente causó 79 o 80 muertos.",
-   "x": "Garzón fue condenado a dos años y medio de prisión por el descarrilamiento de julio de 2013 en Santiago de Compostela. El Gobierno en funciones aprobó el indulto con informes favorables del juzgado y de la fiscalía. Algunos medios recuerdan que el indulto se aprueba trece años después del accidente. Las víctimas han criticado la medida y afirman que no aporta nada a la seguridad ferroviaria.",
+   "t": "El Gobierno indulta al maquinista del Alvia en el accidente de Angrois",
+   "l": "El Consejo de Ministros en funciones ha aprobado el indulto parcial al maquinista del Alvia, Francisco Garzón. Trece años después del accidente de Angrois, no tendrá que entrar en prisión.",
+   "x": "El accidente de julio de 2013 en Santiago de Compostela causó 80 muertes y Garzón fue condenado a dos años y medio de prisión. El indulto cuenta con los informes favorables del tribunal sentenciador y de la Fiscalía. Las víctimas afirman que el indulto no aporta nada a la seguridad ferroviaria. El Español sostiene que el indulto no absuelve al Estado.",
    "e": [
-    "Francisco Garzón, maquinista del Alvia",
-    "Accidente de Angrois en julio de 2013",
+    "Indulto parcial al maquinista Francisco Garzón",
     "Condenado a dos años y medio de prisión",
-    "Indulto parcial con informes favorables"
+    "Accidente de julio de 2013 con 80 muertes",
+    "Informes favorables del tribunal y de la Fiscalía"
    ],
-   "izq": "",
-   "der": "",
-   "co": "El Gobierno concede el indulto parcial al maquinista del Alvia sin que entre en prisión.",
+   "izq": "El País informa del indulto y de los informes favorables del juzgado y la fiscalía.",
+   "der": "El Español subraya que el indulto no absuelve al Estado y recoge las críticas de las víctimas.",
+   "co": "Todos informan de que el maquinista del Alvia recibe el indulto parcial y no entrará en prisión.",
    "o": [
     "elpais",
     "elespanol",
@@ -150,123 +148,88 @@
    "id": "h06dd1c653b",
    "c": "Mundo online",
    "min": 1,
-   "t": "La DGT sufre un ciberataque que limita temporalmente varios servicios",
-   "l": "La Dirección General de Tráfico sufrió un ciberataque que provoca limitaciones temporales en su aplicación MiDGT y su sede electrónica. El organismo advierte de que los problemas pueden repetirse en los próximos días.",
-   "x": "El incidente se suma a una serie de ciberataques recientes contra instituciones y empresas, entre ellas Renfe y la plataforma de pagos Redsys. Tráfico trabaja con el Centro Criptológico Nacional para restablecer progresivamente los servicios. La Diputación de Badajoz también informó de un ataque que dejó sin ordenadores ni teléfonos a sus trabajadores. El BCE recomendó tener efectivo en casa ante la oleada de ciberataques.",
+   "t": "La DGT sufre un ciberataque que limita temporalmente algunos de sus servicios",
+   "l": "La Dirección General de Tráfico ha sufrido un incidente de ciberseguridad que afecta a la aplicación MiDGT y a la sede electrónica. El organismo avisa de que los problemas pueden repetirse en los próximos días.",
+   "x": "Según la DGT, las limitaciones responden a medidas excepcionales para proteger la seguridad de los sistemas y los datos de los ciudadanos. El organismo trabaja con el Centro Criptológico Nacional para restablecer los servicios. Varios medios señalan que se suma a otros ataques recientes, como el sufrido por Renfe o la plataforma de pagos Redsys. La Diputación de Badajoz también habría sufrido un ataque.",
    "e": [
-    "Limitaciones en MiDGT y sede electrónica",
-    "Problemas pueden repetirse en los próximos días",
-    "Trabajo con el Centro Criptológico Nacional",
-    "Se suma a Renfe y Redsys"
+    "Afecta a la app MiDGT y a la sede electrónica",
+    "Problemas que pueden repetirse en los próximos días",
+    "Trabaja con el Centro Criptológico Nacional",
+    "Se suma a ataques a Renfe y Redsys"
    ],
-   "izq": "",
-   "der": "",
-   "co": "La DGT sufre un ciberataque que afecta a sus servicios digitales en los próximos días.",
+   "izq": "elDiario.es enlaza el ataque con la ola de ciberataques y la opacidad sobre la IA.",
+   "der": "El Español pregunta cuál será la próxima víctima de un hackeo y destaca las brechas de seguridad.",
+   "co": "Todos coinciden en que la DGT sufrió un ciberataque que obliga a limitar servicios online.",
    "o": [
     "eldiario",
     "elpais",
     "20minutos",
     "lavanguardia",
     "elespanol",
-    "elmundo",
     "theobjective",
     "libertaddigital"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261221/11714150/bce-recomienda-efectivo-casa-oleada-ciberataques.html",
     "20minutos": "https://www.20minutos.es/nacional/dgt-sufre-un-ciberataque-que-podria-provocar-limitaciones-temporales-determinados-servicios-los-proximos-dias_7076309_0.html",
     "theobjective": "https://theobjective.com/espana/2026-12-21/dgt-ciberataque-limitar-temporalmente-servicios/",
     "eldiario": "https://www.eldiario.es/tecnologia/dgt-sufre-ciberataque-provoca-limitaciones-temporales-servicios_1_13751711.html",
     "elespanol": "https://www.elespanol.com/invertia/observatorios/movilidad/20261221/dgt-interrumpe-temporalmente-servicios-incidente-ciberseguridad/1003744502627_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261221/11714208/dgt-sufre-ciberataque-e-interrumpe-temporalmente-servicios.html",
     "elpais": "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
-    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-21/la-dgt-avisa-de-limitaciones-temporales-en-su-web-por-un-ciberataque-7508300/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elmundo": "https://www.elmundo.es/economia/2026/12/21/6b29615de9cf4aba3f8b459a.html"
+    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-21/la-dgt-avisa-de-limitaciones-temporales-en-su-web-por-un-ciberataque-7508300/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1797874426
+   "ts": 1797870750
   },
   {
-   "id": "h610ea51a15",
-   "c": "Economía",
+   "id": "h06779e67c2",
+   "c": "Sociedad",
    "min": 1,
-   "t": "El Barça, Bartomeu y un hermano de Messi investigados por delito fiscal",
-   "l": "Un juzgado de Barcelona cita el 22 de febrero al Barça, al expresidente Josep Maria Bartomeu y a un hermano de Messi por un presunto delito fiscal. La Fiscalía los denunció por pagos de comisiones por fichajes.",
-   "x": "La querella de la Fiscalía, presentada el 19 de diciembre, atribuye a los investigados delitos contra la Hacienda Pública por hasta 2,7 millones de euros. Según los medios, se buscaba pagar a jugadores mediante comisiones en lugar de salario para eludir impuestos. La instructora ha citado a los investigados para el 22 de febrero.",
+   "t": "Cadena perpetua al exconcejal británico Philip Young por drogar y violar a su mujer",
+   "l": "Un tribunal británico ha condenado a cadena perpetua al exconcejal conservador Philip Young por drogar y violar durante años a su exmujer. También ofreció a la víctima a otros hombres.",
+   "x": "Los hechos se produjeron durante unos trece años, según la mayoría de medios, aunque El País escribe catorce. Otros cinco hombres han sido condenados a penas de entre 9 y 14 años de cárcel, y el sexto conocerá su sentencia en los próximos días. El caso se compara con el de Pelicot en Francia. El Mundo señala que la víctima se quedó embarazada de las violaciones.",
    "e": [
-    "Citación el 22 de febrero",
-    "Querella de la Fiscalía del 19 de diciembre",
-    "Hasta 2,7 millones de euros",
-    "Comisiones por fichajes y renovaciones"
+    "Cadena perpetua para Philip Young",
+    "Abusos durante unos trece años",
+    "Otros cinco hombres condenados a entre 9 y 14 años",
+    "Sexto acusado con sentencia pendiente"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Un juzgado cita al Barça, a Bartomeu y al hermano de Messi por presunto delito fiscal de 2,7 millones.",
+   "izq": "elDiario.es y El País se centran en la condena de los otros acusados y en la duración de los abusos.",
+   "der": "El Confidencial y El Español destacan que la víctima descubrió lo sucedido y que el caso se compara con Pelicot.",
+   "co": "Todos informan de que Young fue condenado a cadena perpetua por drogar y abusar de su mujer.",
    "o": [
+    "eldiario",
     "elpais",
     "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "libertaddigital",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/21/6b293ac5e4d4d8a7188b4599.html",
-    "marca": "https://www.marca.com/futbol/barcelona/2026/12/21/bartomeu-hermano-messi-citados-juzgado-barcelona-delito-fiscal.html",
-    "as": "https://as.com/futbol/el-barca-y-bartomeu-imputados-por-delito-fiscal-f202612-n/",
-    "elpais": "https://elpais.com/deportes/futbol/2026-12-21/una-juez-investiga-al-barca-al-expresidente-bartomeu-y-a-un-hermano-de-messi-por-fraude-fiscal.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-21/juez-imputa-barca-bartomeu-hermano-messi/",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-21/el-barca-bartomeu-y-rodrigo-messi-citados-como-investigados-por-un-presunto-delito-fiscal-7508297/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/deportes/futbol/barca-bartomeu-un-hermano-messi-imputados-por-un-delito-fiscal-por-pago-comisiones-ilegales-2-7-millones-euros_7076316_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/20261221/11714221/juez-investiga-barca-expresidente-bartomeu-agentes-delitos-fiscales.html",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261221/barca-expresidente-bartomeu-hermano-leo-messi-investigados-presuntos-delitos-fiscales/1003744502807_0.html"
-   },
-   "ts": 1797874902
-  },
-  {
-   "id": "h5b3f2ad097",
-   "c": "Economía",
-   "min": 1,
-   "t": "El Gobierno prorroga descuentos a carburantes y amplía el bono social",
-   "l": "El Gobierno en funciones prorroga un mes los descuentos a los carburantes y amplía en enero el bono social. La medida busca frenar la subida de precios y se limita a enero.",
-   "x": "El Consejo de Ministros en funciones evita atar al próximo Ejecutivo y limita la prórroga a enero. La medida mantiene un descuento de 15 céntimos por litro de gasolina según El Español. El nuevo Congreso, con mayoría de PP y Vox según El Confidencial, decidirá si mantiene descuentos y ayudas sociales. Las próximas Cortes deberán convalidar o derogar los decretos-ley.",
-   "e": [
-    "Descuento en carburantes prorrogado un mes",
-    "Amplía la prohibición de cortes de suministros básicos un mes",
-    "Decisión limitada a enero",
-    "Las nuevas Cortes deberán convalidar la medida"
-   ],
-   "izq": "",
-   "der": "El Confidencial y El Español subrayan que el próximo Congreso decidirá y que el Gobierno se limita a enero.",
-   "co": "El Gobierno en funciones prorroga los descuentos a los carburantes durante enero.",
-   "o": [
     "elconfidencial",
     "elespanol",
-    "europapress"
+    "elmundo"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261221/gobierno-sanchez-aprueba-ultimo-escudo-social-mes-manteniendo-descuentos-combustibles/1003744502033_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-21/gobierno-prorroga-un-mes-descuentos-carburantes-renueva-escudo-antiopas_4489128/",
-    "europapress": "https://www.europapress.es/economia/macroeconomia-00338/noticia-gobierno-prorroga-enero-descuentos-carburantes-bono-social-subida-precios-20261221124835.html"
+    "eldiario": "https://www.eldiario.es/sociedad/cadena-perpetua-britanico-philip-young-drogar-violar-ofrecer-exmujer-hombres_1_13751533.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-21/condenado-cadena-perpetua-abuso-sexual-1tps_4489502/",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261221/cadena-perpetua-exconcejal-britanico-drogar-violar-mujer-ofrecerla-internet-hombres/1003744502547_0.html",
+    "20minutos": "https://www.20minutos.es/internacional/condenan-cadena-perpetua-philip-young-por-drogar-abusar-su-mujer-durante-13-anos-primer-caso-pelicot-inglaterra_7076281_0.html",
+    "elpais": "https://elpais.com/sociedad/2026-12-21/el-exconcejal-britanico-philip-young-condenado-a-cadena-perpetua-por-drogar-violar-y-ofrecer-a-su-exmujer-a-otros-cinco-hombres.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/21/6b29250fe85ecea31c8b4587.html"
    },
-   "ts": 1797857400
+   "ts": 1797874972
   },
   {
    "id": "h7599ccb0c5",
    "c": "Economía",
    "min": 1,
-   "t": "Cosentino dejará de usar sílice tras la prohibición en California",
-   "l": "La multinacional Cosentino anuncia que en 2027 toda la producción de Silestone será sin sílice, tras la prohibición de las encimeras de cuarzo en California por enfermedades pulmonares de trabajadores.",
-   "x": "La empresa ha quintuplicado los pagos por enfermedad profesional hasta 21,6 millones de euros, según elDiario.es. California prohíbe las encimeras de cuarzo por los casos de silicosis. Cosentino argumenta que la decisión está relacionada con la seguridad y la salud de las personas.",
+   "t": "Cosentino dejará de producir con sílice tras la prohibición en California",
+   "l": "La multinacional española Cosentino anuncia que en 2027 toda la producción de Silestone será cero sílice. La decisión llega tras la prohibición de las encimeras de cuarzo en California.",
+   "x": "California prohibió las encimeras de cuarzo por los casos de enfermedades pulmonares entre los trabajadores. Cosentino ha quintuplicado los pagos por enfermedad profesional hasta 21,6 millones de euros. La empresa argumenta que la decisión está relacionada con la seguridad y la salud de las personas. La silicosis es la enfermedad asociada a la exposición al polvo de sílice.",
    "e": [
-    "Producción sin sílice en 2027",
+    "Silestone será cero sílice en 2027",
+    "Prohibición de las encimeras de cuarzo en California",
     "Pagos por enfermedad profesional hasta 21,6 millones",
-    "Prohibición en California"
+    "Anuncio de la empresa sobre la seguridad de las personas"
    ],
-   "izq": "elDiario.es sitúa el foco en los pagos a trabajadores y los casos de enfermedades pulmonares.",
+   "izq": "elDiario.es destaca el aumento de las indemnizaciones a los trabajadores.",
    "der": "",
-   "co": "Cosentino dejará de producir con sílice tras la prohibición en California.",
+   "co": "Todos coinciden en que Cosentino dejará de producir con sílice tras la prohibición en California.",
    "o": [
     "eldiario",
     "elpais"
@@ -281,17 +244,18 @@
    "id": "h5876a5a251",
    "c": "Economía",
    "min": 1,
-   "t": "La deuda pública en manos internacionales alcanza un máximo histórico",
-   "l": "La deuda pública española en manos extranjeras alcanza un 51%, su máximo histórico. Las emisiones previstas para 2027 suben hasta 307.000 millones de euros.",
-   "x": "Los inversores asiáticos ya poseen un 14% de la deuda española. El Ministerio de Economía eleva tanto la emisión bruta como la neta en un 7%, según El Mundo, y no ha informado al PP de la estrategia del Tesoro por ser un trabajo muy técnico.",
+   "t": "La deuda pública en manos extranjeras alcanza un máximo histórico del 51%",
+   "l": "La deuda pública española en manos internacionales marca un máximo histórico al alcanzar el 51%. Las emisiones de 2027 subirán hasta 307.000 millones de euros.",
+   "x": "Los inversores asiáticos ya poseen un 14% de la deuda española. El Ministerio de Economía eleva tanto la emisión bruta como la neta en un 7%. El Mundo señala que el Gobierno no ha informado al PP de la estrategia del Tesoro para el año próximo. El dato sitúa la deuda en el centro del debate económico con el nuevo Gobierno.",
    "e": [
-    "51% en manos internacionales",
-    "Inversores asiáticos con 14%",
-    "Emisiones de 307.000 millones en 2027"
+    "51% de la deuda en manos internacionales",
+    "Inversores asiáticos con el 14%",
+    "Emisiones de 2027 de 307.000 millones",
+    "Emisiones elevadas un 7%"
    ],
    "izq": "",
-   "der": "",
-   "co": "La deuda española en manos internacionales marca récord y las emisiones de 2027 suben.",
+   "der": "El Mundo critica que el Gobierno deja a Feijóo la necesidad de colocar una deuda récord.",
+   "co": "Ambos coinciden en que la emisión de deuda para 2027 alcanza 307.000 millones de euros.",
    "o": [
     "lavanguardia",
     "elmundo"
@@ -303,20 +267,45 @@
    "ts": 1797874150
   },
   {
+   "id": "h33350564ee",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Bruselas prevé reducir los aranceles a productos venezolanos como el cacao",
+   "l": "La Unión Europea reducirá los aranceles a productos venezolanos como el café o el cacao. La medida se enmarca en la vuelta de Venezuela al Sistema de Preferencias Generalizadas.",
+   "x": "El Gobierno venezolano anunció el lunes su regreso al Sistema de Preferencias Generalizadas de la UE. La medida llega en plena tensión por las sanciones a Delcy Rodríguez. The Objective y 20minutos coinciden en el dato del alivio comercial. No se aportan más datos sobre el volumen de comercio.",
+   "e": [
+    "Reducción de aranceles a café y cacao",
+    "Vuelta de Venezuela al SPG",
+    "Tensión por las sanciones a Delcy Rodríguez"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos coinciden en que la UE reducirá aranceles a productos venezolanos tras el regreso de Venezuela al SPG.",
+   "o": [
+    "20minutos",
+    "theobjective"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/union-europea-reducira-los-aranceles-productos-venezolanos-como-cacao-cafe_7076349_0.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-21/bruselas-reducir-aranceles-caracas-tension-sanciones-delcy/"
+   },
+   "ts": 1797879211
+  },
+  {
    "id": "h63f7c795fe",
    "c": "Internacional",
    "min": 1,
    "t": "Groenlandia preparó un plan por si EEUU intentaba capturar a su primer ministro",
-   "l": "El primer ministro de Groenlandia, Jens-Frederik Nielsen, reconoce en una entrevista con la radiotelevisión danesa que su Gobierno se preparó para una posible captura por parte de EEUU, como la de Maduro.",
-   "x": "En una entrevista con DR, Nielsen afirmó que su Gobierno estaba listo para todos los escenarios posibles para mantener el control. Según El Español, Nielsen dijo que no le importaba que le llevaran. La entrevista se produce tras la crisis con EEUU.",
+   "l": "El primer ministro de Groenlandia, Jens-Frederik Nielsen, afirma que su Gobierno preparó un escenario por si EEUU intentaba detenerle como a Maduro. Lo contó en una entrevista con la radiotelevisión danesa DR.",
+   "x": "Nielsen explicó que pensó que, si EEUU quería actuar de forma drástica, podía venir a por él y dejar en paz a los demás. Según El Confidencial, el Gobierno autónomo se preparó para una posible captura durante la crisis con Estados Unidos. Los medios recuerdan la operación estadounidense en Venezuela que terminó con la captura de Maduro.",
    "e": [
-    "Entrevista con la radiotelevisión danesa DR",
-    "Plan ante una posible captura por EEUU",
-    "Comparación con la captura de Maduro"
+    "Nielsen habla en la radio danesa DR",
+    "Preparación de un escenario de captura por EEUU",
+    "Comparación con la operación contra Maduro"
    ],
    "izq": "",
-   "der": "",
-   "co": "Groenlandia se preparó para una posible captura de su premier por EEUU.",
+   "der": "El Español y El Confidencial destacan el plan de secuestro del primer ministro.",
+   "co": "Todos coinciden en que Nielsen contó que temió una operación de EEUU para detenerle.",
    "o": [
     "20minutos",
     "elconfidencial",
@@ -330,76 +319,190 @@
    "ts": 1797869172
   },
   {
-   "id": "hdac3a94aef",
-   "c": "Cultura",
+   "id": "h0cc3d9af02",
+   "c": "Internacional",
    "min": 1,
-   "t": "Filipinas, el Festival de los Faroles Gigantes de San Fernando",
-   "l": "La ciudad filipina de San Fernando, en Pampanga, celebra el Festival de los Faroles Gigantes, ligado a su historia colonial española.",
-   "x": "La ciudad fue fundada oficialmente en 1754 y recibió su nombre en honor a San Fernando III, rey de Castilla.",
+   "t": "Guinea Ecuatorial anuncia un acuerdo para liberar a dos españoles presos",
+   "l": "Guinea Ecuatorial anuncia un acuerdo extrajudicial para liberar a dos españoles encarcelados desde hace dos años. El acuerdo se firmó con la empresa española Wayang Teknica Soluciones.",
+   "x": "Javier Marañón y David Rodríguez permanecen presos en la cárcel de Black Beach en Malabo. El hijo del presidente, Teodoro Obiang, informó del acuerdo en la red social X. El País señala que la puesta en libertad depende del pago de la empresa. El Confidencial recoge que el acuerdo se firmó el día 2 con el representante legal de la compañía.",
    "e": [
-    "Fundada en 1754",
-    "Nombre en honor a San Fernando III"
+    "Acuerdo extrajudicial con la empresa Wayang Teknica",
+    "Dos españoles presos desde hace dos años",
+    "Cárcel de Black Beach en Malabo",
+    "Liberación condicionada al pago de la empresa"
    ],
    "izq": "",
    "der": "",
-   "co": "San Fernando, en Filipinas, es una capital navideña con festival de faroles.",
+   "co": "Ambos coinciden en que los dos españoles siguen presos y que su liberación depende de un acuerdo con la empresa.",
+   "o": [
+    "elpais",
+    "elconfidencial"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/espana/2026-12-21/obiang-supedita-la-puesta-en-libertad-de-los-dos-espanoles-presos-en-guinea-ecuatorial-al-pago-de-su-empresa.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-21/guinea-ecuatorial-libera-espanoles-detenidos-1tps_4489545/"
+   },
+   "ts": 1797867600
+  },
+  {
+   "id": "h3042332123",
+   "c": "Economía",
+   "min": 1,
+   "t": "El BCE alerta de los ciberataques y recomienda tener efectivo en casa",
+   "l": "El Banco Central Europeo alerta de la oleada de ciberataques que sufre el sector y recomienda guardar dinero en casa para emergencias. La preocupación aumenta tras el hackeo de Redsys.",
+   "x": "La miembro del Consejo de Supervisión del BCE, Anneli Tuominen, reclama a las entidades de la zona euro que protejan mejor sus sistemas. El Confidencial señala que los ciberataques notificados por los bancos se han duplicado en 2026. Los medios citan también el uso fraudulento de la inteligencia artificial por parte de los delincuentes.",
+   "e": [
+    "El BCE recomienda guardar efectivo en casa",
+    "Ciberataques notificados por bancos duplicados en 2026",
+    "Preocupación tras el ataque a Redsys",
+    "Uso fraudulento de la IA por delincuentes"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el BCE alerta de los ciberataques y pide tener efectivo en casa para emergencias.",
+   "o": [
+    "lavanguardia",
+    "elconfidencial",
+    "abc"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261221/11714150/bce-recomienda-efectivo-casa-oleada-ciberataques.html",
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-21/ciberataques-notificados-bce_4489607/",
+    "abc": "https://www.abc.es/economia/bce-voz-alarma-sobre-ciberataques-insta-guardar-20261221181703-nt.html"
+   },
+   "ts": 1797876107
+  },
+  {
+   "id": "h1f214c403c",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Muere el actor Lance Henriksen, el androide Bishop de Aliens",
+   "l": "El actor Lance Henriksen ha fallecido a los 86 años. Era conocido por dar vida al androide Bishop en Aliens, el regreso.",
+   "x": "Henriksen falleció el pasado 17 de diciembre y fue un secundario recurrente en la ciencia ficción. También participó en la saga de Terminator. elDiario.es informa de su muerte en la misma información en la que menciona el buen fin de semana de la película Dunesday en los cines.",
+   "e": [
+    "Falleció el 17 de diciembre a los 86 años",
+    "Interpretó al androide Bishop en Aliens",
+    "Participó en la saga Terminator"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Solo elDiario.es informa de la muerte del actor.",
    "o": [
     "eldiario"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/viajes/capital-navidena-asia-filipinas-descubre-magia-festival-faroles-gigantes-pm_1_13751773.html"
+    "eldiario": "https://www.eldiario.es/cultura/cine/muere-actor-lance-henriksen-androide-bishop-aliens_1_13751801.html"
    },
-   "ts": 1797874257
+   "ts": 1797871137
   },
   {
-   "id": "h05ca4a5ce6",
-   "c": "Deportes",
+   "id": "h10fd978518",
+   "c": "Ciencia",
    "min": 1,
-   "t": "Roca Rey deja los toros por tiempo indefinido por un problema de corazón",
-   "l": "El torero Andrés Roca Rey anuncia su retirada de los ruedos por tiempo indefinido. Fue intervenido el 10 de diciembre de un problema cardiaco y los médicos le han recomendado interrumpir su actividad durante varios meses.",
-   "x": "El torero peruano estaba fuera de las ferias de Fallas, San Isidro, Valencia y Sevilla. Según El Mundo, su decisión llega tras una profunda reflexión sobre los riesgos para su salud.",
+   "t": "Un satélite con tecnología española mejorará las predicciones del tiempo",
+   "l": "Europa lanzará el satélite MetOp-SG-B1, que incorpora tecnología española. Mejorará las previsiones meteorológicas y el estudio del cambio climático.",
+   "x": "El satélite forma parte de la misión europea de meteorología. 20minutos lo presenta como una mejora de las predicciones del tiempo y del estudio climático. No se aportan más datos sobre la fecha de lanzamiento ni sobre el papel exacto de la tecnología española.",
    "e": [
-    "Intervenido el 10 de diciembre",
-    "Retirada por tiempo indefinido",
-    "Recomendación de varios meses sin actividad"
+    "Satélite MetOp-SG-B1 de Europa",
+    "Incluye tecnología española",
+    "Mejora de predicciones meteorológicas",
+    "Ayuda al estudio del cambio climático"
    ],
    "izq": "",
    "der": "",
-   "co": "Roca Rey deja de torear por tiempo indefinido por un problema cardiaco.",
+   "co": "Solo 20minutos informa de este lanzamiento.",
+   "o": [
+    "20minutos"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/europa-lanzara-satelite-tecnologia-espanola-permitira-mejorar-predicciones-tiempo_7076194_0.html"
+   },
+   "ts": 1797877800
+  },
+  {
+   "id": "h959eff3cdb",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Las muertes por envenenamiento con psicofármacos y drogas suben un 21,4%",
+   "l": "España registró 1.212 muertes por envenenamiento accidental por psicofármacos y drogas en 2025. Es la cifra más alta desde 1980 y supone un aumento del 21,4% respecto a 2024.",
+   "x": "Según los datos definitivos de la Estadística de defunciones según la causa de muerte, en 2024 se registraron 998 casos. El impacto es especialmente elevado entre las personas de 45 a 54 años. El Español incluye también la noticia de que el consumo de alcohol, tabaco, cannabis y cocaína desciende en el último año.",
+   "e": [
+    "1.212 muertes en 2025",
+    "Aumento del 21,4% frente a 2024 (998 muertes)",
+    "La cifra más alta desde 1980",
+    "Mayor impacto entre los 45 y 54 años"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "ABC y El Español coinciden en que las muertes por psicofármacos y drogas son las más altas desde 1980.",
+   "o": [
+    "elespanol",
+    "abc"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/invertia/observatorios/sanidad/20261221/espana-registra-muertes-envenenamiento-psicofarmacos-drogas-mayor-cifra/1003744502680_0.html",
+    "abc": "https://www.abc.es/sociedad/1200-personas-murieron-espana-drogas-psicofarmacos-2025-20261221154503-nt.html"
+   },
+   "ts": 1797878082
+  },
+  {
+   "id": "h610ea51a15",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Barça, Bartomeu y un hermano de Messi, imputados por delito fiscal",
+   "l": "Un juzgado ha citado al Barça, al expresidente Bartomeu y a un hermano de Messi por presunto delito fiscal. La Fiscalía los acusa de pagos por comisiones en fichajes y renovaciones.",
+   "x": "La instructora cita a los investigados el 22 de febrero tras la querella de la Fiscalía. La Fiscalía cifra los delitos contra la Hacienda Pública en hasta 2,7 millones de euros, por comisiones pagadas en lugar de salarios para eludir impuestos. Los hechos se refieren a los ejercicios 2020 y 2021 según AS.",
+   "e": [
+    "Citación para el 22 de febrero",
+    "Querella de la Fiscalía",
+    "Hasta 2,7 millones de euros",
+    "Comisiones por fichajes y renovaciones"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el Barça, Bartomeu y un hermano de Messi están investigados por delito fiscal.",
    "o": [
     "elpais",
     "20minutos",
+    "lavanguardia",
     "elespanol",
     "elmundo",
+    "libertaddigital",
+    "marca",
     "as"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/cultura/toros/2026/12/21/6b26ba51e9cf4a9b4d8b4588.html",
-    "as": "https://as.com/tikitakas/famosos/roca-rey-anuncia-su-retirada-del-toreo-f202612-n/",
-    "elpais": "https://elpais.com/cultura/2026-12-21/roca-rey-deja-de-torear-por-tiempo-indefinido-por-un-problema-de-corazon.html",
-    "20minutos": "https://www.20minutos.es/gente/roca-rey-se-retira-los-toros-por-tiempo-indefinido-por-un-problema-corazon_7076296_0.html",
-    "elespanol": "https://www.elespanol.com/corazon/famosos/20261221/roca-rey-deja-toros-tiempo-indefinido-operacion-corazon/1003744502678_0.html"
+    "elmundo": "https://www.elmundo.es/deportes/futbol/2026/12/21/6b293ac5e4d4d8a7188b4599.html",
+    "marca": "https://www.marca.com/futbol/barcelona/2026/12/21/bartomeu-hermano-messi-citados-juzgado-barcelona-delito-fiscal.html",
+    "as": "https://as.com/futbol/el-barca-y-bartomeu-imputados-por-delito-fiscal-f202612-n/",
+    "elpais": "https://elpais.com/deportes/futbol/2026-12-21/una-juez-investiga-al-barca-al-expresidente-bartomeu-y-a-un-hermano-de-messi-por-fraude-fiscal.html",
+    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-21/el-barca-bartomeu-y-rodrigo-messi-citados-como-investigados-por-un-presunto-delito-fiscal-7508297/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/barca-bartomeu-un-hermano-messi-imputados-por-un-delito-fiscal-por-pago-comisiones-ilegales-2-7-millones-euros_7076316_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/20261221/11714221/juez-investiga-barca-expresidente-bartomeu-agentes-delitos-fiscales.html",
+    "elespanol": "https://www.elespanol.com/deportes/futbol/20261221/barca-expresidente-bartomeu-hermano-leo-messi-investigados-presuntos-delitos-fiscales/1003744502807_0.html"
    },
-   "ts": 1797869169
+   "ts": 1797874902
   },
   {
-   "id": "h8ec03f0a6c",
+   "id": "h500e811309",
    "c": "Deportes",
    "min": 1,
-   "t": "Roberto Martínez, nuevo seleccionador de Estados Unidos hasta 2030",
-   "l": "El técnico catalán Roberto Martínez firma como seleccionador de Estados Unidos hasta 2030. Sustituye a Pochettino tras pasar por Bélgica y Portugal.",
-   "x": "Martínez llega tras una carrera por los banquillos de Bélgica y Portugal. La federación estadounidense destaca el proyecto joven y en crecimiento del US Team, según AS.",
+   "t": "Roberto Martínez, nuevo seleccionador masculino de Estados Unidos",
+   "l": "La Federación estadounidense ha confirmado el nombramiento del español Roberto Martínez como seleccionador masculino. Firma hasta el Mundial de 2030.",
+   "x": "Martínez llega tras pasar por los banquillos de Bélgica y Portugal. Sustituye a Pochettino en el combinado estadounidense. The Objective recuerda que es su tercera selección. AS añade que también le quisieron Qatar y Argelia.",
    "e": [
     "Firma hasta 2030",
-    "Tercera selección tras Bélgica y Portugal",
-    "Sustituye a Pochettino"
+    "Sustituye a Pochettino",
+    "Antes dirigió a Bélgica y Portugal",
+    "Tercera selección de su carrera"
    ],
    "izq": "",
    "der": "",
-   "co": "Roberto Martínez es el nuevo seleccionador de Estados Unidos hasta 2030.",
+   "co": "Todos coinciden en que Roberto Martínez firma como seleccionador de Estados Unidos hasta 2030.",
    "o": [
     "elpais",
     "lavanguardia",
+    "theobjective",
     "marca",
     "as"
    ],
@@ -407,9 +510,38 @@
     "marca": "https://www.marca.com/futbol/2026/12/21/roberto-martinez-nuevo-seleccionador-estados-unidos.html",
     "as": "https://as.com/futbol/internacional/oficial-roberto-martinez-por-pochettino-f202612-n/",
     "elpais": "https://elpais.com/deportes/futbol/2026-12-21/roberto-martinez-nuevo-seleccionador-de-los-estados-unidos.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261221/11714167/estados-unidos-tercera-seleccion-robert-martinez-belgica-portugal.html"
+    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261221/11714167/estados-unidos-tercera-seleccion-robert-martinez-belgica-portugal.html",
+    "theobjective": "https://theobjective.com/deportes/futbol/2026-12-21/roberto-martinez-nuevo-seleccionador-eeuu/"
    },
-   "ts": 1797867877
+   "ts": 1797878728
+  },
+  {
+   "id": "h003d6ec240",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Manchester United llegará colista a Navidad por primera vez desde 1936",
+   "l": "El Manchester United arrancará el Boxing Day como colista de la Premier League. Es una posición que no ocupaba desde 1936, temporada que acabó con descenso.",
+   "x": "El equipo de Mauricio Pochettino repite una situación de 1930 y 1936, dos temporadas que terminaron en descenso. MARCA cita al club: no estaremos aquí a final de temporada. AS habla de la fractura interna y de la amenaza real del descenso.",
+   "e": [
+    "Colista de la Premier al llegar a Navidad",
+    "Última vez en 1936",
+    "Temporadas de 1930 y 1936 acabaron en descenso",
+    "Entrenador: Mauricio Pochettino"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el United llega colista a Navidad y que la amenaza de descenso es real.",
+   "o": [
+    "eldiario",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/deportes/90-anos-despues-manchester-united-llegara-colista-navidad-maxima-categoria-futbol-ingles-pm_1_13751472.html",
+    "as": "https://as.com/futbol/internacional/united-ruina-total-f202612-n/",
+    "marca": "https://www.marca.com/futbol/premier-league/2026/12/21/manchester-united-toca-fondo-estaremos-aqui-final-temporada.html"
+   },
+   "ts": 1797872701
   }
  ]
 }
