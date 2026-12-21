@@ -1,91 +1,123 @@
 {
- "actualizado": "2026-12-21T06:21:59+00:00",
+ "actualizado": "2026-12-21T06:36:57+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h106acdfcbc",
+   "id": "h0663bfc45c",
    "c": "Política",
    "min": 2,
-   "t": "El Gobierno en funciones indulta al exfiscal general García Ortiz en su último Consejo de Ministros",
-   "l": "El Consejo de Ministros en funciones concede un indulto parcial a Álvaro García Ortiz, condenado por revelación de secretos. El PP lo califica de vergonzoso y el Supremo se había opuesto a la medida.",
-   "x": "El indulto se aprueba este lunes en el último Consejo de Ministros de la legislatura y es parcial porque el tribunal sentenciador informó desfavorablemente. García Ortiz fue condenado por revelación de datos reservados contra Alberto González Amador, pareja entonces de Isabel Díaz Ayuso, y recibió dos años de inhabilitación. Infolibre y elDiario.es señalan que el indulto restaura la honorabilidad del exfiscal, mientras que El Mundo, El Español y ABC lo critican como un acto político sin precedentes con un fiscal general. Según El Mundo, es la primera vez que un Gobierno saliente perdona a un alto cargo del Estado condenado, y el PP y Vox lo denuncian. Libertad Digital cita fuentes jurídicas que hablan de un insulto institucional al Supremo.",
+   "t": "El Gobierno en funciones concede el indulto parcial al exfiscal general García Ortiz",
+   "l": "El Consejo de Ministros en funciones aprueba este lunes el indulto parcial a Álvaro García Ortiz, condenado por revelación de secretos. El PP lo califica de vergonzoso y lo atribuye a la gestora socialista.",
+   "x": "El Supremo condenó en noviembre de 2023 a García Ortiz a dos años de inhabilitación por revelación de datos reservados contra el empresario Alberto González Amador, pareja de Isabel Díaz Ayuso. El indulto es parcial porque es el único posible cuando el tribunal sentenciador informa en contra, como ha ocurrido. Los medios citan precedentes de indultos concedidos por gobiernos anteriores, como los 494 indultos de presidentes en funciones que recoge El Mundo. Infolibre y elDiario.es señalan que el Supremo avaló la competencia del Ejecutivo para concederlo. El PP y Vox denuncian que el Gobierno no aportó información nueva en el traspaso de poderes.",
    "e": [
-    "Indulto parcial aprobado en el último Consejo de Ministros en funciones",
-    "García Ortiz condenado por revelación de datos reservados",
-    "El Supremo informó en contra de la medida",
-    "El PP lo califica de vergonzoso"
+    "Indulto parcial aprobado por el Consejo de Ministros en funciones, último del Gobierno saliente",
+    "Condena: dos años de inhabilitación por revelación de datos reservados",
+    "El Supremo y la víctima se opusieron al indulto, según Europa Press y El Español"
    ],
-   "izq": "Infolibre y elDiario.es destacan que el indulto hace justicia y repara la figura del exfiscal frente a un bulo.",
-   "der": "El Mundo, El Español, ABC y Libertad Digital lo presentan como un indulto abominable, sin precedentes y en desafío al Supremo.",
-   "co": "Todos informan de que el Consejo de Ministros en funciones concederá el indulto parcial a García Ortiz este lunes.",
+   "izq": "infoLibre y elDiario.es destacan que el indulto repara la honorabilidad de García Ortiz y lo presentan como justicia tras un año de espera.",
+   "der": "El Mundo, ABC, El Español y Libertad Digital lo presentan como un indulto abominable o vergonzoso que desafía al Supremo y es un último favor de Sánchez.",
+   "co": "Todos informan de que el Consejo de Ministros en funciones aprueba el indulto parcial a García Ortiz este lunes.",
    "o": [
     "infolibre",
     "eldiario",
+    "elpais",
     "20minutos",
-    "lavanguardia",
     "elconfidencial",
     "elespanol",
     "elmundo",
     "abc",
+    "larazon",
     "libertaddigital",
     "europapress"
    ],
    "links": {
+    "elespanol": "https://www.elespanol.com/opinion/20261220/indulto-abominable-vacuna-politica-nunca-pedro-sanchez/1003744501623_13.html",
     "eldiario": "https://www.eldiario.es/politica/gobierno-funciones-indultara-lunes-exfiscal-general_1_13749567.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261220/sanchez-convierte-primer-presidente-indulta-alto-cargo-nombrado-mismo-ademas-funciones/1003744500208_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html",
     "europapress": "https://www.europapress.es/nacional/noticia-gobierno-indultara-lunes-ex-fiscal-general-garcia-ortiz-20261220223046.html",
     "infolibre": "https://www.infolibre.es/politica/gobierno-concedera-indulto-parcial-ex-fiscal-general_1_2243024.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-20/el-gobierno-indultara-a-garcia-ortiz-este-lunes-7507937/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b2804dfe9cf4aa5258b4571.html",
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-20/pp-critica-indulto-garcia-ortiz-1tps_4488826/",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-21/el-coste-personal-de-sanchez-por-el-indulto-a-garcia-ortiz-desafiar-al-supremo-a-las-puertas-de-su-imputacion-7507863/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "20minutos": "https://www.20minutos.es/nacional/los-indultos-ultimo-minuto-vergueenza_7075940_3.html",
-    "abc": "https://www.abc.es/opinion/editorial-infamia-final-sanchismo-20261220001252-nt.html"
+    "elpais": "https://elpais.com/opinion/2026-12-21/indulto-y-traspaso-de-poderes-una-relacion-juridicamente-pacifica.html",
+    "abc": "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html",
+    "larazon": "https://www.larazon.es/espana/consejo-ministros-directo-gobierno-preve-aprobar-hoy-indulto-alvaro-garcia-ortiz-anuncia-rechazo_202612216b286998ca3ee244ee089c54.html"
    },
-   "ts": 1797832741
+   "ts": 1797834617
   },
   {
-   "id": "h6ea1aa0465",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un temporal con la borrasca Diana obliga a cerrar el Aquarium de A Coruña y cortar clases en La Graciosa",
-   "l": "La borrasca Diana provoca inundaciones que obligan a cerrar el Aquarium de A Coruña durante varios días. En Canarias, Educación traslada las clases de La Graciosa a internet por el oleaje.",
-   "x": "El temporal afecta a varias zonas de la costa atlántica y canaria. En A Coruña, el Aquarium se inunda y cerrará durante varios días mientras los técnicos reparan las incidencias. El Español informa también de que un carguero de más de 180 metros busca refugio en el puerto coruñés. En La Graciosa, la Consejería de Educación adopta la medida ante el riesgo de quedarse sin conexión marítima con Lanzarote.",
+   "id": "h0500352d28",
+   "c": "Política",
+   "min": 2,
+   "t": "El Supremo condena en la operación Kitchen a la cúpula de Interior por usar la policía contra el PSOE",
+   "l": "La sentencia de la operación Kitchen condena a prisión a la cúpula del Ministerio del Interior y de la Policía por usar el aparato del Estado en beneficio del PP. Los medios la relacionan con otras presuntas operaciones del partido.",
+   "x": "La sentencia se conoció el pasado martes y condena a la cúpula del Ministerio del Interior y de la Policía. Infolibre la sitúa dentro de una estrategia de una década para tapar la corrupción del PP, y elDiario.es habla de una guerra sucia contra el independentismo catalán y Podemos que sigue impune. Un hombre que fue condenado injustamente y luego absuelto cuenta en El Mundo los 778 días que pasó en prisión. 20minutos señala que los procesos contra militantes socialistas se han aplazado por esta sentencia.",
    "e": [
-    "Borrasca Diana",
-    "Aquarium de A Coruña cerrado varios días",
-    "Carguero de 180 metros refugiado en el puerto coruñés",
-    "Clases de La Graciosa por internet este lunes"
+    "Condena a prisión a la cúpula de Interior y Policía en la operación Kitchen",
+    "Sentencia conocida el martes de la semana anterior al indulto",
+    "El Mundo entrevista a una víctima de la trama que fue absuelta dos veces"
+   ],
+   "izq": "infoLibre y elDiario.es se centran en la utilización partidista de recursos públicos por parte del PP y en la impunidad de la guerra sucia.",
+   "der": "El Mundo cuenta el caso desde la víctima absuelta y el coste personal de la trama.",
+   "co": "Todos recogen la condena de la cúpula del Ministerio del Interior y de la Policía por la operación Kitchen.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "20minutos",
+    "elmundo"
+   ],
+   "links": {
+    "infolibre": "https://www.infolibre.es/justicia/operaciones-kitchen-sanchez-pujol-falsa-cuenta-trias-espionaje_1_2242987.html",
+    "eldiario": "https://www.eldiario.es/opinion/cloaca_131_13749912.html",
+    "elmundo": "https://www.elmundo.es/madrid/2026/12/20/6b26d2c6e85eced0608b4582.html",
+    "20minutos": "https://www.20minutos.es/comunidad-valenciana/no-hay-tregua-elias-duran_7075876_3.html"
+   },
+   "ts": 1797825765
+  },
+  {
+   "id": "h4929e286e1",
+   "c": "Política",
+   "min": 1,
+   "t": "Los indultos y la negociación del PP con Vox avanzan hacia el acuerdo de las mesas del Congreso",
+   "l": "PP y Vox negocian la composición de la Mesa del Congreso antes de la toma de posesión del 23 de diciembre. PP y Vox controlarían cinco de los nueve puestos, según 20minutos.",
+   "x": "La XVI Legislatura arranca el miércoles 23 de diciembre con la toma de posesión de los diputados. La Vanguardia indica que todos los escenarios siguen abiertos aunque se da por hecho que habrá mayoría. ABC señala que el pacto de las mesas no cerrará el acuerdo de gobierno. 20minutos recoge que el PSOE aspira a cuatro puestos y que Frente Amplio también quiere una vacante. El Mundo recoge que el Gobierno acusa al PP de generar polémicas vacías para desviar el foco de su negociación con Vox.",
+   "e": [
+    "Toma de posesión de los diputados el 23 de diciembre",
+    "PP y Vox podrían sumar cinco de los nueve puestos de la Mesa",
+    "PSOE aspira a cuatro puestos; Frente Amplio quiere una vacante"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos recogen los efectos del temporal en la costa gallega y canaria.",
+   "co": "Todos coinciden en que PP y Vox negocian la Mesa del Congreso antes de la toma de posesión del 23 de diciembre.",
    "o": [
-    "elespanol",
-    "libertaddigital"
+    "20minutos",
+    "lavanguardia",
+    "elmundo",
+    "abc"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/quincemil/a-coruna/20261220/efectos-temporal-obligan-cerrar-aquarium-coruna-inundaciones-interior/1003744501527_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/canarias/2026-12-21/la-graciosa-traslada-este-lunes-las-clases-a-internet-ante-el-riesgo-de-quedarse-sin-conexion-maritima-7507942/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elmundo": "https://www.elmundo.es/espana/2026/12/21/6b283ca8fdddffbb438b4593.html",
+    "abc": "https://www.abc.es/espana/pp-vox-afrontan-horas-cruciales-negociacion-mirando-20261221022643-nt.html",
+    "20minutos": "https://www.20minutos.es/nacional/eleccion-mesa-congreso-pone-prueba-juego-estrategias-los-partidos-primer-examen-nueva-legislatura_7075317_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261221/11713431/pp-vox-apuran-plazo-negociacion-mayoria-mesa-congreso.html"
    },
-   "ts": 1797808205
+   "ts": 1797831752
   },
   {
    "id": "h089be2f83d",
    "c": "Internacional",
    "min": 1,
-   "t": "Eisenkot inicia su mandato en Israel con protestas en Tel Aviv y una cita prevista con Trump",
-   "l": "El nuevo primer ministro israelí condena la violencia de jóvenes en una manifestación contra su Gobierno en Tel Aviv. Prepara un encuentro con Donald Trump.",
-   "x": "Las protestas en Tel Aviv se producen tras la convocatoria de Netanyahu, según ABC, que relata la tensión en las calles durante el traspaso de poder. El Mundo subraya que el nuevo premier condena la violencia y prepara su encuentro con el presidente estadounidense. La Razón recoge la frialdad y el escepticismo de las capitales árabes, que esperan un interlocutor menos beligerante.",
+   "t": "Israel: las protestas en Tel Aviv marcan el inicio del nuevo gobierno de Eisenkot",
+   "l": "El nuevo primer ministro israelí, Eisenkot, condena la violencia de los jóvenes tras una manifestación en Tel Aviv contra su Gobierno. Prepara un encuentro con Trump.",
+   "x": "Según El Mundo, Eisenkot condena la violencia tras la manifestación en Tel Aviv y prepara su cita con el presidente estadounidense. ABC cuenta que los manifestantes se reunieron el sábado en la calle Kaplan por una convocatoria de Netanyahu en un vídeo, y que las protestas rompen el traspaso de poder. La Razón recoge que las capitales de Oriente Medio esperan en silencio los primeros pasos del nuevo gobierno, con esperanza de un interlocutor menos beligerante.",
    "e": [
     "Eisenkot es el nuevo primer ministro israelí",
-    "Manifestación en Tel Aviv contra el Gobierno",
-    "Cita prevista con Trump",
-    "Capitales árabes escépticas"
+    "Manifestación de la noche del sábado en la calle Kaplan de Tel Aviv",
+    "Encuentro previsto con Trump"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que el nuevo Gobierno israelí afronta tensión interna y una cita con Estados Unidos.",
+   "co": "Todos informan de las protestas en Tel Aviv y del inicio del nuevo gobierno de Eisenkot con la cita prevista con Trump.",
    "o": [
     "elmundo",
     "abc",
@@ -99,251 +131,248 @@
    "ts": 1797829513
   },
   {
-   "id": "h0500352d28",
-   "c": "Política",
-   "min": 2,
-   "t": "La sentencia de la Operación Kitchen condena a la cúpula del Ministerio del Interior",
-   "l": "La sentencia condena a prisión a la cúpula del Ministerio del Interior y de la Policía por usar el aparato del Estado en beneficio del PP. Los medios señalan una década de presiones para tapar la corrupción.",
-   "x": "La sentencia de la Operación Kitchen se conoció el pasado martes y condena a prisión a altos cargos del Ministerio del Interior y de la Policía. Infolibre la conecta con una estrategia de presiones sobre la corrupción del PP durante más de una década. ElDiario.es y 20minutos señalan que los procesos contra otros dirigentes han pasado a segundo plano. Libertad Digital habla de una cloaca y de informes confidenciales de La Moncloa localizados por la UCO, mientras El Mundo recoge el testimonio de una víctima de la trama.",
-   "e": [
-    "Sentencia de la Operación Kitchen",
-    "Condenas de prisión para la cúpula de Interior y Policía",
-    "Uso del aparato del Estado durante el Gobierno de Rajoy",
-    "Testimonio de una víctima en El Mundo"
-   ],
-   "izq": "Infolibre y elDiario.es insisten en una estrategia del PP para tapar la corrupción y en la impunidad de la guerra sucia.",
-   "der": "Libertad Digital y El Mundo centran el foco en la cloaca de La Moncloa y en el perjuicio a las víctimas.",
-   "co": "Todos informan de la sentencia que condena a altos cargos de Interior y de la Policía.",
-   "o": [
-    "infolibre",
-    "eldiario",
-    "20minutos",
-    "elmundo",
-    "libertaddigital"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/justicia/operaciones-kitchen-sanchez-pujol-falsa-cuenta-trias-espionaje_1_2242987.html",
-    "eldiario": "https://www.eldiario.es/opinion/cloaca_131_13749912.html",
-    "elmundo": "https://www.elmundo.es/madrid/2026/12/20/6b26d2c6e85eced0608b4582.html",
-    "20minutos": "https://www.20minutos.es/comunidad-valenciana/no-hay-tregua-elias-duran_7075876_3.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-21/la-uco-localiza-todos-los-informes-elaborados-por-la-cloaca-para-tumbar-cada-caso-judicial-que-acosa-a-sanchez-7507438/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1797829242
-  },
-  {
-   "id": "h5a1129bc19",
+   "id": "h6338571bc8",
    "c": "Economía",
    "min": 1,
-   "t": "BBVA alerta de que faltarán 934.000 viviendas en 2028 y la banca prevé frenar las hipotecas",
-   "l": "Un informe de BBVA Research estima que faltarán 934.000 viviendas en 2028. La banca anticipa un freno en la concesión de hipotecas por las condiciones más estrictas.",
-   "x": "Libertad Digital recoge el informe de BBVA Research, que advierte de que comprar exigirá cada vez más años de sueldo si el próximo Gobierno no toma medidas. 20minutos complementa el dato con la previsión de la banca de frenar la concesión de hipotecas ante el encarecimiento de la financiación, que el banco calcula en un 1,1% de contención de nuevas operaciones este año.",
+   "t": "El Gobierno y la banca: Junts y PNV deciden el futuro del impuesto a la banca",
+   "l": "El impuesto a la banca depende del voto de Junts y PNV. La norma pretende recaudar 1.400 millones y obligar a las autonomías a invertirlo en vivienda.",
+   "x": "El Español explica que el sector financiero confía en que los nacionalistas no aprueben una norma que considera inconstitucional. La Vanguardia recoge que Junts y PNV dudan hasta última hora. El Español señala que el impuesto busca recaudar 1.400 millones para vivienda. El Gobierno en funciones lo llevó al Congreso antes del relevo de poder.",
    "e": [
-    "Faltarán 934.000 viviendas en 2028",
-    "Contención de nuevas hipotecas de hasta un 1,1% este año",
-    "Encarecimiento de la financiación"
+    "Recaudación prevista de 1.400 millones de euros",
+    "Destino obligatorio para vivienda en las autonomías",
+    "Votos decisivos de Junts y PNV"
    ],
    "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en que la vivienda se encarecerá y que el acceso a la compra será más difícil.",
+   "der": "El Español subraya que el sector financiero lo considera inconstitucional y pide que caiga.",
+   "co": "Ambos medios coinciden en que Junts y PNV tienen la decisión sobre el impuesto a la banca.",
    "o": [
-    "20minutos",
-    "libertaddigital"
+    "lavanguardia",
+    "elespanol"
    ],
    "links": {
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banca-espanola-anticipa-moderacion-hipotecas_7075316_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-21/bbva-alerta-de-que-faltaran-934-000-casas-en-2028-si-el-proximo-gobierno-no-toma-medidas-7506306/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elespanol": "https://www.elespanol.com/invertia/empresas/banca/20261221/impuesto-banca-manos-junts-pnv-debaten-dejan-caer-lanzan-ultimo-salvavidas-sanchez/1003744501574_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261221/11713503/junts-pnv-dudas-ultima-hora-impuesto-banca-lios-empresariales-govern-comforsa-openchip-leitat.html"
    },
-   "ts": 1797827408
+   "ts": 1797829200
   },
   {
-   "id": "h3bce39f202",
-   "c": "Sociedad",
+   "id": "h4316c3a27a",
+   "c": "Cultura",
    "min": 1,
-   "t": "Los Lottery de Navidad: el sorteo extraordinario se celebra este martes 22 de diciembre",
-   "l": "El Sorteo Extraordinario de Navidad se celebra el martes 22 de diciembre en TVE. Medios de todo el país repasan las cifras del reparto y los premios por provincias.",
-   "x": "El sorteo se celebra el martes 22 de diciembre y el reparto incluye 205 series de 100.000 billetes, según ABC. El Español recuerda que Las Palmas gana más premios del Gordo que Santa Cruz de Tenerife desde 1978. Libertad Digital compara el reparto por habitante entre Tenerife y Las Palmas, y El Mundo recoge la maldición de Melilla, la única provincia que nunca ha tocado el Gordo.",
+   "t": "Muere Frankie Valli, voz de The Four Seasons, a los 92 años",
+   "l": "El cantante Frankie Valli, líder de The Four Seasons, ha muerto en Los Ángeles a los 92 años. Cantó éxitos como Can't Take My Eyes Off You y la banda sonora de Grease.",
+   "x": "Valli murió en su domicilio de Los Ángeles rodeado de familia y amigos, según La Vanguardia, tras unos días hospitalizado según El Español. ABC cita a la revista People. El Mundo destaca su falsete y que carecía de formación vocal reglada. Su carrera de seis décadas incluyó multitud de números uno.",
    "e": [
-    "Sorteo el martes 22 de diciembre",
-    "205 series de 100.000 billetes",
-    "Canarias con 105,6 millones en décimos",
-    "Melilla nunca ha tenido el Gordo"
+    "Falleció el domingo a los 92 años en Los Ángeles",
+    "Líder de The Four Seasons",
+    "Canciones: Can't Take My Eyes Off You, Sherry y Grease"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan del sorteo de Navidad y de la distribución de premios.",
+   "co": "Todos informan de la muerte de Frankie Valli en Los Ángeles a los 92 años.",
    "o": [
+    "lavanguardia",
     "elespanol",
     "elmundo",
     "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/cultura/20261221/11713659/frankie-valli-muere-92-anos-apaga-voz-can-t-take-my-eyes-off-you-grease.html",
+    "abc": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/escenarios/musica/20261221/muere-frankie-valli-voz-legendaria-four-seasons-exitos-cant-take-my-eyes-off-you-anos/1003744501722_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/cultura/musica/2026-12-21/muere-frankie-valli-la-legendaria-voz-de-can-t-take-my-eyes-off-you-y-grease-7507954/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elmundo": "https://www.elmundo.es/cultura/musica/2026/12/21/6b28c1fbe4d4d8de738b4575.html"
+   },
+   "ts": 1797834750
+  },
+  {
+   "id": "h324d1332df",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "Lotería de Navidad: los premios, los lugares y los números que más se reparten",
+   "l": "El Sorteo Extraordinario de Navidad se celebra el martes 22 de diciembre. Las Palmas gana más premios que Tenerife, según El Español, y Tenerife supera a Las Palmas por habitante, según Libertad Digital.",
+   "x": "El sorteo de este año tiene 205 series de 100.000 billetes y el precio del décimo es de 20 euros. ABC calcula que cada año se quedan sin cobrar 20 millones de euros. Catalunya juega unos 460 millones, según La Vanguardia. El Mundo recoge que Melilla nunca ha tenido el Gordo. 20minutos recuerda casos de crónica negra vinculados a la lotería.",
+   "e": [
+    "Sorteo el martes 22 de diciembre en TVE",
+    "205 series de 100.000 billetes; décimo a 20 euros",
+    "Catalunya juega unos 460 millones de euros"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan del sorteo del martes 22 de diciembre y del dinero que mueve la lotería.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "abc",
+    "larazon",
     "libertaddigital"
    ],
    "links": {
     "elespanol": "https://www.elespanol.com/canarias/20261220/palmas-gana-premios-santa-cruz-tenerife-gordo-loteria-navidad-repartido/1003744501508_0.html",
     "elmundo": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/20/6b2554a521efa00a558b45af.html",
     "libertaddigital": "https://www.libertaddigital.com/canarias/2026-12-21/tenerife-supera-en-un-41-por-ciento-a-las-palmas-en-loteria-de-navidad-consignada-por-habitante-7507941/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/nacional/millonario-asesinado-misterioso-atraco-lugo-cinco-casos-cronica-negra-espanola-alrededor-loteria-navidad_7075955_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/local/barcelona/20261221/11713394/catalunya-juega-alrededor-460-millones-loteria-navidad.html",
+    "larazon": "https://www.larazon.es/loteria/loteria-de-navidad/que-dia-pueden-comprar-decimos-loteria-navidad-2026-antes-sorteo_202612216b2504ef187d0d4959bab4d2.html",
     "abc": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-horario-donde-ver-gratis-television-online-sorteo-gordo-20261221050000-nt.html"
    },
    "ts": 1797831867
   },
   {
-   "id": "ha636c98253",
-   "c": "Cultura",
+   "id": "h03ac5d5c5b",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Murió a los 92 años Frankie Valli, voz de The Four Seasons",
-   "l": "El cantante Frankie Valli, líder de The Four Seasons, ha muerto a los 92 años. Su falsete dio voz a 'Sherry' y a la banda sonora de 'Grease'.",
-   "x": "Según ABC, la muerte fue informada por la revista People y la banda lo recuerda como familia y amigo leal. El Mundo repasa su carrera y destaca que carecía de formación vocal reglada, aunque su falsete le dio una de las voces más singulares de la música popular.",
+   "t": "Un ejército de narcolanchas convierte a España en epicentro de la cocaína en Europa",
+   "l": "Un informe internacional antidroga sitúa a la península ibérica como principal foco europeo de narcolanchas. Reclama una fuerza marítima europea para patrullar el Atlántico.",
+   "x": "El Español cita a Policía y Guardia Civil alertando de hasta 600 narcolanchas que abastecen de cocaína a Europa. El País señala que las últimas operaciones ponen el foco en la transformación del negocio y sus vínculos con la economía legal. El Español recoge que el informe pide crear una fuerza marítima europea para la ruta atlántica.",
    "e": [
-    "Frankie Valli murió a los 92 años",
-    "Líder de The Four Seasons",
-    "Canciones: Sherry y la banda sonora de Grease"
+    "Hasta 600 narcolanchas, según Policía y Guardia Civil",
+    "Informe que sitúa a la península como foco europeo",
+    "Propuesta de fuerza marítima europea"
+   ],
+   "izq": "El País se centra en la transformación del negocio y sus vínculos con la economía legal.",
+   "der": "",
+   "co": "Ambos medios sitúan a España como foco del narcotráfico en Europa.",
+   "o": [
+    "elpais",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/20261221/policia-guardia-civil-alertan-ejercito-narcolanchas-abastecen-cocaina-europa-espana-epicentro/1003744501115_0.html",
+    "elpais": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-21/es-espana-la-meca-del-narcotrafico-en-europa.html"
+   },
+   "ts": 1797828300
+  },
+  {
+   "id": "h0810281b04",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Un panda blanco sobrevive hasta la edad adulta, primera observación documentada",
+   "l": "Se ha observado por primera vez un panda blanco que llega a la edad adulta. Su color rosado de ojos y nariz sugiere que es albino, aunque falta confirmarlo con análisis genéticos.",
+   "x": "La Vanguardia explica que el animal sobrevive hasta la edad adulta y que el color rosado sugiere albinismo. El análisis genético es necesario para confirmarlo.",
+   "e": [
+    "Primera observación de un panda blanco que llega a adulto",
+    "Ojos y nariz rosados",
+    "Pendiente de análisis genético"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la muerte del cantante y de su papel en The Four Seasons.",
+   "co": "",
    "o": [
-    "elmundo",
-    "abc"
+    "lavanguardia"
    ],
    "links": {
-    "abc": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html",
-    "elmundo": "https://www.elmundo.es/cultura/musica/2026/12/21/6b28c1fbe4d4d8de738b4575.html"
+    "lavanguardia": "https://www.lavanguardia.com/ciencia/20261221/11712310/observado-primera-vez-panda-blanco-sobrevive-edad-adulta.html"
    },
-   "ts": 1797833217
+   "ts": 1797829200
   },
   {
-   "id": "h40ef2e77aa",
+   "id": "h816d09ce69",
    "c": "Mundo online",
    "min": 1,
-   "t": "Anthropic y OpenAI denuncian que Rusia usa sus modelos de IA para captar extranjeros para el frente",
-   "l": "Anthropic y OpenAI aseguran que Rusia utiliza sus modelos de IA para engañar a asiáticos, africanos y latinos con ofertas de trabajo y enviarlos al frente en Ucrania.",
-   "x": "El Español recoge la denuncia de Anthropic y OpenAI, según la cual las víctimas recibían promesas de sueldos de 2.800 euros y puestos de cocinero o conductor. Después eran enviadas a la primera línea. El mismo diario vincula el caso con prisioneros colombianos que denunciaron una red en Facebook al servicio del Kremlin.",
+   "t": "Meta planeó alimentar su IA con millones de libros, según el relato de elDiario.es",
+   "l": "Meta habría planeado alimentar su inteligencia artificial con millones de libros. elDiario.es lo presenta como una amenaza para la cultura.",
+   "x": "elDiario.es sostiene que Meta planeó usar millones de libros para entrenar su IA y que Zuckerberg no tiene interés en los libros. Es una opinión del medio y no hay otras fuentes en el material recibido.",
    "e": [
-    "Denuncia de Anthropic y OpenAI",
-    "Ofertas de 2.800 euros como cocinero o conductor",
-    "Víctimas enviadas a la primera línea en Ucrania"
+    "Meta planeó usar millones de libros para su IA",
+    "Publicado como opinión en elDiario.es"
    ],
    "izq": "",
    "der": "",
-   "co": "Solo El Español informa de la denuncia y de la red de reclutamiento.",
+   "co": "",
    "o": [
-    "elespanol",
-    "elmundo"
+    "eldiario"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/20/6b27ace321efa09c318b4577.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261221/anthropic-openai-denuncian-rusia-usa-modelos-ia-enganar-mandar-frente-asiaticos-africanos-latinos/1003744500551_0.html"
+    "eldiario": "https://www.eldiario.es/opinion/zona-critica/guillotina-zuckerberg_129_13749376.html"
    },
-   "ts": 1797825600
+   "ts": 1797798254
   },
   {
-   "id": "h1bf5a977d5",
+   "id": "h0915a699eb",
    "c": "Deportes",
    "min": 1,
-   "t": "El Real Madrid gana 0-3 en Riazor y se marcha a Navidad a ocho puntos del Barça",
-   "l": "El Real Madrid gana 0-3 al Deportivo en la jornada 17 de LaLiga con un doblete de Mbappé y un gol de Bellingham. Se queda a ocho puntos del Barça antes del parón navideño.",
-   "x": "Según Europa Press, el Madrid cumple con la victoria antes del parón navideño, con Mbappé marcando dos goles, el primero de penalti. AS destaca que el partido fue espeso y que Vinícius perdió protagonismo. ABC y La Vanguardia subrayan la actuación de Courtois, que hizo siete paradas según AS.",
+   "t": "El Real Madrid gana 3-0 al Deportivo con dobletes de Mbappé y gol de Bellingham",
+   "l": "El Real Madrid vence 3-0 al Deportivo en Riazor en la jornada 17 de LaLiga y se va de vacaciones a ocho puntos del Barça. Mbappé marca un doblete y Bellingham cierra el marcador.",
+   "x": "Europa Press indica que el triunfo deja al Madrid a ocho puntos del líder. AS y ABC destacan la actuación de Courtois, que hizo siete paradas según AS. El Mundo resalta el papel decisivo de Mbappé. Vinicius no jugó como titular.",
    "e": [
-    "Deportivo 0-3 Real Madrid, jornada 17 de LaLiga",
-    "Doblete de Mbappé y gol de Bellingham",
-    "Ocho puntos de ventaja del Barça"
+    "Resultado: Deportivo 0-3 Real Madrid",
+    "Dobletes de Mbappé y gol de Bellingham",
+    "Madrid a ocho puntos del Barça"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en el resultado 0-3 y en el doblete de Mbappé.",
+   "co": "Todos dan el 0-3 del Real Madrid en Riazor con dobletes de Mbappé.",
    "o": [
-    "lavanguardia",
     "elmundo",
     "abc",
-    "libertaddigital",
+    "marca",
     "europapress",
     "as"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/deportes/20261220/11713501/madrid-practico-aprovecha-regalos-deportivo.html",
+    "marca": "https://www.marca.com/futbol/primera-division/cronica/2026/12/20/mbappe-mantiene-ritmo-madrid.html",
     "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/20/6b28525a21efa0e1678b459f.html",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/futbol/2026-12-20/mbappe-y-courtois-mantienen-con-vida-al-real-madrid-en-la-caza-del-barcelona-7507939/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-mbappe-mantiene-pulso-real-madrid-20261220231409.html",
     "as": "https://as.com/audio/podcast/tangana-fc/el-real-madrid-despide-el-2026-con-victoria-pero-sin-luces-f202612-n/",
     "abc": "https://www.abc.es/deportes/real-madrid/cronica-deportivo-real-madrid-jornada-liga-20261220094815-nt.html"
    },
-   "ts": 1797833443
+   "ts": 1797819144
   },
   {
    "id": "h0a4a23e3e4",
    "c": "Deportes",
    "min": 1,
-   "t": "Mourinho culpa de la pérdida de puntos a una mano negra arbitral en LaLiga",
-   "l": "Tras la victoria en Riazor, José Mourinho denuncia una 'mano negra' arbitral que, según él, le costó puntos contra el Atlético y el Betis. Vuelve así a arremeter contra los árbitros.",
-   "x": "La Vanguardia recoge las palabras del técnico portugués, que repasa la actuación del Real Madrid en la primera vuelta. AS cita su frase 'Perdimos puntos por la mano negra' y MARCA informa de que el técnico analizó también la victoria ante el Dépor.",
+   "t": "Mourinho denuncia una mano negra arbitral tras el triunfo en Riazor",
+   "l": "Mourinho asegura que el Madrid perdió puntos por la mano negra arbitral. Tras el partido ante el Deportivo, el técnico portugués vuelve a criticar los arbitrajes.",
+   "x": "AS recoge que Mourinho celebra el triunfo y la evolución del Madrid, pero deja un nuevo recado sobre los arbitrajes. MARCA titula que Mou habla de mano negra y analiza la situación del Madrid en la Liga.",
    "e": [
-    "Mourinho denuncia una mano negra arbitral",
-    "Referencias a Atlético y Betis",
-    "Tras la victoria 0-3 en Riazor"
+    "Mourinho habla de mano negra arbitral",
+    "Critica los arbitrajes recibidos por el Madrid",
+    "Triunfo en Riazor 0-3"
    ],
    "izq": "",
    "der": "",
-   "co": "Los tres medios recogen las declaraciones de Mourinho sobre la mano negra.",
+   "co": "Ambos medios recogen que Mourinho denuncia una mano negra arbitral tras el 0-3 en Riazor.",
    "o": [
-    "lavanguardia",
     "as",
     "marca"
    ],
    "links": {
     "as": "https://as.com/futbol/mourinho-perdimos-puntos-por-la-mano-negra-f202612-n/",
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/20/mou-hubo-mano-negra-derrotas-betis-atleti.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/20261220/11713593/mourinho-vuelve-carga-atletico-betis-hubo-mano-negra.html"
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/20/mou-hubo-mano-negra-derrotas-betis-atleti.html"
    },
-   "ts": 1797806642
+   "ts": 1797810521
   },
   {
-   "id": "h0c83e3d6dd",
+   "id": "h5174488248",
    "c": "Deportes",
    "min": 1,
-   "t": "El Atlético vence 0-2 al Celta en Balaídos y corta su racha de tres derrotas",
-   "l": "El Atlético de Madrid gana 0-2 al Celta en Balaídos con goles de Marcos Llorente y Hancko. Corta una mala racha liguera de tres empates o derrotas.",
-   "x": "Europa Press informa de que los goles de Llorente, al filo del descanso, y de Hancko en la segunda parte permitieron al Atlético cortar la mala racha. La Vanguardia destaca que el triunfo fue el primero tras tres pinchazos. AS subraya el buen partido coral pese a las bajas y la falta de goles de los delanteros.",
+   "t": "Tévez se despide del fútbol en La Bombonera con un partido con Messi",
+   "l": "Carlos Tévez se despide del fútbol en La Bombonera en un partido con amigos como Messi, Buffon o Agüero. Los amigos ganan a Boca por 5-6.",
+   "x": "ABC describe el partido como una despedida que reunió a futbolistas de todo el mundo divididos en dos equipos, Boca y Los Apaches. AS señala que Messi hizo tres goles. MARCA recoge el resultado de 5-6.",
    "e": [
-    "Celta 0-2 Atlético en Balaídos",
-    "Goles de Marcos Llorente y Hancko",
-    "Corte de la racha de tres pinchazos"
+    "Despedida de Carlos Tévez en La Bombonera",
+    "Los amigos de Tévez ganan 5-6 a Boca",
+    "Messi marcó tres goles, según AS"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en el resultado y en los goles de Llorente y Hancko.",
+   "co": "Todos informan de la despedida de Tévez en La Bombonera con Messi entre los participantes.",
    "o": [
-    "lavanguardia",
-    "europapress",
-    "as"
+    "abc",
+    "as",
+    "marca"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/deportes/futbol-00162/noticia-atletico-despide-ano-sonriendo-20261220181657.html",
-    "as": "https://as.com/opinion/atletico-vuelven-los-gladiadores-del-cholo-f202612-n/",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261220/11713492/atletico-reencuentra-triunfo-alaves-mira-getafe-sale-descenso.html"
+    "as": "https://as.com/futbol/internacional/tevez-se-despide-con-show-de-messi-f202612-n/",
+    "abc": "https://www.abc.es/deportes/futbol/estrellas-futbol-internacional-dan-cita-bombonera-despedir-20261220035108-nt.html",
+    "marca": "https://www.marca.com/futbol/argentina/2026/12/21/despedida-apache-carlos-tevez-futbol-messi-buffon-kun-agueero.html"
    },
-   "ts": 1797798353
-  },
-  {
-   "id": "h364fcd294e",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Ciencia: la Epopeya de Erra añade 120 versos perdidos que cambian el papel de Marduk",
-   "l": "Una nueva edición de la Epopeya de Erra recupera 120 versos inéditos durante décadas. Según elDiario.es, cambian la interpretación del papel del dios Marduk en la antigua Babilonia.",
-   "x": "La nueva edición se basa en tablillas cuneiformes que permanecieron sin publicar durante décadas, según elDiario.es. El texto esclarece el papel de Marduk en el poema. El mismo diario recoge también otros hallazgos de la antigüedad, como un fresco romano con un pulpo gigante.",
-   "e": [
-    "120 versos perdidos recuperados",
-    "Tablillas cuneiformes inéditas",
-    "Cambia la interpretación del papel de Marduk"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo elDiario.es informa de esta noticia.",
-   "o": [
-    "eldiario"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/spin/recuperan-120-versos-perdidos-grandes-poemas-antigua-babilonia-cambian-interpretacion-historia-pm_1_13744730.html"
-   },
-   "ts": 1797831048
+   "ts": 1797825110
   }
  ]
 }
