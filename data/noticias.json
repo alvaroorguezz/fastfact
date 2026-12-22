@@ -1,58 +1,178 @@
 {
- "actualizado": "2026-12-22T10:16:42+00:00",
+ "actualizado": "2026-12-22T10:31:51+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h4c450fcaf1",
+   "id": "h4466cef7bd",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "El 11.076 se lleva el Gordo de la Lotería de Navidad 2026 con 400.000 euros al décimo",
+   "l": "El 11.076 es el primer premio del sorteo extraordinario de Navidad celebrado este martes en el Teatro Real de Madrid. El sorteo reparte este año 2.870 millones de euros en premios, 98 millones más que en 2025.",
+   "x": "El sorteo se celebró el 22 de diciembre de 2026 en el Teatro Real, con los niños de San Ildefonso cantando los números. Los medios coinciden en que el reparto total supera al de 2025 y en que el primer premio se paga a 400.000 euros por décimo, con cuatro millones por serie. Los cuartos premios salieron a 83.256 y los quintos se fueron sumando a lo largo de la mañana. Varios medios publicaron mapas de las administraciones donde ha caído cada premio y listas completas de números premiados.",
+   "e": [
+    "Gordo: 11.076, 400.000 euros por décimo",
+    "Segundo premio: 41.078, 125.000 euros por décimo",
+    "Primer cuarto premio: 83.256, 20.000 euros por décimo",
+    "Reparto total: 2.870 millones de euros"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan del número del Gordo, de los premios del sorteo y del reparto total de 2.870 millones de euros.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "elmundo",
+    "larazon",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/loteria-de-navidad/loteria-navidad-2026-directo-ultima-hora-sorteo-gordo_133_13740467.html",
+    "europapress": "https://www.europapress.es/sociedad/noticia-loteria-navidad-2026-directo-comprueba-numeros-premiados-sigue-sorteo-minuto-minuto-20261222074946.html",
+    "libertaddigital": "https://www.libertaddigital.com/canarias/2026-12-22/el-41-078-segundo-premio-de-navidad-podria-dejar-hasta-78-75-millones-de-euros-en-tejina-7508533/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/nacional/loteria-navidad-directo-sorteo-gordo-ultimas-noticias_7071816_6.html",
+    "elpais": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
+    "elmundo": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227c6b21efa0c6388b45a2.html",
+    "larazon": "https://www.larazon.es/loteria/loteria-de-navidad/loteria-navidad-2026-directo-gordo-numeros-premiados-terminaciones-reintegro-pedrea-ultima-hora_202612226b2a016da7447d0a78c7c58a.html"
+   },
+   "ts": 1797935273
+  },
+  {
+   "id": "h1e21c964dc",
    "c": "Política",
    "min": 2,
-   "t": "El Gobierno en funciones concede el indulto al exfiscal general García Ortiz",
-   "l": "El BOE publica el indulto al exfiscal general del Estado Álvaro García Ortiz, condenado por revelación de secretos. La decisión abre una fuerte polémica política y judicial en pleno traspaso de poderes.",
-   "x": "El indulto, firmado por un Gobierno en funciones, afecta al exfiscal condenado por el Tribunal Supremo en noviembre de 2025 por un delito de revelación de secretos contra la pareja de Isabel Díaz Ayuso. El BOE lo justifica por razones de justicia y equidad. El PP lo critica con dureza y la presidenta madrileña lo califica de vergüenza mundial. Los medios de izquierda señalan el escaso margen del Supremo para revocarlo y recuerdan que la figura del indulto es antigua. En el Supremo hay indignación por lo que consideran una decisión política que corrige una sentencia firme. Falta por ver si el nuevo Congreso intentará algún movimiento sobre el asunto.",
+   "t": "El Gobierno indulta al exfiscal general García Ortiz y PP y Vox lo critican",
+   "l": "El BOE publica el indulto del Gobierno en funciones al exfiscal general del Estado Álvaro García Ortiz, condenado por el Tribunal Supremo por revelación de secretos. La medida genera reacciones de rechazo en la oposición y en parte del Tribunal Supremo.",
+   "x": "El indulto afecta a la condena impuesta por el Tribunal Supremo en noviembre de 2025 por un delito de revelación de secretos contra Alberto González Amador, pareja entonces de Isabel Díaz Ayuso. El Gobierno lo justifica por razones de justicia y equidad, según el BOE. Infolibre y elDiario.es subrayan que la Ley de Indulto es antigua y que el margen judicial para revocarlo es escaso. El Español y El Mundo recogen críticas de PP, de Ayuso y de magistrados del Supremo, que hablan de una decisión política. El País se pregunta qué debería hacer una medida de gracia y cuál es su alcance.",
    "e": [
-    "Indulto publicado en el BOE este martes 22 de diciembre",
-    "Condena del Supremo en noviembre de 2025 por revelación de secretos",
-    "La Ley de Gracia de Indulto está en vigor desde 1870"
+    "Condena: Tribunal Supremo, noviembre de 2025, revelación de secretos",
+    "Indulto publicado en el BOE este martes",
+    "Recurso de Amador ante el Supremo",
+    "Gobierno en funciones"
    ],
-   "izq": "infoLibre destaca el escaso margen del Supremo para revocar el indulto y El País lo califica de decisión que no debería firmarse.",
-   "der": "El Mundo recoge la indignación en el Supremo y El Español recoge las críticas de Ayuso, que habla de vergüenza mundial.",
-   "co": "Todos coinciden en que el Gobierno en funciones ha concedido el indulto al exfiscal general García Ortiz.",
+   "izq": "infoLibre y elDiario.es se centran en el margen jurídico limitado del Supremo y en lo antiguo de la ley de indulto.",
+   "der": "El Español, El Mundo y Libertad Digital destacan las críticas del PP, de Ayuso y de magistrados del Supremo, que hablan de decisión política.",
+   "co": "Todos informan de que el Gobierno en funciones ha indultado a García Ortiz y de que la decisión ha generado polémica política.",
    "o": [
     "infolibre",
     "elpais",
     "elespanol",
     "elmundo",
+    "theobjective",
+    "libertaddigital",
     "europapress"
    ],
    "links": {
     "infolibre": "https://www.infolibre.es/justicia/escaso-margen-supremo-estimar-recurso-amador-revocar-indulto-fiscal_1_2243039.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
-    "elpais": "https://elpais.com/espana/2026-12-22/un-indulto-que-no-deberia-firmarse.html",
+    "elespanol": "https://www.elespanol.com/espana/20261222/robles-callo-consejo-ministros-indulto-ortiz-rechazo-juez-gobierno-funciones/1003744503007_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-22/garcia-page-la-figura-del-indulto-esta-para-otras-cosas-totalmente-distintas-al-de-garcia-ortiz-7508449/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "europapress": "https://www.europapress.es/nacional/noticia-boe-publica-indulto-ex-fiscal-general-estado-razones-justicia-equidad-20261222075454.html",
-    "elespanol": "https://www.elespanol.com/mundo/america/20261222/chavismo-da-primer-paso-derogar-represiva-ley-simon-bolivar-creada-maria-corina-machado/1003744503143_0.html"
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-22/rufian-indulto-garcia-ortiz/"
    },
-   "ts": 1797923221
+   "ts": 1797933415
+  },
+  {
+   "id": "h1f7caf72f1",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Starship lanza de nuevo su cohete y busca recuperar el propulsor Super Heavy",
+   "l": "SpaceX lanza otra vez el cohete Starship con el objetivo de recuperar el propulsor Super Heavy y completar una doble captura. La nave superior despliega satélites Starlink en órbita.",
+   "x": "Según El Español, el intento busca la primera recuperación completa de una nave espacial de este tipo. 20minutos explica que antes de la maniobra de regreso los ingenieros harán tres comprobaciones del estado de la nave. El Español recuerda que el hito es solo un primer paso hacia la Luna y Marte. Los dos medios coinciden en el calendario del vuelo y en la figura de Elon Musk como responsable de la compañía.",
+   "e": [
+    "Captura del propulsor Super Heavy",
+    "La nave superior despliega satélites Starlink",
+    "Tres comprobaciones previas a la maniobra de regreso"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios cuentan que SpaceX intenta recuperar el propulsor Super Heavy durante el vuelo de Starship.",
+   "o": [
+    "20minutos",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/omicrono/20261222/spacex-lanza-nuevo-cohete-starship-intento-lograr-primera-recuperacion-completa-nave-espacial/1003744503094_0.html",
+    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/spacex-ya-tiene-medio-hito-conseguido-que-hora-intentara-recuperar-starship-completar-primera-doble-captura_7076551_0.html"
+   },
+   "ts": 1797931520
+  },
+  {
+   "id": "h1fd6134ef5",
+   "c": "Internacional",
+   "min": 2,
+   "t": "El Congreso de EEUU aprueba endurecer las restricciones a la exportación de chips",
+   "l": "La Cámara de Representantes de Estados Unidos aprueba reforzar los controles a la exportación de chips y de IA en medio del escándalo por chips de Nvidia desviados a China. La votación fue de 331 votos a favor y ninguno en contra.",
+   "x": "Según elDiario.es, la ley se aprobó el último día de sesión antes del nuevo Congreso, que está controlado por los demócratas desde el 3 de enero. El País añade que Pekín acusa a Washington de coaccionar a terceros países para que acepten una legislación arbitraria. ABC señala que republicanos y demócratas coinciden en frenar la fuga de microchips a China, en un caso que salpica a Nvidia y a su consejero delegado, Jensen Huang. elDiario.es recoge también las críticas de la Unión Europea.",
+   "e": [
+    "Votación: 331 a favor y ninguno en contra",
+    "Afecta a la exportación de chips e IA",
+    "Crítica de Pekín a Washington",
+    "Escándalo de chips de Nvidia desviados a China"
+   ],
+   "izq": "elDiario.es y El País se fijan en la acusación de Pekín y en las críticas de la Unión Europea.",
+   "der": "ABC pone el acento en el consenso entre republicanos y demócratas para frenar la fuga de chips.",
+   "co": "Todos informan de que el Congreso de EEUU aprueba restricciones a la exportación de chips en el contexto del caso Nvidia.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "abc"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/internacional/camara-representantes-eeuu-aprueba-reforzar-controles-exportacion-ia-plena-crisis-chips-nvidia-desviados-china_1_13752390.html",
+    "elpais": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
+    "abc": "https://www.abc.es/internacional/congreso-impulsa-endurecimiento-restricciones-exportaciones-chips-china-20261221190655-nt.html"
+   },
+   "ts": 1797932379
+  },
+  {
+   "id": "h56a6f6cd47",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Cinco películas y series del año y la taquilla de Vengadores: Doomsday en España",
+   "l": "Vengadores: Doomsday recauda más de 12 millones de euros en sus primeros cuatro días en España y es el segundo mejor estreno de la historia en el país. Libertad Digital recoge también las críticas que la película ha recibido.",
+   "x": "20minutos informa de que la cinta barre la taquilla española en su estreno y la sitúa como segundo mejor arranque de la historia. Libertad Digital dedica un programa a la película y a Dune Parte Tres, que también arrasan en taquilla, y critica la recepción de la crítica especializada. Los dos medios coinciden en que la película es el gran éxito de estas fechas en salas.",
+   "e": [
+    "Más de 12 millones de euros en cuatro días",
+    "Segundo mejor estreno de la historia en España",
+    "Dune Parte Tres también arrasa en taquilla"
+   ],
+   "izq": "",
+   "der": "Libertad Digital critica la recepción de la crítica especializada a la película.",
+   "co": "Ambos informan del éxito de Vengadores: Doomsday en la taquilla española.",
+   "o": [
+    "20minutos",
+    "libertaddigital"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-22/el-linchamiento-a-vengadores-doomsday-por-que-la-critica-masacra-la-pelicula-mas-valiente-de-marvel-7508484/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/cinemania/noticias/vengadores-doomsday-barre-taquilla-espana-segundo-mejor-estreno-historia_7076170_0.html"
+   },
+   "ts": 1797931365
   },
   {
    "id": "h08e51cf85a",
    "c": "Política",
    "min": 2,
-   "t": "PP y Vox se reparten las presidencias y mesas de Congreso y Senado",
-   "l": "PP y Vox han cerrado el reparto de puestos en las mesas del Congreso y del Senado. El acuerdo programático, en cambio, se retrasa hasta después de Navidad.",
-   "x": "El reparto de poder institucional en las Cortes ya está resuelto entre PP y Vox, con los populares presidiendo ambas cámaras. Las dos formaciones ven avances, pero dejan para el final las cuestiones más difíciles del programa de gobierno. Feijóo esperaba cerrarlo antes del 23 de diciembre, cuando se constituyen las Cortes. Según los medios, PP y Vox tratan la negociación como un todo que incluye también los ministerios. La sesión constitutiva de la XVI Legislatura marcará el arranque de esos pactos.",
+   "t": "El PP y Vox cierran el reparto de las mesas de Congreso y Senado",
+   "l": "PP y Vox alcanzan un acuerdo sobre la distribución de puestos en las mesas del Congreso y el Senado, con los populares presidiendo ambas cámaras. Las negociaciones del programa de Gobierno siguen abiertas.",
+   "x": "infoLibre y La Vanguardia informan de que las expectativas de cerrar un programa antes de Navidad se retrasan, y El Confidencial apunta a después de las fiestas. Europa Press explica que Vox y Frente Amplio tendrán por primera vez un puesto en la Mesa del Senado. El Mundo señala que el PSOE pacta con las izquierdas y que ERC tendrá un puesto en la Mesa del Congreso. ABC añade que la elección implica 16 cargos y 2,3 millones de euros, y que la sesión constitutiva será el 23 de diciembre.",
    "e": [
     "Sesión constitutiva de las Cortes el 23 de diciembre",
-    "PP presidirá ambas cámaras",
-    "Vox tendrá un puesto en la Mesa del Senado por primera vez",
-    "El pacto programático no se cerraría antes de Navidad"
+    "Populares presiden ambas cámaras",
+    "16 cargos en juego",
+    "Programa de Gobierno sin cerrar"
    ],
-   "izq": "infoLibre subraya que las discrepancias con Vox desbaratan las expectativas de Feijóo de cerrar un programa antes de Navidad.",
-   "der": "El Confidencial y ABC destacan que el pacto programático se complica y que Vox gana fuerza para negociar ministerios.",
-   "co": "Todos coinciden en que PP y Vox han cerrado el reparto de puestos en las mesas del Congreso y el Senado y que el programa queda pendiente.",
+   "izq": "infoLibre subraya que las discrepancias con Vox retrasan el programa de gobierno.",
+   "der": "El Mundo destaca el pacto del PSOE con las izquierdas, mientras ABC habla de un Vox que gana fuerza para negociar ministerios.",
+   "co": "Todos coinciden en que PP y Vox han cerrado el reparto de puestos de las mesas de las Cortes, pero no el programa de Gobierno.",
    "o": [
     "infolibre",
     "lavanguardia",
     "elconfidencial",
+    "elmundo",
     "abc",
     "europapress"
    ],
@@ -61,54 +181,57 @@
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-22/pacto-programatico-complica-pp-vox-despues-navidad_4489561/",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261222/11714415/pp-vox-dejan-final-cuestiones-dificiles-lograr-pacto-congreso-senado.html",
     "abc": "https://www.abc.es/espana/vox-gana-fuerza-negociar-ministerios-tras-hacerse-20261222012638-nt.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html",
     "europapress": "https://www.europapress.es/nacional/noticia-supone-vox-frente-amplio-accedan-primera-vez-mesa-senado-20261222103705.html"
    },
-   "ts": 1797934329
+   "ts": 1797932225
   },
   {
-   "id": "h125d37b765",
-   "c": "Política",
+   "id": "h0cb9bdf2c1",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Adelante Andalucía y BNG forman grupo parlamentario conjunto en el Congreso",
-   "l": "Adelante Andalucía y el BNG constituirán un grupo parlamentario propio en el Congreso para toda la legislatura. Tendrán portavocías rotatorias y podrán votar de forma distinta.",
-   "x": "Las dos formaciones, con cuatro diputados andalucistas y dos galleguistas, se unen para ganar tiempo de intervención y número de iniciativas en la Cámara baja. Los recursos económicos se repartirán en proporción al peso de cada grupo. Según los medios, la fórmula les permite más capacidad de intervención política que ir por separado. Es la primera vez en un cuarto de siglo que estas formaciones tienen presencia de este tipo en el Congreso. La constitución oficial de la nueva Cámara se produce este miércoles.",
+   "t": "Tiroteo en un bar de copas de Rivas deja un muerto y dos heridos muy graves",
+   "l": "Un joven de entre 25 y 30 años ha muerto y otros dos han resultado heridos muy graves en un tiroteo en un local de copas de Rivas Vaciamadrid. La Guardia Civil investiga a los implicados.",
+   "x": "elDiario.es sitúa el suceso en la calle Electrodo y señala que los dos heridos de bala están en estado crítico. ABC cuenta que el tiroteo se produjo entre dos clanes rivales de la Cañada Real Galiana, y que los implicados serían de los Cucos. Libertad Digital precisa que los heridos fueron trasladados al Gregorio Marañón y a La Paz. El Mundo recoge el mismo balance de víctimas. Los medios coinciden en la hora y el lugar, en la madrugada de este martes.",
    "e": [
-    "Cuatro diputados de Adelante Andalucía y dos del BNG",
-    "Portavocías rotatorias y libertad de voto",
-    "Reparto de recursos proporcional al peso de cada grupo"
+    "Un fallecido y dos heridos muy graves",
+    "Local de copas en Rivas Vaciamadrid",
+    "Heridos trasladados al Gregorio Marañón y La Paz",
+    "Investigación de la Guardia Civil"
    ],
-   "izq": "elDiario.es destaca el acuerdo para ganar tiempo de intervención y número de iniciativas en la Cámara.",
-   "der": "El Confidencial señala que la alianza tiene seis diputados y se reparte tiempos, recursos y portavocías tras un cuarto de siglo de ausencia.",
-   "co": "Todos coinciden en que Adelante Andalucía y el BNG formarán un grupo parlamentario conjunto en el Congreso.",
+   "izq": "",
+   "der": "ABC y Libertad Digital destacan la relación del tiroteo con clanes de la Cañada Real.",
+   "co": "Todos cuentan que un joven ha muerto y dos han resultado heridos muy graves en un tiroteo en un bar de Rivas.",
    "o": [
     "eldiario",
-    "20minutos",
-    "elconfidencial",
-    "europapress"
+    "elmundo",
+    "abc",
+    "libertaddigital"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/andalucia/adelante-andalucia-bng-forman-grupo-propio-congreso-portavocias-rotatorias-libertad-votar-diferente_1_13752595.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/andalucia/2026-12-22/el-grupo-gallego-andaluz-se-abre-paso-en-el-congreso-tras-el-pacto-de-adelante-y-el-bng_4490027/",
-    "europapress": "https://www.europapress.es/nacional/noticia-bng-adelante-andalucia-constituiran-propio-grupo-congreso-toda-legislatura-20261222100023.html",
-    "20minutos": "https://www.20minutos.es/nacional/adelante-andalucia-bng-constituyen-un-grupo-parlamentario-conjunto-congreso_7076546_0.html"
+    "elmundo": "https://www.elmundo.es/madrid/2026/12/22/6b2a2ad6fc6c831c0d8b4576.html",
+    "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-22/tiroteo-mortal-en-rivas-vaciamadrid-muere-un-joven-y-otros-dos-intubados-tras-los-disparos-en-un-bar-de-copas-7508459/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/madrid/somos/rivas/muerto-heridos-graves-tiroteo-local-copas-rivas_1_13752612.html",
+    "abc": "https://www.abc.es/espana/madrid/muerto-dos-heridos-graves-tiroteo-local-copas-20261222090907-nt.html"
    },
-   "ts": 1797930777
+   "ts": 1797932200
   },
   {
    "id": "h1da2297edc",
-   "c": "Economía",
-   "min": 1,
-   "t": "El PNV y Junts apoyan la prórroga del impuesto a la banca en 2027",
-   "l": "PNV y Junts votarán a favor de prorrogar durante 2027 el impuesto a la banca. Con su apoyo, el decreto saldrá adelante en la Diputación Permanente.",
-   "x": "Ambas formaciones, con un voto cada una en la Diputación Permanente, permitirán que el Real Decreto-Ley salga adelante. Los medios señalan que los 1.400 millones que se recauden se destinarán a vivienda. El respaldo garantiza que el proyecto se apruebe con independencia de la postura de Junts. La votación forma parte de la última Diputación Permanente, que aprobará varios decretos en tiempo de descuento.",
+   "c": "Política",
+   "min": 2,
+   "t": "PNV y Junts votan a favor de prorrogar el impuesto a la banca durante 2027",
+   "l": "PNV y Junts confirman que votarán a favor de prorrogar el impuesto a la banca en la Diputación Permanente. Con su apoyo, el decreto saldrá adelante y los 1.400 millones que se recauden irán a vivienda.",
+   "x": "elDiario.es explica que cada partido tiene un voto en la Diputación Permanente y que el decreto permitirá destinar los fondos a vivienda. El Español señala que el Gobierno en funciones se garantiza la aprobación con independencia de la postura de Junts. El Mundo indica que la decisión se tomó tras un contacto entre ambos partidos. Europa Press y The Objective recogen que el PNV apoyará cuatro decretos y se abstendrá en los permisos por fallecimiento.",
    "e": [
     "Prórroga del impuesto a la banca durante 2027",
-    "Recaudación prevista de 1.400 millones de euros",
-    "Destino de los fondos: vivienda"
+    "1.400 millones de euros recaudados",
+    "Destino: vivienda",
+    "Un voto de cada partido en la Diputación Permanente"
    ],
-   "izq": "elDiario.es informa de que PNV y Junts confirman su voto a favor y de que los fondos irán a vivienda.",
-   "der": "El Mundo y El Español destacan que PNV y Junts salvan la prórroga y apoyan al Gobierno en funciones.",
-   "co": "Todos coinciden en que PNV y Junts votarán a favor de prorrogar el impuesto a la banca durante 2027.",
+   "izq": "elDiario.es destaca que los fondos irán a vivienda y que el decreto se aprueba sin el voto de Junts.",
+   "der": "El Mundo y El Español subrayan que el Gobierno en funciones logra el apoyo gracias a PNV y Junts.",
+   "co": "Todos informan de que PNV y Junts apoyarán la prórroga del impuesto a la banca.",
    "o": [
     "eldiario",
     "elespanol",
@@ -126,73 +249,182 @@
    "ts": 1797933286
   },
   {
-   "id": "h66a05cea8c",
-   "c": "Economía",
-   "min": 1,
-   "t": "Hacienda recuerda qué premios de la Lotería de Navidad hay que declarar",
-   "l": "La retención sobre los premios de la Lotería de Navidad puede alcanzar los 186 millones de euros. Hacienda aclara qué premios deben incluirse en la declaración de la renta.",
-   "x": "Los premios de la Lotería tienen una tributación especial y no todos los ganadores están obligados a incluirlos en el IRPF. El País calcula que la retención puede llegar a 186 millones, un aumento de 6,37 millones respecto a 2025. El Confidencial explica qué deben hacer los premiados en la declaración de la renta. Las dudas sobre la tributación se repiten cada año con el sorteo.",
+   "id": "h2cc4650c34",
+   "c": "Política",
+   "min": 2,
+   "t": "La Policía en Ciudad Real y la trama de Forestalia: detenido un concejal en Zaragoza",
+   "l": "La Guardia Civil sitúa a un concejal detenido en Zaragoza como pieza determinante de la trama de Forestalia, según los informes. Según elDiario.es, la operación replica prácticas de la fase de marzo, con familiares y empresas pantalla.",
+   "x": "elDiario.es explica que los informes encuentran similitudes entre la segunda fase de la operación y la de marzo, con dos parejas, un cuñado y empresas pantalla para canalizar las presuntas mordidas. Libertad Digital recoge las declaraciones del dirigente del PP Guitarte, que vincula el caso con el PSOE y pide anular autorizaciones concedidas en la etapa de Javier Lambán. ABC informa de que el concejal expulsado del PSOE por corrupción participó en el pleno de Zaragoza. Los medios coinciden en la investigación por corrupción en el sector energético.",
    "e": [
-    "Retención de hasta 186 millones de euros",
-    "Aumento de 6,37 millones respecto a 2025",
-    "No todos los premiados deben declarar el premio en el IRPF"
+    "Concejal detenido en Zaragoza",
+    "Empresas pantalla y familiares implicados",
+    "Similitud con la operación de marzo",
+    "Piden anular autorizaciones de Clúster del Maestrazgo"
+   ],
+   "izq": "elDiario.es se centra en la estructura de la trama y en las similitudes con la fase de marzo.",
+   "der": "Libertad Digital destaca la vinculación de la trama con el PSOE y pide anular autorizaciones.",
+   "co": "Todos informan de una nueva operación contra la trama de Forestalia con un concejal detenido en Zaragoza.",
+   "o": [
+    "eldiario",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/aragon/politica/parejas-cunado-patron-repite-creen-investigadores-operaba-trama-forestalia_1_13752412.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-22/guitarte-vincula-el-caso-forestalia-con-el-psoe-y-pide-frenar-el-cluster-del-maestrazgo-habia-una-clara-connivencia-7508465/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/aragon/concejal-expulsado-psoe-corrupcion-participa-pleno-zaragoza-20261222094721-nt.html"
+   },
+   "ts": 1797933325
+  },
+  {
+   "id": "h4f39c4391f",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Sanidad investiga webs que recetan fármacos online y propone reformar su regulación",
+   "l": "El Ministerio de Sanidad investiga cuatro webs que recetan fármacos online para comprobar si cumplen la normativa. Además, propone reformar la regulación de este tipo de servicios.",
+   "x": "20minutos informa de que la intención es comprobar si las webs se ajustan a la normativa vigente. La Vanguardia añade los nombres de las plataformas investigadas, entre ellas Hi-Doctor, Mobidoctor, Urgendoc, MyMedicalOrder y MyHospital. Ambos medios coinciden en que el Ministerio examina estas webs y plantea cambios en la regulación.",
+   "e": [
+    "Cuatro webs investigadas",
+    "Plataformas como Hi-Doctor o Urgendoc",
+    "Propuesta de reforma de la regulación"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que los premios de la Lotería tienen una tributación especial y que la retención total crece respecto a 2025.",
+   "co": "Ambos cuentan que Sanidad investiga webs que recetan fármacos online para comprobar si cumplen la normativa.",
+   "o": [
+    "20minutos",
+    "lavanguardia"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/salud/sanidad-investiga-cuatro-webs-que-recetan-farmacos-online_7076550_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261222/11714681/sanidad-investiga-cuatro-webs-recetan-farmacos-propone-reformar-regulacion.html"
+   },
+   "ts": 1797932716
+  },
+  {
+   "id": "h875b6d7432",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un temporal de lluvia, viento y nieve obliga a activar avisos en casi toda España",
+   "l": "El temporal de lluvia, viento, oleaje y nieve sigue este martes y obliga a activar avisos en casi toda España. Las precipitaciones se esperan en la mayoría de la Península y Baleares.",
+   "x": "elDiario.es explica que las precipitaciones son menos probables en zonas del sudoeste y del extremo sudeste peninsular. Libertad Digital informa de que la Aemet advierte de un desplome de las temperaturas y activa alertas en diez comunidades. Los dos medios coinciden en el empeoramiento generalizado del tiempo tras el paso de un frente. En Madrid se prevén nevadas en cotas altas de la Sierra con rachas fuertes de viento.",
+   "e": [
+    "Avisos en casi toda España",
+    "Precipitaciones en la mayoría de la Península y Baleares",
+    "Alertas en diez comunidades",
+    "Desplome de las temperaturas"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos informan de avisos por lluvia, viento y nieve en casi toda España durante este martes.",
+   "o": [
+    "eldiario",
+    "libertaddigital"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/temporal-lluvia-viento-sigue-martes-obliga-activar-avisos-espana-pm_1_13751068.html",
+    "libertaddigital": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-22/media-espana-en-alerta-por-nieve-vendavales-y-lluvias-fuertes-tras-el-paso-de-un-frente-7508451/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1797921491
+  },
+  {
+   "id": "h27446835cc",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Richard Portnow, actor de Los Soprano, muere a los 79 años en West Hollywood",
+   "l": "El actor Richard Portnow, conocido por su papel de Harold Melvoin en Los Soprano, ha fallecido a los 79 años en su casa de West Hollywood. Según TMZ, la causa fue una herida autoinfligida.",
+   "x": "El País recuerda una extensa carrera a las órdenes de Woody Allen, Barry Levinson, los Hermanos Coen o Sydney Pollack. La Vanguardia cita a TMZ como fuente de la muerte en su casa de West Hollywood. AS añade que apareció en otras series como El mentalista, Parks and Recreation y Hannah Montana, y que fue una estrella invitada habitual. Los tres medios informan de la noticia el mismo día.",
+   "e": [
+    "79 años",
+    "Papel de Harold Melvoin en Los Soprano",
+    "Causa según TMZ: herida autoinfligida",
+    "Trabajó con Woody Allen y los Hermanos Coen"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la muerte de Richard Portnow a los 79 años en su casa de West Hollywood.",
    "o": [
     "elpais",
-    "elconfidencial"
+    "lavanguardia",
+    "as"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/gente/20261222/11714574/muere-richard-portnow-actor-soprano-79-anos.html",
+    "as": "https://as.com/meristation/series/muere-richard-portnow-actor-de-los-soprano-seven-y-eterna-estrella-invitada-f202612-n/",
+    "elpais": "https://elpais.com/television/2026-12-22/muere-el-actor-richard-portnow-conocido-por-su-papel-como-el-abogado-harold-melvoin-en-los-soprano.html"
+   },
+   "ts": 1797928858
+  },
+  {
+   "id": "h66a05cea8c",
+   "c": "Economía",
+   "min": 2,
+   "t": "Hacienda aclara si hay que declarar el Gordo de Navidad en la renta",
+   "l": "Los premios de la Lotería de Navidad tienen una tributación especial y no todos los ganadores están obligados a incluirlos en el IRPF. El País calcula que la retención puede alcanzar los 186 millones de euros.",
+   "x": "El País explica que la retención puede llegar a 186 millones de euros, 6,37 millones más que en 2025. El Confidencial informa de que Hacienda aclara qué deben hacer los premiados en la declaración de la renta y que no todos los ganadores están obligados a incluirlos. The Objective recoge que la Agencia Tributaria no resuelve los conflictos entre quienes comparten un décimo. Los medios coinciden en que la tributación de los premios tiene un régimen especial.",
+   "e": [
+    "Retención de hasta 186 millones de euros",
+    "Subida de 6,37 millones respecto a 2025",
+    "Tributación especial",
+    "Los décimos compartidos requieren acreditación"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos señalan que los premios de la Lotería tienen una tributación especial y que no todos los ganadores deben declararlos.",
+   "o": [
+    "elpais",
+    "elconfidencial",
+    "theobjective"
    ],
    "links": {
     "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-21/hay-que-declarar-el-gordo-de-navidad_4489361/",
-    "elpais": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html"
+    "elpais": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
+    "theobjective": "https://theobjective.com/loterias/loteria-navidad/2026-12-22/hacienda-lo-confirma-que-pasa-si-no-me-quieren-pagar-mi-decimo-de-loteria-de-navidad-compartido-2/"
    },
-   "ts": 1797934346
+   "ts": 1797934829
   },
   {
-   "id": "h1fd6134ef5",
+   "id": "h1f2a4f341b",
    "c": "Internacional",
-   "min": 1,
-   "t": "El Congreso de EE.UU. aprueba endurecer los controles a la exportación de chips",
-   "l": "La Cámara de Representantes aprueba por 331 votos a favor y ninguno en contra reforzar los controles a la exportación de chips. La medida llega en medio del escándalo por los chips de Nvidia desviados a China.",
-   "x": "La aprobación se produce el último día de sesión antes del nuevo Congreso, que controlarán los demócratas a partir del 3 de enero. La ley responde a la fuga de microchips hacia China, en un contexto de críticas de la Unión Europea. Pekín acusa a Washington de coaccionar a terceros países. Los republicanos avisan de que no permitirán que China robe su tecnología.",
+   "min": 2,
+   "t": "Venezuela da el primer paso para derogar la ley Simón Bolívar contra quien pida sanciones",
+   "l": "La Asamblea Nacional de Venezuela aprueba por unanimidad un primer debate para derogar la ley Simón Bolívar. La medida forma parte de los acuerdos alcanzados con un sector opositor en el diálogo con el chavismo.",
+   "x": "elDiario.es explica que la Asamblea aprobó este lunes el primer de los dos debates necesarios para derogar la ley, que castiga a quien pida sanciones. El Español añade que la ley fue creada contra María Corina Machado y que la derogación forma parte del proceso de diálogo para revisar normativas cuestionadas por la sociedad civil. El Español también recoge el indulto masivo de presos políticos. Los medios coinciden en el alcance del acuerdo con la oposición.",
    "e": [
-    "Votación de 331 a favor y ninguno en contra",
-    "El nuevo Congreso comienza el 3 de enero",
-    "Escándalo por chips de Nvidia desviados a China"
+    "Primer debate aprobado por unanimidad",
+    "Ley que castiga pedir sanciones",
+    "Parte del acuerdo con sector opositor",
+    "Indulto a más de 1.000 personas"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que la Cámara de Representantes aprueba restricciones a la exportación de chips en medio del caso Nvidia.",
+   "izq": "elDiario.es informa del acuerdo de diálogo con el chavismo sin valorarlo.",
+   "der": "El Español cuenta que la ley fue creada contra María Corina Machado y lo destaca como represiva.",
+   "co": "Ambos informan de que el Parlamento venezolano da el primer paso para derogar la ley Simón Bolívar.",
    "o": [
     "eldiario",
-    "elpais",
-    "abc"
+    "elespanol"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/internacional/camara-representantes-eeuu-aprueba-reforzar-controles-exportacion-ia-plena-crisis-chips-nvidia-desviados-china_1_13752390.html",
-    "elpais": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
-    "abc": "https://www.abc.es/internacional/congreso-impulsa-endurecimiento-restricciones-exportaciones-chips-china-20261221190655-nt.html"
+    "elespanol": "https://www.elespanol.com/mundo/america/20261222/chavismo-da-primer-paso-derogar-represiva-ley-simon-bolivar-creada-maria-corina-machado/1003744503143_0.html",
+    "eldiario": "https://www.eldiario.es/internacional/parlamento-venezuela-da-primer-paso-derogar-ley-simon-bolivar-castiga-pida-sanciones_1_13752652.html"
    },
-   "ts": 1797932379
+   "ts": 1797930178
   },
   {
    "id": "h1535dfc7b0",
    "c": "Internacional",
-   "min": 1,
-   "t": "El Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de la ONU",
-   "l": "El Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de la ONU tras semanas de bloqueo. Su mandato sería de enero a febrero y debe ser confirmado por la Asamblea General.",
-   "x": "Pollard, originaria de Guyana, es secretaria general adjunta para Estrategias, Políticas y Compliance, un perfil más gestor que diplomático. La decisión llega tras 11 votaciones fallidas para elegir sucesor de António Guterres. Es la primera transición provisional de la organización desde 1961, en plena crisis financiera y bajo presión de la administración Trump. La elección debe ser confirmada por la Asamblea General.",
+   "min": 2,
+   "t": "La ONU elige a Catherine Pollard como secretaria general interina de dos meses",
+   "l": "El Consejo de Seguridad de la ONU propone a Catherine Pollard como secretaria general interina ante la falta de consenso para sustituir a Guterres. Su mandato será de enero a febrero y debe ser confirmado por la Asamblea General.",
+   "x": "El Confidencial señala que la decisión llega tras semanas de vetos y falta de consenso entre las naciones. elDiario.es explica que Pollard es secretaria general adjunta para Estrategias, Políticas y Compliance, un perfil más gestor que diplomático. El Mundo recuerda que la ONU necesitó 11 votaciones fallidas y que afronta su primera transición provisional desde 1961 en plena crisis financiera y bajo presión de la Administración Trump. Los medios coinciden en el carácter interino del cargo.",
    "e": [
-    "Mandato interino de enero a febrero",
-    "Tras 11 votaciones fallidas",
-    "Primera transición provisional desde 1961",
-    "Debe ser confirmada por la Asamblea General"
+    "Mandato de enero a febrero",
+    "Confirmación pendiente de la Asamblea General",
+    "11 votaciones fallidas",
+    "Primera transición provisional desde 1961"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Pollard ha sido propuesta como secretaria general interina tras el bloqueo para sustituir a Guterres.",
+   "co": "Todos informan de que el Consejo de Seguridad propone a Pollard como secretaria general interina de la ONU.",
    "o": [
     "eldiario",
     "elconfidencial",
@@ -206,237 +438,20 @@
    "ts": 1797926207
   },
   {
-   "id": "h1f2a4f341b",
-   "c": "Internacional",
-   "min": 1,
-   "t": "El chavismo inicia la derogación de la ley Simón Bolívar en la Asamblea Nacional",
-   "l": "La Asamblea Nacional de Venezuela aprueba por unanimidad un primer debate para derogar la ley Simón Bolívar. La norma castiga a quien pida sanciones contra el país.",
-   "x": "La derogación forma parte de los acuerdos alcanzados con un sector opositor en el diálogo con el chavismo para revisar normativas cuestionadas por la sociedad civil. El Español la presenta como una ley creada contra María Corina Machado. Venezuela también ha indultado a más de 1.000 personas vinculadas a la oposición. Aún falta un segundo debate para completar la derogación.",
-   "e": [
-    "Aprobación por unanimidad en primer debate",
-    "Hacen falta dos debates para derogarla",
-    "Acuerdo con un sector opositor"
-   ],
-   "izq": "elDiario.es informa del primer paso para derogar la ley y de los acuerdos del diálogo con el chavismo.",
-   "der": "El Español la describe como una ley represiva creada contra María Corina Machado.",
-   "co": "Todos coinciden en que la Asamblea Nacional de Venezuela ha dado el primer paso para derogar la ley Simón Bolívar.",
-   "o": [
-    "eldiario",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/america/20261222/chavismo-da-primer-paso-derogar-represiva-ley-simon-bolivar-creada-maria-corina-machado/1003744503143_0.html",
-    "eldiario": "https://www.eldiario.es/internacional/parlamento-venezuela-da-primer-paso-derogar-ley-simon-bolivar-castiga-pida-sanciones_1_13752652.html"
-   },
-   "ts": 1797930178
-  },
-  {
-   "id": "h4c8c875019",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Sorteo de la Lotería de Navidad 2026: el 41.078 es el segundo premio",
-   "l": "El 41.078 es el segundo premio del sorteo de Navidad y reparte 125.000 euros por décimo. El 83.256 es el primer cuarto premio, con 20.000 euros por décimo.",
-   "x": "El sorteo extraordinario se celebra en el Teatro Real de Madrid y reparte este año 2.870 millones de euros, 98 millones más que en 2025. El Gordo está dotado con 400.000 euros por décimo. Los medios informan de que los quintos premios han caído en muchas administraciones de varias comunidades. Algunas comunidades, como Madrid, concentran buena parte de los premios repartidos.",
-   "e": [
-    "Segundo premio: 41.078, 125.000 euros por décimo",
-    "Primer cuarto premio: 83.256, 20.000 euros por décimo",
-    "Reparto total de 2.870 millones de euros",
-    "Gordo de 400.000 euros por décimo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el 41.078 es el segundo premio y que el sorteo reparte 2.870 millones de euros.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elespanol",
-    "abc",
-    "larazon",
-    "europapress"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/loteria-de-navidad/loteria-navidad-2026-directo-ultima-hora-sorteo-gordo_133_13740467.html",
-    "elespanol": "https://www.elespanol.com/loterias/20261222/loteria-navidad-2026-comprobar-resultados-directo-ultima-hora-sorteo-gordo-numeros-premiados/1003744503155_10.html",
-    "elpais": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
-    "europapress": "https://www.europapress.es/sociedad/noticia-46081-primer-quinto-premio-sorteo-navidad-2026-dotado-60000-euros-serie-20261222093038.html",
-    "abc": "https://www.abc.es/loteria-de-navidad/mapa-premios-loteria-navidad-2026-tocado-grandes-20261222093758-nt.html",
-    "larazon": "https://www.larazon.es/loteria/loteria-de-navidad/loteria-navidad-2026-directo-gordo-numeros-premiados-terminaciones-reintegro-pedrea-ultima-hora_202612226b2a016da7447d0a78c7c58a.html"
-   },
-   "ts": 1797934531
-  },
-  {
-   "id": "h0cb9bdf2c1",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un muerto y dos heridos muy graves en un tiroteo en un bar de Rivas Vaciamadrid",
-   "l": "Un joven de entre 25 y 30 años ha muerto y otros dos han resultado heridos muy graves en un tiroteo en un local de copas de Rivas. La Guardia Civil investiga a los implicados.",
-   "x": "El suceso ocurrió en la calle Electrodo de este municipio madrileño. Según ABC, el tiroteo se produjo entre dos clanes rivales de la Cañada Real Galiana, aunque no está confirmado por otros medios. Los dos heridos fueron trasladados en estado muy grave al Gregorio Marañón y a La Paz. La Guardia Civil trata de averiguar el paradero de los implicados.",
-   "e": [
-    "Un fallecido y dos heridos muy graves",
-    "Calle Electrodo de Rivas Vaciamadrid",
-    "Investigación de la Guardia Civil"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que un joven ha muerto y otros dos han resultado heridos de bala en un bar de copas de Rivas.",
-   "o": [
-    "eldiario",
-    "elmundo",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/madrid/2026/12/22/6b2a2ad6fc6c831c0d8b4576.html",
-    "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-22/tiroteo-mortal-en-rivas-vaciamadrid-muere-un-joven-y-otros-dos-intubados-tras-los-disparos-en-un-bar-de-copas-7508459/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/madrid/somos/rivas/muerto-heridos-graves-tiroteo-local-copas-rivas_1_13752612.html",
-    "abc": "https://www.abc.es/espana/madrid/muerto-dos-heridos-graves-tiroteo-local-copas-20261222090907-nt.html"
-   },
-   "ts": 1797932200
-  },
-  {
-   "id": "h009bbc90d3",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Detenidos un hombre y una mujer por retener y agredir a una pareja en Puertollano",
-   "l": "Un hombre y una mujer han sido detenidos en Puertollano por retener y agredir sexualmente a una pareja. Las víctimas tuvieron que trabajar en la residencia de sus captores para saldar una supuesta deuda.",
-   "x": "Según los medios, las víctimas permanecieron dos meses encadenadas en una vivienda y sufrieron presuntas amenazas, lesiones y abusos sexuales. Tenían que aceptar un trabajo en la residencia de sus captores para pagar una deuda que nunca terminaban de saldar. Dos personas fueron rescatadas tras el caso.",
-   "e": [
-    "Dos meses de retención según El Confidencial",
-    "Detenidos un hombre y una mujer",
-    "Víctimas obligadas a trabajar para pagar una deuda"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que un hombre y una mujer han sido detenidos por retener y agredir sexualmente a una pareja en Puertollano.",
-   "o": [
-    "20minutos",
-    "elconfidencial"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-22/detenidos-retener-agredir-pareja-puertollano-1tna-1tps_4489912/",
-    "20minutos": "https://www.20minutos.es/castilla-la-mancha/ciudadreal/detenidos-un-hombre-una-mujer-por-retener-agredir-sexualmente-una-pareja-puertollano_7076548_0.html"
-   },
-   "ts": 1797930919
-  },
-  {
-   "id": "h4f39c4391f",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Sanidad investiga cuatro webs que recetan fármacos online",
-   "l": "Sanidad investiga cuatro webs que recetan fármacos online para comprobar si se ajustan a la normativa vigente. El Ministerio también propone reformar la regulación.",
-   "x": "La investigación incluye a Hi-Doctor, Mobidoctor, Urgendoc, MyMedicalOrder y MyHospital, según La Vanguardia. La intención es comprobar si estas plataformas cumplen la normativa sanitaria. El Ministerio propone además reformar la regulación de estas webs.",
-   "e": [
-    "Cuatro webs investigadas por Sanidad",
-    "Hi-Doctor, Mobidoctor, Urgendoc, MyMedicalOrder y MyHospital",
-    "Propuesta de reforma de la regulación"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Sanidad investiga webs que recetan fármacos online y valora reformar la regulación.",
-   "o": [
-    "20minutos",
-    "lavanguardia"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/salud/sanidad-investiga-cuatro-webs-que-recetan-farmacos-online_7076550_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261222/11714681/sanidad-investiga-cuatro-webs-recetan-farmacos-propone-reformar-regulacion.html"
-   },
-   "ts": 1797932716
-  },
-  {
-   "id": "h1f7caf72f1",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "SpaceX lanza Starship y prueba la recuperación completa de la nave",
-   "l": "SpaceX lanza de nuevo el cohete Starship en un intento por lograr la primera recuperación completa de una nave espacial. La compañía de Elon Musk captura el propulsor Super Heavy.",
-   "x": "Antes de iniciar la maniobra de regreso, los ingenieros realizan tres comprobaciones del estado de Starship. La nave superior despliega satélites Starlink en órbita. Según El Español, el hito es solo un primer paso frente a los desafíos para llegar a la Luna y Marte.",
-   "e": [
-    "Captura del propulsor Super Heavy",
-    "Despliegue de satélites Starlink en órbita",
-    "Tres comprobaciones antes del regreso"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que SpaceX intenta recuperar Starship tras su lanzamiento.",
-   "o": [
-    "20minutos",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/omicrono/20261222/spacex-lanza-nuevo-cohete-starship-intento-lograr-primera-recuperacion-completa-nave-espacial/1003744503094_0.html",
-    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/spacex-ya-tiene-medio-hito-conseguido-que-hora-intentara-recuperar-starship-completar-primera-doble-captura_7076551_0.html"
-   },
-   "ts": 1797931520
-  },
-  {
-   "id": "h21a6c20808",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Muere el actor Richard Portnow, conocido por su papel en Los Soprano",
-   "l": "Muere a los 79 años el actor Richard Portnow, conocido por el abogado Harold Melvoin en Los Soprano. Falleció en su casa de West Hollywood, en Los Ángeles.",
-   "x": "Según TMZ, citado por La Vanguardia, la muerte fue causada por una herida autoinfligida, aunque su representante no precisó la causa. Tuvo una extensa carrera a las órdenes de Woody Allen, Barry Levinson, los Hermanos Coen o Sydney Pollack. Apareció también en series como El mentalista o Parks and Recreation.",
-   "e": [
-    "79 años de edad",
-    "Falleció en West Hollywood",
-    "Papel de Harold Melvoin en Los Soprano"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el actor Richard Portnow ha muerto a los 79 años en su casa de West Hollywood.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "libertaddigital",
-    "as"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-22/muere-a-los-79-anos-richard-portnow-el-abogado-del-tio-junior-en-the-sopranos-7508447/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261222/11714574/muere-richard-portnow-actor-soprano-79-anos.html",
-    "as": "https://as.com/meristation/series/muere-richard-portnow-actor-de-los-soprano-seven-y-eterna-estrella-invitada-f202612-n/",
-    "elpais": "https://elpais.com/television/2026-12-22/muere-el-actor-richard-portnow-conocido-por-su-papel-como-el-abogado-harold-melvoin-en-los-soprano.html"
-   },
-   "ts": 1797928858
-  },
-  {
-   "id": "h56a6f6cd47",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Vengadores: Doomsday, segundo mejor estreno de la historia en España",
-   "l": "Vengadores: Doomsday recauda más de 12 millones de euros en sus cuatro primeros días en España. Es el segundo mejor estreno de la historia en el país.",
-   "x": "La película arrasa en taquilla mientras la crítica se muestra dividida, según Libertad Digital, que habla de linchamiento a la película. Dune Parte Tres también llega a taquilla en estos días. El estreno llega en plena temporada navideña.",
-   "e": [
-    "Más de 12 millones de euros en cuatro días",
-    "Segundo mejor estreno de la historia en España",
-    "Dune Parte Tres también arrasa en taquilla"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Vengadores: Doomsday lidera la taquilla en España tras su estreno.",
-   "o": [
-    "20minutos",
-    "libertaddigital"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-22/el-linchamiento-a-vengadores-doomsday-por-que-la-critica-masacra-la-pelicula-mas-valiente-de-marvel-7508484/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/cinemania/noticias/vengadores-doomsday-barre-taquilla-espana-segundo-mejor-estreno-historia_7076170_0.html"
-   },
-   "ts": 1797931365
-  },
-  {
    "id": "h3375d7594d",
    "c": "Deportes",
    "min": 1,
    "t": "Nike rompe su contrato vitalicio con Kevin Durant por invertir en una liga juvenil",
-   "l": "Nike rompe su contrato vitalicio con Kevin Durant por su inversión en la Futures Basketball League. La liga compite con los programas juveniles de la marca.",
-   "x": "El alero aseguró que tenía planeado seguir apoyando al Team Durant como siempre, según 20minutos. La Futures Basketball League es una nueva liga para promesas del baloncesto que compite con los programas juveniles de Nike, según La Vanguardia. La ruptura se produce tras la inversión del jugador en esa competición.",
+   "l": "Nike rompe el contrato vitalicio que tenía con Kevin Durant por su inversión en la Futures Basketball League. La liga es una competición para promesas del baloncesto que compite con los programas juveniles de la marca.",
+   "x": "20minutos recoge que el alero asegura que tenía planeado seguir apoyando al Team Durant como siempre y que se muestra conmocionado. La Vanguardia explica que el motivo de la ruptura es esa inversión en la nueva liga para promesas, que compite con los programas juveniles de la marca deportiva. Ambos medios coinciden en que la ruptura se produce por la inversión del jugador.",
    "e": [
     "Contrato vitalicio roto por Nike",
     "Motivo: inversión en la Futures Basketball League",
-    "Durant asegura sentirse conmocionado"
+    "La liga compite con programas juveniles de Nike"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Nike rompe su contrato vitalicio con Kevin Durant por invertir en una liga juvenil de baloncesto.",
+   "co": "Ambos cuentan que Nike rompe su contrato vitalicio con Kevin Durant por invertir en la Futures Basketball League.",
    "o": [
     "20minutos",
     "lavanguardia"
