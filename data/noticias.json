@@ -1,203 +1,98 @@
 {
- "actualizado": "2026-12-23T11:08:26+00:00",
+ "actualizado": "2026-12-23T11:23:37+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
-  {
-   "id": "h2ff29f9c8a",
-   "c": "Cultura",
-   "min": 2,
-   "t": "Muere Clint Eastwood a los 96 años en su casa de Carmel (California)",
-   "l": "El actor y director estadounidense, ganador de cuatro Óscar y figura del western, ha muerto a los 96 años por causas naturales. Su familia lo confirmó a medios como The New York Times.",
-   "x": "Eastwood nació en San Francisco el 31 de mayo de 1930 y es recordado por personajes como el Hombre sin Nombre y Harry el Sucio, así como por películas como Sin perdón, Million Dollar Baby o Los puentes de Madison. Varios medios repasan su trayectoria como director, su vida personal y sus posiciones políticas, que pasaron del progresismo en derechos civiles al libertarismo. Figuras de Hollywood, como Spielberg o Morgan Freeman, le han rendido homenaje.",
-   "e": [
-    "Murió en su casa de Carmel (California) a los 96 años",
-    "Ganó cuatro premios Óscar",
-    "Nació el 31 de mayo de 1930 en San Francisco",
-    "Homenajes de Spielberg, Schwarzenegger y Morgan Freeman"
-   ],
-   "izq": "Destacan su trayectoria progresista en derechos civiles y su cine como cultura de referencia.",
-   "der": "Subrayan su perfil de liberal y su crítica al poder, con evolución hacia el libertarismo.",
-   "co": "Todos informan de su muerte a los 96 años y de su condición de leyenda del cine.",
-   "o": [
-    "infolibre",
-    "eldiario",
-    "lavanguardia",
-    "elmundo",
-    "abc",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/internacional/noticia-muere-legendario-actor-director-estadounidense-clint-eastwood-96-anos-20261223032731.html",
-    "eldiario": "https://www.eldiario.es/cultura/cine/clint-eastwood-no-ira-infierno-cobardes_1_11480689.html",
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-23/hollywood-llora-a-clint-eastwood-no-era-solo-una-estrella-de-cine-era-hollywood-7508936/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "abc": "https://www.abc.es/cultura/cine/muere-leyenda-cine-clint-eastwood-anos-20261223025748-nt.html",
-    "infolibre": "https://www.infolibre.es/cultura/cine/muere-clint-eastwood-ultimo-gran-vaquero-cine-96-anos_1_2243176.html",
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html",
-    "lavanguardia": "https://www.lavanguardia.com/cultura/20261223/11715392/muere-clint-eastwood-96-anos-actor-director-cine-hollywood-muerte-peliculas-reacciones-ultima-hora-en-directo.html"
-   },
-   "ts": 1798018644
-  },
-  {
-   "id": "h0d0fd6f950",
-   "c": "Política",
-   "min": 2,
-   "t": "La Audiencia Nacional absuelve a Ignacio González en el caso del campo de golf del Canal",
-   "l": "La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González, junto a otros cuatro acusados, en la pieza del campo de golf del Canal de Isabel II. El tribunal considera que no se ha probado que cobrara mordidas.",
-   "x": "La sentencia, de la pieza separada del caso Lezo, absuelve también a su hermano, a su cuñado y al exgerente del Canal, Ildefonso de Miguel. Los medios señalan que el tribunal reprocha a la Fiscalía Anticorrupción que no dirigiera la investigación a demostrar que hubo cobro de mordidas, aunque reconoce irregularidades en la adjudicación de las obras y de un contrato de gestión de instalaciones deportivas en 2006.",
-   "e": [
-    "Absolución de Ignacio González y otros cuatro acusados",
-    "Adjudicaciones de obras de un campo de golf y de un contrato de 2006",
-    "El tribunal reprocha a la Fiscalía no haber probado las mordidas"
-   ],
-   "izq": "Ponen el foco en el reproche del tribunal a la Fiscalía Anticorrupción y en la falta de prueba de las mordidas.",
-   "der": "Destacan la absolución y que no se probó que González supiera que se beneficiaba a su familia.",
-   "co": "Todos informan de la absolución de Ignacio González y de los cuatro acusados en la pieza del campo de golf del Canal.",
-   "o": [
-    "infolibre",
-    "eldiario",
-    "elpais",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-23/audiencia-nacional-ignacio-gonzalez-campo-golf-caso-lezo/",
-    "abc": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-23/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-caso-lezo.html",
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261223/absuelto-ignacio-gonzalez-pieza-lezo-adjudicaciones-campo-golf-canal-isabel-ii/1003744505242_0.html",
-    "infolibre": "https://www.infolibre.es/justicia/audiencia-nacional-absuelve-ignacio-gonzalez-adjudicaciones-obras-campo-golf-canal_1_2243201.html",
-    "libertaddigital": "https://www.libertaddigital.com/madrid/2026-12-23/ignacio-gonzalez-su-hermano-y-su-cunado-absueltos-por-las-adjudicaciones-del-campo-de-golf-en-el-canal-de-isabel-ii-7509096/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1798023541
-  },
   {
    "id": "h1cbdc62011",
    "c": "Política",
    "min": 2,
    "t": "Cayetana Álvarez de Toledo es elegida presidenta del Congreso con 186 votos",
-   "l": "El Congreso ha elegido a Cayetana Álvarez de Toledo presidenta con los votos de PP y Vox, que suman 186 frente a los 157 de Francina Armengol. Es la XVI Legislatura, que arranca este miércoles.",
-   "x": "La elección abre la constitución de las Cortes tras las elecciones generales del 29 de noviembre. PP y Vox controlarán cinco de los nueve sillones de la Mesa, el PSOE tres y ERC uno. Los medios recogen las críticas de PSOE y Sumar, y la intención de Feijóo de elevar la categoría del Congreso. Felipe VI recibirá a la presidenta antes de iniciar la ronda de consultas.",
+   "l": "Cayetana Álvarez de Toledo (PP) ha sido elegida presidenta del Congreso con 186 votos, frente a los 157 de Francina Armengol. La votación se produce en la sesión constitutiva de la XVI Legislatura, con el apoyo de PP y Vox.",
+   "x": "La elección es fruto del acuerdo entre PP y Vox y cierra ocho años y medio de gobiernos progresistas, según recoge La Vanguardia. El Confidencial destaca que es el mayor respaldo a una presidencia del Congreso en 15 años. Vox ocupa el asiento histórico del PNV en la Mesa de Edad. El PSOE critica la presidencia y la izquierda cuestiona la falta de perfil institucional, mientras que el PP celebra la elección. Álvarez de Toledo ha anunciado la eliminación de los pinganillos, medida que ERC y PNV rechazan.",
    "e": [
     "186 votos frente a 157 de Armengol",
+    "Mayor respaldo a una presidencia del Congreso en 15 años",
     "PP y Vox controlan cinco de los nueve sillones de la Mesa",
-    "ERC se estrena con un representante en la Mesa",
-    "Ronda de consultas con el Rey tras la constitución"
+    "Pepa Millán (Vox) es vicepresidenta primera"
    ],
-   "izq": "Subrayan las críticas de la izquierda al perfil elegido y la alianza de PP con Vox.",
-   "der": "Resaltan el mayor respaldo en 15 años y el perfil independiente que le atribuyen a la nueva presidenta.",
-   "co": "Todos informan de que Cayetana Álvarez de Toledo preside el Congreso con los votos de PP y Vox.",
+   "izq": "elDiario.es subraya el reparto de la Mesa y el acuerdo PP-Vox, y infoLibre resalta el papel de árbitro que se le asigna a Álvarez de Toledo.",
+   "der": "El Confidencial y The Objective destacan la mayoría de votos, mientras El Español y El Mundo subrayan el perfil de la nueva presidenta y la reconciliación con Feijóo.",
+   "co": "Todos coinciden en que Cayetana Álvarez de Toledo ha sido elegida presidenta del Congreso con los votos de PP y Vox.",
    "o": [
+    "infolibre",
     "eldiario",
-    "elpais",
+    "lavanguardia",
     "elconfidencial",
-    "elmundo",
     "theobjective",
     "abc",
     "larazon",
     "libertaddigital"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html",
+    "infolibre": "https://www.infolibre.es/politica/feijoo-aparta-gobierno-verso-suelto-le-entrega-arbitrar-congreso_1_2243166.html",
     "abc": "https://www.abc.es/espana/constitucion-cortes-formacion-nuevo-congreso-senado-directo-20261223091839-di.html",
-    "elpais": "https://elpais.com/espana/2026-12-23/cuenta-atras-para-la-ronda-de-consultas-con-el-rey.html",
     "eldiario": "https://www.eldiario.es/politica/congreso-elige-cayetana-alvarez-toledo-presidenta_1_13755332.html",
     "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-23/cayetana-alvarez-de-toledo-elegida-presidenta-del-congreso-con-los-apoyos-de-pp-y-vox-7509038/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261223/11715518/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso.html",
     "theobjective": "https://theobjective.com/espana/politica/2026-12-23/congreso-cayetana-presidenta-congreso-diputados/",
     "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-23/cayetana-alvarez-de-toledo-mesa-del-congreso-presidenta_4492918/",
-    "larazon": "https://www.larazon.es/lifestyle/moda/cayetana-alvarez-toledo-viste-blanco-convertirse-presidenta-congreso-diputados_202612236b2ba169ca3ee244ee0a54e6.html"
+    "larazon": "https://www.larazon.es/espana/vox-reparten-vicepresidencias-congreso-pepa-millan-jaime-olano-psoe-coloca-armengol-simancas_202612236b2ba89fe379b114e4e3192c.html"
    },
-   "ts": 1798022413
+   "ts": 1798024522
   },
   {
-   "id": "h0e835a746a",
-   "c": "Política",
+   "id": "h3de0438801",
+   "c": "Cultura",
    "min": 2,
-   "t": "El PSOE pide prisión provisional para Fernández Díaz y otros condenados en Kitchen",
-   "l": "El PSOE, como acusación popular, ha pedido a la Audiencia Nacional el ingreso en prisión provisional y sin fianza del exministro del Interior Jorge Fernández Díaz y de su número dos, Francisco Martínez. Alega riesgo de fuga tras la condena a más de doce años.",
-   "x": "La petición se extiende a otros condenados en la causa, como Eugenio Pino. El PSOE se apoya en el próximo Gobierno como factor que facilitaría la huida y recuerda el caso de Ábalos, encarcelado antes de ser juzgado. La Audiencia Nacional deberá decidir tras una vistilla, mientras se resuelven los recursos de la sentencia.",
+   "t": "Muere Clint Eastwood a los 96 años en su casa de Carmel, California",
+   "l": "El actor y director Clint Eastwood ha muerto a los 96 años en su casa de Carmel, California, según informó su familia. Ganador de cuatro Óscar, es una figura clave del western y del cine de Hollywood.",
+   "x": "Eastwood murió por causas naturales, según la portavoz de su familia Susie Arons, que se lo comunicó al New York Times. Nacido en San Francisco en 1930, dirigió más de 40 películas, entre ellas Sin perdón, Million Dollar Baby y Gran Torino, y protagonizó Harry el Sucio. Varios medios recogen las reacciones de Hollywood, con homenajes de Spielberg, Morgan Freeman y Schwarzenegger. La familia ha anunciado que el funeral será privado.",
    "e": [
-    "Piden prisión sin fianza por riesgo de fuga",
-    "Fernández Díaz fue condenado a 12 años de cárcel",
-    "Petición extendida a Francisco Martínez y otros condenados"
+    "Murió a los 96 años en Carmel, California",
+    "Ganador de cuatro premios Óscar",
+    "Dirigió más de 40 películas",
+    "Funeral de carácter privado"
    ],
-   "izq": "Insisten en el riesgo de fuga y en el beneficio al Partido Popular de las actuaciones en Kitchen.",
-   "der": "",
-   "co": "Todos informan de la petición del PSOE de ingreso en prisión de Fernández Díaz en el caso Kitchen.",
+   "izq": "infoLibre y elDiario.es destacan su trayectoria y la complejidad de sus personajes.",
+   "der": "Libertad Digital y El Mundo resaltan su defensa del individuo y su evolución política; El Español subraya su retrato de Estados Unidos.",
+   "co": "Todos informan de la muerte de Clint Eastwood a los 96 años en California y de su condición de leyenda del cine.",
    "o": [
     "infolibre",
     "eldiario",
     "20minutos",
     "lavanguardia",
-    "theobjective",
-    "abc"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/politica/acusacion-psoe-kitchen-pide-fernandez-diaz-numero-mandos-policiales-ingresen-prision_1_13753577.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261223/11715432/psoe-pide-ingreso-prision-exministrp-fernandez-diaz-condenado-kitchen.html",
-    "20minutos": "https://www.20minutos.es/nacional/psoe-pide-ingreso-prision-fernandez-diaz-villarejo-otros-tres-condenados-por-caso-kitchen_7077018_0.html",
-    "infolibre": "https://www.infolibre.es/justicia/psoe-pide-ingreso-prision-inmediato-condenados-operacion-kitchen_1_2243184.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-23/psoe-prision-fernandez-diaz-kitchen-2/",
-    "abc": "https://www.abc.es/espana/psoe-pide-ingreso-provisional-prision-fernandez-diaz-20261223102759-nt.html"
-   },
-   "ts": 1798019908
-  },
-  {
-   "id": "h3286d7a9dd",
-   "c": "Política",
-   "min": 1,
-   "t": "La Fiscalía Europea pide al Supremo un juez de garantías para investigar a un diputado de Vox",
-   "l": "La Fiscalía Europea ha pedido al Tribunal Supremo que designe un juez de garantías en la investigación sobre irregularidades en la contratación de asistentes de Vox en el Parlamento Europeo. La pesquisa afecta a Alfonso Carreto, diputado aforado.",
-   "x": "Es la primera vez que la Fiscalía Europea se dirige al Supremo en este caso. El juez que designe la Sala Penal valorará si hace falta pedir un suplicatorio al Congreso contra Carreto. Los medios recuerdan que la Fiscalía ya había buscado documentación en la sede de Vox y mencionan el caso de Le Pen por desvío de fondos de la UE como precedente.",
-   "e": [
-    "Primera vez que la Fiscalía Europea se dirige al Supremo",
-    "Investiga a Alfonso Carreto, diputado de Vox por Cádiz",
-    "El juez de garantías decidirá si se necesita suplicatorio"
-   ],
-   "izq": "Destacan la investigación al diputado de Vox y su posible impacto en el partido.",
-   "der": "",
-   "co": "Todos coinciden en que la Fiscalía Europea pide al Supremo designar un juez para investigar a Alfonso Carreto.",
-   "o": [
-    "infolibre",
-    "eldiario",
-    "elpais",
-    "20minutos",
     "elespanol",
     "elmundo",
-    "theobjective",
-    "abc"
+    "abc",
+    "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261223/fiscalia-europea-dirige-primera-vez-supremo-asuma-caso-fraude-vox-fondos-eurocamara/1003744504494_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-23/la-fiscalia-europea-pide-al-supremo-investigar-al-diputado-de-vox-salpicado-por-el-presunto-fraude-en-la-contratacion-de-asesores.html",
-    "20minutos": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html",
-    "eldiario": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2b9b81e85ececc678b459f.html",
-    "infolibre": "https://www.infolibre.es/justicia/fiscalia-europea-eleva-tribunal-supremo-investigacion-diputado-vox_1_2243188.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-23/fiscalia-europea-supremo-juez-investigacion-vox/",
-    "abc": "https://www.abc.es/espana/fiscalia-europea-pide-supremo-juez-supervise-investigacion-20261223105922-nt.html"
+    "europapress": "https://www.europapress.es/internacional/noticia-muere-legendario-actor-director-estadounidense-clint-eastwood-96-anos-20261223032731.html",
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b66c7fc6c83a11b8b45ab.html",
+    "abc": "https://www.abc.es/cultura/cine/muere-leyenda-cine-clint-eastwood-anos-20261223025748-nt.html",
+    "infolibre": "https://www.infolibre.es/cultura/cine/muere-clint-eastwood-ultimo-gran-vaquero-cine-96-anos_1_2243176.html",
+    "eldiario": "https://www.eldiario.es/cultura/cine/cinco-personajes-recordar-clint-eastwood-harry-sucio_1_13755082.html",
+    "20minutos": "https://www.20minutos.es/cinemania/noticias/clint-eastwood-muere-96-anos-reacciones-fallecimiento-actor-directo_7077030_6.html",
+    "lavanguardia": "https://www.lavanguardia.com/cultura/20261223/11715392/muere-clint-eastwood-96-anos-actor-hollywood-reacciones-muerte-ultima-hora-en-directo.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261223/adios-clint-eastwood-cineasta-enamorado-western-jazz-retrato-unidos/1003744505162_12.html"
    },
-   "ts": 1798021829
+   "ts": 1798023037
   },
   {
    "id": "h5af874b9f3",
    "c": "Economía",
    "min": 1,
-   "t": "La economía española crece un 0,7% en el tercer trimestre, una décima más de lo previsto",
-   "l": "El INE eleva una décima su cálculo del PIB del tercer trimestre hasta el 0,7%, gracias al consumo de los hogares y a las exportaciones. La tasa interanual se sitúa en el 2,7%.",
-   "x": "La revisión al alza se apoya en un mayor gasto de los hogares y en el vigor del mercado laboral, según el INE. El Banco de España prevé un freno de la inflación tras la caída del petróleo, aunque el IPC seguirá por encima del 3% en 2027. Varios medios señalan que el gasto de las familias lleva semanas cayendo por Navidad y que el crecimiento de empleo es menor.",
+   "t": "La economía española crece un 0,7% en el tercer trimestre tras revisión del INE",
+   "l": "El INE eleva una décima su estimación y sitúa el crecimiento del PIB en el tercer trimestre en el 0,7%. El avance se apoya en el consumo de los hogares y las exportaciones.",
+   "x": "La revisión al alza se debe a la menor caída del consumo y la inversión, según El Español. El crecimiento interanual se sitúa en el 2,7%, con menor creación de empleo. El Confidencial destaca que el sector exterior también contribuyó de forma positiva. El Banco de España prevé un freno en la inflación tras la caída del petróleo, aunque el IPC seguirá por encima del 3% en 2027, según elDiario.es.",
    "e": [
-    "PIB del tercer trimestre: 0,7%, una décima más que el dato previo",
-    "Tasa interanual del 2,7%",
-    "El IPC seguirá por encima del 3% en 2027, según el Banco de España"
+    "PIB del tercer trimestre: 0,7%, una décima más de lo previsto",
+    "Crecimiento interanual del 2,7%",
+    "Apoyo del consumo de los hogares y de las exportaciones"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que el INE sube una décima el PIB del tercer trimestre, hasta el 0,7%, por consumo y exportaciones.",
+   "co": "Todos coinciden en que el PIB creció un 0,7% en el tercer trimestre, una décima más de lo previsto inicialmente, por el consumo y las exportaciones.",
    "o": [
     "eldiario",
     "elpais",
@@ -217,56 +112,141 @@
    "ts": 1798018218
   },
   {
-   "id": "h4874e3f217",
-   "c": "Sociedad",
+   "id": "h296d9498ec",
+   "c": "Internacional",
    "min": 1,
-   "t": "Mueren los tres ocupantes de un helicóptero de control de aludes en el Port de la Bonaigua",
-   "l": "Tres personas han muerto al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua (Lleida) sobre las 9:30 de este miércoles. Se investigan las causas.",
-   "x": "Según las primeras informaciones citadas por ABC, los fallecidos serían el piloto y dos técnicas de control de aludes, y la aeronave estaba contratada por el Consejo General de Aran. Los Bombers de la Generalitat activaron dos medios aéreos y once dotaciones, y el accidente provocó un pequeño desprendimiento en la ladera.",
+   "t": "Rusia y Ucrania cruzan ofensivas antes de la tregua navideña",
+   "l": "Rusia y Ucrania intensifican sus ataques antes de la tregua de Navidad. Según los reportes, hay al menos doce muertos en ataques rusos y el Kremlin dice haber derribado más de 850 drones.",
+   "x": "Los medios recogen que Moscú sufrió ataques con más de 600 drones, según 20minutos, mientras Kiev denuncia una ofensiva contra su infraestructura energética. La Vanguardia cifra en al menos nueve los muertos en Ucrania horas antes de la tregua. Las cifras de víctimas varían según la fuente.",
    "e": [
-    "Tres fallecidos",
-    "Accidente hacia las 9:30 horas en el Port de la Bonaigua",
-    "Se investigan las causas",
-    "Dos medios aéreos y 11 dotaciones de bomberos"
+    "Al menos nueve o doce muertos en Ucrania por ataques rusos",
+    "Más de 850 drones derribados por Rusia",
+    "Kiev denuncia ataques contra infraestructura energética"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que tres personas murieron al estrellarse el helicóptero en el Port de la Bonaigua.",
+   "co": "Todos coinciden en que Rusia y Ucrania se atacan con drones y misiles justo antes de la tregua navideña.",
    "o": [
-    "eldiario",
-    "elpais",
     "20minutos",
-    "lavanguardia",
-    "elmundo",
+    "lavanguardia"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/internacional/rusia-ucrania-cruzan-ofensivas-antes-tregua-navidena-nueve-muertos-ataques-rusos-mas-600-drones-contra-moscu_7077061_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261223/11715541/al-menos-nueve-muertos-en-ucrania-horas-antes-de-la-tregua-de-navidad.html"
+   },
+   "ts": 1798021609
+  },
+  {
+   "id": "h0e835a746a",
+   "c": "Política",
+   "min": 1,
+   "t": "Kitchen: el PSOE pide el ingreso en prisión de Fernández Díaz y otros condenados",
+   "l": "El PSOE, como acusación popular en el caso Kitchen, pide el ingreso en prisión provisional y sin fianza del exministro del Interior Jorge Fernández Díaz y de su número dos, Francisco Martínez. Alega riesgo de fuga tras la condena a más de doce años.",
+   "x": "La Audiencia Nacional condenó a Fernández Díaz a 12 años de cárcel, según elDiario.es. El PSOE pide la misma medida para otros condenados, entre ellos Eugenio Pino, según ABC. La acusación alude al próximo Gobierno como motivo que facilite la huida y recuerda el caso de Ábalos, encarcelado antes de ser juzgado.",
+   "e": [
+    "Petición de prisión provisional y sin fianza",
+    "Fernández Díaz y Francisco Martínez, entre los solicitados",
+    "Condena superior a doce años de cárcel",
+    "Petición registrada en la Audiencia Nacional"
+   ],
+   "izq": "infoLibre y elDiario.es ponen el acento en el riesgo de fuga y en la petición de prisión para los condenados.",
+   "der": "The Objective presenta la petición como un movimiento político del PSOE; ABC incluye la solicitud contra Eugenio Pino.",
+   "co": "Todos coinciden en que el PSOE pide el ingreso en prisión de Fernández Díaz y otros condenados en el caso Kitchen.",
+   "o": [
+    "infolibre",
+    "eldiario",
     "theobjective",
     "abc"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/local/lleida/20261223/11715501/estrella-helicoptero-control-aludes-val-d-aran.html",
-    "20minutos": "https://www.20minutos.es/cataluna/lleida/se-estrella-un-helicoptero-port-bonaigua_7077063_0.html",
-    "elpais": "https://elpais.com/espana/catalunya/2026-12-23/un-helicoptero-de-control-de-aludes-se-estrella-en-el-port-de-la-bonaigua-lleida.html",
-    "eldiario": "https://www.eldiario.es/catalunya/estrella-helicoptero-control-aludes-tres-personas-port-bonaigua-lleida_1_13755471.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-23/estrella-helicoptero-control-aludes/",
-    "elmundo": "https://www.elmundo.es/cataluna/2026/12/23/6b2b9853e9cf4a4a038b45ac.html",
-    "abc": "https://www.abc.es/espana/cataluna/estrella-helicoptero-control-aludes-port-bonaigua-lerida-20261223104459-nt.html"
+    "eldiario": "https://www.eldiario.es/politica/acusacion-psoe-kitchen-pide-fernandez-diaz-numero-mandos-policiales-ingresen-prision_1_13753577.html",
+    "infolibre": "https://www.infolibre.es/justicia/psoe-pide-ingreso-prision-inmediato-condenados-operacion-kitchen_1_2243184.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-23/psoe-prision-fernandez-diaz-kitchen-2/",
+    "abc": "https://www.abc.es/espana/psoe-pide-ingreso-provisional-prision-fernandez-diaz-20261223102759-nt.html"
    },
-   "ts": 1798023205
+   "ts": 1798019908
+  },
+  {
+   "id": "h22d9fb9082",
+   "c": "Política",
+   "min": 1,
+   "t": "La Fiscalía Europea pide al Supremo un juez para investigar al diputado de Vox Carreto",
+   "l": "La Fiscalía Europea ha pedido al Tribunal Supremo que designe un juez de garantías para supervisar la investigación sobre presuntas irregularidades en la contratación de asistentes de Vox en el Parlamento Europeo, que afecta al diputado Alfonso Carreto.",
+   "x": "Es la primera vez que la Fiscalía Europea se dirige al Supremo en este caso, según señalan elDiario.es y Libertad Digital. El juez designado valorará si hay que pedir un suplicatorio al Congreso. La Fiscalía busca documentación en la sede de Vox y la investigación se refiere a un volcado de información del diputado. El Español recuerda la condena a Le Pen por desvío de fondos de la UE.",
+   "e": [
+    "Primera petición de este tipo al Supremo por parte de la Fiscalía Europea",
+    "Investigación sobre asistentes de Vox en el Parlamento Europeo",
+    "El Supremo debe designar un juez de garantías",
+    "Posible suplicatorio al Congreso"
+   ],
+   "izq": "infoLibre y elDiario.es informan de la petición y del volcado de información del diputado.",
+   "der": "El Mundo y The Objective subrayan que la investigación afecta a un diputado aforado de Vox.",
+   "co": "Todos coinciden en que la Fiscalía Europea pide al Supremo que designe un juez que supervise la investigación contra Alfonso Carreto.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "20minutos",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261223/fiscalia-europea-dirige-primera-vez-supremo-asuma-caso-fraude-vox-fondos-eurocamara/1003744504494_0.html",
+    "20minutos": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html",
+    "eldiario": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2b9b81e85ececc678b459f.html",
+    "infolibre": "https://www.infolibre.es/justicia/fiscalia-europea-eleva-tribunal-supremo-investigacion-diputado-vox_1_2243188.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-23/fiscalia-europea-supremo-juez-investigacion-vox/",
+    "abc": "https://www.abc.es/espana/fiscalia-europea-pide-supremo-juez-supervise-investigacion-20261223105922-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-23/la-fiscalia-europea-pide-al-supremo-que-designe-un-juez-que-supervise-la-investigacion-sobre-vox-por-presunto-fraude-7509101/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1798024103
+  },
+  {
+   "id": "h0675869c9c",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Trump respalda una intervención israelí en Gaza si Hamás no se desarma",
+   "l": "El presidente de Estados Unidos, Donald Trump, espera que Hamás se desarme, pero apoyaría una intervención de Israel en Gaza si no lo hace. El primer ministro israelí, Gadi Eisenkot, ha planteado un plazo de tres meses.",
+   "x": "Según El Confidencial, Trump avala el plazo de tres meses planteado por Tel Aviv. 20minutos señala que Israel no descarta la vía militar si los terroristas no cumplen el plan de paz para la Franja. Eisenkot se ha reunido por primera vez con Trump, y el encuentro incluye temas como Irán y un posible pacto con Siria. Trump ha acusado a Netanyahu de intentar sabotear al nuevo Gobierno israelí.",
+   "e": [
+    "Plazo de tres meses planteado por Israel",
+    "Trump espera que Hamás se desarme",
+    "Reunión entre Trump y Eisenkot",
+    "Temas sobre la mesa: Irán, Gaza y Siria"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Trump apoya una intervención de Israel en Gaza si Hamás no entrega las armas.",
+   "o": [
+    "20minutos",
+    "elconfidencial",
+    "theobjective"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-22/trump-eisenkot-gobierno-israel-iran-1tna-1tps_4492669/",
+    "20minutos": "https://www.20minutos.es/internacional/trump-no-cambia-su-discurso-con-eisenkot-avisa-una-intervencion-gaza-si-hamas-no-se-desarma_7077040_0.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-23/trump-hamas-desarme-intervencion-israel-gaza/"
+   },
+   "ts": 1798019276
   },
   {
    "id": "h1fee41dd96",
    "c": "Cultura",
-   "min": 2,
-   "t": "RTVE no acudirá a Eurovisión 2027 por la participación de Israel",
-   "l": "El Consejo de Administración de RTVE ha ratificado que España no participará en Eurovisión 2027. La decisión se toma por mayoría, con 10 votos a favor de no ir y 5 en contra.",
-   "x": "Es el segundo año consecutivo en que RTVE se queda fuera del festival por la presencia de Israel. Según los medios, la decisión se toma al filo de lo permitido por la UER, de modo que una nueva administración no podría revertirla. El presidente de RTVE, José Pablo López, la había anunciado en septiembre. El PP y Junts han defendido la vuelta.",
+   "min": 1,
+   "t": "RTVE no acudirá a Eurovisión 2027 tras la decisión de su Consejo de Administración",
+   "l": "El Consejo de Administración de RTVE ha decidido no participar en Eurovisión 2027 por la presencia de Israel. La decisión se ha tomado por mayoría, con 10 votos a favor de no acudir y 5 en contra.",
+   "x": "Es el segundo año consecutivo que RTVE se ausenta del certamen, según ABC y El Español. El Español señala que la decisión no podrá revertirla una nueva administración de la cadena pública. La Razón recoge que los consejeros del PP y de Junts defendían la vuelta de España. José Pablo López ya había anunciado esta decisión en septiembre.",
    "e": [
-    "10 votos a favor de no participar y 5 a favor de ir",
-    "Segundo año consecutivo fuera de Eurovisión",
-    "Motivo: participación de Israel"
+    "10 votos a favor de no participar y 5 en contra",
+    "Segundo año consecutivo sin RTVE en Eurovisión",
+    "Motivo: participación de Israel en el certamen"
    ],
-   "izq": "Los consejeros del PSOE, Sumar, Podemos, ERC y PNV respaldan el boicot.",
-   "der": "Destacan que los consejeros del PP y Junts defendían volver al certamen y el cambio de Gobierno en Israel.",
-   "co": "Todos informan de que RTVE no irá a Eurovisión 2027 por la participación de Israel.",
+   "izq": "",
+   "der": "El Español y ABC destacan que la decisión se ha tomado pese al cambio de Gobierno, y The Objective habla de un boicot de José Pablo López.",
+   "co": "Todos coinciden en que RTVE no irá a Eurovisión 2027 por la participación de Israel.",
    "o": [
     "elpais",
     "20minutos",
@@ -288,68 +268,79 @@
    "ts": 1798023314
   },
   {
-   "id": "h0675869c9c",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Trump respalda una intervención de Israel en Gaza si Hamás no se desarma",
-   "l": "El presidente de Estados Unidos, Donald Trump, espera que Hamás se desarme, pero avala una intervención militar israelí si no lo hace. Israel plantea un plazo de tres meses.",
-   "x": "Los medios sitúan las declaraciones en el marco del plan de paz para la Franja de Gaza y en la reunión de Trump con Gadi Eisenkot, nuevo primer ministro israelí. Según The Objective y El Confidencial, Trump respalda el plazo de tres meses planteado por Tel Aviv. 20minutos recoge que Israel no descarta la vía militar.",
-   "e": [
-    "Hamás debe desarmarse según el plan de paz",
-    "Plazo de tres meses planteado por Israel",
-    "Trump reunido con Gadi Eisenkot"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de que Trump avala una intervención israelí en Gaza si Hamás no entrega las armas.",
-   "o": [
-    "20minutos",
-    "elconfidencial",
-    "theobjective"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-22/trump-eisenkot-gobierno-israel-iran-1tna-1tps_4492669/",
-    "20minutos": "https://www.20minutos.es/internacional/trump-no-cambia-su-discurso-con-eisenkot-avisa-una-intervencion-gaza-si-hamas-no-se-desarma_7077040_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-23/trump-hamas-desarme-intervencion-israel-gaza/"
-   },
-   "ts": 1798019276
-  },
-  {
-   "id": "h5c949793af",
+   "id": "h4874e3f217",
    "c": "Sociedad",
    "min": 1,
-   "t": "La OCU alerta de que la mayoría de roscones de supermercado son ultraprocesados",
-   "l": "La OCU ha analizado 22 roscones de supermercado y concluye que la mayoría son ultraprocesados. Su precio ha subido un 6,4% de media.",
-   "x": "El análisis evalúa composición nutricional, ingredientes, aditivos, nivel de procesado, etiquetado y una cata de expertos pasteleros. Los medios incluyen 19 roscones rellenos de nata y tres de trufa. 20minutos señala que su calidad se mantiene a la baja mientras se encarecen en las principales cadenas.",
+   "t": "Mueren los tres ocupantes de un helicóptero de control de aludes en Lleida",
+   "l": "Tres personas han muerto al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua, en Lleida. El accidente ocurrió hacia las 9:30 horas por causas que se investigan.",
+   "x": "La aeronave realizaba tareas de prevención de aludes y, según ABC, estaba contratada por el Consejo General de Aran y otros organismos. Los fallecidos serían el piloto y dos técnicos, según las primeras informaciones. Varias dotaciones de los Bombers de la Generalitat se han desplazado al lugar, y el accidente ha provocado un pequeño desprendimiento en la ladera de la montaña.",
    "e": [
-    "22 roscones analizados por la OCU",
-    "19 rellenos de nata y 3 de trufa",
-    "Precio medio subido un 6,4%"
+    "Tres fallecidos",
+    "Accidente hacia las 9:30 horas del miércoles",
+    "Port de la Bonaigua, Lleida",
+    "Causas en investigación"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que la OCU advierte de la calidad y el encarecimiento de los roscones de supermercado.",
+   "co": "Todos coinciden en que tres personas han muerto al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua.",
    "o": [
+    "eldiario",
+    "elpais",
     "20minutos",
-    "elmundo"
+    "lavanguardia",
+    "elmundo",
+    "theobjective",
+    "abc"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/economia/2026/12/23/6b2b9a38fc6c83d3668b4598.html",
-    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-roscones-rellenos-se-encarecen-super-un-6-4-este-ano-pese-que-su-calidad-se-mantiene-baja_7077055_0.html"
+    "lavanguardia": "https://www.lavanguardia.com/local/lleida/20261223/11715501/estrella-helicoptero-control-aludes-val-d-aran.html",
+    "20minutos": "https://www.20minutos.es/cataluna/lleida/se-estrella-un-helicoptero-port-bonaigua_7077063_0.html",
+    "elpais": "https://elpais.com/espana/catalunya/2026-12-23/un-helicoptero-de-control-de-aludes-se-estrella-en-el-port-de-la-bonaigua-lleida.html",
+    "eldiario": "https://www.eldiario.es/catalunya/estrella-helicoptero-control-aludes-tres-personas-port-bonaigua-lleida_1_13755471.html",
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-23/estrella-helicoptero-control-aludes/",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/23/6b2b9853e9cf4a4a038b45ac.html",
+    "abc": "https://www.abc.es/espana/cataluna/estrella-helicoptero-control-aludes-port-bonaigua-lerida-20261223104459-nt.html"
    },
-   "ts": 1798021685
+   "ts": 1798023275
+  },
+  {
+   "id": "h6a113b568a",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "La huelga general del 11N por la vivienda registra un seguimiento del 3,2%",
+   "l": "El Ministerio de Trabajo cifra en unos 619.000 los trabajadores que secundaron la huelga general del 11N por la vivienda y los salarios dignos. Ese dato supone el 3,2% de los trabajadores, según La Vanguardia.",
+   "x": "La Vanguardia recuerda que el seguimiento es inferior al de las dos huelgas generales de 2012. elDiario.es señala que los sindicatos destacan que las cifras, aún provisionales, se acercan en términos absolutos al paro de 2012. La Razón atribuye la cifra a un fracaso del 11N y señala mayor participación en Cataluña, Madrid y el País Vasco.",
+   "e": [
+    "Unos 619.000 trabajadores secundaron la huelga",
+    "Seguimiento del 3,2% según el Ministerio de Trabajo",
+    "Mayor participación en Cataluña, Madrid y País Vasco"
+   ],
+   "izq": "elDiario.es destaca que las cifras se acercan al paro de 2012 y que los sindicatos las valoran como relevantes.",
+   "der": "La Razón habla de fracaso y subraya la cifra del 3%.",
+   "co": "Todos coinciden en que la huelga del 11N registró unos 619.000 trabajadores secundándola, por debajo de las huelgas de 2012.",
+   "o": [
+    "eldiario",
+    "lavanguardia",
+    "larazon"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/economia/huelga-11n-vivienda-alcanzo-mitad-seguimiento-grandes-paros-2012_1_13755206.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261223/11715596/3-2-trabajadores-secundo-huelga-general-11n.html",
+    "larazon": "https://www.larazon.es/economia/el-fracaso-del-11n-trabajo-reconoce-que-el-seguimiento-de-la-huelga-fue-del-3-mucho-inferior-a-las-dos-convocadas-en-2012_202612236b2baa5ba7447d0a78c8b18d.html"
+   },
+   "ts": 1798023774
   },
   {
    "id": "h6cb230e390",
    "c": "Ciencia",
    "min": 1,
-   "t": "La NASA prepara una reparación de emergencia en la Estación Espacial en Navidad",
-   "l": "La caída del sistema de refrigeración de la Estación Espacial obliga a la NASA a preparar un paseo espacial de emergencia para reparar la avería desde el exterior.",
-   "x": "Normalmente este tipo de paseos se preparan con semanas de antelación, pero en este caso se improvisa por la urgencia de la avería. El texto de El País no detalla más sobre las consecuencias de la caída del sistema.",
+   "t": "La NASA prepara una reparación de emergencia en la Estación Espacial Internacional",
+   "l": "La caída del sistema de refrigeración de la Estación Espacial obliga a la NASA a organizar una reparación de emergencia. Los astronautas intentarán arreglar la avería desde el exterior.",
+   "x": "Según El País, el paseo espacial suele prepararse con semanas de antelación, pero esta vez se ha organizado de forma urgente, en plenas fiestas navideñas. La avería afecta al sistema de refrigeración de la estación. El medio no detalla más datos sobre el alcance del fallo ni sobre la fecha exacta de la intervención.",
    "e": [
-    "Caída del sistema de refrigeración",
-    "Reparación desde el exterior de la estación",
-    "Paseo espacial improvisado en Navidad"
+    "Caída del sistema de refrigeración de la Estación Espacial",
+    "Reparación desde el exterior con un paseo espacial",
+    "Preparación de emergencia en lugar de semanas"
    ],
    "izq": "",
    "der": "",
@@ -363,45 +354,60 @@
    "ts": 1798021507
   },
   {
-   "id": "h72bd0347f6",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Un vídeo de Milei burlándose de la oposición en el Congreso se hace viral",
-   "l": "Un vídeo del presidente argentino Javier Milei haciendo gestos de llanto en la Cámara de Diputados se ha hecho viral. Acudió por sorpresa a la sesión extraordinaria de los Presupuestos de 2027.",
-   "x": "Milei acudió junto a su hermana, Karina Milei, durante la sesión extraordinaria. El vídeo circula en redes sociales y ha generado reacciones por su tono hacia la oposición.",
+   "id": "h0d0fd6f950",
+   "c": "Política",
+   "min": 2,
+   "t": "El Gobierno de Aragón y la Audiencia Nacional: Ignacio González, absuelto en el caso Lezo",
+   "l": "La Audiencia Nacional absuelve al expresidente de la Comunidad de Madrid Ignacio González por las adjudicaciones de un campo de golf en terrenos del Canal de Isabel II. También quedan absueltos su hermano, su cuñado y otros acusados.",
+   "x": "El tribunal afea a la Fiscalía Anticorrupción que no haya demostrado que González cobrara mordidas por la adjudicación, según elDiario.es. El País señala que el tribunal constata irregularidades, pero no prueba que el expresidente supiera que se beneficiaba a su hermano y a su cuñado. La sentencia se refiere a la primera pieza separada del caso Lezo.",
    "e": [
-    "Milei acudió por sorpresa a la Cámara de Diputados",
-    "Iba acompañado de su hermana Karina Milei",
-    "Sesión extraordinaria de los Presupuestos de 2027"
+    "Absuelto Ignacio González por el campo de golf del Canal de Isabel II",
+    "También absueltos su hermano, su cuñado y otros cuatro acusados",
+    "Fiscalía Anticorrupción no demostró las mordidas"
    ],
-   "izq": "",
-   "der": "",
-   "co": "",
+   "izq": "elDiario.es y El País se centran en la crítica del tribunal a la Fiscalía y en las irregularidades constatadas.",
+   "der": "El Español, ABC y La Razón presentan la absolución como un hecho jurídico, sin valoración añadida.",
+   "co": "Todos coinciden en que la Audiencia Nacional ha absuelto a Ignacio González por el campo de golf del Canal de Isabel II.",
    "o": [
-    "20minutos"
+    "eldiario",
+    "elpais",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "libertaddigital"
    ],
    "links": {
-    "20minutos": "https://www.20minutos.es/internacional/video-milei-burlandose-oposicion-con-gestos-llanto-congreso-argentino-que-se-ha-hecho-viral-instante_7077029_0.html"
+    "eldiario": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-23/audiencia-nacional-ignacio-gonzalez-campo-golf-caso-lezo/",
+    "abc": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
+    "elpais": "https://elpais.com/espana/2026-12-23/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-caso-lezo.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261223/absuelto-ignacio-gonzalez-pieza-lezo-adjudicaciones-campo-golf-canal-isabel-ii/1003744505242_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/madrid/2026-12-23/ignacio-gonzalez-su-hermano-y-su-cunado-absueltos-por-las-adjudicaciones-del-campo-de-golf-en-el-canal-de-isabel-ii-7509096/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1798019245
+   "ts": 1798023541
   },
   {
-   "id": "h3d1ddbb81b",
+   "id": "h2f39ebfc16",
    "c": "Deportes",
    "min": 1,
-   "t": "Un jugador del Manresa denuncia acoso sexual en el aeropuerto de Barcelona-El Prat",
-   "l": "Un jugador del Kids&Us Manresa denuncia haber sufrido acoso sexual en un baño del aeropuerto de El Prat antes de viajar a Roma. La Policía arrestó al presunto autor.",
-   "x": "Los hechos ocurrieron el pasado lunes, según los medios, y provocaron el retraso del vuelo del equipo a Roma. El jugador embarcó más tarde en otro avión para presentar la denuncia. El técnico Diego Ocampo elogió la valentía del afectado. El partido correspondía a la Eurocup.",
+   "t": "Un jugador del Manresa denuncia acoso sexual en el aeropuerto de El Prat",
+   "l": "Un jugador del Bàsquet Manresa ha denunciado un caso de acoso sexual en un aseo del aeropuerto de El Prat, antes de viajar a Roma para jugar un partido de Eurocup. El presunto agresor fue detenido.",
+   "x": "Según La Vanguardia, la policía detuvo al presunto autor antes de que el equipo viajara a Roma. El Mundo señala que el vuelo se retrasó y que el jugador embarcó más tarde en otro avión para presentar la denuncia. El técnico Diego Ocampo, según AS y El Español, elogió la valentía del afectado. El caso está en manos de la justicia.",
    "e": [
-    "Denuncia por acoso sexual en el aeropuerto de El Prat",
-    "Hechos del lunes antes de viajar a Roma",
-    "La Policía arrestó al presunto autor",
-    "El vuelo del equipo salió con retraso"
+    "Denuncia por acoso sexual en un aseo del aeropuerto de El Prat",
+    "Presunto agresor detenido",
+    "Viaje del equipo a Roma para jugar la Eurocup",
+    "Diego Ocampo elogió la valentía del jugador"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que un jugador del Manresa denunció acoso sexual en el aeropuerto de Barcelona.",
+   "co": "Todos coinciden en que un jugador del Manresa denunció acoso sexual en el aeropuerto de El Prat antes de viajar a Roma y que el presunto autor fue detenido.",
    "o": [
+    "eldiario",
+    "20minutos",
+    "lavanguardia",
     "elespanol",
     "elmundo",
     "abc",
@@ -409,29 +415,32 @@
     "marca"
    ],
    "links": {
+    "lavanguardia": "https://www.lavanguardia.com/deportes/baloncesto/20261223/11715510/jugador-basquet-manresa-denuncia-acoso-sexual-lavabos-aeropuerto-el-prat.html",
     "elespanol": "https://www.elespanol.com/deportes/baloncesto/20261223/jugador-basquet-manresa-denuncia-acoso-sexual-banos-aeropuerto-prat-volar-roma/1003744505086_0.html",
     "elmundo": "https://www.elmundo.es/deportes/baloncesto/liga-endesa/2026/12/23/6b2b9d24e4d4d86c5c8b459f.html",
     "as": "https://as.com/baloncesto/acb/un-jugador-del-manresa-denuncia-un-abuso-sexual-en-el-aeropuerto-de-el-prat-f202612-n/",
     "marca": "https://www.marca.com/baloncesto/acb/2026/12/23/jugador-manresa-sufrio-presunto-caso-acoso-sexual.html",
-    "abc": "https://www.abc.es/deportes/baloncesto/jugador-manresa-denuncia-haber-sufrido-acoso-sexual-20261223114515-nt.html"
+    "20minutos": "https://www.20minutos.es/deportes/baloncesto/un-jugador-manresa-denuncia-haber-sufrido-acoso-sexual-aeropuerto-barcelona_7077094_0.html",
+    "abc": "https://www.abc.es/deportes/baloncesto/jugador-manresa-denuncia-haber-sufrido-acoso-sexual-20261223114515-nt.html",
+    "eldiario": "https://www.eldiario.es/catalunya/jugador-basquet-manresa-denuncia-caso-acoso-sexual-aeropuerto-prat_1_13755712.html"
    },
-   "ts": 1798022716
+   "ts": 1798023717
   },
   {
    "id": "hdb33e877a4",
    "c": "Deportes",
    "min": 1,
-   "t": "Kevin Durant reacciona a la ruptura de su contrato vitalicio con Nike",
-   "l": "Nike ha roto el contrato vitalicio con Kevin Durant tras su asociación con una liga juvenil que compite con otra organizada por la marca. El jugador dice estar conmocionado y entristecido.",
-   "x": "La decisión podría costarle la mitad de sus ingresos fuera de la cancha, estimados en 57 millones de euros, según El País. MARCA recoge que LeBron James sigue un camino distinto en su disputa con Nike.",
+   "t": "Nike rompe el contrato vitalicio con Kevin Durant tras su alianza con otra liga",
+   "l": "Nike ha roto de forma abrupta el contrato vitalicio que tenía con Kevin Durant. El jugador de los Houston Rockets reacciona diciendo que está conmocionado y entristecido.",
+   "x": "El País señala que la decisión podría costarle la mitad de sus ingresos fuera de la cancha, estimados en 57 millones de euros. La marca ha tomado la decisión después de que Durant se asociara a una liga juvenil que compite con otra organizada por la multinacional. MARCA añade que LeBron James sigue un camino distinto en su disputa con Nike.",
    "e": [
     "Ruptura del contrato vitalicio con Nike",
     "Ingresos fuera de la cancha estimados en 57 millones de euros",
-    "Durant juega en los Houston Rockets"
+    "Motivo: asociación de Durant con una liga juvenil rival"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios informan de la ruptura del contrato de Durant con Nike.",
+   "co": "Todos coinciden en que Nike ha roto el contrato vitalicio con Kevin Durant tras su alianza con una liga juvenil rival.",
    "o": [
     "elpais",
     "marca"
@@ -443,31 +452,29 @@
    "ts": 1798022720
   },
   {
-   "id": "h8a15820cd8",
+   "id": "h628379dcc8",
    "c": "Deportes",
    "min": 1,
-   "t": "Roca Rey deja de torear por tiempo indefinido tras una operación de corazón",
-   "l": "El torero peruano Andrés Roca Rey anuncia que deja de torear por tiempo indefinido por un problema cardíaco que le obligó a pasar por quirófano. Su entorno asegura que está tranquilo.",
-   "x": "Según ABC, la decisión se toma después de una cornada grave y la muerte de su abuela. El Español señala que su salida se une a su pugna con Morante y a sus ausencias en Madrid, Valencia y el cartel de Sevilla. Libertad Digital recoge que deberá medicarse medio año con fármacos incompatibles con torear.",
+   "t": "Simeone cumple 15 años al frente del Atlético de Madrid",
+   "l": "Diego Simeone cumple 15 años al frente del Atlético de Madrid, el séptimo entrenador que más tiempo lleva en el mismo club. Su continuidad se discute esta temporada.",
+   "x": "El Mundo señala que es la primera vez que su continuidad está en el aire y que se especula con la posibilidad de que esta sea la temporada de su adiós. AS recuerda que se trata de un técnico argentino y destaca su condición de superviviente de otros tiempos. Ambos medios coinciden en el largo recorrido del técnico en el club.",
    "e": [
-    "Deja de torear por tiempo indefinido",
-    "Operación de corazón por un problema cardíaco",
-    "Tratamiento de medio año incompatible con torear"
+    "15 años al frente del Atlético de Madrid",
+    "Séptimo entrenador con más años en el mismo club",
+    "Su continuidad se discute esta temporada"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que Roca Rey deja de torear tras la operación de corazón.",
+   "co": "Ambos medios coinciden en que Simeone cumple 15 años en el Atlético de Madrid, un periodo muy largo en el club.",
    "o": [
-    "elespanol",
-    "abc",
-    "libertaddigital"
+    "elmundo",
+    "as"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/sevilla/20261223/guerra-morante-desencadenado-adios-roca-rey-piques-ausencias-san-isidro-valencia/1003744503469_0.html",
-    "abc": "https://www.abc.es/gente/ano-dificil-andres-roca-rey-dos-rupturas-20261222102330-nt.html",
-    "libertaddigital": "https://www.libertaddigital.com/chic/corazon/2026-12-23/tomas-paramo-sobre-el-adios-temporal-de-roca-rey-contento-tranquilo-y-en-paz-tras-operarse-7509008/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elmundo": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/22/6b2ac311e9cf4aa16b8b4596.html",
+    "as": "https://as.com/futbol/primera/simeone-un-superviviente-de-otros-tiempos-f202612-n/"
    },
-   "ts": 1798020005
+   "ts": 1798006295
   }
  ]
 }
