@@ -1,32 +1,32 @@
 {
- "actualizado": "2026-12-23T15:10:05+00:00",
+ "actualizado": "2026-12-23T15:25:16+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h245cb1969f",
    "c": "Política",
    "min": 2,
-   "t": "Álvarez de Toledo, presidenta del Congreso, anuncia una reforma ambiciosa del Reglamento",
-   "l": "Cayetana Álvarez de Toledo ha sido elegida presidenta del Congreso con los votos de PP y Vox. En su primer discurso ha anunciado una reforma del Reglamento y ha pedido una legislatura de regeneración.",
-   "x": "La diputada del PP fue elegida este miércoles en la sesión constitutiva de la XVI legislatura. Los medios destacan que prometió una presidencia de todos y que defendió el español como lengua común. Anunció que la reforma del Reglamento eliminaría el uso de los pinganillos para las lenguas cooficiales. Armengol, del PSOE, criticó la idea y la calificó de error, mientras ERC y Bildu anticiparon que seguirán usando sus lenguas. Según los textos, la reforma buscaría también reforzar el control al Gobierno.",
+   "t": "Álvarez de Toledo preside el Congreso y anuncia una reforma del reglamento",
+   "l": "Cayetana Álvarez de Toledo ha sido elegida presidenta del Congreso con los votos de PP y Vox en la sesión constitutiva de la XVI legislatura. En su primer discurso ha anunciado una reforma \"ambiciosa\" del reglamento.",
+   "x": "La sesión constitutiva se celebró el 23 de diciembre tras las elecciones generales del 29 de noviembre. Álvarez de Toledo habló de \"regeneración\", de poner \"reglas\" y \"límites\" al Gobierno y de hacer del Congreso un \"contrapeso\" del Ejecutivo. Varios medios recuerdan que su elección ha generado tensión con la izquierda por el uso de las lenguas cooficiales, y que la reforma sugiere el fin de los pinganillos. Armengol, que ocupaba la presidencia, cuestionó esa posición y el PSOE advirtió de que pondrá \"pie en pared\" ante cualquier retroceso.",
    "e": [
-    "Elegida presidenta con los votos de PP y Vox",
+    "Elegida con los votos de PP y Vox",
     "Anuncia una reforma del Reglamento del Congreso",
-    "Propone eliminar los pinganillos para lenguas cooficiales",
-    "Promete una legislatura de regeneración"
+    "La reforma sugiere eliminar los pinganillos",
+    "Armengol y el PSOE rechazan retirar las lenguas cooficiales"
    ],
-   "izq": "Subrayan la oposición del PSOE y de los independentistas a retirar las lenguas cooficiales del Congreso.",
-   "der": "Destacan la promesa de regeneración institucional y de control al Ejecutivo.",
-   "co": "Todos coinciden en que Álvarez de Toledo fue elegida presidenta y anunció una reforma del Reglamento.",
+   "izq": "Los medios de izquierda subrayan el perfil polémico de la presidenta y el riesgo para las lenguas cooficiales.",
+   "der": "Los medios de derecha destacan la promesa de regeneración democrática y de control al Gobierno.",
+   "co": "Todos coinciden en que Álvarez de Toledo fue elegida presidenta y que anunció una reforma del reglamento.",
    "o": [
     "eldiario",
     "elpais",
     "20minutos",
     "lavanguardia",
-    "elconfidencial",
     "elespanol",
     "elmundo",
     "theobjective",
+    "abc",
     "larazon",
     "libertaddigital"
    ],
@@ -35,64 +35,102 @@
     "eldiario": "https://www.eldiario.es/politica/alvarez-toledo-anuncia-reforma-congreso-forzar-gobierno-cenirse-cuestion-limitar-reales-decretos-leyes_1_13756291.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
     "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-23/alvarez-de-toledo-reformara-el-reglamento-del-congreso-para-una-regeneracion-ambiciosa-con-reglas-control-y-limites-7509207/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/alvarez-toledo-enmienda-armengol-promete-derribar-muros-20261223135859-nt.html",
     "theobjective": "https://theobjective.com/espana/politica/2026-12-23/alvarez-toledo-congreso-diputados-regeneracion/",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-23/alvarez-de-toledo-promete-regenerar-el-congreso-y-hace-una-defensa-del-espanol-que-anticipa-una-guerra-por-los-pinganillos_4493287/",
     "20minutos": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
     "elespanol": "https://www.elespanol.com/espana/politica/20261223/cayetana-lvarez-toledo-promete-regeneracin-reglas-gobierno-espaol-convivencia/1003744505048_0.html",
     "larazon": "https://www.larazon.es/espana/alvarez-toledo-estrena-mandato-congreso-debe-ser-centro-prueba-simbolo-regeneracion-democratica-espana_202612236b2bdc2fa7447d0a78c8d9a4.html",
-    "elpais": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
+    "elpais": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
    },
-   "ts": 1798038011
+   "ts": 1798037923
+  },
+  {
+   "id": "h2f8efddb5c",
+   "c": "Política",
+   "min": 1,
+   "t": "Pepa Millán, vicepresidenta del Congreso, y Carlos Quero, nuevo portavoz de Vox",
+   "l": "Pepa Millán ha sido elegida vicepresidenta primera del Congreso, en la Mesa presidida por Álvarez de Toledo. Vox ha nombrado a Carlos Hernández Quero portavoz en sustitución de Millán.",
+   "x": "La Mesa del Congreso queda formada por Álvarez de Toledo como presidenta, Millán como vicepresidenta primera, Armengol y Simancas como vicepresidentes segundo y tercero, y Jaime de Olano como cuarto vicepresidente. José María Figaredo mantendrá la Secretaría General del grupo parlamentario de Vox. Algunos medios señalan que la elección de Millán refuerza la presencia de Vox en la Mesa.",
+   "e": [
+    "Millán, vicepresidenta primera del Congreso",
+    "Quero sustituye a Millán como portavoz de Vox",
+    "Figaredo mantiene la Secretaría General del grupo",
+    "Olano, cuarto vicepresidente por el PP"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Millán entra en la Mesa del Congreso y que Quero pasa a ser portavoz de Vox.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "elconfidencial",
+    "elmundo",
+    "theobjective",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-23/vox-nombra-a-carlos-h-quero-portavoz-en-el-congreso-de-los-diputados-en-sustitucion-de-pepa-millan_4493282/",
+    "20minutos": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-23/vox-pepa-millan-congreso-quero-portavoz/",
+    "libertaddigital": "https://esradio.libertaddigital.com/galicia/2026-12-23/el-diputado-lucense-jaime-de-olano-ocupara-la-cuarta-vicepresidencia-del-congreso-7509260/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1798036376
   },
   {
    "id": "h3785112838",
    "c": "Política",
    "min": 1,
-   "t": "El PP quiere que Feijóo sea investido el 11 y el 12 de enero",
-   "l": "El PP plantea la investidura de Feijóo la semana del 11 de enero, antes del Consejo Europeo del 21 de enero. Vox no ha desvelado todavía si entrará en el Gobierno.",
-   "x": "Feijóo ha situado su investidura y toma de posesión en la semana que arranca el lunes 11 de enero, según recogen Europa Press y El País. Los medios apuntan que da por hecho que acudirá a la cumbre europea como presidente. Abascal ha dicho que, si Vox entra en el Gobierno, él formará parte del Ejecutivo, pero no ha concretado la postura de su partido, que prevé anunciarla en la primera quincena de enero, según El Confidencial.",
+   "t": "Feijóo sitúa su investidura en la semana del 11 de enero",
+   "l": "Alberto Núñez Feijóo ha fijado su investidura para la semana que empieza el 11 de enero. Vox aún no ha decidido si entrará en el Gobierno.",
+   "x": "Feijóo anunció la fecha en la víspera de la constitución de las Cortes, poco antes del Consejo Europeo de Bruselas del 21 de enero. Abascal ha dejado claro que, si Vox entra en el Gobierno, él estará en el Ejecutivo, aunque no ha desvelado la postura de su partido. El Confidencial indica que Vox dará a conocer su posición en la primera quincena de enero, junto al pacto programático y la fecha de la investidura.",
    "e": [
-    "Investidura prevista el 11 y 12 de enero",
+    "Investidura de Feijóo la semana del 11 de enero",
     "Consejo Europeo en Bruselas el 21 de enero",
-    "Vox no ha decidido aún si entrará en el Gobierno"
+    "Abascal: \"Donde esté Vox, estaré yo\"",
+    "Vox decidirá en la primera quincena de enero"
    ],
    "izq": "",
    "der": "",
-   "co": "Coinciden en que la investidura de Feijóo se celebrará en la segunda semana de enero y que Vox no ha cerrado su entrada en el Gobierno.",
+   "co": "Todos coinciden en que la investidura de Feijóo será a mediados de enero y que Vox no ha cerrado su postura sobre el Gobierno.",
    "o": [
     "elpais",
     "elconfidencial",
-    "europapress",
-    "marca"
+    "elmundo",
+    "europapress"
    ],
    "links": {
     "europapress": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
-    "marca": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html",
-    "elpais": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-23/abascal-vox-gobierno-feijoo-1tna-1tps_4493331/"
+    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-23/abascal-vox-gobierno-feijoo-1tna-1tps_4493331/",
+    "elpais": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
    },
-   "ts": 1798037160
+   "ts": 1798038590
   },
   {
-   "id": "h136af785e3",
+   "id": "h068e392411",
    "c": "Política",
    "min": 2,
-   "t": "La Fiscalía Anticorrupción pide que el juez Calama deje el caso Plus Ultra",
-   "l": "La Fiscalía Anticorrupción pide que el juez José Luis Calama deje de instruir el caso Plus Ultra y que la causa vuelva a Ismael Moreno. El juez defenderá seguir al frente.",
-   "x": "La petición llega después de que Calama rechazara imputar al expresidente Zapatero por malversación, como pedía la fiscal. Según los textos, el juez archivó la causa contra un abogado investigado como conseguidor, y ese archivo fue el motivo por el que Moreno se había inhibido. Los medios recuerdan los choques continuos entre fiscal e instructor. Calama tendrá que pronunciarse sobre su competencia.",
+   "t": "La Fiscalía Anticorrupción pide al juez Calama que deje el caso Plus Ultra",
+   "l": "La Fiscalía Anticorrupción pide que el juez José Luis Calama deje de instruir el caso Plus Ultra y lo devuelva al juez Ismael Moreno. Calama había rechazado imputar a Zapatero por malversación.",
+   "x": "La petición se basa en una cuestión de competencia: la causa contra un abogado relacionado con el primer juez del caso fue archivada, y según la Fiscalía, eso obliga a que Moreno asuma de nuevo la instrucción. Moreno se había inhibido porque conocía a ese abogado. Calama pretende defender seguir al frente del caso, según ABC, y deberá pronunciarse de forma motivada sobre su competencia.",
    "e": [
-    "Anticorrupción pide que Calama deje la causa",
-    "La petición vuelve a favorecer a Ismael Moreno",
-    "Calama defenderá seguir al frente del caso",
-    "El caso investiga al expresidente Zapatero"
+    "Anticorrupción pide que el caso pase al juez Ismael Moreno",
+    "Calama rechazó imputar a Zapatero por malversación",
+    "La causa contra el abogado Miguel Palomero fue archivada",
+    "Calama deberá pronunciarse sobre su competencia"
    ],
-   "izq": "El PSOE y elDiario.es no lo tratan de forma distinta: elDiario.es recoge la petición de la Fiscalía sin valoraciones adicionales.",
-   "der": "El Mundo habla de guerra abierta entre la Fiscalía y el juez; ABC señala que Calama defenderá seguir.",
-   "co": "Todos coinciden en que la Fiscalía Anticorrupción pide que la causa salga del juez Calama y vuelva a Ismael Moreno.",
+   "izq": "elDiario.es y El País centran la información en el choque entre la Fiscalía y el juez.",
+   "der": "El Mundo y ABC presentan el pulso como una guerra abierta entre la Fiscalía y el juez.",
+   "co": "Todos coinciden en que Anticorrupción pide que Calama deje la causa y se la devuelva a Moreno.",
    "o": [
     "eldiario",
     "elpais",
     "20minutos",
+    "elespanol",
     "elmundo",
     "theobjective",
     "abc",
@@ -106,53 +144,52 @@
     "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html",
     "europapress": "https://www.europapress.es/nacional/noticia-anticorrupcion-pide-juez-calama-deje-investigar-caso-plus-ultra-vuelva-manos-moreno-20261223133708.html",
     "theobjective": "https://theobjective.com/espana/tribunales/2026-12-23/fiscalia-caso-zapatero-juez-imputado/",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261223/fiscalia-pide-causa-zapatero-caso-plus-ultra-audiencia-cambie-juez-recaiga-ismael-moreno/1003744505557_0.html",
     "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-23/la-fiscalia-anticorrupcion-pide-a-calama-que-deje-el-caso-plus-ultra-y-se-lo-devuelva-a-ismael-moreno-7509176/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "abc": "https://www.abc.es/espana/juez-calama-defendera-seguir-frente-plus-ultra-20261223143051-nt.html"
    },
    "ts": 1798035495
   },
   {
-   "id": "h2f8efddb5c",
-   "c": "Política",
+   "id": "h5af874b9f3",
+   "c": "Economía",
    "min": 1,
-   "t": "Vox sorprende con Pepa Millán en la Mesa del Congreso y Quero como portavoz",
-   "l": "Pepa Millán ha sido elegida vicepresidenta primera del Congreso con el apoyo de 128 diputados. Vox nombra a Carlos Hernández Quero portavoz en sustitución de Millán.",
-   "x": "La Mesa del Congreso queda con Álvarez de Toledo como presidenta y Millán, Armengol, Simancas y Olano como vicepresidentes. Según los medios, el PSOE logra situar a Armengol como vicepresidenta segunda. Millán era hasta ahora la portavoz de Vox en la anterior legislatura. Los textos la describen como una de las referencias jóvenes del partido.",
+   "t": "El PIB crece un 0,7% en el tercer trimestre y el INE lo revisa una décima al alza",
+   "l": "El Instituto Nacional de Estadística ha revisado al alza una décima el crecimiento del PIB del tercer trimestre, hasta el 0,7%. El consumo de los hogares y las exportaciones han sido los motores.",
+   "x": "El dato se conoce el mismo día que arranca la nueva legislatura, con la vivienda como principal reto pendiente. El Español apunta que el ritmo anual de crecimiento se sitúa en el 2,7%, con menor creación de empleo, y que el consumo de las familias lleva cuatro semanas cayendo en Navidad. El Confidencial destaca que la revisión procede de la mayor aportación del consumo de los hogares.",
    "e": [
-    "Pepa Millán, vicepresidenta primera con 128 apoyos",
-    "Armengol, vicepresidenta segunda",
-    "Carlos Hernández Quero, nuevo portavoz de Vox"
+    "PIB del tercer trimestre: 0,7%",
+    "Revisión de una décima al alza",
+    "Crecimiento anual del 2,7%",
+    "Motores: consumo de los hogares y exportaciones"
    ],
    "izq": "",
    "der": "",
-   "co": "Coinciden en que Millán entra en la Mesa del Congreso como vicepresidenta y que Quero asume la portavocía de Vox.",
+   "co": "Todos coinciden en que el PIB creció un 0,7% en el tercer trimestre tras la revisión del INE.",
    "o": [
-    "elpais",
-    "elmundo",
-    "theobjective",
-    "libertaddigital",
-    "europapress"
+    "elconfidencial",
+    "elespanol",
+    "abc"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
-    "elpais": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-23/vox-pepa-millan-congreso-quero-portavoz/",
-    "libertaddigital": "https://esradio.libertaddigital.com/galicia/2026-12-23/el-diputado-lucense-jaime-de-olano-ocupara-la-cuarta-vicepresidencia-del-congreso-7509260/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-23/pib-espana-tercer-trimestre-2026-revision-ine_4492773/",
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
+    "abc": "https://www.abc.es/economia/pib-crece-tercer-trimestre-apoyado-consumo-exportaciones-20261223090234-nt.html"
    },
-   "ts": 1798038095
+   "ts": 1798032213
   },
   {
    "id": "h0d0fd6f950",
    "c": "Sociedad",
    "min": 1,
    "t": "El Supremo absuelve a Ignacio González en la pieza del campo de golf del Canal",
-   "l": "La Audiencia Nacional ha absuelto al expresidente de Madrid Ignacio González por las adjudicaciones del campo de golf en terrenos del Canal de Isabel II. También absuelve a otros cuatro acusados.",
-   "x": "La sentencia cubre la adjudicación de las obras de un campo de golf y un contrato de gestión de instalaciones deportivas del ente público en 2006. Los medios señalan que también quedan absueltos su hermano, su cuñado y el exdirector gerente del Canal, Ildefonso de Miguel. El Español recuerda que el juez del caso Lezo lo había exonerado antes del delito de blanqueo.",
+   "l": "La Audiencia Nacional ha absuelto al expresidente madrileño Ignacio González por las adjudicaciones de un campo de golf en terrenos del Canal de Isabel II. Son absueltos también otros cuatro acusados.",
+   "x": "La sentencia corresponde a una pieza separada del caso Lezo, relativa a obras del campo de golf y a un contrato de gestión de instalaciones deportivas del Canal en 2006. El Español precisa que el tribunal absolvió también a su hermano y a su cuñado. El Mundo señala que también fue absuelto Ildefonso de Miguel, exdirector gerente de la empresa pública. infoLibre recuerda que el tribunal ha dictado la absolución tras revisar la pieza separada.",
    "e": [
-    "Absolución de Ignacio González y otros cuatro acusados",
-    "Caso de las adjudicaciones de 2006 del Canal de Isabel II",
-    "Incluye al exdirector gerente Ildefonso de Miguel"
+    "Absuelto Ignacio González, expresidente de Madrid",
+    "Cuatro acusados más absueltos",
+    "Pieza separada del caso Lezo",
+    "Adjudicaciones de 2006 del Canal de Isabel II"
    ],
    "izq": "",
    "der": "",
@@ -170,229 +207,49 @@
    "ts": 1798022738
   },
   {
-   "id": "h5af874b9f3",
-   "c": "Economía",
-   "min": 1,
-   "t": "El PIB crece un 0,7% en el tercer trimestre y el INE sube una décima el dato",
-   "l": "El INE ha revisado al alza una décima el crecimiento del PIB del tercer trimestre, hasta el 0,7%. El avance se debe al consumo de los hogares y a las exportaciones.",
-   "x": "El dato sitúa el ritmo anual de crecimiento en el 2,7%, según El Español. Los medios señalan que la economía creció gracias a la mayor aportación del consumo y a un sector exterior positivo. El Español advierte de síntomas de desaceleración y de menor creación de empleo, y añade que el gasto de las familias lleva cuatro semanas cayendo en Navidad.",
-   "e": [
-    "PIB del tercer trimestre: 0,7%",
-    "Revisado una décima al alza",
-    "Crecimiento anual del 2,7%"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coinciden en que el PIB creció un 0,7% en el tercer trimestre tras la revisión del INE.",
-   "o": [
-    "elconfidencial",
-    "elespanol",
-    "abc"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-23/pib-espana-tercer-trimestre-2026-revision-ine_4492773/",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
-    "abc": "https://www.abc.es/economia/pib-crece-tercer-trimestre-apoyado-consumo-exportaciones-20261223090234-nt.html"
-   },
-   "ts": 1798032213
-  },
-  {
-   "id": "hb960842040",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Libia: Haftar deja a su hijo al frente del Ejército Nacional Libio",
-   "l": "El mariscal Jalifa Haftar cede el mando del Ejército Nacional Libio a su hijo Sadam. El cambio llega en plena negociación con Estados Unidos para reunificar el país.",
-   "x": "Según El Mundo, Haftar tiene 83 años y problemas de salud. Su hijo Sadam fue nombrado comandante en jefe por la Cámara de Representantes del este de Libia. infoLibre señala que el movimiento refuerza las opciones de la familia Haftar de consolidar el poder, algo que Muamar al Gadafi no logró promoviendo a su hijo Saif al Islam. Los textos sitúan el movimiento en la negociación estadounidense.",
-   "e": [
-    "Sadam Haftar, nuevo comandante en jefe del ENL",
-    "Jalifa Haftar tiene 83 años",
-    "Cambio en plena negociación con Estados Unidos"
-   ],
-   "izq": "infoLibre subraya que el movimiento consolida el poder de la familia Haftar, comparándolo con el intento de Gadafi.",
-   "der": "",
-   "co": "Ambos coinciden en que Haftar cede el mando del ejército a su hijo Sadam.",
-   "o": [
-    "infolibre",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/23/6b2a7753e85ece44168b45c0.html",
-    "infolibre": "https://www.infolibre.es/opinion/ideas-propias/libia-vislumbra-tenue-salida-abismo_129_2243163.html"
-   },
-   "ts": 1798002066
-  },
-  {
-   "id": "h3bf06afc22",
-   "c": "Cultura",
-   "min": 2,
-   "t": "Muere Clint Eastwood a los 96 años, figura clave del western y del cine",
-   "l": "El actor y director Clint Eastwood ha muerto a los 96 años en su casa de Carmel (California). Ganó cuatro premios Óscar y fue figura clave del western.",
-   "x": "La familia lo comunicó a través de una portavoz, según recogen varios medios. Los textos repasan su filmografía, con títulos como Sin perdón, Los puentes de Madison o Million Dollar Baby, y su papel como el Hombre sin Nombre y Harry el Sucio. Varios medios recuerdan que nació en San Francisco en 1930. Distintas figuras del cine, como Schwarzenegger o Spielberg, han publicado mensajes de despedida.",
-   "e": [
-    "Murió a los 96 años en Carmel (California)",
-    "Ganó cuatro premios Óscar",
-    "Dirigió más de 40 películas",
-    "Personajes como el Hombre sin Nombre y Harry el Sucio"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Clint Eastwood murió a los 96 años y lo recuerdan como figura del western.",
-   "o": [
-    "infolibre",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "marca"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/cultura/cine/muere-clint-eastwood-ultimo-gran-vaquero-cine-96-anos_1_2243176.html",
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html",
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261223/adios-clint-eastwood-cineasta-enamorado-western-jazz-retrato-unidos/1003744505162_12.html",
-    "abc": "https://www.abc.es/summum/gente-vip/fortuna-clint-eastwood-imperio-inmobiliario-coleccion-coches-20261223103915-nt.html",
-    "marca": "https://www.marca.com/tiramillas/sociedad/2026/12/23/perez-reverte-despide-clint-eastwood-cita-poeta-superior-envidia.html"
-   },
-   "ts": 1798037260
-  },
-  {
-   "id": "hf339c5149f",
+   "id": "h90d1b34159",
    "c": "Sociedad",
    "min": 1,
-   "t": "Mueren tres tripulantes de un helicóptero de control de aludes en Lleida",
-   "l": "Los tres tripulantes de un helicóptero de control de aludes han muerto al estrellarse en el Port de la Bonaigua (Lleida). El accidente ocurrió hacia las 9:30 horas.",
-   "x": "Los servicios de emergencias han localizado sin vida a todos los ocupantes de la aeronave, según Libertad Digital. El Mundo señala que las causas se están investigando. Los textos no aportan más datos sobre el tipo de operación que realizaba el helicóptero.",
+   "t": "Mueren los tres ocupantes de un helicóptero de control de aludes en Lleida",
+   "l": "Tres personas han muerto al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua, en Lleida, en la mañana del miércoles. Las causas del accidente se están investigando.",
+   "x": "Según las primeras informaciones recogidas por ABC, los fallecidos serían el piloto y dos técnicas de control de aludes. La aeronave estaba contratada por el Consejo General de una entidad. Los servicios de emergencia localizaron sin vida a todos los ocupantes mientras se investigan las causas.",
    "e": [
     "Tres fallecidos",
-    "Accidente hacia las 9:30 horas",
-    "Port de la Bonaigua (Lleida)",
+    "Accidente en el Port de la Bonaigua (Lleida)",
+    "Hacia las 9:30 horas del miércoles",
     "Causas en investigación"
    ],
    "izq": "",
    "der": "",
-   "co": "Coinciden en que tres tripulantes murieron en el accidente del helicóptero de control de aludes en la Bonaigua.",
+   "co": "Todos coinciden en que tres ocupantes murieron al estrellarse el helicóptero en el Port de la Bonaigua.",
    "o": [
     "elmundo",
+    "abc",
     "libertaddigital"
    ],
    "links": {
     "elmundo": "https://www.elmundo.es/cataluna/2026/12/23/6b2b9853e9cf4a4a038b45ac.html",
-    "libertaddigital": "https://www.libertaddigital.com/cataluna/2026-12-23/tragedia-en-el-pirineo-mueren-tres-personas-al-estrellarse-un-helicoptero-de-aludes-7509156/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "libertaddigital": "https://www.libertaddigital.com/cataluna/2026-12-23/tragedia-en-el-pirineo-mueren-tres-personas-al-estrellarse-un-helicoptero-de-aludes-7509156/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/cataluna/estrella-helicoptero-control-aludes-port-bonaigua-lerida-20261223104459-nt.html"
    },
-   "ts": 1798027701
-  },
-  {
-   "id": "h276caa99d9",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Rusia, sospechosa de la explosión de una fábrica de munición en Belgrado",
-   "l": "La UE sigue en alerta por la sospecha de que Rusia esté detrás de la explosión de la fábrica de munición en Belgrado. Según The New York Times, drones explosivos destruyeron la fábrica.",
-   "x": "El País recoge que The New York Times atribuye la acción a drones lanzados por orden de Moscú. El Español añade que la inteligencia militar rusa habría utilizado drones, aunque la investigación preliminar aún no ha dado todos los detalles de la operación. La UE investiga el suceso tras las indicaciones de la inteligencia de Estados Unidos.",
-   "e": [
-    "Explosión en una fábrica de munición en Belgrado",
-    "Sospecha de drones lanzados por Rusia",
-    "La UE investiga el caso"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coinciden en que la explosión de la fábrica de Belgrado se atribuye a un posible sabotaje ruso con drones.",
-   "o": [
-    "elpais",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261223/servicio-inteligencia-militar-rusia-utilizo-drones-destruir-fabrica-explosivos-serbia/1003744504902_0.html",
-    "elpais": "https://elpais.com/internacional/2026-12-23/la-sospecha-de-que-rusia-esta-detras-de-la-explosion-en-belgrado-mantiene-en-alerta-a-la-ue.html"
-   },
-   "ts": 1798029399
-  },
-  {
-   "id": "h0519d1085f",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "SpaceX recupera en el aire las dos etapas del Starship por primera vez",
-   "l": "SpaceX ha conseguido atrapar en el aire las dos etapas de Starship con los brazos articulados de la torre de lanzamiento de Starbase, en Texas.",
-   "x": "Según ABC, el lunes la compañía recuperó con éxito el propulsor Super Heavy, la primera etapa del vehículo. El megacohete mide 123 metros de altura. La operación combina las dos etapas en una misma maniobra de recuperación.",
-   "e": [
-    "Starship mide 123 metros",
-    "Recuperación de las dos etapas",
-    "Primera etapa recuperada el lunes",
-    "Starbase, en Texas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "",
-   "o": [
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/ciencia/spacex-intenta-atrapar-vuelo-nave-starship-doblete-20261222163238-nt.html"
-   },
-   "ts": 1798036856
-  },
-  {
-   "id": "ha41c967f58",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Claude podrá iniciar sesión en webs por ti y necesitará tus contraseñas",
-   "l": "Claude ya puede iniciar sesión en páginas web sin pedir permiso en cada ocasión. Para hacerlo, el usuario debe guardar sus credenciales.",
-   "x": "Según 20minutos, el usuario puede guardar unas credenciales para que Claude inicie sesión por él la próxima vez. El texto no detalla las medidas de seguridad ni el alcance de la función.",
-   "e": [
-    "Claude puede iniciar sesión en webs",
-    "Necesita guardar tus contraseñas",
-    "Permiso previo no requerido en cada acceso"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "",
-   "o": [
-    "20minutos"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/tecnologia/inteligencia-artificial/claude-puede-iniciar-sesion-paginas-web-sin-pedirte-permiso-necesitara-tus-contrasenas_7077221_0.html"
-   },
-   "ts": 1798030404
-  },
-  {
-   "id": "h249ef90a1b",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un alud en Astún obliga a cerrar la estación y localizan a un esquiador atrapado",
-   "l": "Un alud en la zona de Truchas ha obligado a cerrar la estación de esquí de Astún. Los equipos de emergencia han localizado a un esquiador atrapado.",
-   "x": "El alud se registró alrededor de las 13.00 horas y activó el protocolo de emergencia, según La Vanguardia. El Español añade que la borrasca Diane ha causado estragos en el Pirineo, con 20 vías en nivel rojo por nevada y riesgo de aludes. La estación permanece cerrada con todos sus recursos a disposición del dispositivo.",
-   "e": [
-    "Alud en la zona de Truchas",
-    "Estación de Astún cerrada",
-    "Esquiador localizado",
-    "Alud registrado sobre las 13.00 horas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Coinciden en que un alud en Truchas obligó a cerrar Astún y en que se activó el protocolo de emergencia.",
-   "o": [
-    "lavanguardia",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/aragon/sucesos/20261223/alud-zona-truchas-obliga-cerrar-estacion-esqui-astun-huesca/1003744505675_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/sucesos/20261223/11715842/rescatan-persona-alud-zona-truchas-estacion-esqui-astun.html"
-   },
-   "ts": 1798035176
+   "ts": 1798038528
   },
   {
    "id": "h4dad9cf674",
    "c": "Sociedad",
-   "min": 2,
+   "min": 1,
    "t": "Procesados dos docentes de la escuela Waldorf Munay de Zaragoza por abusos",
-   "l": "Un juzgado de Zaragoza ha procesado a un profesor y a una profesora de la escuela Waldorf Munay por delitos sexuales contra menores de entre tres y seis años. Deberán pagar una fianza de 225.000 euros.",
-   "x": "Según El País, el auto atribuye al trabajador conductas de naturaleza sexual y a la responsable del centro un papel de pasividad. elDiario.es recuerda que se cumple un año de los presuntos abusos. Ambos continuarán en libertad y están citados a declarar el 3 de febrero.",
+   "l": "Un juzgado de Zaragoza ha procesado a un trabajador y a la responsable de la escuela infantil Waldorf Munay por presuntas agresiones sexuales a menores de entre tres y seis años. Ambos siguen en libertad con una fianza de 225.000 euros.",
+   "x": "El auto atribuye al trabajador presuntas conductas de naturaleza sexual con niños y niñas, y a la responsable un papel de pasividad frente a esas acciones. El País indica que los dos deberán declarar el 3 de febrero. elDiario.es recuerda que el caso se conoció hace un año.",
    "e": [
     "Dos procesados",
+    "Presuntos abusos a menores de 3 a 6 años",
     "Fianza de 225.000 euros",
-    "Delitos contra menores de entre 3 y 6 años",
     "Declaración prevista el 3 de febrero"
    ],
    "izq": "",
    "der": "",
-   "co": "Coinciden en que dos docentes están procesados y deben pagar una fianza de 225.000 euros.",
+   "co": "Ambos medios coinciden en que dos docentes de la escuela Munay están procesados por presuntos delitos sexuales contra menores.",
    "o": [
     "eldiario",
     "elpais"
@@ -404,83 +261,260 @@
    "ts": 1798027375
   },
   {
-   "id": "h026d8b5a02",
-   "c": "Deportes",
+   "id": "hbadd180424",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Rusia y Ucrania: ataques rusos antes de la tregua navideña dejan al menos 12 muertos",
+   "l": "Los ataques nocturnos rusos contra Zaporiyia y Kiev han dejado al menos doce muertos horas antes de la tregua navideña entre Rusia y Ucrania. La tregua fue negociada con mediación de Estados Unidos.",
+   "x": "ABC eleva la cifra de muertos a al menos catorce y cita a Reuters, que habla de decenas de misiles balísticos. El Mundo subraya que las ofensivas se produjeron antes de que comenzara la tregua. Ambos medios presentan la tregua como una pausa pactada entre las partes.",
+   "e": [
+    "Al menos 12 o 14 muertos según el medio",
+    "Ataques contra Zaporiyia y Kiev",
+    "Tregua navideña mediada por Estados Unidos",
+    "Ofensivas previas al inicio de la tregua"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios coinciden en que hubo ataques rusos mortales horas antes de la tregua de Navidad.",
+   "o": [
+    "elmundo",
+    "abc"
+   ],
+   "links": {
+    "abc": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html"
+   },
+   "ts": 1798038517
+  },
+  {
+   "id": "h276caa99d9",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Fábrica de explosivos de Belgrado: la UE investiga un posible sabotaje ruso",
+   "l": "La explosión en una fábrica de munición de Belgrado mantiene en alerta a la Unión Europea. The New York Times asegura que drones explosivos lanzados por orden de Moscú destrozaron la fábrica.",
+   "x": "El País recoge la información del New York Times, que atribuye el ataque a drones lanzados por orden de Moscú. El Español añade que la inteligencia militar de Rusia habría utilizado drones y que la UE ya investiga el caso tras apuntar la inteligencia de EEUU a un sabotaje ruso. Todavía se desconocen detalles sobre la operación.",
+   "e": [
+    "Explosión en una fábrica de munición de Belgrado",
+    "Drones explosivos según The New York Times",
+    "La UE investiga el caso",
+    "Detalles de la operación aún desconocidos"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios coinciden en que la investigación apunta a un sabotaje ruso con drones.",
+   "o": [
+    "elpais",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261223/servicio-inteligencia-militar-rusia-utilizo-drones-destruir-fabrica-explosivos-serbia/1003744504902_0.html",
+    "elpais": "https://elpais.com/internacional/2026-12-23/la-sospecha-de-que-rusia-esta-detras-de-la-explosion-en-belgrado-mantiene-en-alerta-a-la-ue.html"
+   },
+   "ts": 1798029399
+  },
+  {
+   "id": "hb960842040",
+   "c": "Internacional",
+   "min": 1,
+   "t": "El líder del este de Libia cede el mando del ejército a su hijo Sadam Haftar",
+   "l": "El mariscal Jalifa Haftar ha dejado a su hijo menor al frente del Ejército Nacional Libio, en plena negociación con Estados Unidos para reunificar el país. El nombramiento consolida el poder de su familia.",
+   "x": "Según El Mundo, Haftar tiene 83 años y problemas de salud. El nombramiento se hizo el pasado día 21 por la Cámara de Representantes. infoLibre destaca que Haftar consigue lo que Gadafi no logró al promover a su hijo como sucesor. infoLibre señala además que el nombramiento refuerza sus opciones de controlar el país.",
+   "e": [
+    "Sadam Haftar, comandante en jefe del Ejército Nacional Libio",
+    "Nombramiento realizado el día 21",
+    "Jalifa Haftar tiene 83 años",
+    "Negociación con EEUU para reunificar Libia"
+   ],
+   "izq": "infoLibre sitúa el nombramiento en la estela de la sucesión familiar frustrada de Gadafi.",
+   "der": "El Mundo destaca la consolidación del poder familiar en plena negociación con Estados Unidos.",
+   "co": "Ambos medios coinciden en que Haftar ha cedido el mando del ejército a su hijo.",
+   "o": [
+    "infolibre",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/23/6b2a7753e85ece44168b45c0.html",
+    "infolibre": "https://www.infolibre.es/opinion/ideas-propias/libia-vislumbra-tenue-salida-abismo_129_2243163.html"
+   },
+   "ts": 1798002066
+  },
+  {
+   "id": "h5bb70cc355",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Un ciberataque a la DGT podría obligar a pagar el impuesto de 2027 a algunos conductores",
+   "l": "El ciberataque sufrido por la DGT el 21 de diciembre ha bloqueado los centros de tratamiento de vehículos. Algunos conductores que querían dar de baja su coche podrían tener que pagar el impuesto de circulación de 2027.",
+   "x": "ABC explica que, desde el mediodía del 21 de diciembre, los Centros Autorizados de Tratamiento de Vehículos integrados en la red de la DGT no pueden tramitar las bajas. Eso abre un problema fiscal para miles de conductores que planeaban deshacerse de su coche antes de que acabe el año.",
+   "e": [
+    "Ciberataque a la DGT el 21 de diciembre",
+    "Afecta a los centros de tratamiento de vehículos",
+    "Riesgo de pagar el impuesto de circulación de 2027",
+    "Miles de conductores afectados según ABC"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "abc"
+   ],
+   "links": {
+    "abc": "https://www.abc.es/motor/economia/ciberataque-dgt-obligarte-tener-pagar-necesidad-impuesto-20261223145035-nt.html"
+   },
+   "ts": 1798033868
+  },
+  {
+   "id": "h4b55ae296b",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "El CERN mide con más precisión que nunca la desintegración del Higgs en dos muones",
+   "l": "El CERN ha logrado la medición más precisa hasta ahora de una desintegración muy rara del bosón de Higgs en dos muones. El fenómeno solo ocurre una vez de cada 5.000 desintegraciones.",
+   "x": "La Razón recoge el resultado sin más datos sobre el experimento. Es una medición que permite comprobar con más detalle el comportamiento del bosón de Higgs, descubierto en el CERN en 2012.",
+   "e": [
+    "Medición más precisa hasta ahora",
+    "Desintegración del Higgs en dos muones",
+    "Ocurre una vez de cada 5.000",
+    "Realizada por el CERN"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "larazon"
+   ],
+   "links": {
+    "larazon": "https://www.larazon.es/tecnologia-consumo/ciencia/cern-logra-medicion-precisa-ahora-desintegracion-rarisima-boson-higgs-dos-muones-fenomeno-solo-ocurre-vez-cada-5000_202612236b2b1042187d0d4959bdd6d7.html"
+   },
+   "ts": 1798038600
+  },
+  {
+   "id": "h6ed8745451",
+   "c": "Cultura",
    "min": 2,
+   "t": "Muere Clint Eastwood a los 96 años en su casa de California",
+   "l": "El actor y director Clint Eastwood ha muerto a los 96 años en su casa de Carmel (California), según su familia. Ganó cuatro premios Óscar y fue figura clave del western.",
+   "x": "El Mundo recuerda que dirigió más de 40 películas, entre ellas Sin perdón y Los puentes de Madison, y que dio vida al Hombre sin Nombre y a Harry el Sucio. ABC señala que murió por causas naturales. Numerosos medios recogen los homenajes de Hollywood, de Spielberg a Schwarzenegger, y del escritor Pérez-Reverte.",
+   "e": [
+    "Murió a los 96 años en Carmel (California)",
+    "Cuatro premios Óscar",
+    "Más de 40 películas dirigidas",
+    "Murió por causas naturales según su familia"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Clint Eastwood ha muerto a los 96 años en su casa de Carmel.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "abc",
+    "as"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261223/adios-clint-eastwood-cineasta-enamorado-western-jazz-retrato-unidos/1003744505162_12.html",
+    "abc": "https://www.abc.es/summum/gente-vip/fortuna-clint-eastwood-imperio-inmobiliario-coleccion-coches-20261223103915-nt.html",
+    "as": "https://as.com/meristation/cine/hollywood-llora-la-muerte-de-clint-eastwood-las-emotivas-despedidas-de-spielberg-schwarzenegger-y-morgan-freeman-f202612-d/"
+   },
+   "ts": 1798038900
+  },
+  {
+   "id": "h1fee41dd96",
+   "c": "Cultura",
+   "min": 1,
+   "t": "RTVE no irá a Eurovisión por segundo año consecutivo por la participación de Israel",
+   "l": "El Consejo de Administración de RTVE ha decidido no acudir a Eurovisión por segundo año consecutivo, por la participación de Israel. La decisión no podrá ser revertida por una nueva administración.",
+   "x": "La Libertad Digital y ABC informan de que la decisión se tomó con cinco votos a favor tras una reunión del consejo y la dirección de RTVE. El Español señala que se ha tomado al filo de lo permitido por la Unión Europea de Radiodifusión, por lo que no podrá revertirla una nueva administración. El Español también recoge que el cambio de Gobierno en Israel y la llegada del PP presionan a la corporación.",
+   "e": [
+    "RTVE no irá a Eurovisión por segundo año",
+    "Motivo: la participación de Israel",
+    "Decisión con cinco votos a favor",
+    "No revertible por una nueva administración"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que RTVE no participará en Eurovisión por la presencia de Israel.",
+   "o": [
+    "elespanol",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/invertia/medios/20261223/rtve-decide-no-ir-eurovision-segundo-ano-consecutivo-pese-llegada-pp-cambio-gobierno-israel/1003744505178_0.html",
+    "abc": "https://www.abc.es/play/television/eurovision/rtve-vuelve-plantar-eurovision-participacion-israel-ira-20261223111806-nt.html",
+    "libertaddigital": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-23/espana-no-participara-en-eurovision-por-segundo-ano-consecutivo-7509293/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1798039114
+  },
+  {
+   "id": "h3d1ddbb81b",
+   "c": "Deportes",
+   "min": 1,
    "t": "Un jugador del Manresa denuncia acoso sexual en el aeropuerto de El Prat",
-   "l": "Un jugador del Bàsquet Manresa ha denunciado un caso de acoso sexual en un aseo del aeropuerto de El Prat antes de viajar a Roma para un partido de Eurocup. El presunto agresor fue detenido.",
-   "x": "Según El País, la policía de la Terminal 1 retuvo al presunto autor. El Español añade que el vuelo del equipo salió con retraso y que el técnico Diego Ocampo elogió la valentía del afectado. El Mundo precisa que el jugador embarcó más tarde en otro avión para presentar la denuncia. Los textos coinciden en que el caso está en manos de la justicia.",
+   "l": "Un jugador del Bàsquet Manresa ha denunciado haber sido víctima de acoso sexual en un baño del aeropuerto de El Prat antes de viajar a Roma para un partido de Eurocup. La Policía detuvo al presunto autor.",
+   "x": "Según MARCA, el hombre que grabó imágenes de carácter sexual fue detenido en la terminal 1 antes del viaje del equipo. El Mundo y AS precisan que el vuelo salió con retraso y que el jugador embarcó más tarde en otro avión para presentar la denuncia. El técnico Diego Ocampo confirmó públicamente lo ocurrido y elogió la valentía del afectado.",
    "e": [
     "Denuncia de acoso sexual en el aeropuerto de El Prat",
-    "Presunto agresor detenido",
-    "Equipo viajaba a Roma para jugar la Eurocup",
-    "Vuelo con retraso"
+    "Hechos en un baño de la terminal 1",
+    "Presunto autor detenido por la Policía",
+    "Viaje del equipo a Roma para un partido de Eurocup"
    ],
    "izq": "",
    "der": "",
    "co": "Todos coinciden en que un jugador del Manresa denunció acoso sexual en el aeropuerto de El Prat y que el presunto autor fue detenido.",
    "o": [
-    "eldiario",
-    "elpais",
     "elespanol",
-    "elmundo",
     "libertaddigital",
     "as",
     "marca"
    ],
    "links": {
     "elespanol": "https://www.elespanol.com/deportes/baloncesto/20261223/jugador-basquet-manresa-denuncia-acoso-sexual-banos-aeropuerto-prat-volar-roma/1003744505086_0.html",
-    "elmundo": "https://www.elmundo.es/deportes/baloncesto/liga-endesa/2026/12/23/6b2b9d24e4d4d86c5c8b459f.html",
     "as": "https://as.com/baloncesto/acb/un-jugador-del-manresa-denuncia-un-abuso-sexual-en-el-aeropuerto-de-el-prat-f202612-n/",
     "marca": "https://www.marca.com/baloncesto/acb/2026/12/23/jugador-manresa-sufrio-presunto-caso-acoso-sexual.html",
-    "eldiario": "https://www.eldiario.es/catalunya/jugador-basquet-manresa-denuncia-caso-acoso-sexual-aeropuerto-prat_1_13755712.html",
-    "elpais": "https://elpais.com/espana/catalunya/2026-12-23/un-jugador-del-manresa-denuncia-haber-sufrido-acoso-sexual-en-el-aeropuerto-de-el-prat.html",
     "libertaddigital": "https://www.libertaddigital.com/deportes/baloncesto/2026-12-23/un-jugador-del-manresa-de-la-liga-endesa-denuncia-haber-sufrido-acoso-sexual-en-pleno-aeropuerto-de-barcelona-7509215/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
    "ts": 1798032143
   },
   {
-   "id": "h5a80a025a3",
+   "id": "h521762edb1",
    "c": "Deportes",
    "min": 1,
-   "t": "El Supremo condena a Quincy Promes a ocho años de cárcel por drogas",
-   "l": "El exfutbolista del Sevilla Quincy Promes ha sido condenado a ocho años de cárcel por tráfico de drogas y por apuñalar a su primo. El caso se relaciona con la importación de cocaína.",
-   "x": "Según AS, el exjugador fue relacionado en 2020 con la importación y exportación de grandes cantidades de cocaína. MARCA recuerda que militó en el Ajax y en el Sevilla. Libertad Digital añade que la condena incluye agresión con arma blanca.",
+   "t": "El Corinthians se enfrenta a un motín de sus jugadores por las deudas del club",
+   "l": "La plantilla del Corinthians se niega a iniciar la pretemporada el 26 de diciembre por las numerosas deudas acumuladas por el club. El regreso a los entrenamientos se retrasa al 2 de enero.",
+   "x": "MARCA informa de que los futbolistas rechazan volver al trabajo por la situación económica del club. AS precisa que la fecha de regreso se ha movido al 2 de enero tras la negativa de los jugadores a arrancar la pretemporada en la fecha prevista.",
    "e": [
-    "Ocho años de cárcel",
-    "Condena por tráfico de drogas",
-    "Agresión con arma blanca a su primo",
-    "Exjugador del Sevilla y del Ajax"
+    "Plantilla del Corinthians se niega a entrenar",
+    "Pretemporada prevista para el 26 de diciembre",
+    "Regreso retrasado al 2 de enero",
+    "Motivo: deudas acumuladas por el club"
    ],
    "izq": "",
    "der": "",
-   "co": "Coinciden en que Quincy Promes ha sido condenado a ocho años de cárcel por tráfico de drogas.",
+   "co": "Ambos medios coinciden en que los jugadores se niegan a iniciar la pretemporada por las deudas del club.",
    "o": [
-    "libertaddigital",
-    "marca",
-    "as"
+    "as",
+    "marca"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/2026/12/23/quincy-promes-condenado-ocho-anos-carcel-trafico-drogas-agresion-arma-blanca.html",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/liga/2026-12-23/de-gran-promesa-a-caer-en-el-infierno-un-ex-del-sevilla-condenado-a-ocho-anos-de-carcel-7509232/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "as": "https://as.com/actualidad/sociedad/quincy-promes-exjugador-del-sevilla-condenado-a-ocho-anos-de-carcel-por-trafico-de-drogas-y-por-apunalar-a-su-primo-f202612-n/"
+    "as": "https://as.com/futbol/internacional/rebelion-en-corinthians-los-jugadores-se-niegan-a-entrenar-f202612-n/",
+    "marca": "https://www.marca.com/futbol/2026/12/23/motin-corinthians-seedorf-pablo-lopez-jugadores-plantan.html"
    },
-   "ts": 1798037636
+   "ts": 1798025904
   },
   {
    "id": "h8dcdb71570",
    "c": "Deportes",
    "min": 1,
-   "t": "El Barça renueva a Marc Bernal hasta 2031",
-   "l": "El FC Barcelona ha anunciado la renovación del centrocampista de la cantera Marc Bernal hasta 2031.",
-   "x": "La Vanguardia recoge que el club anuncia la renovación del jugador de la cantera. MARCA informa de que Bernal firma hasta 2031. Los textos no dan más detalles sobre la cláusula ni sobre la situación del jugador.",
+   "t": "Marc Bernal renueva con el Barça hasta 2031",
+   "l": "El FC Barcelona ha anunciado la renovación del centrocampista de la cantera Marc Bernal hasta 2031. La renovación consolida al jugador en el primer equipo.",
+   "x": "La Vanguardia y MARCA informan de la renovación del centrocampista hasta 2031, anunciada por el club. Ambos medios la presentan como un paso más en la carrera del canterano.",
    "e": [
-    "Renovación hasta 2031",
-    "Centrocampista de la cantera del Barça"
+    "Renovación de Marc Bernal hasta 2031",
+    "Centrocampista de la cantera del Barça",
+    "Anunciada por el club"
    ],
    "izq": "",
    "der": "",
-   "co": "Coinciden en que Marc Bernal firma su renovación con el Barça hasta 2031.",
+   "co": "Ambos medios coinciden en que Marc Bernal renueva con el Barça hasta 2031.",
    "o": [
     "lavanguardia",
     "marca"
