@@ -1,30 +1,33 @@
 {
- "actualizado": "2026-12-23T16:09:43+00:00",
+ "actualizado": "2026-12-23T16:24:48+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h36a53d2008",
+   "id": "h07a0cc75a2",
    "c": "Política",
    "min": 2,
-   "t": "Álvarez de Toledo es elegida presidenta del Congreso con los votos de PP y Vox y anuncia una reforma del Reglamento",
-   "l": "Cayetana Álvarez de Toledo ha sido elegida presidenta del Congreso con los 186 votos de PP, Vox y UPN. En su primer discurso ha prometido una reforma \"ambiciosa\" del Reglamento y ha reivindicado el español como lengua común.",
-   "x": "La elección se produjo en la sesión constitutiva de la XVI Legislatura, tras las elecciones generales del 29 de noviembre. Los medios recogen que la nueva presidenta anunció una \"legislatura de regeneración\" y que sugiere el fin de los pinganillos. Armengol, expresidenta del Congreso, criticó que se quiten derechos lingüísticos, y el PSOE advirtió que pondrá \"pie en pared\" ante cualquier retroceso. La Mesa ha cesado al letrado mayor Fernando Galindo y propone reducir la asignación de los grupos parlamentarios.",
+   "t": "Álvarez de Toledo preside el Congreso y anuncia una reforma ambiciosa del Reglamento",
+   "l": "Cayetana Álvarez de Toledo se ha estrenado como presidenta del Congreso con los votos de PP y Vox y ha anunciado una reforma del Reglamento de la Cámara. Ha reivindicado el español como lengua común de los españoles.",
+   "x": "La dirigente del PP fue elegida tercera autoridad del Estado con los 186 votos de PP, Vox y UPN en la sesión constitutiva de la XVI Legislatura. En su primer discurso habló de una \"legislatura de regeneración\" y de poner reglas y controles al Gobierno. Varios medios señalan que la reforma sugiere el fin de los pinganillos para las lenguas cooficiales, algo que PSOE y partidos independentistas rechazan. Armengol y Rufián han criticado el discurso, y el PSOE ha advertido que pondrá \"pie en pared\" si se retiran las lenguas cooficiales.",
    "e": [
-    "Votos a favor: 186 (PP, Vox y UPN)",
-    "Sesión constitutiva el 23 de diciembre",
+    "Elegida presidenta del Congreso con votos de PP, Vox y UPN",
+    "186 votos en su elección",
     "Anuncia reforma del Reglamento del Congreso",
-    "Cese del letrado mayor Fernando Galindo"
+    "Defiende el español como lengua común"
    ],
-   "izq": "infoLibre y elDiario.es se centran en el secretismo de la negociación PP-Vox y en el cese del letrado mayor.",
-   "der": "El Mundo, The Objective y El Español destacan la promesa de \"regeneración\" y el cese fulminante del letrado mayor.",
-   "co": "Todos coinciden en que Álvarez de Toledo fue elegida presidenta con los votos de PP y Vox y en que anunció una reforma del Reglamento.",
+   "izq": "infoLibre y elDiario.es subrayan la llegada de la derecha y las dudas sobre el uso de lenguas cooficiales y la regeneración.",
+   "der": "El Español, ABC y La Razón destacan la promesa de regeneración y el control al Ejecutivo; The Objective recoge la crítica de Rufián.",
+   "co": "Todos coinciden en que Álvarez de Toledo anunció una reforma del Reglamento y defendió el español como lengua común.",
    "o": [
+    "infolibre",
     "eldiario",
     "elpais",
     "20minutos",
     "lavanguardia",
+    "elespanol",
     "elmundo",
     "theobjective",
+    "abc",
     "libertaddigital"
    ],
    "links": {
@@ -32,27 +35,132 @@
     "eldiario": "https://www.eldiario.es/politica/alvarez-toledo-anuncia-reforma-congreso-forzar-gobierno-cenirse-cuestion-limitar-reales-decretos-leyes_1_13756291.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
     "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-23/alvarez-de-toledo-reformara-el-reglamento-del-congreso-para-una-regeneracion-ambiciosa-con-reglas-control-y-limites-7509207/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/alvarez-toledo-enmienda-armengol-promete-derribar-muros-20261223135859-nt.html",
     "theobjective": "https://theobjective.com/espana/politica/2026-12-23/alvarez-toledo-congreso-diputados-regeneracion/",
     "20minutos": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
+    "elespanol": "https://www.elespanol.com/espana/politica/20261223/cayetana-lvarez-toledo-promete-regeneracin-reglas-gobierno-espaol-convivencia/1003744505048_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
+    "infolibre": "https://www.infolibre.es/politica/alvarez-toledo-promete-reformar-reglamento-congreso-reivindica-espanol-camara_1_2243242.html"
    },
-   "ts": 1798041582
+   "ts": 1798041977
+  },
+  {
+   "id": "h37f01dc9ec",
+   "c": "Política",
+   "min": 1,
+   "t": "Álvarez de Toledo cesa al letrado mayor del Congreso y nombra a Sara Sieira",
+   "l": "La nueva presidenta del Congreso ha destituido a Fernando Galindo como letrado mayor y lo ha relevado por Sara Sieira. La decisión se tomó en la primera reunión de la Mesa.",
+   "x": "Fernando Galindo ocupaba el cargo desde noviembre de 2023 y avaló la tramitación de la ley de amnistía, según señalan ABC, El Español y The Objective. Medios como elDiario.es y El Español apuntan que la sustituta es candidata del PP de Ayuso al Tribunal Constitucional. La Mesa también ha propuesto reducir la asignación a los grupos parlamentarios.",
+   "e": [
+    "Cese de Fernando Galindo como letrado mayor",
+    "Sustituta: Sara Sieira",
+    "Galindo ocupaba el cargo desde noviembre de 2023"
+   ],
+   "izq": "elDiario.es señala que Sieira es candidata del PP de Ayuso al Constitucional.",
+   "der": "ABC, The Objective y El Mundo destacan que Galindo avaló la ley de amnistía.",
+   "co": "Todos informan del cese de Galindo y del nombramiento de Sara Sieira.",
+   "o": [
+    "eldiario",
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261223/11715922/primera-reunion-mesa-congreso-aborda-recorte-subvenciones-politicas-cesa-letrado-mayor.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-23/pp-y-vox-toman-sus-primeras-medidas-en-el-congreso-7509303/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-23/alvarez-de-toledo-letrado-mayor-congreso-amnistia/",
+    "eldiario": "https://www.eldiario.es/politica/alvarez-toledo-cesa-letrado-mayor-congreso-releva-candidata-pp-ayuso-constitucional_1_13756922.html",
+    "abc": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261223/alvarez-toledo-cesa-letrado-mayor-congreso-avalo-tramitacion-amnistia-pone-lugar-sara-sieira/1003744505958_0.html"
+   },
+   "ts": 1798042705
+  },
+  {
+   "id": "h3bf06afc22",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Estados Unidos y Clint Eastwood: muere el actor y director a los 96 años",
+   "l": "Clint Eastwood ha fallecido este martes a los 96 años en su casa de Carmel (California), según su familia. Es uno de los grandes nombres del western y del cine de Hollywood.",
+   "x": "Ganador de cuatro premios Óscar, Eastwood fue figura clave del western y dirigió más de cuarenta películas, entre ellas Sin perdón y Los puentes de Madison. Los medios repasan su carrera, desde la serie Rawhide hasta el personaje del Hombre sin nombre. Varias figuras, como Trump, Pérez-Reverte o Spielberg, han reaccionado a su muerte.",
+   "e": [
+    "Murió a los 96 años en Carmel (California)",
+    "Cuatro premios Óscar",
+    "Dirigió más de 40 películas",
+    "Nació el 31 de mayo de 1930 en San Francisco"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de su muerte a los 96 años y destacan su papel en el western.",
+   "o": [
+    "infolibre",
+    "20minutos",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "marca",
+    "as"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b759ce4d4d8994c8b457e.html",
+    "infolibre": "https://www.infolibre.es/cultura/cine/muere-clint-eastwood-ultimo-gran-vaquero-cine-96-anos_1_2243176.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261223/adios-clint-eastwood-cineasta-enamorado-western-jazz-retrato-unidos/1003744505162_12.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-23/donald-trump-homenaje-clint-eastwood/",
+    "20minutos": "https://www.20minutos.es/cinemania/noticias/arturo-perez-reverte-se-despide-clint-eastwood-con-una-cita-un-poeta-superior-envidia_7077206_0.html",
+    "abc": "https://www.abc.es/cultura/cine/muere-leyenda-cine-clint-eastwood-anos-20261223025748-nt.html",
+    "marca": "https://www.marca.com/tiramillas/sociedad/2026/12/23/perez-reverte-despide-clint-eastwood-cita-poeta-superior-envidia.html",
+    "as": "https://as.com/meristation/cine/hollywood-llora-la-muerte-de-clint-eastwood-las-emotivas-despedidas-de-spielberg-schwarzenegger-y-morgan-freeman-f202612-d/"
+   },
+   "ts": 1798042601
+  },
+  {
+   "id": "h0d0fd6f950",
+   "c": "Política",
+   "min": 1,
+   "t": "La Audiencia Nacional absuelve a Ignacio González en el caso del campo de golf del Canal",
+   "l": "La Audiencia Nacional ha absuelto al expresidente de Madrid Ignacio González por las adjudicaciones de un campo de golf en terrenos del Canal de Isabel II. También absuelve a otros cuatro acusados.",
+   "x": "La sentencia corresponde a la pieza separada del caso Lezo sobre las obras de un campo de golf y un contrato de gestión de instalaciones deportivas del Canal de Isabel II en 2006. Además de González, han sido absueltos el exdirector gerente Ildefonso de Miguel y otros tres acusados, entre ellos su hermano y su cuñado según El Español. Medios como El Español indican que el juez ya lo había exonerado del delito de blanqueo.",
+   "e": [
+    "Absuelto Ignacio González y otros cuatro acusados",
+    "Adjudicaciones de 2006 en el Canal de Isabel II",
+    "Sentencia de la Audiencia Nacional"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la absolución de Ignacio González por el campo de golf del Canal de Isabel II.",
+   "o": [
+    "infolibre",
+    "elespanol",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261223/absuelto-ignacio-gonzalez-pieza-lezo-adjudicaciones-campo-golf-canal-isabel-ii/1003744505242_0.html",
+    "infolibre": "https://www.infolibre.es/justicia/audiencia-nacional-absuelve-ignacio-gonzalez-adjudicaciones-obras-campo-golf-canal_1_2243201.html"
+   },
+   "ts": 1798022738
   },
   {
    "id": "h068e392411",
    "c": "Política",
-   "min": 1,
-   "t": "La Fiscalía Anticorrupción pide que el juez Calama deje el caso Plus Ultra",
-   "l": "La Fiscalía Anticorrupción ha pedido al juez José Luis Calama que se aparte del caso Plus Ultra y devuelva la instrucción a Ismael Moreno. Calama había rechazado imputar a Zapatero por malversación.",
-   "x": "La petición se basa en una cuestión de competencia: la causa contra un imputado relacionado con el primer juez debe volver a este, una vez archivada. Los medios recogen los choques continuos entre la fiscalía y el instructor. ABC informa de que Calama defenderá seguir al frente del caso.",
+   "min": 2,
+   "t": "La Fiscalía Anticorrupción pide que Calama deje el caso Zapatero y lo devuelva a Moreno",
+   "l": "La Fiscalía Anticorrupción ha pedido al juez José Luis Calama que deje de instruir el caso Zapatero y lo devuelva a Ismael Moreno. El juez había rechazado imputar al expresidente por malversación.",
+   "x": "La petición llega después de que Calama archivara la causa contra un abogado investigado como conseguidor, que era el motivo por el que Moreno se había inhibido. Medios como El Mundo hablan de choques continuos entre el fiscal y el instructor. El juez Calama defenderá seguir al frente del caso, según ABC.",
    "e": [
-    "Calama rechazó imputar a Zapatero por malversación",
-    "Anticorrupción pide que la causa vuelva a Ismael Moreno",
-    "El caso Plus Ultra tiene como principal investigado a Zapatero"
+    "Fiscalía Anticorrupción pide que Calama se aparte",
+    "El caso tiene como investigado a José Luis Rodríguez Zapatero",
+    "Calama rechazó imputar al expresidente por malversación"
    ],
    "izq": "",
-   "der": "El Mundo y El Español subrayan la guerra abierta entre Fiscalía y juez.",
-   "co": "Todos cuentan que Anticorrupción pide que Calama deje de instruir y devuelva la causa a Moreno.",
+   "der": "",
+   "co": "Todos informan de la petición de Anticorrupción para que el caso vuelva a Ismael Moreno.",
    "o": [
     "eldiario",
     "elpais",
@@ -76,161 +184,20 @@
    "ts": 1798035495
   },
   {
-   "id": "h5af874b9f3",
-   "c": "Economía",
-   "min": 1,
-   "t": "El PIB crece un 0,7% en el tercer trimestre y el INE eleva una décima el dato",
-   "l": "El INE ha elevado una décima el crecimiento del PIB del tercer trimestre, hasta el 0,7%, por la mayor aportación del consumo de los hogares. El crecimiento anual se sitúa en el 2,7%.",
-   "x": "La revisión se debe a una menor caída del consumo y la inversión, y el sector exterior también aportó positivamente por el avance de las exportaciones. El Español advierte de que el consumo no remonta por Navidad, con cuatro semanas de caídas.",
-   "e": [
-    "PIB del tercer trimestre: 0,7%",
-    "Crecimiento anual: 2,7%",
-    "Menor creación de empleo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recogen que el PIB creció un 0,7% en el tercer trimestre tras la revisión del INE.",
-   "o": [
-    "elconfidencial",
-    "elespanol",
-    "abc"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-23/pib-espana-tercer-trimestre-2026-revision-ine_4492773/",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
-    "abc": "https://www.abc.es/economia/pib-crece-tercer-trimestre-apoyado-consumo-exportaciones-20261223090234-nt.html"
-   },
-   "ts": 1798032213
-  },
-  {
-   "id": "h6ed8745451",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Muere Clint Eastwood a los 96 años",
-   "l": "El actor y director Clint Eastwood ha muerto a los 96 años en su casa de Carmel, California, según informó su portavoz. Ganador de cuatro Óscar, fue figura clave del western.",
-   "x": "Eastwood dirigió más de cuarenta películas y protagonizó clásicos como Sin perdón o Los puentes de Madison. Los medios recuerdan su etapa televisiva en Rawhide y su papel de Harry el Sucio. Reaccionaron figuras como Trump y Pérez-Reverte.",
-   "e": [
-    "Murió el martes 22 de diciembre a los 96 años",
-    "Ganador de cuatro Óscar",
-    "Más de cuarenta películas como director"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de la muerte de Clint Eastwood a los 96 años en su casa de Carmel.",
-   "o": [
-    "20minutos",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "larazon",
-    "as"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b759ce4d4d8994c8b457e.html",
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261223/adios-clint-eastwood-cineasta-enamorado-western-jazz-retrato-unidos/1003744505162_12.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-23/donald-trump-homenaje-clint-eastwood/",
-    "20minutos": "https://www.20minutos.es/cinemania/noticias/arturo-perez-reverte-se-despide-clint-eastwood-con-una-cita-un-poeta-superior-envidia_7077206_0.html",
-    "abc": "https://www.abc.es/summum/gente-vip/fortuna-clint-eastwood-imperio-inmobiliario-coleccion-coches-20261223103915-nt.html",
-    "larazon": "https://www.larazon.es/television/series/clint-eastwood-primeros-pasos-television-rawhide_202612236b2bec8a182d56027db784d8.html",
-    "as": "https://as.com/meristation/cine/hollywood-llora-la-muerte-de-clint-eastwood-las-emotivas-despedidas-de-spielberg-schwarzenegger-y-morgan-freeman-f202612-d/"
-   },
-   "ts": 1798041626
-  },
-  {
-   "id": "h0d0fd6f950",
-   "c": "Política",
-   "min": 1,
-   "t": "Un tribunal absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
-   "l": "La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González por las adjudicaciones de un campo de golf en terrenos del Canal de Isabel II y de un contrato de gestión de instalaciones deportivas.",
-   "x": "La sentencia, en la pieza separada del caso Lezo, también absuelve al exdirector gerente Ildefonso de Miguel y a otros acusados. Los medios recogen que el tribunal exoneró a González del delito de blanqueo.",
-   "e": [
-    "Absuelto por las adjudicaciones del campo de golf",
-    "Absueltos también otros cuatro acusados",
-    "Pieza separada del caso Lezo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que la Audiencia Nacional absolvió a Ignacio González por la obra del campo de golf del Canal.",
-   "o": [
-    "infolibre",
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261223/absuelto-ignacio-gonzalez-pieza-lezo-adjudicaciones-campo-golf-canal-isabel-ii/1003744505242_0.html",
-    "infolibre": "https://www.infolibre.es/justicia/audiencia-nacional-absuelve-ignacio-gonzalez-adjudicaciones-obras-campo-golf-canal_1_2243201.html"
-   },
-   "ts": 1798022738
-  },
-  {
-   "id": "h3286d7a9dd",
-   "c": "Política",
-   "min": 1,
-   "t": "La Fiscalía Europea pide al Supremo un juez de garantías por la investigación a Vox",
-   "l": "La Fiscalía Europea ha pedido al Tribunal Supremo que designe un juez de garantías en la investigación sobre presuntas irregularidades en la contratación de asistentes de Vox en el Parlamento Europeo, que afecta al diputado Alfonso Carreto.",
-   "x": "Es la primera vez que la Fiscalía Europea se dirige al Supremo para este caso. El juez designado valorará si hace falta pedir un suplicatorio contra el diputado.",
-   "e": [
-    "Afecta al diputado Alfonso Carreto",
-    "Asistentes de Vox en el Parlamento Europeo",
-    "El juez valorará un suplicatorio"
-   ],
-   "izq": "infoLibre y elDiario.es destacan la investigación al diputado de Vox.",
-   "der": "",
-   "co": "Todos recogen que la Fiscalía Europea pide al Supremo un juez que supervise la investigación sobre Carreto.",
-   "o": [
-    "infolibre",
-    "elespanol",
-    "europapress"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261223/fiscalia-europea-dirige-primera-vez-supremo-asuma-caso-fraude-vox-fondos-eurocamara/1003744504494_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-supremo-juez-supervise-investigacion-vox-presunto-fraude-20261223105036.html",
-    "infolibre": "https://www.infolibre.es/justicia/fiscalia-europea-eleva-tribunal-supremo-investigacion-diputado-vox_1_2243188.html"
-   },
-   "ts": 1798020504
-  },
-  {
-   "id": "h5c0af7dfff",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Anticipan a 11 de abril las presidenciales de Francia",
-   "l": "Macron ha adelantado una semana las elecciones presidenciales francesas, que se celebrarán el 11 de abril, con segunda vuelta el 25 de abril. Así se evita coincidir con el 1 de Mayo.",
-   "x": "Numerosas voces pedían adelantar la segunda vuelta para evitar las manifestaciones sindicales del Día del Trabajador, tras meses de protestas. El Gobierno consultó antes a los partidos.",
-   "e": [
-    "Primera vuelta: 11 de abril",
-    "Segunda vuelta: 25 de abril",
-    "Evita coincidir con el 1 de Mayo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que las presidenciales francesas se adelantan una semana.",
-   "o": [
-    "elconfidencial",
-    "elmundo"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-23/macron-adelanta-las-elecciones-presidenciales-al-11-de-abril_4493440/",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/23/6b2bf02921efa0756e8b4588.html"
-   },
-   "ts": 1798041644
-  },
-  {
    "id": "h90d1b34159",
    "c": "Sociedad",
    "min": 1,
-   "t": "Mueren tres tripulantes de un helicóptero de control de aludes en el Port de la Bonaigua",
-   "l": "Tres personas han muerto al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua, en Lleida, hacia las 9:30 horas. Eran el piloto y dos técnicas.",
-   "x": "El aparato había sido contratado por el Consejo General de Aran para recoger información sobre riesgos de aludes en la Vall d'Aran. Las causas se están investigando.",
+   "t": "Muere la mayoría de los tres tripulantes de un helicóptero en el Port de la Bonaigua",
+   "l": "Tres ocupantes de un helicóptero de control de aludes han muerto tras estrellarse en el Port de la Bonaigua (Lleida). Son el piloto y dos técnicas.",
+   "x": "El aparato había sido contratado por el Consejo General de Aran para recoger información sobre riesgos de aludes en la Vall d'Aran. El accidente ocurrió hacia las 9:30 horas por causas que se investigan. Medios como ABC y El Mundo cuentan los hechos sin más detalles de las causas.",
    "e": [
-    "Tres fallecidos",
-    "Piloto y dos técnicas de control de aludes",
-    "Accidente hacia las 9:30 horas"
+    "Tres fallecidos: el piloto y dos técnicas",
+    "Helicóptero de control de aludes",
+    "Ocurrió en el Port de la Bonaigua (Lleida)"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la muerte de los tres ocupantes del helicóptero en el Port de la Bonaigua.",
+   "co": "Tres ocupantes del helicóptero murieron en el Port de la Bonaigua.",
    "o": [
     "elmundo",
     "abc",
@@ -244,85 +211,108 @@
    "ts": 1798039446
   },
   {
-   "id": "h276caa99d9",
+   "id": "haba4674e7b",
    "c": "Internacional",
    "min": 1,
-   "t": "Rusia y el sabotaje de la fábrica de explosivos de Serbia",
-   "l": "La sospecha de que Rusia está detrás de la explosión en la fábrica de munición de Belgrado mantiene en alerta a la UE. The New York Times asegura que drones lanzados por orden de Moscú destrozaron la planta.",
-   "x": "El Español indica que la inteligencia militar rusa habría usado drones, aunque la investigación es preliminar. La UE ya investiga la explosión tras apuntar la inteligencia de EEUU a un sabotaje ruso.",
+   "t": "Rusia ataca Zaporiyia y Kiev horas antes de la tregua navideña",
+   "l": "Al menos doce personas han muerto en ataques rusos contra Zaporiyia y Kiev antes del inicio de la tregua de Navidad. La tregua fue negociada entre Rusia y Ucrania.",
+   "x": "Los ataques nocturnos se produjeron horas antes de que entrara en vigor la tregua navideña acordada con mediación de Estados Unidos. Según The Objective y ABC, el número de víctimas sube a catorce. Zelenski denunció la nueva oleada de ataques.",
    "e": [
-    "Sospecha de sabotaje ruso con drones",
-    "Fuente: The New York Times",
-    "La UE investiga la explosión"
+    "Al menos 12 muertos según El Mundo, 14 según ABC",
+    "Ataques contra Zaporiyia y Kiev",
+    "Tregua navideña entre Rusia y Ucrania"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos apuntan a un posible sabotaje ruso en la explosión de la fábrica de Serbia.",
-   "o": [
-    "elpais",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261223/servicio-inteligencia-militar-rusia-utilizo-drones-destruir-fabrica-explosivos-serbia/1003744504902_0.html",
-    "elpais": "https://elpais.com/internacional/2026-12-23/la-sospecha-de-que-rusia-esta-detras-de-la-explosion-en-belgrado-mantiene-en-alerta-a-la-ue.html"
-   },
-   "ts": 1798029399
-  },
-  {
-   "id": "hbadd180424",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Ataques rusos horas antes de la tregua navideña en Ucrania",
-   "l": "Al menos doce personas han muerto en ataques rusos contra Zaporiyia y Kiev horas antes del comienzo de la tregua de Navidad negociada entre Rusia y Ucrania.",
-   "x": "ABC cifra en catorce los muertos y recoge que Putin no ha aflojado su intensidad bélica con mediación de Estados Unidos.",
-   "e": [
-    "Al menos 12 muertos según El Mundo",
-    "14 muertos según ABC",
-    "Ataques en Zaporiyia y Kiev"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan ataques rusos con muertos horas antes de la tregua de Navidad.",
+   "co": "Rusia atacó Zaporiyia y Kiev horas antes de la tregua navideña, con decenas de víctimas.",
    "o": [
     "elmundo",
+    "theobjective",
     "abc"
    ],
    "links": {
     "abc": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html"
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-23/rusia-ofensiva-ucrania-alto-fuego/"
    },
-   "ts": 1798038517
+   "ts": 1798042699
   },
   {
-   "id": "h1fee41dd96",
-   "c": "Cultura",
+   "id": "h5af874b9f3",
+   "c": "Economía",
    "min": 1,
-   "t": "Eurovisión: RTVE no irá al festival por segundo año consecutivo",
-   "l": "RTVE no acudirá a Eurovisión por segundo año consecutivo por la participación de Israel. La decisión la ha tomado el Consejo de Administración con cinco votos a favor.",
-   "x": "Eurovisión ha respondido que espera contar con RTVE en el futuro. El Español recuerda que la llegada del PP y el cambio de Gobierno en Israel presionan para que vuelva.",
+   "t": "El PIB crece un 0,7% en el tercer trimestre y el INE revisa al alza una décima",
+   "l": "El INE confirma que el PIB español creció un 0,7% en el tercer trimestre y revisa una décima al alza el dato inicial. El crecimiento anual se sitúa en el 2,7%.",
+   "x": "La revisión se debe a la menor caída del consumo y la inversión, y a la mayor aportación de los hogares, según El Confidencial y El Español. El crecimiento de los hogares y las exportaciones fueron los motores del avance. El Español advierte de menor creación de empleo y de que el consumo de las familias cae desde hace cuatro semanas.",
    "e": [
-    "Segundo año consecutivo sin RTVE",
-    "Cinco votos a favor en el Consejo",
-    "Motivo: participación de Israel"
+    "PIB +0,7% en el tercer trimestre",
+    "Revisión de una décima al alza",
+    "Crecimiento anual del 2,7%"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que RTVE no irá a Eurovisión por la participación de Israel.",
+   "co": "El INE eleva una décima el PIB del tercer trimestre, hasta el 0,7%.",
    "o": [
-    "20minutos",
+    "elconfidencial",
     "elespanol",
-    "abc",
-    "libertaddigital",
-    "as"
+    "abc"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/invertia/medios/20261223/rtve-decide-no-ir-eurovision-segundo-ano-consecutivo-pese-llegada-pp-cambio-gobierno-israel/1003744505178_0.html",
-    "20minutos": "https://www.20minutos.es/television/eurovision-responde-rtve-por-no-ir-festival-esperamos-poder-contar-con-su-presencia-futuro_7077261_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-23/espana-no-participara-en-eurovision-por-segundo-ano-consecutivo-7509293/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "abc": "https://www.abc.es/play/television/eurovision/rtve-vuelve-plantar-eurovision-participacion-israel-ira-20261223111806-nt.html",
-    "as": "https://as.com/tikitakas/musica/eurovision-responde-a-espana-tras-su-salida-del-certamen-f202612-n/"
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-23/pib-espana-tercer-trimestre-2026-revision-ine_4492773/",
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
+    "abc": "https://www.abc.es/economia/pib-crece-tercer-trimestre-apoyado-consumo-exportaciones-20261223090234-nt.html"
    },
-   "ts": 1798040892
+   "ts": 1798032213
+  },
+  {
+   "id": "h341d63e68a",
+   "c": "Economía",
+   "min": 1,
+   "t": "Hacienda recauda más hasta noviembre que en todo 2025",
+   "l": "La Agencia Tributaria ha ingresado más de 330.000 millones hasta noviembre, por encima de todo 2025. Calcula que ha dejado de recaudar 4.000 millones por las rebajas fiscales en energía.",
+   "x": "Según El País, la recaudación crece pese a la rebaja fiscal a carburantes, gas y luz. La Agencia Tributaria estima 4.000 millones menos por esas ayudas. El Gobierno ha aprobado además un aumento del déficit público del Estado del 35,6% en el último año, según La Razón.",
+   "e": [
+    "Más de 330.000 millones recaudados hasta noviembre",
+    "4.000 millones dejados de recaudar por rebajas",
+    "Déficit público del Estado sube un 35,6%"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "elpais",
+    "larazon"
+   ],
+   "links": {
+    "larazon": "https://www.larazon.es/economia/el-gobierno-en-funciones-dispara-el-deficit-publico-del-estado-un-35-6-en-el-ultimo-ano_202612236b2be338ca3ee244ee0a860e.html",
+    "elpais": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html"
+   },
+   "ts": 1798040962
+  },
+  {
+   "id": "h5c0af7dfff",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Macron adelanta las presidenciales francesas al 11 de abril",
+   "l": "Macron ha adelantado la primera vuelta de las presidenciales al 11 de abril y la segunda al 25 de ese mes. Así se evitan las convocatorias del 1 de Mayo.",
+   "x": "El cambio supone una semana de adelanto y evita coincidir con el Día del Trabajador, en un contexto de protestas. El Gobierno consultó a los partidos. Según El Mundo, el objetivo era evitar que el 1 de mayo fuera jornada de reflexión.",
+   "e": [
+    "Primera vuelta el 11 de abril",
+    "Segunda vuelta el 25 de abril",
+    "Evita coincidir con el 1 de Mayo"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Francia adelanta una semana las presidenciales para evitar el 1 de mayo.",
+   "o": [
+    "elconfidencial",
+    "elmundo"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-23/macron-adelanta-las-elecciones-presidenciales-al-11-de-abril_4493440/",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/23/6b2bf02921efa0756e8b4588.html"
+   },
+   "ts": 1798041644
   }
  ]
 }
