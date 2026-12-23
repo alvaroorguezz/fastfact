@@ -1,72 +1,122 @@
 {
- "actualizado": "2026-12-23T07:07:00+00:00",
+ "actualizado": "2026-12-23T07:21:52+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h099d6b2220",
    "c": "Política",
    "min": 2,
-   "t": "Cayetana Álvarez de Toledo presidirá el Congreso tras el acuerdo entre PP y Vox",
-   "l": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso gracias al acuerdo entre PP y Vox para las Mesas de las cámaras. La izquierda critica la elección y anuncia cambios en el Reglamento.",
-   "x": "La XVI legislatura comienza con la constitución de las Cortes. El PP y Vox han pactado la composición de las Mesas del Congreso y del Senado, primer acuerdo de la legislatura entre ambos partidos. El PSOE tacha de ultraderecha la presidencia de Álvarez de Toledo y el Frente Amplio la califica de aristócrata clasista. La nueva presidenta deberá modificar el Reglamento para deshacer los cambios de la legislatura anterior, y propone eliminar el uso de los pinganillos.",
+   "t": "PP y Vox pactan las Mesas del Congreso y el Senado; Cayetana Álvarez de Toledo presidirá el Congreso",
+   "l": "El Congreso y el Senado se constituyen con un acuerdo entre PP y Vox que da a Cayetana Álvarez de Toledo la presidencia de la Cámara baja. La izquierda critica el pacto y la nueva presidenta deberá modificar el Reglamento para revertir cambios de la legislatura anterior.",
+   "x": "La XVI legislatura arranca con la constitución de las dos cámaras, en la que PP y Vox tienen mayoría frente a la alianza de las izquierdas, según Europa Press. El País describe este acuerdo como el primer pacto de legislatura entre ambos partidos, que también sitúa a Cuca Gamarra en la órbita de un futuro Gobierno según El Español. El PSOE tacha de ultraderecha la presidencia de Álvarez de Toledo, mientras el PP celebra la designación y espera que su primera medida sea eliminar los pinganillos, según El Mundo. Los medios recuerdan que el acuerdo se sella a la espera del pacto programático.",
    "e": [
-    "Cayetana Álvarez de Toledo preside el Congreso en la XVI legislatura",
-    "El acuerdo PP-Vox incluye también la Mesa del Senado",
-    "Propone eliminar los pinganillos y las lenguas cooficiales en el hemiciclo"
+    "Cayetana Álvarez de Toledo, presidenta del Congreso",
+    "Mesa de Edad dirigida por un diputado de Vox, Alberto Asarta, de 75 años",
+    "Pedro Rollán, elegido para la Mesa del Senado",
+    "El acuerdo programático entre PP y Vox se prevé para enero"
    ],
-   "izq": "elDiario.es y infoLibre la presentan como una elección de confrontación, destacando su perfil de destroyer y su trayectoria.",
-   "der": "El Mundo y El Español subrayan su trayectoria periodística y su reconciliación con Feijóo, y destacan la elevación de la categoría del Congreso.",
-   "co": "Todos informan de que Álvarez de Toledo preside el Congreso gracias a los votos de PP y Vox.",
+   "izq": "elDiario.es y El País subrayan la confrontación y las críticas a la nueva presidenta por su trayectoria.",
+   "der": "El Mundo y El Español destacan la elección como reconciliación con Feijóo y el plan para eliminar los pinganillos.",
+   "co": "Todos informan de que PP y Vox han pactado la composición de las Mesas y de que Álvarez de Toledo presidirá el Congreso.",
    "o": [
-    "infolibre",
-    "eldiario",
     "elpais",
     "lavanguardia",
     "elespanol",
     "elmundo",
     "larazon",
-    "libertaddigital",
+    "as",
     "europapress"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
-    "infolibre": "https://www.infolibre.es/politica/feijoo-aparta-gobierno-verso-suelto-le-entrega-arbitrar-congreso_1_2243166.html",
-    "eldiario": "https://www.eldiario.es/opinion/zona-critica/cayetana-alvarez-dano-haga_129_13754378.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/22/6b2ac936e85ececc678b458f.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261223/eleccion-alvarez-toledo-situa-cuca-gamarra-ministerio-facilita-puja-abascal-exteriores/1003744504816_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-23/los-consejos-de-trillo-rudi-pastor-y-aguirre-a-alvarez-de-toledo-para-presidir-el-congreso-7508793/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "as": "https://as.com/actualidad/politica/actualidad-politica-en-directo-acuerdo-pp-vox-para-el-congreso-y-el-senado-traspaso-de-poderes-f202612-d/",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261223/alvarez-toledo-presidira-congreso-izquierda-pie-guerra-pinganillos-formulas-acatamiento/1003744504171_0.html",
     "elpais": "https://elpais.com/espana/2026-12-23/el-congreso-mide-el-alcance-del-primer-pacto-de-legislatura-entre-pp-y-vox.html",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261223/11715255/pp-vox-toman-control-legislativo-constitucion-congreso-senado.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
     "larazon": "https://www.larazon.es/espana/constitucion-congreso-senado-directo-nombramiento-alvarez-toledo-pedro-rollan-primeras-medidas-ultima-hora_202612236b2b71ca187d0d4959bdf87e.html"
    },
    "ts": 1798009303
   },
   {
+   "id": "h37341f4281",
+   "c": "Política",
+   "min": 1,
+   "t": "Feijóo y Vox avanzan en la negociación, pero el pacto programático se retrasa a enero",
+   "l": "Feijóo afirma que las negociaciones con Vox avanzan tras el acuerdo sobre las Mesas de las cámaras. Abascal confirma que apoyará la investidura, pero el pacto programático no llegará antes de la primera quincena de enero.",
+   "x": "Europa Press recoge las palabras de Feijóo, que habla de un primer hito cumplido tras el acuerdo sobre las Mesas. El País señala que Vox retrasa el calendario pactado y que el PP quería acelerar los plazos por el Consejo Europeo del 21 y 22 de enero. 20minutos indica que la negociación avanza más despacio de lo previsto, aunque ambos partidos aseguran tener voluntad de entendimiento. El Mundo añade que los dirigentes de Vox ven más incentivos para no entrar en el Gobierno.",
+   "e": [
+    "Feijóo y Abascal prevén cerrar el acuerdo programático en enero",
+    "Abascal confirma su apoyo a la investidura de Feijóo",
+    "El Consejo Europeo se celebra el 21 y 22 de enero"
+   ],
+   "izq": "El País se centra en que Vox revienta el calendario y aleja el acuerdo.",
+   "der": "El Mundo destaca los incentivos de Vox para no entrar en el Gobierno.",
+   "co": "Todos coinciden en que el acuerdo programático entre PP y Vox no se cerrará antes de enero y que Vox apoyará la investidura.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/22/6b2ac963e85ece63208b456f.html",
+    "20minutos": "https://www.20minutos.es/nacional/los-puntos-friccion-retrasan-acuerdo-programatico-entre-pp-vox-con-vista-puesta-ya-enero_7076859_0.html",
+    "elpais": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html"
+   },
+   "ts": 1798000201
+  },
+  {
+   "id": "h3770da126b",
+   "c": "Política",
+   "min": 2,
+   "t": "El Gobierno indulta parcialmente a García Ortiz, condenado por revelación de datos reservados",
+   "l": "El Gobierno en funciones concede un indulto parcial al exfiscal general Álvaro García Ortiz, que rebaja de 18 meses a la mitad su condena por revelación de datos reservados. La medida se motiva por razones de justicia y equidad.",
+   "x": "infoLibre explica que el indulto fue motivado por razones de justicia y equidad, citando un caso archivado contra Fernández Díaz por revelar secretos. elDiario.es sostiene que la reacción al indulto confirma que la sentencia del Supremo fue un acto político. El caso se refiere a la expareja de Isabel Díaz Ayuso. ABC recoge comentarios de tertulianos sobre la decisión en un programa de televisión.",
+   "e": [
+    "Indulto parcial a Álvaro García Ortiz, fiscal general entre 2022 y 2025",
+    "Condena original de 18 meses por revelación de datos reservados",
+    "Caso de la expareja de Isabel Díaz Ayuso"
+   ],
+   "izq": "infoLibre y elDiario.es defienden la medida como justa y critican la sentencia del Supremo.",
+   "der": "",
+   "co": "Todos informan de que el Gobierno ha concedido un indulto parcial a García Ortiz por la condena de revelación de datos reservados.",
+   "o": [
+    "infolibre",
+    "eldiario",
+    "abc"
+   ],
+   "links": {
+    "infolibre": "https://www.infolibre.es/justicia/motivacion-indulto-ex-fiscal-general-valoro-caso-archivado-fernandez-diaz-revelar-secretos_1_2243164.html",
+    "eldiario": "https://www.eldiario.es/opinion/zona-critica/sentencia-condena_129_13754373.html",
+    "abc": "https://www.abc.es/play/television/noticias/juan-val-sobre-indulto-gobierno-fiscal-general-20261222231542-nt.html"
+   },
+   "ts": 1798009471
+  },
+  {
    "id": "h0675869c9c",
    "c": "Internacional",
    "min": 2,
-   "t": "Trump dice que no tiene planes inmediatos contra Irán tras reunirse con Eisenkot",
-   "l": "Donald Trump recibió en Mar-a-Lago al primer ministro israelí, Gadi Eisenkot, y reconoció que no tiene planes inmediatos sobre Irán. Sobre Gaza, dijo que apoyaría una intervención israelí si Hamás no se desarma.",
-   "x": "Eisenkot viajó al sur de Florida en su primer viaje internacional tras ganar las elecciones a Benjamín Netanyahu, que critica al nuevo Gobierno. En la reunión se trataron Irán, Gaza y un posible pacto con Siria. Trump aseguró que comparten una posición firme frente a Teherán y dio un plazo de tres meses planteado por Tel Aviv para el desarme de Hamás.",
+   "t": "Trump admite que no tiene planes inmediatos sobre Irán tras reunirse con Eisenkot",
+   "l": "Donald Trump recibe en Florida al primer ministro israelí, Gadi Eisenkot, y reconoce que no tiene ningún plan inmediato sobre Irán. Trump asegura que apoyaría una intervención israelí en Gaza si Hamás no entrega las armas.",
+   "x": "elDiario.es señala que la reunión se produce en Mar-a-Lago, en el primer viaje internacional de Eisenkot tras las elecciones, en las que Trump gana a Netanyahu. El Confidencial añade que Trump acusa a Netanyahu de intentar sabotear al nuevo Gobierno. El Español recoge que Trump avala el plazo de tres meses planteado por Tel Aviv. Los textos coinciden en que Trump y Eisenkot comparten una posición firme frente a Teherán.",
    "e": [
-    "Reunión en Mar-a-Lago, Florida",
-    "Trump: no hay planes inmediatos sobre Irán",
-    "Apoyaría una intervención israelí en Gaza si Hamás no entrega las armas",
-    "Plazo de tres meses planteado por Tel Aviv"
+    "Reunión en Mar-a-Lago (Florida)",
+    "Trump no tiene planes inmediatos sobre Irán",
+    "Plazo de tres meses planteado por Israel para Hamás"
    ],
-   "izq": "elDiario.es destaca que Trump reconoce no saber qué pasos seguir con Irán.",
-   "der": "El Confidencial acusa a Netanyahu de intentar sabotear al nuevo Gobierno y El Español subraya el apoyo a una intervención israelí; Libertad Digital destaca que desmiente un plan inminente.",
-   "co": "Todos recogen que Trump recibió a Eisenkot y que no hay planes inmediatos contra Irán.",
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Trump recibió a Eisenkot, que no hay un plan inmediato sobre Irán y que Trump apoyaría una intervención israelí en Gaza si Hamás no se desarma.",
    "o": [
     "eldiario",
     "elconfidencial",
     "elespanol",
-    "abc",
     "libertaddigital"
    ],
    "links": {
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-22/trump-eisenkot-gobierno-israel-iran-1tna-1tps_4492669/",
-    "abc": "https://www.abc.es/internacional/eisenkot-reune-trump-20261222205650-nt.html",
     "eldiario": "https://www.eldiario.es/internacional/trump-reconoce-primer-ministro-israeli-eisenkot-no-pasos-seguir-iran-no-plan-inmediato-absoluto_1_13754963.html",
     "elespanol": "https://www.elespanol.com/mundo/20261223/trump-no-planes-iran-gaza-apoyaria-intervencion-israeli-hamas-entrega-armas/1003744504832_0.html",
     "libertaddigital": "https://www.libertaddigital.com/internacional/oriente-medio/2026-12-23/trump-dice-ante-eisenkot-que-espera-el-desarme-de-hamas-pero-apoyara-una-intervencion-de-israel-si-no-lo-hace-7508929/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
@@ -74,51 +124,74 @@
    "ts": 1798008780
   },
   {
-   "id": "h2acacdce8a",
-   "c": "Sociedad",
+   "id": "hbdaf8c15ed",
+   "c": "Internacional",
    "min": 1,
-   "t": "El Gordo de la Lotería de Navidad cae en Aranda de Duero con el número 11.076",
-   "l": "El Gordo de la Lotería de Navidad, dotado con cuatro millones de euros a la serie, ha sido para el número 11.076, vendido en Aranda de Duero. También ha repartido premios en Cádiz, Málaga y Plasencia.",
-   "x": "El sorteo extraordinario de 2026 ha repartido 2.870 millones de euros, 97 más que el año pasado. Aranda de Duero es la localidad con más series premiadas, hasta 202. El presidente del Atlético Aranda, que recibió el décimo cuatro días antes del sorteo, y dos amigas que no compartían décimos han sido de los premiados más mencionados.",
+   "t": "Estados Unidos realiza maniobras militares cerca de Guantánamo y especula con Cuba",
+   "l": "El Ejército de Estados Unidos anuncia maniobras de entrenamiento cerca de su base de Guantánamo, en Cuba. La Administración Trump especula de nuevo con una posible invasión militar de la isla.",
+   "x": "Europa Press informa de que el anuncio se hace este martes y se produce mientras la Administración Trump vuelve a especular con una invasión. La Vanguardia añade que Washington envía más tropas a la base y realiza maniobras intimidatorias en aguas cercanas a la isla. El Mundo recoge el debate sobre Cuba como tema central del trumpismo tras la derrota en las elecciones de mitad de mandato.",
    "e": [
-    "Gordo: número 11.076, 400.000 euros por décimo",
-    "Aranda de Duero (Burgos) con 202 series premiadas",
-    "Reparto total de 2.870 millones de euros"
+    "Maniobras militares cerca de la base de Guantánamo",
+    "Envío de más tropas a la base",
+    "Anuncio realizado el martes 22 de diciembre"
    ],
    "izq": "",
-   "der": "El Español y ABC se centran en las historias de los premiados y en el mapa de localidades agraciadas.",
-   "co": "Todos informan de que el Gordo ha caído en Aranda de Duero con el número 11.076.",
+   "der": "",
+   "co": "Todos informan de que EEUU realiza maniobras cerca de Guantánamo y de que se habla de una posible intervención en Cuba.",
    "o": [
+    "eldiario",
     "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "abc",
-    "as"
+    "europapress"
    ],
    "links": {
-    "as": "https://as.com/actualidad/sorteos/mundial-ceuta-o-eclipse-solar-los-numeros-mas-buscados-del-ano-que-han-conseguido-el-reintegro-en-la-loteria-de-navidad-f202612-n/",
-    "elmundo": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/23/6b2b0df8e9cf4abc6b8b45cd.html",
-    "elespanol": "https://www.elespanol.com/castilla-y-leon/region/burgos/20261223/doble-premio-begona-sara-loteria-navidad-gordo-quinto-enterado-vernos-dl/1003744504523_0.html",
-    "abc": "https://www.abc.es/loteria-de-navidad/mapa-premios-loteria-navidad-2026-tocado-grandes-20261222093758-nt.html",
-    "lavanguardia": "https://www.lavanguardia.com/loterias/loteria-nacional/20261223/11715389/loteria-de-navidad-sorteo-extraordinario-2026-decimos-premios-pedrea-hoy-en-directo.html"
+    "europapress": "https://www.europapress.es/internacional/noticia-eeuu-anuncia-entrenamientos-militares-cerca-base-guantanamo-cuba-20261222182404.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261223/11715138/estados-unidos-agita-fantasma-intervencion-militar-cuba.html",
+    "eldiario": "https://www.eldiario.es/internacional/cronicas-desde-trumplandia/trumpismo-da-zarpazos-agonia-mirada-puesta-cuba-democratas-no-articulan-oposicion-efectiva_132_13754416.html"
    },
-   "ts": 1798007943
+   "ts": 1798009240
   },
   {
-   "id": "h3de0438801",
+   "id": "h229f1058d4",
+   "c": "Economía",
+   "min": 1,
+   "t": "El déficit comercial de España sube más de un 34% pese al récord de exportaciones",
+   "l": "El déficit comercial español aumenta alrededor de un 35% hasta unos 62.000 millones de euros. Las importaciones crecen al doble de ritmo que las exportaciones, pese al récord de ventas al exterior.",
+   "x": "Libertad Digital explica que las importaciones crecen al doble de ritmo que las ventas al exterior y elevan el agujero comercial hasta 61.665 millones. El Español atribuye parte del aumento a la compra de gas y combustibles, y añade que el déficit con China sigue creciendo. Ambos medios coinciden en que el incremento supera el 34%. El déficit se mide en el conjunto de la balanza comercial del país.",
+   "e": [
+    "Déficit comercial de unos 62.000 millones de euros",
+    "Aumento de alrededor del 35%",
+    "Importaciones crecen al doble de ritmo que las exportaciones",
+    "Récord de exportaciones"
+   ],
+   "izq": "",
+   "der": "El Español subraya el fracaso de la política comercial de Sánchez con China.",
+   "co": "Ambos medios informan de que el déficit comercial sube más de un 34% hasta cerca de 62.000 millones, por el crecimiento de las importaciones.",
+   "o": [
+    "elespanol",
+    "libertaddigital"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/fracasa-politica-comercial-sanchez-china-deficit-vez-importaciones/1003744503883_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-23/el-deficit-comercial-de-espana-se-dispara-un-34-6-por-ciento-pese-al-record-de-exportaciones-7508852/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1798000227
+  },
+  {
+   "id": "h294b448944",
    "c": "Cultura",
    "min": 1,
-   "t": "Clint Eastwood muere a los 96 años en su rancho de California",
-   "l": "El actor y director Clint Eastwood ha fallecido a los 96 años en su rancho de Carmel, California, por causas naturales. Su portavoz confirmó la noticia.",
-   "x": "Ganador de cuatro premios Oscar, Eastwood dirigió más de 40 películas y protagonizó clásicos como Harry el Sucio y la trilogía del Hombre sin Nombre. Medios como El Mundo y ABC destacan su legado en Hollywood, mientras varias cabeceras recuerdan su paso del western al cine de acción y dramas como Million Dollar Baby.",
+   "t": "Muere Clint Eastwood a los 96 años en su rancho de California",
+   "l": "Muere Clint Eastwood a los 96 años, por causas naturales, en su rancho de Carmel, California. Actor, director y productor, ganó cuatro premios Oscar y protagonizó personajes como Harry el Sucio.",
+   "x": "La portavoz de su familia, Susie Arons, comunicó el fallecimiento al New York Times y a CNN, según Europa Press. Varios medios recuerdan su filmografía de más de seis décadas, desde el Hombre sin Nombre hasta títulos como Sin perdón o Million Dollar Baby. El Mundo y ABC destacan la evolución cultural y política que refleja su obra. El mundo del cine le ha rendido homenaje en las horas posteriores.",
    "e": [
-    "Murió a los 96 años en Carmel, California",
+    "Murió a los 96 años en su rancho de Carmel, California",
     "Ganó cuatro premios Oscar",
-    "Protagonizó Harry el Sucio y dirigió más de 40 películas"
+    "Más de 40 películas dirigidas",
+    "Harry el Sucio y el Hombre sin Nombre"
    ],
-   "izq": "elDiario.es lo presenta como una figura destacada y singular del entretenimiento, con cita de su portavoz.",
-   "der": "El Mundo y ABC insisten en su legado como símbolo de Hollywood y del cine de acción.",
-   "co": "Todos informan de la muerte de Clint Eastwood a los 96 años en California.",
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de la muerte de Clint Eastwood a los 96 años por causas naturales y recuerdan sus cuatro Oscar y sus papeles más conocidos.",
    "o": [
     "eldiario",
     "lavanguardia",
@@ -126,6 +199,7 @@
     "elmundo",
     "theobjective",
     "abc",
+    "larazon",
     "libertaddigital",
     "europapress",
     "marca",
@@ -141,158 +215,26 @@
     "as": "https://as.com/meristation/cine/muere-clint-eastwood-a-los-96-anos-el-ultimo-gran-vaquero-de-hollywood-y-leyenda-de-la-historia-del-cine-f202612-n/",
     "theobjective": "https://theobjective.com/sociedad/2026-12-23/muere-actor-director-clint-eastwood-96-anos/",
     "abc": "https://www.abc.es/cultura/cine/muere-leyenda-cine-clint-eastwood-anos-20261223025748-nt.html",
-    "lavanguardia": "https://www.lavanguardia.com/cultura/20261223/11715392/muere-clint-eastwood-96-anos-actor-director-cine-hollywood-muerte-peliculas-reacciones-ultima-hora-en-directo.html"
+    "lavanguardia": "https://www.lavanguardia.com/cultura/20261223/11715392/muere-clint-eastwood-96-anos-actor-director-cine-hollywood-muerte-peliculas-reacciones-ultima-hora-en-directo.html",
+    "larazon": "https://www.larazon.es/tecnologia-consumo/series/fallece-clint-eastwood-ultimo-tipo-duro-america_202612236b2b74bd182d56027db73442.html"
    },
-   "ts": 1798008298
-  },
-  {
-   "id": "h229f1058d4",
-   "c": "Economía",
-   "min": 1,
-   "t": "El déficit comercial de España se dispara un 35% pese al récord de exportaciones",
-   "l": "El déficit comercial de España sube alrededor de un 35% hasta unos 62.000 millones de euros. Las importaciones crecen al doble de ritmo que las exportaciones.",
-   "x": "Libertad Digital cifra el aumento en un 34,6% y 61.665 millones de euros, pese a un récord de exportaciones. El Español añade que el déficit con China alcanza 40.000 millones y que la compra de gas y combustibles explica buena parte del aumento. Ambos medios vinculan el resultado a la política comercial del Gobierno.",
-   "e": [
-    "Déficit comercial de unos 62.000 millones de euros",
-    "Aumento de alrededor del 35%",
-    "Déficit con China de 40.000 millones"
-   ],
-   "izq": "",
-   "der": "El Español y Libertad Digital atribuyen el resultado a la política comercial del Gobierno y a la dependencia de importaciones.",
-   "co": "Ambos medios coinciden en que el déficit comercial crece con fuerza mientras suben las importaciones.",
-   "o": [
-    "elespanol",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/fracasa-politica-comercial-sanchez-china-deficit-vez-importaciones/1003744503883_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-23/el-deficit-comercial-de-espana-se-dispara-un-34-6-por-ciento-pese-al-record-de-exportaciones-7508852/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1798000227
-  },
-  {
-   "id": "h2631234406",
-   "c": "Política",
-   "min": 2,
-   "t": "PP y Vox negocian el acuerdo programático de legislatura y lo retrasan a enero",
-   "l": "PP y Vox avanzan en la negociación para formar Gobierno, pero el acuerdo programático se retrasa a la primera quincena de enero. Feijóo y Abascal hablan de un primer hito cumplido.",
-   "x": "Tras el acuerdo sobre las Mesas del Congreso y del Senado, Feijóo asegura que las negociaciones avanzan. Vox confirma que apoyará la investidura de Feijóo, pero el calendario se alarga. El PP quiere acelerar por el Consejo Europeo de los días 21 y 22 de enero. Según El Español, el pacto podría llevar a un Gobierno con Vox en algún ministerio clave.",
-   "e": [
-    "Acuerdo sobre las Mesas del Congreso y del Senado",
-    "Acuerdo programático previsto para la primera quincena de enero",
-    "Vox apoyará la investidura de Feijóo"
-   ],
-   "izq": "El País subraya que Vox retrasa el pacto y que el primer acuerdo entre PP y Vox marca la legislatura.",
-   "der": "El Mundo y El Español destacan los incentivos de Vox para no entrar en el Gobierno y la posibilidad de ministerios para Vox.",
-   "co": "Todos coinciden en que el acuerdo programático entre PP y Vox no se cerrará antes de enero.",
-   "o": [
-    "elpais",
-    "20minutos",
-    "elconfidencial",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/22/6b2ac963e85ece63208b456f.html",
-    "20minutos": "https://www.20minutos.es/nacional/los-puntos-friccion-retrasan-acuerdo-programatico-entre-pp-vox-con-vista-puesta-ya-enero_7076859_0.html",
-    "elpais": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html",
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-23/1qrt-trabajar-cobrar-pension-a-la-vez-jubilacion-activa-quien-puede-cobra_4489205/"
-   },
-   "ts": 1798001100
-  },
-  {
-   "id": "h2e5b6bc4b2",
-   "c": "Mundo online",
-   "min": 2,
-   "t": "Expertos alertan de la ola de ciberataques y los riesgos de la IA para la seguridad",
-   "l": "Una oleada de ciberataques preocupa a expertos y autoridades. El Banco Central Europeo recomienda tener algo de efectivo en casa, mientras se investigan incidentes como el hackeo a Redsys.",
-   "x": "El País señala que una mezcla de sistemas antiguos y la sofisticación de la IA ha creado un reto global de ciberseguridad. Libertad Digital recoge el hackeo a Redsys y el consejo de un experto de revisar movimientos bancarios sin cambiar la tarjeta de inmediato. AS recoge la advertencia de una responsable del BCE sobre la sofisticación de los ataques a la banca.",
-   "e": [
-    "Hackeo a Redsys",
-    "Advertencia del BCE sobre la sofisticación de los ciberataques",
-    "Riesgo de sistemas antiguos combinados con IA"
-   ],
-   "izq": "El País advierte de unos años de salvaje oeste en ciberseguridad.",
-   "der": "Libertad Digital destaca las claves prácticas para los usuarios tras el hackeo y los ataques híbridos de Rusia.",
-   "co": "Todos coinciden en que los ciberataques son cada vez más sofisticados y preocupantes.",
-   "o": [
-    "elpais",
-    "libertaddigital",
-    "as"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-vienen-unos-anos-de-salvaje-oeste.html",
-    "libertaddigital": "https://www.libertaddigital.com/defensa/2026-12-23/cuando-el-ciberataque-sustituye-al-misil-de-los-apagones-a-los-bancos-caidos-el-caos-medico-y-el-panico-ciudadano-7508838/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "as": "https://as.com/actualidad/economia/advertencia-de-una-responsable-del-bce-sobre-los-ciberataques-la-gente-deberia-tener-una-pequena-cantidad-de-dinero-en-efectivo-en-casa-f202612-n/"
-   },
-   "ts": 1798008744
-  },
-  {
-   "id": "hbdaf8c15ed",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Estados Unidos realiza maniobras militares cerca de la base de Guantánamo",
-   "l": "El Ejército de Estados Unidos ha anunciado maniobras de entrenamiento cerca de su base de Guantánamo, en Cuba. La medida se produce mientras la Administración Trump especula con una posible intervención militar en la isla.",
-   "x": "Washington ha enviado más tropas a la base de Guantánamo y realiza maniobras en aguas cercanas a la isla. Europa Press y La Vanguardia coinciden en que la Administración Trump especula de nuevo con una invasión, aunque no hay confirmación oficial de ningún plan de ataque.",
-   "e": [
-    "Maniobras de entrenamiento cerca de Guantánamo",
-    "Anuncio realizado este martes por el Ejército estadounidense",
-    "Más tropas enviadas a la base"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios informan de las maniobras militares estadounidenses cerca de Guantánamo y de la especulación sobre una intervención en Cuba.",
-   "o": [
-    "lavanguardia",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/internacional/noticia-eeuu-anuncia-entrenamientos-militares-cerca-base-guantanamo-cuba-20261222182404.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261223/11715138/estados-unidos-agita-fantasma-intervencion-militar-cuba.html"
-   },
-   "ts": 1798002000
-  },
-  {
-   "id": "h4fffaf97c7",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Una alianza de centroizquierda en Italia obliga a Meloni a mover ficha",
-   "l": "El Partido Demócrata, el M5S y la Alianza Verdes e Izquierdas han firmado un acuerdo programático para enfrentarse a Meloni en las próximas elecciones. La primera ministra baraja adelantar la convocatoria.",
-   "x": "Tras años de divisiones, los partidos de centroizquierda italianos se unen en una coalición para vencer a Meloni en las elecciones previstas para el próximo año. El Español indica que Meloni podría dimitir en primavera y convocar elecciones. El Mundo subraya que es la última oportunidad de la izquierda italiana frente a la primera ministra.",
-   "e": [
-    "Acuerdo entre Partido Demócrata, M5S y AVS",
-    "Meloni baraja dimitir en primavera",
-    "Elecciones previstas el próximo año"
-   ],
-   "izq": "",
-   "der": "El Español y El Mundo presentan la alianza como un desafío para Meloni y como la última oportunidad de la izquierda.",
-   "co": "Ambos medios coinciden en que la coalición de centroizquierda pretende vencer a Meloni.",
-   "o": [
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/22/6b2ac1d9e85ece897a8b4570.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261223/alianza-centroizquierda-obliga-meloni-mover-ficha-baraja-dimitir-primavera-convocar-elecciones-italia/1003744504456_0.html"
-   },
-   "ts": 1797994791
+   "ts": 1798010051
   },
   {
    "id": "h530191413b",
    "c": "Sociedad",
    "min": 1,
-   "t": "La Aemet y el seísmo de Granada: terremoto de magnitud 4,7 con epicentro en Cacín",
-   "l": "Un terremoto de magnitud 4,7 con epicentro en Cacín (Granada) se ha sentido en 244 localidades de Andalucía. El seísmo se registró la tarde del martes 22 de diciembre.",
-   "x": "El seísmo, con epicentro en Cacín, se ha dejado sentir en seis provincias andaluzas, con 131 localidades en Granada y 64 en Málaga. El Confidencial recoge una magnitud de 4,5 con epicentro en Arenas del Rey y una profundidad de cinco kilómetros, que se sintió en la capital y en municipios cercanos.",
+   "t": "Un terremoto de magnitud 4,7 con epicentro en Cacín se siente en 244 localidades de Andalucía",
+   "l": "Un terremoto de magnitud 4,7 con epicentro en Cacín (Granada) se deja sentir la tarde del martes en 244 localidades de Andalucía. Solo Cádiz y Huelva quedan sin percibirlo.",
+   "x": "Europa Press detalla que el seísmo se registró el 22 de diciembre y que se sintió en 131 localidades de Granada, 64 de Málaga, 27 de Jaén, once de Almería y diez de Córdoba. El Confidencial había informado de un temblor de magnitud 4,5 con epicentro en Arenas del Rey, a cinco kilómetros de profundidad, que se sintió en la capital granadina y en municipios cercanos. No se informa de daños.",
    "e": [
-    "Magnitud 4,7 según Europa Press, 4,5 según El Confidencial",
-    "Sentido en 244 localidades de Andalucía",
-    "Epicentro en Cacín o Arenas del Rey (Granada)"
+    "Magnitud 4,7 con epicentro en Cacín (Granada)",
+    "Percibido en 244 localidades de Andalucía",
+    "131 localidades en Granada y 64 en Málaga"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de un terremoto sentido en Granada y otras localidades de Andalucía.",
+   "co": "Ambos medios informan de un terremoto en la provincia de Granada que se sintió en varias localidades andaluzas.",
    "o": [
     "elconfidencial",
     "europapress"
@@ -307,17 +249,18 @@
    "id": "h0519d1085f",
    "c": "Ciencia",
    "min": 1,
-   "t": "SpaceX recupera por primera vez las dos etapas de su megacohete Starship",
-   "l": "SpaceX ha recuperado en el aire las dos etapas de su cohete Starship con los brazos de la torre de lanzamiento de Starbase, en Texas. Es la primera vez que lo consigue.",
-   "x": "El cohete Starship mide 123 metros y es el más grande del mundo. El lunes la compañía había recuperado con éxito el propulsor Super Heavy, la primera etapa. Libertad Digital señala que recuperar ambas etapas es clave para reutilizar el vehículo y reducir los costes de los lanzamientos espaciales.",
+   "t": "SpaceX recupera por primera vez las dos etapas de su cohete Starship",
+   "l": "SpaceX consigue atrapar en el aire las dos etapas del megacohete Starship con los brazos de la torre de lanzamiento de Starbase, en Texas. Es la primera vez que recupera ambas partes.",
+   "x": "ABC explica que la empresa recuperó con éxito el propulsor Super Heavy, la primera etapa, el lunes, y que el Starship es el cohete más grande del mundo, con 123 metros de altura. Libertad Digital señala que recuperar ambas etapas es clave para los planes de SpaceX de reutilizar el vehículo y reducir los costes de los lanzamientos espaciales.",
    "e": [
-    "Starship mide 123 metros",
-    "Recuperación de la etapa Super Heavy el lunes",
-    "Recuperación de las dos etapas en Starbase, Texas"
+    "Starship mide 123 metros de altura",
+    "Recuperación de las dos etapas con los brazos de la torre",
+    "Ocurre en Starbase, Texas",
+    "La primera etapa fue recuperada el lunes"
    ],
    "izq": "",
    "der": "",
-   "co": "ABC y Libertad Digital coinciden en que SpaceX ha recuperado por primera vez las dos etapas de Starship.",
+   "co": "Ambos medios informan de que SpaceX recupera por primera vez las dos etapas de Starship.",
    "o": [
     "abc",
     "libertaddigital"
@@ -329,45 +272,49 @@
    "ts": 1798005044
   },
   {
-   "id": "hbfa9b0ac84",
-   "c": "Economía",
-   "min": 1,
-   "t": "El Congreso convalida los decretos de pensiones y los cuatro decretos previos al 29N",
-   "l": "La Diputación Permanente del Congreso ha convalidado los últimos cuatro decretos del Gobierno antes de las elecciones generales, además del decreto que actualiza las pensiones al IPC. El Confidencial recoge el apoyo de Junts y la ausencia del PP en la votación.",
-   "x": "Los decretos fueron aprobados por el Gobierno de Pedro Sánchez antes de las elecciones generales del 29 de noviembre y el de pensiones estando ya en funciones. Según El Confidencial, la prórroga del impuesto a la banca salió adelante con 36 votos a favor y seis en contra, y los 1.400 millones previstos se destinarán a políticas de vivienda.",
+   "id": "h2e5b6bc4b2",
+   "c": "Mundo online",
+   "min": 2,
+   "t": "Los ciberataques crecen y los expertos alertan de un riesgo cada vez mayor",
+   "l": "Los ciberataques se multiplican y expertos y autoridades europeas advierten de su sofisticación. El BCE pide a la banca más seguridad y recomienda tener algo de efectivo en casa.",
+   "x": "AS recoge la advertencia de una responsable del BCE sobre la sofisticación de estos ataques y la necesidad de más seguridad en la banca. Libertad Digital publica un análisis sobre cómo el ciberataque sustituye al misil en la guerra híbrida rusa y menciona apagones y bancos caídos. El País señala que la mezcla de sistemas antiguos e IA crea un reto global de ciberseguridad. Libertad Digital también informa del hackeo a Redsys, que el experto JaviZone aconseja revisar los movimientos bancarios.",
    "e": [
-    "Cuatro decretos previos a las elecciones y decreto de pensiones convalidados",
-    "Impuesto a la banca prorrogado con apoyo de Junts",
-    "1.400 millones para políticas de vivienda"
+    "Advertencia del BCE sobre ciberataques",
+    "Recomendación de tener efectivo en casa",
+    "Hackeo a Redsys",
+    "Guerra híbrida rusa"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios informan de la convalidación de decretos del Gobierno en funciones por la Diputación Permanente.",
+   "co": "Todos coinciden en que los ciberataques son cada vez más sofisticados y suponen un riesgo creciente para la seguridad.",
    "o": [
-    "elconfidencial",
-    "europapress"
+    "elpais",
+    "libertaddigital",
+    "as"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/economia/noticia-congreso-convalida-cuatro-decretos-previos-elecciones-subida-pensiones-20261222151924.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-22/congreso-convalida-impuesto-banca-autonomos-1tps_4492315/"
+    "elpais": "https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-vienen-unos-anos-de-salvaje-oeste.html",
+    "libertaddigital": "https://www.libertaddigital.com/defensa/2026-12-23/cuando-el-ciberataque-sustituye-al-misil-de-los-apagones-a-los-bancos-caidos-el-caos-medico-y-el-panico-ciudadano-7508838/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "as": "https://as.com/actualidad/economia/advertencia-de-una-responsable-del-bce-sobre-los-ciberataques-la-gente-deberia-tener-una-pequena-cantidad-de-dinero-en-efectivo-en-casa-f202612-n/"
    },
-   "ts": 1797954240
+   "ts": 1798008744
   },
   {
    "id": "h5e43a2f733",
    "c": "Deportes",
    "min": 2,
    "t": "Simeone cumple 15 años en el Atlético con su continuidad en duda",
-   "l": "Diego Simeone cumple quince años al frente del Atlético de Madrid con el contrato expirando en junio. La renovación no se ha cerrado y se decidirá a partir de febrero.",
-   "x": "Atlético y Simeone sabían desde el verano que su futuro se abordaría tras el mercado de invierno. Gil Marín, Cerezo y Mateu Alemany son más partidarios de su continuidad, según MARCA. El Español indica que la negociación no está abierta, y El Mundo señala que es la primera vez que su continuidad está en el aire.",
+   "l": "Diego Simeone cumple quince años al frente del Atlético de Madrid con el contrato expirando en junio. Su futuro se decidirá a partir de febrero, después del mercado de invierno.",
+   "x": "MARCA explica que Atlético y Simeone sabían desde el verano que su futuro se abordaría a partir de febrero y que Gil Marín, Cerezo y Mateu Alemany son más partidarios de su continuidad. El Mundo recuerda que es la primera vez que su continuidad está en el aire. El Español señala que no hay negociación abierta ni oferta de Apollo, y que el equipo está lejos del liderato. AS destaca que es el séptimo entrenador que más años lleva en el mismo club.",
    "e": [
-    "Quince años al frente del Atlético",
+    "Quince años de Simeone en el Atlético",
     "Contrato que expira en junio",
-    "Decisión sobre su futuro a partir de febrero"
+    "Decisión sobre su futuro a partir de febrero",
+    "Séptimo técnico con más años en el mismo club"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que el futuro de Simeone en el Atlético está en duda.",
+   "co": "Todos coinciden en que Simeone cumple 15 años en el Atlético y que su continuidad está en duda.",
    "o": [
     "20minutos",
     "elespanol",
@@ -387,18 +334,19 @@
   {
    "id": "h8a15820cd8",
    "c": "Deportes",
-   "min": 2,
-   "t": "Roca Rey anuncia que deja de torear por tiempo indefinido por un problema cardíaco",
-   "l": "El torero peruano Andrés Roca Rey anuncia que deja de torear por tiempo indefinido tras un problema cardíaco que le obligó a pasar por quirófano. La decisión llega tras una serie de ausencias y tensiones.",
-   "x": "Roca Rey cumplió 30 años en octubre y apenas dos meses después comunicó su retirada temporal. ABC recoge su ruptura sentimental, una cornada grave y la muerte de su abuela. El Español relaciona la decisión con su pugna con Morante y con sus ausencias en San Isidro y Valencia.",
+   "min": 1,
+   "t": "Roca Rey deja de torear por tiempo indefinido tras un problema cardíaco",
+   "l": "El torero peruano Andrés Roca Rey anuncia que deja de torear por tiempo indefinido por un problema cardíaco que le obligó a pasar por quirófano. Su decisión llega tras meses de tensiones con Morante.",
+   "x": "El Español indica que Roca Rey justifica su marcha en un problema de salud tras una operación de corazón y que se une a su pugna con Morante y a su ausencia en Madrid, Valencia y en el cartel del Domingo de Resurrección en Sevilla. ABC recoge que el diestro comunicó la decisión este lunes y que atravesó una grave cornada, dos rupturas y la muerte de su abuela antes de la retirada.",
    "e": [
     "Deja de torear por tiempo indefinido",
-    "Problema de salud tras una operación de corazón",
-    "Ausencias en Madrid, Valencia y Sevilla"
+    "Causa: problema cardíaco y operación de corazón",
+    "Ausencias en San Isidro y Valencia",
+    "Pugna con Morante"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en que Roca Rey deja de torear por un problema de salud cardíaco.",
+   "co": "Ambos medios informan de que Roca Rey deja de torear por tiempo indefinido por un problema de salud cardíaco.",
    "o": [
     "elespanol",
     "abc"
@@ -410,29 +358,30 @@
    "ts": 1798008733
   },
   {
-   "id": "hc94db2b73f",
+   "id": "h100822aeb2",
    "c": "Deportes",
-   "min": 2,
-   "t": "Vinicius defiende su derecho a seguir jugando tras su mal momento deportivo",
-   "l": "Vinicius Júnior concedió una extensa entrevista al canal ABtalks en la que habla de su mal momento deportivo y de su lucha contra el racismo. Afirma que no van a conseguir hundirle.",
-   "x": "En la entrevista, Vinicius repasa su trayectoria y su vida personal. Afirma que lo peor que le han hecho es llamarle mono e insultarle por ser negro. MARCA y AS recogen las mismas declaraciones sobre su momento difícil en el Real Madrid.",
+   "min": 1,
+   "t": "El Lazio de Gattuso gana la Supercopa de Italia al Inter con doblete de Isaksen",
+   "l": "La Lazio de Gattuso se impone 1-2 al Inter en San Siro y conquista la Supercopa de Italia, su primer trofeo de la temporada. Isaksen marca un doblete y el portero Mandas tiene una actuación destacada.",
+   "x": "MARCA destaca que la Lazio derrota al Inter por primera vez desde 2021 y que es su sexta Supercopa italiana. AS subraya que se trata de una Lazio invencible e invicta hasta ahora en la temporada. Ambos medios coinciden en el doblete de Isaksen y en la figura de Mandas.",
    "e": [
-    "Entrevista en el canal ABtalks",
-    "Habla de su mal momento deportivo",
-    "Denuncia los insultos racistas recibidos"
+    "Lazio 2-1 Inter en San Siro",
+    "Doblete de Isaksen",
+    "Sexta Supercopa de Italia del club",
+    "Primer título de la temporada"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios recogen las declaraciones de Vinicius sobre su momento difícil y el racismo que sufre.",
+   "co": "Ambos medios informan de la victoria de la Lazio sobre el Inter con doblete de Isaksen.",
    "o": [
     "marca",
     "as"
    ],
    "links": {
-    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/22/vinicius-paso-momento-dificil.html",
-    "as": "https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n/"
+    "marca": "https://www.marca.com/futbol/liga-italiana/2026/12/22/lazio-serio.html",
+    "as": "https://as.com/futbol/internacional/revancha-de-gattuso-f202612-n/"
    },
-   "ts": 1797967284
+   "ts": 1797976898
   }
  ]
 }
