@@ -1,71 +1,121 @@
 {
- "actualizado": "2026-12-24T08:28:57+00:00",
+ "actualizado": "2026-12-24T08:43:54+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
+  {
+   "id": "h11e66cbded",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Rusia y Ucrania inician la primera de tres treguas navideñas",
+   "l": "Rusia anuncia el comienzo del primer alto el fuego de 48 horas en la guerra de Ucrania, acordado con mediación de Estados Unidos. Horas antes, Moscú había intensificado sus ataques.",
+   "x": "Las treguas, tres en total, fueron acordadas tras una conversación de Donald Trump con Vladímir Putin, según recogen los medios. El Ministerio de Defensa ruso confirmó el inicio de la primera tregua el miércoles. Los textos citan ataques con varios muertos en Kiev y Zaporiyia y un ataque ucraniano denunciado por Moscú en la región de Rostov justo antes del alto el fuego. Los medios no detallan qué ocurrirá tras la última tregua.",
+   "e": [
+    "Tres treguas navideñas acordadas entre Rusia y Ucrania",
+    "La primera de 48 horas empezó la noche del 23 de diciembre",
+    "Varios muertos en Kiev y otras ciudades antes de la tregua",
+    "Mediación de Estados Unidos"
+   ],
+   "izq": "elDiario.es subraya que Moscú intensificó sus ataques justo antes de la tregua.",
+   "der": "El Mundo y El Confidencial destacan los ataques de Ucrania denunciados por Rusia y los muertos en Zaporiyia y Kiev.",
+   "co": "Todos informan de que la primera tregua navideña entra en vigor y de que está mediada por Estados Unidos.",
+   "o": [
+    "eldiario",
+    "elconfidencial",
+    "elmundo",
+    "europapress"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/internacional/entra-vigor-primera-tres-treguas-navidenas-rusia-ucrania_1_13757337.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html",
+    "europapress": "https://www.europapress.es/internacional/noticia-rusia-anuncia-comienzo-primera-tregua-navidades-ucrania-20261223221858.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/ataque-drones-ucranianos-rostov-tregua-1tps_4493655/"
+   },
+   "ts": 1798095420
+  },
+  {
+   "id": "h024bb5f861",
+   "c": "Internacional",
+   "min": 1,
+   "t": "EEUU y China extienden seis meses su tregua comercial hasta el 10 de julio",
+   "l": "Estados Unidos y China acuerdan prorrogar hasta el 10 de julio la tregua comercial que expiraba en enero. Pekín confirma la prórroga y pide un desarrollo estable de las relaciones bilaterales.",
+   "x": "El secretario del Tesoro estadounidense, Scott Bessent, anunció el acuerdo en un comunicado conjunto. Los textos recuerdan que Trump planteó nuevos aranceles contra 14 socios comerciales, entre ellos la Unión Europea y China. China, por su parte, amenaza con represalias por una nueva ley de chips estadounidense, aunque mantiene la tregua. Los medios no detallan las condiciones de la prórroga más allá de la fecha.",
+   "e": [
+    "Prórroga de seis meses de la tregua comercial",
+    "Nueva fecha límite: 10 de julio de 2027",
+    "Anuncio del secretario del Tesoro, Scott Bessent",
+    "Trump plantea aranceles a 14 socios comerciales"
+   ],
+   "izq": "",
+   "der": "El Confidencial y El Español señalan que la prórroga evita una escalada arancelaria, mientras China amenaza con represalias por la ley de chips.",
+   "co": "Ambas potencias alargan la tregua comercial hasta julio y evitan una escalada arancelaria.",
+   "o": [
+    "eldiario",
+    "elconfidencial",
+    "elespanol"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-23/estados-unidos-china-tregua-comercial-1tps_4493612/",
+    "eldiario": "https://www.eldiario.es/internacional/estados-unidos-china-acuerdan-extender-seis-meses-tregua-comercial_1_13757458.html",
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/unidos-china-acuerdan-extender-meses-tregua-comercial/1003744506338_0.html"
+   },
+   "ts": 1798101540
+  },
   {
    "id": "h266281eedd",
    "c": "Política",
    "min": 2,
-   "t": "Álvarez de Toledo preside el Congreso con mayoría de PP y Vox y anuncia reformas",
-   "l": "Cayetana Álvarez de Toledo ha sido elegida presidenta del Congreso en la sesión constitutiva de la XVI legislatura, con la Mesa de mayoría PP y Vox. En su discurso ha reivindicado el español como lengua común y ha anunciado una reforma del Reglamento.",
-   "x": "La constitución de las Cortes tuvo lugar este miércoles y certificó el primer reparto de poder entre PP y Vox tras las elecciones del 29 de noviembre. Según elDiario.es y El País, la elección de Álvarez de Toledo, cuya trayectoria se ha basado en el enfrentamiento político y en su rechazo a la pluralidad lingüística, rompe con el espíritu de neutralidad que exige la presidencia. El Español y El Mundo recogen que la nueva presidenta impulsa una reforma del Reglamento para reforzar el control sobre el Ejecutivo y que derogará los pinganillos, aunque el PP estudia si los grupos podrán presentar escritos en lenguas cooficiales. La Mesa también ha cesado al letrado mayor del Congreso, Fernando Galindo, y ha nombrado a Sara Sieira.",
+   "t": "Álvarez de Toledo se estrena como presidenta del Congreso con una reforma anunciada",
+   "l": "Cayetana Álvarez de Toledo asume la presidencia del Congreso en la sesión constitutiva de la XVI legislatura. En su discurso defiende el español como lengua común y anuncia una reforma del Congreso.",
+   "x": "La nueva presidenta fue elegida con los votos del PP y Vox, que tienen mayoría en la Mesa. Los textos citan su propuesta de reformar el Reglamento para reforzar el control sobre el Gobierno y de eliminar los pinganillos. El PSOE ha perdido la presidencia y la letrada mayor fue sustituida por Sara Sieira. Varios medios señalan la polémica por su trayectoria de enfrentamiento político y su papel como árbitro.",
    "e": [
-    "Elegida presidenta del Congreso en la sesión constitutiva de las Cortes",
-    "Mesa con mayoría de PP y Vox",
-    "Anuncia reforma del Reglamento y eliminación de los pinganillos",
-    "La Mesa cesa al letrado mayor Fernando Galindo y nombra a Sara Sieira"
+    "Elegida presidenta del Congreso con mayoría de PP y Vox",
+    "Propone reformar el Reglamento y eliminar los pinganillos",
+    "Sara Sieira sustituye a Fernando Galindo como letrada mayor"
    ],
-   "izq": "elDiario.es cuestiona que su trayectoria de confrontación encaje con la neutralidad que exige la presidencia de la Cámara.",
-   "der": "El Español y El Mundo destacan el discurso de regeneración y la reforma para reforzar el control sobre el Gobierno.",
-   "co": "Todos coinciden en que Álvarez de Toledo asume la presidencia del Congreso con la mayoría de PP y Vox y en que su primer discurso anuncia cambios en el Reglamento.",
+   "izq": "elDiario.es cuestiona que una figura de enfrentamiento ocupe el espacio de arbitraje y neutralidad que exige el cargo.",
+   "der": "El Español y ABC resaltan la euforia del PP y el discurso de 'regeneración' de la nueva presidenta.",
+   "co": "Todos informan de la elección de Álvarez de Toledo y de su defensa del español como lengua común.",
    "o": [
     "eldiario",
     "elpais",
     "elespanol",
-    "elmundo",
-    "theobjective",
     "abc",
     "marca"
    ],
    "links": {
     "eldiario": "https://www.eldiario.es/opinion/alvarez-eastwood_131_13757423.html",
-    "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2c0e14fc6c831a3f8b459f.html",
     "abc": "https://www.abc.es/espana/feijoo-ordena-revertir-ultima-legislatura-sanchez-20261224011350-nt.html",
-    "elespanol": "https://www.elespanol.com/reportajes/20261224/traje-amigos-chandal-congreso-indepe-alex-ramon-grita-puta-espana-cobrara/1003744506170_0.html",
-    "theobjective": "https://theobjective.com/elsubjetivo/opinion/2026-12-24/cayetana-nacion-espanola-articulo-jose-carlos-rodriguez/",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261224/discurso-alvarez-toledo-paso-frente-abascal-cohesionan-nueva-mayoria-reto-formar-gobierno/1003744506082_0.html",
     "elpais": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
     "marca": "https://www.marca.com/tiramillas/politica/2026/12/24/alvarez-toledo-defiende-castellano-partidaria-eliminar-pinganillos-congreso-primera-espanol.html"
    },
-   "ts": 1798092210
+   "ts": 1798094891
   },
   {
    "id": "h53a0321d59",
    "c": "Política",
    "min": 2,
-   "t": "PP y Vox negocian el Gobierno y la investidura de Feijóo se retrasa",
-   "l": "Abascal ha confirmado que quiere formar parte del Gobierno si entra su partido, mientras el PP busca cerrar la investidura de Feijóo. El Rey recibirá a los partidos los días 28 y 29 de diciembre.",
-   "x": "Las negociaciones entre PP y Vox avanzan más lento de lo que quería Feijóo, según infoLibre y El País, que señalan que Abascal administra los tiempos. La Vanguardia sitúa una posible investidura en la semana del 11 de enero, mientras El Mundo informa de que la Casa Real ha reservado el 12 y el 13 de enero para la toma de posesión. Europa Press informa de que Felipe VI recibirá a los grupos los días 28 y 29 de diciembre. El Español señala que Vox da a entender que se integrará en el Gobierno si culmina el pacto programático con el PP.",
+   "t": "PP y Vox negocian el programa de Gobierno y apuntan a una investidura en enero",
+   "l": "Vox decide en las próximas semanas si entra en un Gobierno con el PP, mientras Feijóo busca investidura. La Casa Real prevé consultas los días 28 y 29 de diciembre.",
+   "x": "Las negociaciones se centran en un pacto programático que incluiría la entrada de Vox en el Ejecutivo, según recogen los medios. Abascal confirma su intención de formar parte del Gobierno si entra su partido. Felipe VI recibirá a los partidos los días 28 y 29 de diciembre. Los medios hablan de la posible investidura la semana del 11 de enero y de la urgencia de Feijóo por llegar al poder tras las elecciones del 29 de noviembre.",
    "e": [
-    "Felipe VI recibe a los partidos el 28 y 29 de diciembre",
-    "Posible investidura la semana del 11 de enero según La Vanguardia",
-    "Abascal confirma su intención de entrar en el Gobierno",
-    "Vox decide en las próximas semanas su grado de compromiso"
+    "Consultas del Rey los días 28 y 29 de diciembre",
+    "Posible investidura la semana del 11 de enero",
+    "Abascal confirma que quiere entrar en el Gobierno"
    ],
-   "izq": "infoLibre destaca que Abascal impone el ritmo de la negociación frente a la urgencia de Feijóo.",
-   "der": "El Mundo y El Español subrayan las dudas sobre la entrada de Vox en el Gobierno y el pacto programático.",
-   "co": "Todos coinciden en que PP y Vox negocian la formación de Gobierno y que la investidura de Feijóo se encamina a enero.",
+   "izq": "infoLibre señala que Abascal administra los tiempos ante la urgencia de Feijóo.",
+   "der": "El Mundo destaca la incertidumbre sobre el futuro de Vox en el Gobierno tras colocar a sus dirigentes en puestos clave.",
+   "co": "Todos coinciden en que PP y Vox negocian un pacto y que Vox podría entrar en el Gobierno.",
    "o": [
     "infolibre",
     "elpais",
     "lavanguardia",
-    "elespanol",
     "elmundo",
     "europapress"
    ],
    "links": {
     "europapress": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
-    "elespanol": "https://www.elespanol.com/espana/20261224/rey-cierra-discurso-nochebuena-etapa-tensa-gobierno-desaires-ministros-criticas-ceuta/1003744506259_0.html",
     "elpais": "https://elpais.com/videos/2026-12-24/entrar-o-no-entrar-en-el-gobierno-con-el-pp.html",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261224/11716025/negociaciones-pp-vox-novedades-reyes-posible-investidura-semana-11-enero.html",
     "infolibre": "https://www.infolibre.es/politica/abascal-administra-tiempos-negociacion-urgencia-feijoo-llegar_1_2243272.html"
@@ -76,18 +126,17 @@
    "id": "h39a2732da0",
    "c": "Política",
    "min": 2,
-   "t": "El caso Plus Ultra se complica entre el juez y la Fiscalía Anticorrupción",
-   "l": "El juez del caso Plus Ultra ha enviado dos ramificaciones secretas de la investigación a otro juzgado. La Fiscalía Anticorrupción considera que el juez ya no es competente para investigar a Zapatero.",
-   "x": "La causa se instruye en la Audiencia Nacional por la concesión de una ayuda pública de 53 millones de euros a la aerolínea en plena pandemia, por delitos de tráfico de influencias y blanqueo de capitales. El País y El Mundo informan de que la Fiscalía ha pedido que el juez ceda la causa al magistrado Ismael Moreno, mientras infoLibre recoge que el juez denuncia maniobras de Anticorrupción para quitarle el sumario. El expresidente del Gobierno Zapatero figura entre los investigados.",
+   "t": "El caso Plus Ultra enfrenta al juez con Anticorrupción por las piezas secretas",
+   "l": "El juez del caso Plus Ultra envió dos piezas secretas a otro juzgado. Anticorrupción sostiene que ya no es competente para investigar al expresidente Zapatero.",
+   "x": "La causa se instruye en la Audiencia Nacional por una ayuda pública de 53 millones de euros a la aerolínea durante la pandemia. Por los delitos de tráfico de influencias y blanqueo de capitales está investigado el expresidente del Gobierno. La Fiscalía pide que el juez ceda la causa al magistrado Ismael Moreno. Los textos recogen también el rechazo al registro de la casa de Zapatero.",
    "e": [
-    "Ayuda pública de 53 millones de euros a Plus Ultra en plena pandemia",
-    "Delitos de tráfico de influencias y blanqueo de capitales",
-    "El juez envió dos ramificaciones secretas a otro juzgado",
-    "Fiscalía pide que la causa pase al magistrado Ismael Moreno"
+    "Ayuda pública de 53 millones de euros a Plus Ultra",
+    "Investigado el expresidente Zapatero",
+    "La Fiscalía pide ceder la causa a Ismael Moreno"
    ],
-   "izq": "infoLibre se centra en las maniobras que, según el juez, Anticorrupción habría hecho para quitarle el sumario.",
-   "der": "El Mundo destaca la acusación de Anticorrupción contra el juez por haber perdido competencia sobre Zapatero.",
-   "co": "Todos informan de la fricción entre el juez y la Fiscalía Anticorrupción por el reparto de la causa.",
+   "izq": "infoLibre y El País se centran en las maniobras de Anticorrupción y las fricciones con el juez.",
+   "der": "El Mundo recoge la reacción de Anticorrupción y la petición de ceder la causa.",
+   "co": "Todos informan de la disputa entre el juez y Anticorrupción por las piezas secretas de la causa.",
    "o": [
     "infolibre",
     "elpais",
@@ -104,18 +153,17 @@
    "id": "h737385f410",
    "c": "Economía",
    "min": 1,
-   "t": "Hacienda prevé recaudar unos 160.000 millones por IRPF en 2026",
-   "l": "Hacienda calcula unos 160.000 millones de ingresos por el IRPF, casi el doble que en 2018, impulsados por el empleo, los salarios y la inflación. Es un nuevo máximo histórico.",
-   "x": "El País y El Confidencial coinciden en que el crecimiento del empleo y los salarios, junto al efecto de la inflación sobre las rentas, empuja la recaudación. El Confidencial advierte de que las retenciones sobre pensiones y sueldos públicos crecen casi el doble que sus subidas y de que el salario mínimo queda exento hasta los 17.094 euros. Además, el Estado absorbe el grueso del excedente frente a las comunidades autónomas.",
+   "t": "La recaudación del IRPF se acerca a los 160.000 millones en 2026",
+   "l": "Hacienda prevé recaudar unos 160.000 millones por IRPF, casi el doble que en 2018. El empleo, los salarios y la inflación impulsan los ingresos hasta un nuevo máximo histórico.",
+   "x": "El crecimiento del empleo y de los salarios, junto al efecto de la inflación sobre las rentas medias, explica el aumento de la recaudación. Según El Confidencial, las retenciones sobre pensiones y sueldos públicos crecen casi el doble que sus subidas. Los textos señalan que el Estado absorbe el grueso del excedente frente a las comunidades autónomas. El salario mínimo queda exento hasta los 17.094 euros.",
    "e": [
-    "Unos 160.000 millones de euros por IRPF en 2026",
+    "Unos 160.000 millones de euros de IRPF previstos",
     "Casi el doble que en 2018",
-    "Máximo histórico impulsado por empleo, salarios e inflación",
-    "Salario mínimo exento hasta 17.094 euros"
+    "Exención de nóminas del salario mínimo hasta 17.094 euros"
    ],
    "izq": "",
-   "der": "El Confidencial destaca el golpe oculto de la inflación en las rentas medias y el reparto del excedente a favor del Estado.",
-   "co": "Ambos medios coinciden en que la recaudación del IRPF alcanza un máximo histórico gracias al empleo, los salarios y la inflación.",
+   "der": "El Confidencial destaca el efecto oculto de la inflación en las rentas medias y el peso del Estado frente a las autonomías.",
+   "co": "Ambos informan de que la recaudación del IRPF alcanza un nuevo máximo histórico gracias al empleo, los salarios y la inflación.",
    "o": [
     "elpais",
     "elconfidencial"
@@ -127,109 +175,45 @@
    "ts": 1798098420
   },
   {
-   "id": "h11e66cbded",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Rusia y Ucrania inician la primera de tres treguas navideñas",
-   "l": "Ha comenzado el primer alto el fuego de 48 horas entre Rusia y Ucrania, una de las tres treguas navideñas acordadas con mediación de Estados Unidos. Los ataques han continuado en la víspera.",
-   "x": "elDiario.es y El Mundo informan de que Moscú intensificó sus ataques antes de la entrada en vigor de la tregua, con varios muertos en Kiev y Zaporiyia. Trump anunció varios días de alto el fuego tras hablar con Putin. El Confidencial recoge una denuncia rusa de un ataque ucraniano en la región de Rostov justo antes de la tregua. Europa Press informa de que el Ministerio de Defensa ruso anunció el comienzo de los tres ceses de hostilidades.",
-   "e": [
-    "Primer alto el fuego de 48 horas entre Rusia y Ucrania",
-    "Tres treguas navideñas acordadas con mediación de Estados Unidos",
-    "Al menos 15 muertos en ataques rusos según El Mundo",
-    "Trump habló con Putin para acordar la tregua"
-   ],
-   "izq": "elDiario.es subraya que Moscú intensificó sus ataques en la víspera de la tregua.",
-   "der": "El Confidencial destaca la denuncia rusa de un ataque ucraniano en Rostov justo antes del alto el fuego.",
-   "co": "Todos informan de que la primera tregua navideña entre Rusia y Ucrania ha entrado en vigor y de que ha habido ataques en los días previos.",
-   "o": [
-    "eldiario",
-    "elconfidencial",
-    "elmundo",
-    "europapress"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/entra-vigor-primera-tres-treguas-navidenas-rusia-ucrania_1_13757337.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html",
-    "europapress": "https://www.europapress.es/internacional/noticia-rusia-anuncia-comienzo-primera-tregua-navidades-ucrania-20261223221858.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/ataque-drones-ucranianos-rostov-tregua-1tps_4493655/"
-   },
-   "ts": 1798095420
-  },
-  {
-   "id": "h71e8884a76",
-   "c": "Internacional",
+   "id": "hba5d71842c",
+   "c": "Economía",
    "min": 1,
-   "t": "EEUU y China prorrogan seis meses su tregua comercial hasta julio",
-   "l": "Estados Unidos y China han acordado extender la tregua comercial hasta el 10 de julio. La prórroga evita una escalada arancelaria, aunque Pekín amenaza con represalias por la nueva ley de chips.",
-   "x": "El plazo expiraba en enero y se ha alargado seis meses, según anunció el secretario del Tesoro, Scott Bessent. elDiario.es recuerda que Trump plantea nuevos aranceles contra 14 socios, incluidos la Unión Europea y China. El Confidencial informa de que China amenaza con represalias por la ley de chips estadounidense, que preocupa por su impacto en las cadenas de semiconductores. El Español señala que EEUU aprobó excluir los coches chinos de su mercado hasta 2042.",
+   "t": "La cesta de Navidad sube entre el 6,8% y el 8,6% y cambia los hábitos de consumo",
+   "l": "La cesta navideña se encarece entre un 6,8% según la OCU y un 8,6% según otra estimación. Los consumidores recortan invitados y buscan ofertas para las cenas.",
+   "x": "Según la OCU, el gasto medio en las fiestas ronda los 818 euros. Las familias recortan invitados y platos, y las ofertas y las sobras ganan protagonismo, según La Razón. Siete de cada diez españoles consideran que el desperdicio de comida es un problema real en Navidad. Las dos fuentes usan métodos distintos, por lo que las cifras de subida no coinciden.",
    "e": [
-    "Tregua comercial prorrogada hasta el 10 de julio",
-    "El plazo inicial expiraba en enero",
-    "Trump plantea aranceles contra 14 socios",
-    "China amenaza con represalias por la ley de chips"
+    "Subida de la cesta navideña del 6,8% según la OCU",
+    "Subida del 8,6% según La Razón",
+    "Gasto medio de unos 818 euros en las fiestas"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Estados Unidos y China extienden seis meses la tregua comercial hasta julio.",
+   "co": "Coinciden en que la cesta navideña sube y en que los consumidores ajustan sus compras.",
    "o": [
-    "eldiario",
-    "elconfidencial",
-    "elespanol"
+    "elpais",
+    "larazon"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-23/estados-unidos-china-tregua-comercial-1tps_4493612/",
-    "eldiario": "https://www.eldiario.es/internacional/estados-unidos-china-acuerdan-extender-seis-meses-tregua-comercial_1_13757458.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/unidos-china-acuerdan-extender-meses-tregua-comercial/1003744506338_0.html"
+    "elpais": "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
+    "larazon": "https://www.larazon.es/economia/la-cesta-navidena-se-encarece-un-8-6-las-ofertas-y-las-sobras-ganan-protagonismo-en-las-cenas-de-navidad_202612246b252507187d0d4959baceca.html"
    },
-   "ts": 1798099860
-  },
-  {
-   "id": "h0c6f1c3fac",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La Nochebuena llega con temperaturas casi primaverales, nieblas y heladas",
-   "l": "Las previsiones meteorológicas señalan sol y ausencia de lluvias en buena parte del país, con temperaturas de hasta 25 grados en algunas zonas. Las nieblas y heladas en el interior podrían complicar los desplazamientos.",
-   "x": "20minutos y La Vanguardia coinciden en que el anticiclón domina la península y Baleares. elDiario.es indica que habrá nieblas densas y fuertes rachas de viento. Libertad Digital señala heladas en el interior y visibilidad reducida por brumas en el norte, mientras El Confidencial recoge rachas intensas en el este. Los medios coinciden en que la estabilidad atmosférica se mantendrá durante la Nochebuena.",
-   "e": [
-    "Hasta 25 grados en algunas zonas",
-    "Sol y ausencia de lluvias en buena parte del país",
-    "Nieblas densas y heladas en el interior",
-    "Rachas intensas de viento en el este"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que la Nochebuena será seca y soleada con nieblas y heladas en zonas del interior.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "lavanguardia",
-    "libertaddigital"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/servicios/eltiempo/2026-12-24/tiempo-en-nochebuena-sol-en-casi-toda-espana-nieblas-en-el-norte-y-heladas-en-el-interior-7509056/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "lavanguardia": "https://www.lavanguardia.com/lugaresdeaventura/20261224/11716088/temporal-sol-asi-sera-montanas-navidad.html",
-    "20minutos": "https://www.20minutos.es/nacional/espana-recibe-una-nochebuena-una-navidad-casi-primaverales-25-grados-algunas-zonas-temperaturas-por-encima-habitual_7077235_0.html",
-    "eldiario": "https://www.eldiario.es/sociedad/el-tiempo/nochebuena-lluvias-nieblas-densas-fuertes-rachas-viento-pm_1_13756118.html"
-   },
-   "ts": 1798096371
+   "ts": 1798099218
   },
   {
    "id": "h1054f7d8f7",
    "c": "Mundo online",
    "min": 2,
-   "t": "Ciberataques coordinados a empresas e instituciones europeas preocupan a los expertos",
-   "l": "Una oleada de ciberataques contra empresas europeas e instituciones españolas, como Renfe o la DGT, preocupa a expertos y gobiernos. Bruselas delega en los países la respuesta.",
-   "x": "20minutos informa de que la Comisión Europea avisa de que los ataques pueden interrumpir servicios esenciales y tener consecuencias reales en la vida cotidiana. ABC señala que la oleada ha afectado a ferroviarias como Renfe y a la DGT, y plantea dudas sobre la seguridad de las cuentas bancarias. El Mundo recoge que empresas del Ibex 35 se preparan y que la AEPD ha registrado más de 8.800 notificaciones de brechas de datos personales en 2026. El Español cuenta que Canadá recomienda preparar un plan digital de emergencia.",
+   "t": "Ciberataques en Europa: Bruselas delega en los países la respuesta",
+   "l": "Una oleada de ciberataques a empresas europeas pone en jaque la seguridad. La Comisión Europea avisa de que ya no son casos aislados sino ataques coordinados.",
+   "x": "Los textos citan ataques a empresas, servicios ferroviarios como Renfe y la Dirección General de Tráfico en las últimas semanas. La Comisión señala que pueden interrumpir servicios esenciales. La Asociación Española de Protección de Datos registra más de 8.800 notificaciones de brechas de datos personales en 2026. El Índice del Apocalipsis sitúa a España entre los países menos preparados.",
    "e": [
-    "Ciberataques contra empresas europeas e instituciones",
-    "Renfe y la DGT entre los afectados según ABC",
-    "AEPD registra más de 8.800 brechas de datos personales en 2026",
-    "Canadá recomienda un plan de emergencia digital"
+    "Ola de ciberataques contra empresas europeas",
+    "Más de 8.800 brechas de datos notificadas en 2026",
+    "España con 63,9 puntos sobre 100 en el índice de riesgo"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que la oleada de ciberataques se ha intensificado y que puede afectar a servicios esenciales.",
+   "co": "Todos recogen la alarma por la oleada de ciberataques y el riesgo para servicios esenciales.",
    "o": [
     "20minutos",
     "elespanol",
@@ -240,63 +224,37 @@
     "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/23/6b2bdf75fc6c83e9658b456e.html",
     "abc": "https://www.abc.es/economia/cuentas-corrientes/puedo-encontrarme-cuenta-dinero-duda-propaga-tras-20261224010725-nt.html",
     "elespanol": "https://www.elespanol.com/omicrono/tecnologia/20261224/kit-emergencia-digital-canada-recomienda-preparar-plan-ciberataques-caidas-servicios-esenciales/1003744495206_0.html",
-    "20minutos": "https://www.20minutos.es/internacional/bruselas-delega-los-paises-lucha-contra-los-ciberataques-los-expertos-avisan-ya-no-son-casos-aislados-sino-ataques-coordinados_7076240_0.html"
+    "20minutos": "https://www.20minutos.es/nacional/estos-son-los-paises-con-mayor-riesgo-desastre-por-ia-indice-apocalipsis-situa-espana-entre-los-menos-preparados_7077041_0.html"
    },
    "ts": 1798093652
   },
   {
-   "id": "h34e97fc2b2",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "El Curiosity supera el récord de Opportunity y se convierte en el rover más longevo",
-   "l": "El rover Curiosity de la NASA ha superado los 5.112 soles en Marte, un récord de longevidad que supera al de Opportunity. Así se convierte en el vehículo más longevo fuera de la Tierra.",
-   "x": "La Razón informa de que el Curiosity alcanza este 23 de diciembre su día número 5.112 en Marte, superando la marca del Opportunity. El rover sigue operativo desde su aterrizaje y su longevidad supone un hito para la misión.",
-   "e": [
-    "5.112 soles en Marte",
-    "Supera el récord de Opportunity",
-    "Rover más longevo fuera de la Tierra"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "",
-   "o": [
-    "larazon"
-   ],
-   "links": {
-    "larazon": "https://www.larazon.es/tecnologia-consumo/ciencia/rover-curiosity-nasa-supera-este-23-diciembre-record-opportunity-5112-soles-marte-se-convierte-longevo-otro-planeta_202612246b2c5a71a7447d0a78c916b8.html"
-   },
-   "ts": 1798099200
-  },
-  {
-   "id": "h1439c30f25",
+   "id": "h32f1f59864",
    "c": "Cultura",
-   "min": 2,
+   "min": 1,
    "t": "Muere Clint Eastwood a los 96 años por causas naturales",
-   "l": "El actor, director y productor Clint Eastwood ha fallecido a los 96 años, según confirman las autoridades de California. Las causas de la muerte han sido naturales y pacíficas.",
-   "x": "20minutos y La Vanguardia informan de que las autoridades de California confirman que murió pacíficamente por causas naturales. El Español señala que su patrimonio, de unos 400 millones, plantea la incógnita de quién lo heredará, y recuerda sus ocho hijos de seis mujeres. AS recoge el homenaje de Meryl Streep, con quien protagonizó Los puentes de Madison. Libertad Digital y El Mundo repasan los escenarios españoles de sus películas, como Almería y Burgos, donde se rodaron western como los de Sergio Leone.",
+   "l": "El actor y director Clint Eastwood murió a los 96 años, según confirman las autoridades de California. Las causas fueron naturales y la muerte fue pacífica.",
+   "x": "Eastwood fue un icono del western y del cine de Hollywood durante siete décadas, como actor y como director. Los medios recuerdan películas como Los puentes de Madison, que protagonizó junto a Meryl Streep. Algunos textos abordan la herencia, estimada en 400 millones de dólares y repartida entre ocho hijos de seis mujeres, según El Español. MARCA y AS publican rankings de sus películas.",
    "e": [
-    "Murió a los 96 años por causas naturales",
-    "Patrimonio estimado en 400 millones según El Español",
-    "Ocho hijos de seis mujeres diferentes",
-    "Homenajes de Meryl Streep y otros artistas"
+    "Murió a los 96 años",
+    "Causas naturales según las autoridades de California",
+    "Siete décadas de carrera en Hollywood"
    ],
    "izq": "",
-   "der": "El Mundo y Libertad Digital destacan su vínculo con España y el legado de sus películas.",
-   "co": "Todos informan de la muerte de Clint Eastwood a los 96 años por causas naturales.",
+   "der": "El Mundo y Libertad Digital publican homenajes y rutas por los escenarios españoles de sus películas.",
+   "co": "Todos informan de su muerte y destacan su carrera como actor y director.",
    "o": [
     "20minutos",
     "lavanguardia",
     "elespanol",
     "elmundo",
-    "libertaddigital",
     "marca",
     "as"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/cultura/2026/12/23/6b2c106621efa0c12e8b459d.html",
     "marca": "https://www.marca.com/tiramillas/cine/album/2026/12/23/ranking-25-mejores-peliculas-clint-eastwood.html",
+    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2c18aae85ece930c8b45ba.html",
     "elespanol": "https://www.elespanol.com/corazon/celebrities/20261224/rompecabezas-herencia-clint-eastwood-fortuna-millones-hijos-mujeres-diferentes/1003744505891_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-24/la-espana-de-clint-eastwood-ruta-por-los-escenarios-de-western-donde-rodo-sus-peliculas-7509348/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "20minutos": "https://www.20minutos.es/gente/se-revelan-las-causas-muerte-clint-eastwood-los-96-anos_7077422_0.html",
     "lavanguardia": "https://www.lavanguardia.com/cultura/20261224/11716168/clint-eastwood-the-end.html",
     "as": "https://as.com/meristation/cine/meryl-streep-despide-a-clint-eastwood-fue-un-gigante-singularmente-estadounidense-f202612-n/"
@@ -304,61 +262,54 @@
    "ts": 1798100155
   },
   {
-   "id": "h16a49d81b2",
-   "c": "Cultura",
+   "id": "hf02baba3db",
+   "c": "Ciencia",
    "min": 1,
-   "t": "El documental 'Puedes verlo todo' retrata a Elizabeth Holmes antes de entrar en prisión",
-   "l": "El documental de Nathan Fielder sigue los últimos 34 días de Elizabeth Holmes, fundadora de Theranos, antes de su ingreso en prisión. La serie mezcla realidad, ficción y manipulación.",
-   "x": "infoLibre y El País explican que el documental mezcla realidad, ficción y manipulación, y que el director se cuela en la casa de Holmes días antes de su ingreso en prisión, según La Vanguardia. Libertad Digital recoge que la historia de la fundadora de Theranos arrasa en los cines. Los medios describen la obra como una reflexión sobre la verdad en la era de la estafa tecnológica.",
+   "t": "Un fármaco similar a la lejía autorizado para un ensayo de cáncer genera alarma",
+   "l": "La Agencia del Medicamento estadounidense autoriza un ensayo en cáncer con un compuesto similar a la lejía doméstica. La decisión preocupa a los médicos.",
+   "x": "Según El Mundo, la decisión da alas a las pseudoterapias y genera dudas sobre la seguridad de los pacientes. El texto no detalla el compuesto ni las fases del ensayo, por lo que no es posible valorar su alcance.",
    "e": [
-    "Sigue los últimos 34 días de Elizabeth Holmes antes de la prisión",
-    "Dirigido por Nathan Fielder",
-    "Fundadora de Theranos",
-    "Mezcla realidad, ficción y manipulación"
+    "Ensayo de cáncer autorizado en Estados Unidos",
+    "Compuesto similar a la lejía doméstica",
+    "Preocupación de los médicos por la seguridad de los pacientes"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que el documental narra los días previos a la entrada en prisión de Elizabeth Holmes con un enfoque entre realidad y ficción.",
+   "co": "",
    "o": [
-    "infolibre",
-    "elpais",
-    "lavanguardia",
-    "libertaddigital"
+    "elmundo"
    ],
    "links": {
-    "elpais": "https://elpais.com/podcasts/la-culturra/2026-12-24/puedes-verlo-todo-y-si-nathan-fielder-nos-esta-enganando.html",
-    "lavanguardia": "https://www.lavanguardia.com/cultura/cine/20261224/11713876/nathan-fielder-cuela-cama-elizabeth-holmes-puedes-verlo.html",
-    "infolibre": "https://www.infolibre.es/cultura/cine/pelicula-semana/enigma-elizabeth-holmes-despliega-puedes-verlo-espejo-tiempo_1_2243216.html",
-    "libertaddigital": "https://esradio.libertaddigital.com/es-la-manana-de-federico/dia-del-espectador/2026-12-24/elizabeth-holmes-la-mujer-que-engano-a-silicon-valley-y-cuya-historia-arrasa-en-los-cines-7509084/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elmundo": "https://www.elmundo.es/salud/2026/12/24/6b2c00e3e9cf4a31598b459c.html"
    },
-   "ts": 1798095600
+   "ts": 1798071848
   },
   {
    "id": "h0ccda474ab",
    "c": "Deportes",
    "min": 1,
    "t": "Aday Mara firma su mejor partido en la NBA con 25 puntos y siete asistencias",
-   "l": "El pívot aragonés ha firmado 25 puntos, 7 rebotes y 7 asistencias en la victoria de los Thunder ante los Pelicans. Es su mejor actuación en la NBA hasta la fecha.",
-   "x": "El País, Libertad Digital, AS y MARCA coinciden en las cifras del partido, en el que Mara sumó además tres tapones sin perder un balón, según Libertad Digital. MARCA destaca que rozó el triple-doble con números que no se veían en 40 años. AS recoge que en EEUU se le considera un futuro jugador destacado.",
+   "l": "El pívot aragonés suma 25 puntos, siete rebotes y siete asistencias en la victoria de los Thunder ante los Pelicans. Es su mejor partido en la NBA.",
+   "x": "Los textos destacan que Aday Mara completó la actuación con tres tapones y sin perder un balón, en el triunfo de los Thunder en Nueva Orleans. AS señala que en EEUU empiezan a verlo como una futura superestrella. MARCA añade que el rendimiento roza el triple-doble y que no se veía algo similar en 40 años.",
    "e": [
-    "25 puntos, 7 rebotes, 7 asistencias y 3 tapones",
-    "Victoria de los Thunder ante los Pelicans",
-    "Su mejor partido en la NBA hasta la fecha"
+    "25 puntos, 7 rebotes y 7 asistencias",
+    "Tres tapones y ningún balón perdido",
+    "Victoria de los Thunder ante los Pelicans"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Aday Mara firma su mejor partido en la NBA con 25 puntos.",
+   "co": "Todos destacan que es su mejor partido en la NBA.",
    "o": [
     "elpais",
     "libertaddigital",
-    "as",
-    "marca"
+    "marca",
+    "as"
    ],
    "links": {
     "elpais": "https://elpais.com/us/2026-12-24/aday-mara-firma-el-mejor-partido-de-su-carrera-en-la-nba.html",
-    "as": "https://as.com/baloncesto/nba/aday-mara-firma-su-mejor-noche-en-la-nba-f202612-n/",
     "marca": "https://www.marca.com/baloncesto/nba/2026/12/24/mara-firma-mejor-partido-actuacion-nunca-vista-40-anos.html",
-    "libertaddigital": "https://www.libertaddigital.com/deportes/nba/2026-12-24/aday-mara-bate-su-record-en-la-nba-25-puntos-para-la-victoria-de-los-thunder-en-nueva-orleans-7509462/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "libertaddigital": "https://www.libertaddigital.com/deportes/nba/2026-12-24/aday-mara-bate-su-record-en-la-nba-25-puntos-para-la-victoria-de-los-thunder-en-nueva-orleans-7509462/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "as": "https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/"
    },
    "ts": 1798100383
   },
@@ -367,17 +318,16 @@
    "c": "Deportes",
    "min": 1,
    "t": "Adrián Ben sufre una fractura vertebral y estará entre dos y tres meses de baja",
-   "l": "El mediofondista español Adrián Ben ha sufrido un accidente en el gimnasio al caerle 180 kilos encima durante una sesión. Estará entre dos y tres meses sin poder correr.",
-   "x": "MARCA informa de que le cayeron encima 180 kilos durante un entrenamiento y que estará tres meses de baja. AS detalla que se trata de una fractura vertebral y que el campeón de Europa de 800 en 2023 estará entre dos y tres meses sin poder correr.",
+   "l": "El mediofondista español, campeón de Europa de 800 metros en 2023, sufrió un accidente en el gimnasio cuando le cayeron encima 180 kilos. Estará de baja entre dos y tres meses.",
+   "x": "Según AS, el atleta sufrió una fractura vertebral durante una sesión de entrenamiento y no podrá correr durante ese tiempo. MARCA recoge el mismo accidente y la misma baja estimada.",
    "e": [
-    "Accidente en el gimnasio con 180 kilos encima",
-    "Fractura vertebral según AS",
-    "Baja de entre dos y tres meses",
-    "Campeón de Europa de 800 en 2023"
+    "Le cayeron encima 180 kilos en el gimnasio",
+    "Fractura vertebral",
+    "Baja de entre dos y tres meses"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en el accidente de Adrián Ben y en que estará de baja entre dos y tres meses.",
+   "co": "Ambos medios informan del accidente y de los tres meses de baja.",
    "o": [
     "as",
     "marca"
@@ -387,32 +337,6 @@
     "marca": "https://www.marca.com/atletismo/2026/12/23/adrian-ben-sufre-accidente-gimnasio-estara-tres-meses-baja.html"
    },
    "ts": 1798061519
-  },
-  {
-   "id": "h8a888b9004",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Cristiano Ronaldo marca el gol que da al Al Nassr la Supercopa de Arabia Saudí",
-   "l": "El Al Nassr ha ganado la Supercopa de Arabia Saudí en Kuwait ante el Al Ahli por 1-3. Cristiano marcó el 1-2 y alcanzó su gol número 992.",
-   "x": "MARCA informa de que el portugués celebró el título, el segundo con el Al Nassr tras la liga saudí de la pasada temporada. AS destaca que el delantero marcó el gol clave y que se marchó del campo a los 76 minutos con molestias musculares. El Real Madrid ha emitido un comunicado en honor de Cristiano, según MARCA.",
-   "e": [
-    "Al Nassr gana la Supercopa de Arabia Saudí 3-1 al Al Ahli en Kuwait",
-    "Cristiano marca el 1-2 y llega al gol 992",
-    "Segundo título con el Al Nassr tras la liga saudí",
-    "Se marchó a los 76 minutos con molestias musculares"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en que Cristiano fue decisivo en la victoria del Al Nassr en la Supercopa.",
-   "o": [
-    "as",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/internacional/gloria-para-cristiano-f202612-n/",
-    "marca": "https://www.marca.com/futbol/liga-arabia-saudi/album/2026/12/23/pasion-infinita-cristiano-ronaldo-viste-titulo-numero-38.html"
-   },
-   "ts": 1798053231
   }
  ]
 }
