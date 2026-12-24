@@ -1,22 +1,72 @@
 {
- "actualizado": "2026-12-24T12:00:55+00:00",
+ "actualizado": "2026-12-24T12:15:28+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
+  {
+   "id": "h5f3201eccf",
+   "c": "Economía",
+   "min": 2,
+   "t": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud",
+   "l": "El Consejo de Gobierno de la Comunidad de Madrid aprueba nuevos pagos millonarios a Quirón y Ribera Salud en su última reunión del año. Según los textos, el portavoz no mencionó estos pagos en la rueda de prensa posterior.",
+   "x": "Los medios publicados por elDiario.es y El País detallan que el Ejecutivo de Ayuso da luz verde a nuevos pagos a estos grandes grupos sanitarios privados y aumenta en casi 46 millones la financiación del hospital Jiménez Díaz. elDiario.es añade que el Gobierno desiste en 27 litigios con Quirón y acepta pagarle otros 175 millones. La información se centra en la falta de mención de estos pagos durante la rueda de prensa del último Consejo de Gobierno de 2026.",
+   "e": [
+    "426 millones de euros para Quirón y Ribera Salud",
+    "Casi 46 millones adicionales para la Jiménez Díaz",
+    "Desistimiento en 27 litigios con Quirón y pago de 175 millones"
+   ],
+   "izq": "Subrayan que el Gobierno madrileño aprobó los pagos sin informar de ellos en la rueda de prensa.",
+   "der": "",
+   "co": "Ambos informan de la aprobación de 426 millones para Quirón y Ribera Salud en el último Consejo de Gobierno del año.",
+   "o": [
+    "eldiario",
+    "elpais"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/madrid/gobierno-ayuso-aprueba-426-millones-euros-quiron-ribera-salud_1_13757614.html",
+    "elpais": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
+   },
+   "ts": 1798110453
+  },
+  {
+   "id": "h737385f410",
+   "c": "Economía",
+   "min": 1,
+   "t": "Hacienda prevé recaudar unos 160.000 millones por IRPF en 2026",
+   "l": "Hacienda espera recaudar unos 160.000 millones de euros por el IRPF, casi el doble que en 2018. El crecimiento del empleo, los salarios y la inflación explican la subida.",
+   "x": "El País y El Confidencial coinciden en la cifra y en el motivo principal: el aumento del empleo y de los salarios, junto con el efecto de la inflación sobre las rentas. El Confidencial señala que la inflación tiene un efecto oculto sobre las rentas medias y que el Estado absorbe la mayor parte del excedente frente a las comunidades autónomas.",
+   "e": [
+    "Unos 160.000 millones de euros por IRPF",
+    "Casi el doble que en 2018",
+    "El Confidencial cita que el salario mínimo queda exento hasta 17.094 euros"
+   ],
+   "izq": "",
+   "der": "Destaca el golpe oculto de la inflación en las rentas medias y el reparto del excedente a favor del Estado.",
+   "co": "Ambos cifran la recaudación prevista por IRPF en unos 160.000 millones, casi el doble que al llegar Sánchez al Gobierno.",
+   "o": [
+    "elpais",
+    "elconfidencial"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-24/hacienda-record-irpf-rentas-medias_4493661/"
+   },
+   "ts": 1798098420
+  },
   {
    "id": "h5e83a00d42",
    "c": "Política",
    "min": 2,
-   "t": "El PSOE estudiará recurrir al Constitucional si se eliminan las lenguas cooficiales del Congreso",
-   "l": "El PSOE valora acudir al Tribunal Constitucional si el Congreso suprime la traducción simultánea en catalán, gallego y euskera. La medida la impulsa la nueva presidenta de la Cámara, Cayetana Álvarez de Toledo.",
-   "x": "La presidenta del Congreso, Cayetana Álvarez de Toledo, planteó reducir o eliminar los pinganillos que permiten la traducción simultánea de las lenguas cooficiales en la Cámara. El PSOE, a través de Alfonso Rodríguez Gómez de Celis, considera 'muy grave' que la mayoría de PP y Vox revierta ese uso y critica que actúe como 'buena marquesa' al reducir las asignaciones a los grupos. Los socialistas ya estudian la vía del Constitucional, y las formaciones independentistas han anunciado que seguirán usando sus lenguas en el hemiciclo.",
+   "t": "El PSOE estudiará recurrir al Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+   "l": "El PSOE estudia acudir al Tribunal Constitucional si el Congreso elimina la traducción simultánea en lenguas cooficiales. La medida la impulsa la nueva presidenta de la Cámara, Cayetana Álvarez de Toledo.",
+   "x": "Alfonso Rodríguez Gómez de Celis, diputado socialista, critica a Álvarez de Toledo por actuar como una \"buena marquesa\" al plantear reducir a la mitad la asignación de los grupos parlamentarios. Varios medios recuerdan que la nueva Mesa, con mayoría de PP y Vox, quiere eliminar los pinganillos. El debate se abrió tras la sesión constitutiva de las Cortes.",
    "e": [
-    "PSOE estudia recurrir al Tribunal Constitucional",
-    "Medida impulsada por Cayetana Álvarez de Toledo",
-    "Críticas por la reducción de asignaciones a los grupos parlamentarios"
+    "Impulsa la medida la presidenta del Congreso, Cayetana Álvarez de Toledo",
+    "El PSOE la califica de \"muy grave\"",
+    "Propuesta de reducir a la mitad la asignación de los grupos"
    ],
-   "izq": "El País subraya que la mayoría del PP y Vox revierte el uso de las lenguas cooficiales en las Cortes.",
-   "der": "El Mundo, El Español y ABC enmarcan la polémica en la reforma del Reglamento impulsada por la nueva presidenta del Congreso.",
-   "co": "Todos coinciden en que el PSOE estudia acudir al Constitucional si se prohíben las lenguas cooficiales en el Congreso.",
+   "izq": "El País y elDiario.es presentan la medida como una revisión grave del uso de las lenguas cooficiales.",
+   "der": "El Español y Libertad Digital centran la noticia en la amenaza del PSOE y los separatistas frente a la decisión del PP y Vox.",
+   "co": "Todos recogen que el PSOE estudia acudir al Constitucional si se eliminan los pinganillos.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -40,84 +90,20 @@
    "ts": 1798112766
   },
   {
-   "id": "h000bc017aa",
-   "c": "Política",
-   "min": 2,
-   "t": "Cayetana Álvarez de Toledo preside el Congreso tras la constitución de las Cortes",
-   "l": "Las Cortes de la XVI legislatura se han constituido y Cayetana Álvarez de Toledo es la nueva presidenta del Congreso con los votos de PP y Vox. Ha pronunciado un discurso de investidura en el que anuncia una reforma del Reglamento.",
-   "x": "La sesión constitutiva dio paso a la nueva Mesa, con mayoría de PP y Vox, en la primera confirmación del reparto de poder entre la derecha y la extrema derecha tras las elecciones del 29 de noviembre. Álvarez de Toledo impulsa una reforma del Reglamento que reforzará el control sobre el Ejecutivo, según El Español. Los medios de derecha destacan la firmeza de su discurso, mientras elDiario.es cuestiona que una figura de confrontación ocupe la tercera autoridad del Estado. Los 350 diputados incluyen 177 caras nuevas, con una media de 50 años.",
-   "e": [
-    "Cayetana Álvarez de Toledo es presidenta del Congreso",
-    "Mesa con mayoría de PP y Vox",
-    "177 diputados nuevos en la XVI legislatura"
-   ],
-   "izq": "elDiario.es cuestiona que la presidenta de la Cámara sea una figura marcada por el enfrentamiento y la trinchera ideológica.",
-   "der": "ABC y The Objective destacan el discurso de Álvarez de Toledo y el cambio de ciclo político en el Congreso.",
-   "co": "Todos informan de que Álvarez de Toledo ha sido elegida presidenta del Congreso con la mayoría de PP y Vox.",
-   "o": [
-    "eldiario",
-    "elespanol",
-    "theobjective",
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/espana/feijoo-ordena-revertir-ultima-legislatura-sanchez-20261224011350-nt.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261224/discurso-alvarez-toledo-paso-frente-abascal-cohesionan-nueva-mayoria-reto-formar-gobierno/1003744506082_0.html",
-    "eldiario": "https://www.eldiario.es/blog/sin-filtro/marquesa-estrado_132_13755548.html",
-    "theobjective": "https://theobjective.com/elsubjetivo/opinion/2026-12-24/cayetana-gran-estreno/"
-   },
-   "ts": 1798111342
-  },
-  {
-   "id": "h0304745197",
-   "c": "Política",
-   "min": 1,
-   "t": "Sánchez se despide de las tropas españolas en el exterior en su último mensaje navideño",
-   "l": "El presidente del Gobierno en funciones ha felicitado la Navidad a los militares desplegados en misiones internacionales en una videoconferencia. Ha agradecido su contribución y les ha dicho que ha sido 'un inmenso honor'.",
-   "x": "El mensaje se produjo en la tradicional videoconferencia de Nochebuena con las unidades españolas en misiones humanitarias y de paz. Sánchez pronosticó que España deberá 'redoblar su compromiso' con la democracia y el derecho internacional. Libertad Digital recordó que las misiones han costado 175 fallecidos en 37 años. El mensaje llega en plena transición entre dos gobiernos, con Feijóo pendiente de la investidura.",
-   "e": [
-    "Videoconferencia con militares en misiones exteriores",
-    "Sánchez en funciones",
-    "175 fallecidos en misiones en 37 años, según Libertad Digital"
-   ],
-   "izq": "El País destaca el agradecimiento de Sánchez a las unidades en misiones humanitarias.",
-   "der": "Libertad Digital recuerda a los 175 fallecidos en 37 años y The Objective subraya la última felicitación de Sánchez.",
-   "co": "Todos recogen el mensaje de despedida de Sánchez a las tropas españolas desplegadas en el exterior.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/24/6b2cde10fc6c83a11b8b45f7.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-24/sanchez-tropas-exterior-felicitacion-navidena/",
-    "europapress": "https://www.europapress.es/seguridad-y-defensa/noticia-sanchez-despide-tropas-militares-extranjero-ultimo-mensaje-navideno-sido-inmenso-honor-20261224101731.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261224/11716363/sanchez-despide-tropas-espanolas-exterior-sido-inmenso-honor.html",
-    "abc": "https://www.abc.es/espana/sanchez-elogia-abordaje-buque-flota-fantasma-rusa-20261224102702-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
-    "libertaddigital": "https://www.libertaddigital.com/defensa/2026-12-24/sanchez-se-despide-por-videoconferencia-de-los-militares-desplegados-en-el-exterior-ha-sido-un-inmenso-honor-7509610/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1798111573
-  },
-  {
    "id": "h39a2732da0",
    "c": "Política",
    "min": 2,
-   "t": "Anticorrupción y el juez del caso Plus Ultra chocan por las piezas secretas",
-   "l": "El juez Calama ha desvelado maniobras de Anticorrupción para quitarle el sumario del caso Plus Ultra. La Fiscalía pide que la causa pase al magistrado Ismael Moreno.",
-   "x": "El caso Plus Ultra se instruye en la Audiencia Nacional por una ayuda pública de 53 millones de euros a la aerolínea durante la pandemia, con investigaciones por tráfico de influencias y blanqueo. Según infoLibre, el juez denuncia maniobras para apartarle del sumario. El Mundo informa de que Anticorrupción critica que el juez se haya deshecho de dos piezas secretas y afirma que ya no es competente para investigar al expresidente Zapatero.",
+   "t": "El Supremo y la Audiencia Nacional mantienen causas abiertas en el caso Plus Ultra",
+   "l": "El juez del caso Plus Ultra denuncia maniobras de Anticorrupción para quitarle el sumario. La Fiscalía pide ceder la causa a otro magistrado.",
+   "x": "elDiario.es informa de que el juez desvela maniobras de la Fiscalía Anticorrupción para quitarle el sumario de la causa, que investiga una ayuda pública de 53 millones a la aerolínea en plena pandemia. El Mundo recoge que Anticorrupción critica al juez Calama tras deshacerse de dos piezas secretas y pide que la causa pase al magistrado Ismael Moreno.",
    "e": [
-    "Ayuda pública de 53 millones de euros a Plus Ultra",
+    "Ayuda pública de 53 millones de euros a la aerolínea",
     "La Fiscalía pide ceder la causa al magistrado Ismael Moreno",
-    "Investigado también el expresidente Zapatero"
+    "Investigado el expresidente del Gobierno"
    ],
-   "izq": "infoLibre se centra en las supuestas maniobras de Anticorrupción para quitarle el sumario al juez.",
-   "der": "El Mundo destaca la crítica de Anticorrupción al juez Calama por deshacerse de dos piezas secretas.",
-   "co": "Ambos informan de la disputa entre el juez del caso Plus Ultra y la Fiscalía Anticorrupción.",
+   "izq": "Pone el foco en las supuestas maniobras de Anticorrupción para quitar el sumario al juez.",
+   "der": "Se centra en la crítica de Anticorrupción al juez Calama y en la pérdida de competencia para investigar a Zapatero.",
+   "co": "Ambos informan del pulso entre el juez instructor y la Fiscalía Anticorrupción por el sumario del caso Plus Ultra.",
    "o": [
     "infolibre",
     "elmundo"
@@ -129,52 +115,77 @@
    "ts": 1798061682
   },
   {
-   "id": "h737385f410",
-   "c": "Economía",
+   "id": "h17a5052c4f",
+   "c": "Política",
    "min": 2,
-   "t": "Hacienda prevé recaudar unos 160.000 millones por IRPF, casi el doble que en 2018",
-   "l": "Hacienda espera ingresar cerca de 160.000 millones por el IRPF en 2026, un máximo histórico. El crecimiento del empleo, los salarios y la inflación explican la subida.",
-   "x": "El País explica que el aumento del empleo y de los salarios, junto al efecto de la inflación, impulsa los ingresos por el impuesto de la renta. El Confidencial añade que las retenciones sobre pensiones y sueldos públicos crecen casi el doble que sus subidas y que el Estado absorbe el grueso del excedente frente a las autonomías. Ambos coinciden en la cifra récord de recaudación prevista.",
+   "t": "Ceuta y los nuevos datos remitidos a la jueza sobre la invasión de julio",
+   "l": "Nuevos datos de la Guardia Civil enviados a la jueza avalan la postura de Vivas sobre Ceuta. Interior identifica a nueve agentes que participaron en reuniones previas.",
+   "x": "El Español recoge un informe de la Guardia Civil que constata una elevada presión migratoria sobre Ceuta los días previos al asalto, que el Gobierno consideró gestionable. Libertad Digital informa de que Interior identificó ante el juez Tardón a los nueve agentes que participaron en cuatro reuniones, tres de ellas antes de la invasión.",
    "e": [
-    "Unos 160.000 millones de euros por IRPF",
-    "Casi el doble que en 2018",
-    "Salario mínimo exento hasta 17.094 euros, según El Confidencial"
+    "Nueve agentes identificados ante el juez Tardón",
+    "Cuatro reuniones sobre la crisis, tres antes de la invasión",
+    "Informe de la Guardia Civil sobre llegadas a nado en julio"
    ],
    "izq": "",
-   "der": "El Confidencial pone el foco en el golpe oculto de la inflación sobre las rentas medias.",
-   "co": "Ambos coinciden en que la recaudación del IRPF alcanzará un nuevo máximo histórico en 2026.",
+   "der": "El Español y Libertad Digital destacan los datos que avalan las alertas de Vivas y la gestión del Gobierno.",
+   "co": "",
    "o": [
-    "elpais",
-    "elconfidencial"
+    "elespanol",
+    "libertaddigital"
    ],
    "links": {
-    "elpais": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-24/hacienda-record-irpf-rentas-medias_4493661/"
+    "elespanol": "https://www.elespanol.com/espana/20261224/nuevos-datos-asalto-ceuta-remitidos-jueza-avalan-vivas-nunca-mes-julio-llegadas-nado/1003744506472_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-24/interior-identifica-ante-tardon-a-los-9-agentes-que-participaron-en-reuniones-sobre-la-crisis-de-ceuta-7509628/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1798098420
+   "ts": 1798113615
+  },
+  {
+   "id": "h33c19d4659",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Cinco mil cartas de Matute y la reducción del Bono Cultural Joven según el Tribunal de Cuentas",
+   "l": "El Tribunal de Cuentas considera que no puede acreditarse la eficacia del Bono Cultural Joven. Un informe señala que uno de cada tres jóvenes con derecho no lo solicita.",
+   "x": "elDiario.es recoge el informe de fiscalización, que indica que solo se gasta un 41% de la partida prevista. El mismo medio informa de que cinco mil cartas de Ana María Matute y el manuscrito de Paraíso inhabitado pasan a manos públicas.",
+   "e": [
+    "Uno de cada tres jóvenes con derecho no lo solicita",
+    "Se gasta un 41% de la partida prevista",
+    "Cinco mil cartas de Ana María Matute pasan a manos públicas"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "eldiario"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/cultura/varapalo-tribunal-cuentas-bono-cultural-joven-no-acreditarse-eficacia_1_13758057.html"
+   },
+   "ts": 1798111392
   },
   {
    "id": "h2e962cbde6",
-   "c": "Economía",
+   "c": "Mundo online",
    "min": 1,
-   "t": "Endesa denuncia un ciberataque a un proveedor que compromete datos de sus clientes",
-   "l": "Endesa ha informado a sus clientes de un incidente de seguridad en un proveedor de firma digital de contratos. Se han robado nombres, apellidos y números de teléfono, según la compañía.",
-   "x": "La eléctrica tuvo conocimiento del incidente el 9 de diciembre y lo ha notificado a la Agencia Española de Protección de Datos. Según El Mundo y Libertad Digital, los datos bancarios no se han visto afectados. El ataque forma parte de una oleada de ciberataques en diciembre que también ha afectado a la DGT y a otras empresas. Endesa había publicado antes un aumento de su beneficio del 15% hasta septiembre.",
+   "t": "Un ciberataque a Endesa compromete datos personales de clientes",
+   "l": "Endesa informa de un incidente de seguridad en un proveedor de firma digital que ha afectado a datos personales de clientes. Los datos bancarios no se han visto comprometidos.",
+   "x": "Varios medios coinciden en que la compañía conoció el incidente el 9 de diciembre y lo ha notificado a la Agencia Española de Protección de Datos. El Mundo y The Objective señalan que se trata de nombres, apellidos y números de teléfono. El Español recuerda que Endesa aumentó su beneficio un 15% hasta septiembre.",
    "e": [
     "Incidente conocido el 9 de diciembre",
-    "Datos afectados: nombres, apellidos y teléfonos",
-    "Datos bancarios no comprometidos"
+    "Datos afectados: nombres y teléfonos",
+    "Notificado a la Agencia Española de Protección de Datos"
    ],
-   "izq": "elDiario.es vincula el caso a una ola de ciberataques que, según la cita, expone las vergüenzas de todos.",
+   "izq": "",
    "der": "",
-   "co": "Todos informan de que un proveedor de Endesa sufrió un ciberataque que compromete datos personales de clientes.",
+   "co": "Todos informan de un ciberataque a un proveedor de Endesa que compromete datos personales, sin afectar a los bancarios.",
    "o": [
     "eldiario",
     "elpais",
     "elespanol",
     "elmundo",
     "theobjective",
-    "libertaddigital"
+    "abc",
+    "libertaddigital",
+    "europapress"
    ],
    "links": {
     "eldiario": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html",
@@ -182,50 +193,27 @@
     "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-24/un-ciberataque-a-un-proveedor-de-endesa-compromete-los-datos-de-sus-clientes-7509511/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elpais": "https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html",
     "elmundo": "https://www.elmundo.es/economia/empresas/2026/12/24/6b2cfd2f21efa038468b45a8.html",
-    "theobjective": "https://theobjective.com/economia/energia/2026-12-24/endesa-ciberataque-datos-personales-clientes/"
+    "europapress": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html",
+    "theobjective": "https://theobjective.com/economia/energia/2026-12-24/endesa-ciberataque-datos-personales-clientes/",
+    "abc": "https://www.abc.es/economia/endesa-reporta-ciberataque-compromete-datos-personales-clientes-20261224125037-nt.html"
    },
-   "ts": 1798112437
-  },
-  {
-   "id": "hcfe64d2d9f",
-   "c": "Economía",
-   "min": 1,
-   "t": "El Gobierno prorroga para 2027 el impuesto a la banca",
-   "l": "El BOE publica el real decreto-ley que extiende para 2027 el impuesto sobre los beneficios de la banca, establecido en 2023. La prórroga supone mantener la presión fiscal sobre las entidades financieras.",
-   "x": "The Objective informa de la publicación en el BOE del real decreto-ley que prorroga el tributo. Libertad Digital lo presenta como un 'sablazo fiscal' con el que el Gobierno pretende recaudar 1.400 millones más. Según estos textos, la norma mantiene la presión fiscal sobre las entidades financieras durante un año más.",
-   "e": [
-    "Prórroga para 2027",
-    "Impuesto establecido en 2023",
-    "1.400 millones de euros adicionales, según Libertad Digital"
-   ],
-   "izq": "",
-   "der": "Libertad Digital habla de sablazo fiscal de Sánchez antes de dejar el Gobierno.",
-   "co": "Ambos informan de que el impuesto a la banca se prorroga para 2027.",
-   "o": [
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/economia/2026-12-24/boe-prorroga-impuesto-banca-2027/",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-24/sanchez-se-despide-con-otro-sablazo-fiscal-el-gobierno-prorroga-el-impuesto-a-la-banca-para-recaudar-1-400-millones-mas-7509586/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1798110174
+   "ts": 1798113037
   },
   {
    "id": "h1d761496f1",
-   "c": "Sociedad",
+   "c": "Mundo online",
    "min": 1,
-   "t": "La DGT amplía los plazos de sus trámites tras el ciberataque que sufrió el lunes",
-   "l": "La Dirección General de Tráfico amplía los plazos de todos sus procedimientos tras el ciberataque. Su sede electrónica y su aplicación siguen suspendidas hasta que se solucione el problema.",
-   "x": "Según la resolución publicada el jueves, la medida tiene efecto desde el 22 de diciembre y abarca vehículos, conductores y sanciones. Los conductores podrán renovar su permiso sin perder vigencia y no habrá recargos por pagos fuera de plazo durante la interrupción. Algunos medios advierten de que el organismo no puede multar, matricular ni expedir permisos mientras dure el problema.",
+   "t": "La DGT amplía los plazos de sus trámites tras el ciberataque",
+   "l": "La DGT amplía los plazos de sus gestiones tras el ciberataque sufrido el lunes. La medida tiene efectos desde el 22 de diciembre y se mantendrá hasta restablecer el servicio.",
+   "x": "Varios medios explican que la resolución afecta a vehículos, conductores y sanciones, y que no habrá recargos por pagos fuera de plazo durante la interrupción. MARCA señala que la DGT no puede multar, matricular ni expedir permisos mientras dure el problema.",
    "e": [
-    "Ampliación de plazos desde el 22 de diciembre",
+    "Efectos desde el 22 de diciembre",
     "Afecta a vehículos, conductores y sanciones",
-    "Sin recargos por pagos fuera de plazo"
+    "Sin recargos por pagos fuera de término"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que la DGT amplía los plazos administrativos tras el ciberataque y que la medida se mantendrá hasta restablecer el servicio.",
+   "co": "Todos recogen que la DGT amplía los plazos de sus trámites tras el ciberataque.",
    "o": [
     "elpais",
     "20minutos",
@@ -245,128 +233,20 @@
    "ts": 1798111637
   },
   {
-   "id": "h2b012b907e",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Rusia y Ucrania inician una tregua navideña con acusaciones cruzadas de incumplimiento",
-   "l": "La tregua navideña entre Rusia y Ucrania arranca con menos combates, pero con acusaciones mutuas de violaciones. La UE pide extenderla dos semanas.",
-   "x": "Kiev denuncia ataques rusos en Zaporiyia y Donetsk, mientras Moscú acusa a Ucrania de cientos de violaciones del alto el fuego. El Kremlin niega planes para prolongar la pausa hasta el 8 de enero, aunque Kiev la respalda. La Unión Europea apoya a Zelenski y reclama extenderla dos semanas. El Mundo informa de que Moscú acusa a las fuerzas ucranianas de 346 violaciones.",
-   "e": [
-    "Tregua de Navidad entre Rusia y Ucrania",
-    "Moscú denuncia cerca de 350 violaciones",
-    "La UE pide prolongarla dos semanas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan de una tregua navideña con acusaciones de incumplimiento de ambas partes.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "elconfidencial",
-    "elmundo",
-    "theobjective"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/ataque-drones-ucranianos-rostov-tregua-1tps_4493655/",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261224/11716394/la-ue-respalda-a-zelenski-y-pide-extender-dos-semanas-la-tregua-de-navidad-entre-ucrania-y-rusia.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/24/6b2cf7b7fdddff183b8b457c.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-24/rusia-violaciones-alto-fuego-ucrania/",
-    "20minutos": "https://www.20minutos.es/internacional/tregua-navidena-ucrania-arranca-con-menos-combates-denuncias-incumplimiento-por-parte-rusia_7077524_0.html"
-   },
-   "ts": 1798111344
-  },
-  {
-   "id": "h00b1becf06",
-   "c": "Internacional",
-   "min": 1,
-   "t": "EEUU y China prorrogan seis meses su tregua comercial, pero Pekín amenaza con represalias",
-   "l": "Estados Unidos y China extienden su tregua comercial hasta julio de 2027. Pekín, sin embargo, advierte de contramedidas si Washington sigue con las leyes sobre semiconductores.",
-   "x": "Pekín confirma la prórroga y afirma que buscará el desarrollo estable de las relaciones bilaterales. A la vez, reitera su intención de adoptar contramedidas por la normativa que restringe las exportaciones de chips a China. El Confidencial señala que esa ley preocupa por su impacto en las cadenas mundiales de semiconductores.",
-   "e": [
-    "Tregua prorrogada seis meses hasta julio de 2027",
-    "Pekín amenaza con contramedidas",
-    "Preocupación por la ley de chips"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que la tregua comercial se prorroga, mientras China advierte de represalias por la ley de chips.",
-   "o": [
-    "elpais",
-    "elconfidencial"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-23/estados-unidos-china-tregua-comercial-1tps_4493612/",
-    "elpais": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html"
-   },
-   "ts": 1798103751
-  },
-  {
-   "id": "h5e1bdb054c",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Starlink limitó en Ucrania su servicio de internet por satélite, según confirma SpaceX",
-   "l": "SpaceX reconoce que redujo la velocidad de Starlink en Ucrania desde mediados de octubre. La empresa dice que había un uso no autorizado para operaciones con drones.",
-   "x": "La compañía de Elon Musk explica que decidió limitar el servicio al saber que podía usarse en operaciones militares. Kyiv denuncia que esas restricciones han debilitado sus defensas aéreas ante ataques rusos y han costado vidas civiles, según La Vanguardia.",
-   "e": [
-    "Limitación desde mediados de octubre",
-    "SpaceX alega uso militar no autorizado",
-    "Kyiv denuncia víctimas civiles"
-   ],
-   "izq": "elDiario.es informa de la confirmación de SpaceX sin añadir valoraciones.",
-   "der": "",
-   "co": "Ambos informan de que SpaceX redujo la velocidad de Starlink en Ucrania.",
-   "o": [
-    "eldiario",
-    "lavanguardia"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
-    "eldiario": "https://www.eldiario.es/internacional/spacex-confirma-ralentizo-sistema-internet-satelite-starlink-ucrania_1_13757642.html"
-   },
-   "ts": 1798103196
-  },
-  {
-   "id": "h0a55107bca",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Las víctimas de la dana bajan a 233 tras un recurso estimado por la Audiencia de Valencia",
-   "l": "La Audiencia de Valencia estima un recurso del ex secretario autonómico de Emergencias y excluye a una mujer de la lista de víctimas mortales de la dana. El total pasa a 233.",
-   "x": "El auto estima la apelación de Emilio Argüeso, investigado en la causa que instruye la jueza de Catarroja. El Tribunal descarta la relación de causalidad entre la muerte de una mujer con leucemia y la falta de oxígeno los días 29 y 30 de octubre de 2024. La Vanguardia explica que la jueza había mantenido inicialmente esa consideración de víctima.",
-   "e": [
-    "Total de víctimas mortales: 233",
-    "Mujer con leucemia excluida de la lista",
-    "Recurso de Emilio Argüeso estimado"
-   ],
-   "izq": "elDiario.es informa del auto de la Audiencia y su impacto en la causa.",
-   "der": "El Español destaca que la jueza había elevado a 228 la cifra antes del recurso.",
-   "co": "Todos coinciden en que la cifra de víctimas mortales de la dana baja a 233 tras la decisión de la Audiencia de Valencia.",
-   "o": [
-    "eldiario",
-    "lavanguardia",
-    "elespanol"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/valencia/20261224/victimas-mortales-dana-bajan-estimar-recurso-audiencia-valencia/1003744506662_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261224/11716451/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia.html",
-    "eldiario": "https://www.eldiario.es/comunitat-valenciana/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia_1_13758025.html"
-   },
-   "ts": 1798110059
-  },
-  {
    "id": "h0ce0080e82",
-   "c": "Sociedad",
+   "c": "Internacional",
    "min": 1,
-   "t": "Detenidos cuatro vinculados a una red que financiaba a Hamás desde Valencia",
-   "l": "La Guardia Civil ha detenido a cuatro personas por presunta financiación de Hamás con fondos de ayuda humanitaria recogidos en Valencia. Se han intervenido más de 350.000 euros.",
-   "x": "Según Europa Press, las detenciones se relacionan con la organización Hermanos Musulmanes y con la presunta financiación del grupo y de sus brigadas armadas. ABC señala que los fondos se desviaban de fines humanitarios recogidos por entidades benéficas de Valencia y Paterna, entre ellas la Fundación Comité de Apoyo al Pueblo Palestino. La investigación continúa.",
+   "t": "Detenidos cuatro implicados en una red que financiaba a Hamás desde Valencia",
+   "l": "La Guardia Civil detiene a cuatro personas en Valencia por presunta financiación de Hamás con fondos de ayuda humanitaria. Se han intervenido más de 350.000 euros.",
+   "x": "Europa Press y La Vanguardia informan de que los detenidos están relacionados con Hermanos Musulmanes y que la investigación parte de fondos recogidos por entidades benéficas de Valencia y Paterna. ABC indica que la Fundación Comité de Apoyo al Pueblo Palestino es una de las entidades investigadas.",
    "e": [
     "Cuatro detenidos, tres en Valencia y uno en Paterna",
     "Más de 350.000 euros intervenidos",
-    "Vinculación con Hermanos Musulmanes"
+    "Fondos de ayuda humanitaria presuntamente desviados"
    ],
    "izq": "",
-   "der": "ABC sitúa la investigación en una red cercana a Hermanos Musulmanes.",
-   "co": "Todos informan de la detención de personas por financiar a Hamás con fondos de ayuda humanitaria en Valencia.",
+   "der": "",
+   "co": "Todos informan de la detención de cuatro personas por financiar a Hamás desde Valencia.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -382,137 +262,114 @@
    "ts": 1798110064
   },
   {
-   "id": "h174b9101a4",
-   "c": "Ciencia",
+   "id": "h199918e5a5",
+   "c": "Política",
    "min": 1,
-   "t": "Un destello captado por la NASA revela una prueba nuclear china de hace 58 años",
-   "l": "Un usuario de X encontró en archivos de la NASA la imagen de una explosión nuclear china tomada desde el espacio hace 58 años. Lo halló tras pedir a un chatbot que buscara fotos de pruebas antiguas.",
-   "x": "20minutos explica que el hallazgo se produjo por accidente, cuando un usuario pidió a una herramienta de inteligencia artificial imágenes de pruebas nucleares tomadas desde el espacio. La explosión quedó registrada en una fotografía de la agencia espacial estadounidense hace casi seis décadas.",
+   "t": "Ahora el mensaje del Rey: Felipe VI se dirigirá a los ciudadanos en Nochebuena",
+   "l": "El Rey Felipe VI pronunciará su discurso de Navidad en plena transición entre dos gobiernos. El Español destaca que el mensaje coincide con la etapa más tensa de su relación con el Gobierno.",
+   "x": "El Confidencial informa del horario y dónde seguir el mensaje. El Español recoge las críticas por Ceuta y los desaires de ministros, y señala que el Rey recordará a Ceuta. La ronda de consultas con los partidos se celebrará los días 28 y 29 de diciembre.",
    "e": [
-    "Imagen de la NASA de hace 58 años",
-    "Prueba nuclear china",
-    "Hallazgo tras consulta a un chatbot"
+    "Discurso de Navidad de Felipe VI",
+    "Recuerdo a Ceuta, según El Español",
+    "Ronda de consultas los días 28 y 29 de diciembre"
    ],
    "izq": "",
    "der": "",
-   "co": "Solo un medio recoge la noticia, que describe el hallazgo de la imagen.",
+   "co": "",
    "o": [
-    "20minutos"
+    "elconfidencial",
+    "elespanol"
    ],
    "links": {
-    "20minutos": "https://www.20minutos.es/ciencia/un-destello-espacio-revela-una-prueba-nuclear-china-nasa-pudo-fotografiar-explosion-por-accidente-hace-58-anos_7077493_0.html"
+    "elespanol": "https://www.elespanol.com/espana/20261224/rey-cierra-discurso-nochebuena-etapa-tensa-gobierno-desaires-ministros-criticas-ceuta/1003744506259_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-24/discurso-navidad-rey-horario-donde-ver-tv-directo-mensaje-felipe-vi-1qrt_4493047/"
    },
-   "ts": 1798111552
+   "ts": 1798094340
   },
   {
-   "id": "h32f1f59864",
-   "c": "Cultura",
-   "min": 2,
-   "t": "Eastwood muere a los 96 años: homenajes y legado de la leyenda de Hollywood",
-   "l": "El actor y director Clint Eastwood ha fallecido a los 96 años. Los medios repasan su carrera de siete décadas y sus películas más conocidas, desde 'El bueno, el feo y el malo'.",
-   "x": "Sad Hill, el cementerio de la película de Leone, ha colocado una lápida en su honor, según elDiario.es. Meryl Streep lo recordó como un gigante singularmente estadounidense, recuerda AS. El Español informa de la incógnita sobre la herencia, estimada en 400 millones de dólares y ocho hijos de seis mujeres distintas. MARCA ha publicado la causa de la muerte confirmada por el forense del condado de Monterey.",
+   "id": "h28e8c33a82",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Finaliza la extracción del combustible del buque naufragado en Ibiza y Cartagena",
+   "l": "Finaliza la extracción de 7.000 toneladas de combustible del buque naufragado frente a Ibiza. Los trabajos se han retrasado por el mal tiempo.",
+   "x": "El País y El Confidencial informan de que queda por retirar el combustible de consumo propio del barco y que después se enderezará. 20minutos y The Objective recogen una operación similar en el buque Med Emre en Cartagena.",
    "e": [
-    "Fallecido a los 96 años",
-    "Siete décadas de carrera",
-    "Patrimonio estimado en 400 millones"
+    "7.000 toneladas de combustible extraídas",
+    "Trabajos retrasados por el mal tiempo",
+    "Quedan unas 190 toneladas por retirar"
    ],
-   "izq": "elDiario.es destaca la lápida colocada en el cementerio de Sad Hill.",
-   "der": "El Mundo y El Español se centran en su legado y en su vida personal.",
-   "co": "Todos coinciden en que Clint Eastwood ha muerto a los 96 años tras una larga carrera en el cine.",
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de que finaliza la extracción de 7.000 toneladas de combustible de un buque naufragado.",
    "o": [
-    "eldiario",
-    "elespanol",
-    "elmundo",
-    "as",
-    "marca"
+    "elpais",
+    "20minutos",
+    "elconfidencial",
+    "theobjective",
+    "larazon"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2c18aae85ece930c8b45ba.html",
-    "elespanol": "https://www.elespanol.com/corazon/celebrities/20261224/rompecabezas-herencia-clint-eastwood-fortuna-millones-hijos-mujeres-diferentes/1003744505891_0.html",
-    "as": "https://as.com/meristation/cine/meryl-streep-despide-a-clint-eastwood-fue-un-gigante-singularmente-estadounidense-f202612-n/",
-    "marca": "https://www.marca.com/tiramillas/cine/2026/12/24/sale-luz-causa-muerte-clint-eastwood-96-anos.html",
-    "eldiario": "https://www.eldiario.es/castilla-y-leon/cultura/clint-eastwood-cruz-cementerio-sad-hill-inscripcion-poncho-sombrero_1_13758119.html"
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-24/extraccion-gasoleo-buque-med-emre-1tna-1tps_4493708/",
+    "elpais": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
+    "20minutos": "https://www.20minutos.es/murcia/finaliza-extraccion-las-7-000-toneladas-gasoil-buque-med-emre-cartagena_7077503_0.html",
+    "theobjective": "https://theobjective.com/espana/2026-12-24/finaliza-extraccion-toneladas-gasoleo-med-emre/",
+    "larazon": "https://www.larazon.es/sociedad/finaliza-extraccion-gasoil-buque-med-emre_202612246b2d02f3187d0d4959bec79f.html"
    },
-   "ts": 1798112260
+   "ts": 1798111987
   },
   {
    "id": "h0ccda474ab",
    "c": "Deportes",
    "min": 1,
-   "t": "Aday Mara firma su mejor partido en la NBA con 25 puntos y siete asistencias",
-   "l": "El pívot aragonés lidera a los Thunder en la victoria sobre los Pelicans (98-108). Suma 25 puntos, siete rebotes y siete asistencias, su mejor marca en la NBA.",
-   "x": "La Vanguardia y El País recogen el triunfo de Oklahoma en Nueva Orleans. AS añade que el partido incluyó tres tapones y que la actuación ha sorprendido en Estados Unidos. MARCA ha publicado todas las acciones del partido.",
+   "t": "Aday Mara firma su mejor partido en la NBA con 25 puntos ante los Pelicans",
+   "l": "El pívot aragonés suma 25 puntos, siete rebotes y siete asistencias en la victoria de los Thunder ante los Pelicans. Es su mejor partido en la NBA.",
+   "x": "El País, La Vanguardia y AS coinciden en el resultado de 98-108 en Nueva Orleans y en la máxima anotación de Mara en la liga. AS añade tres tapones a su estadística.",
    "e": [
     "25 puntos, siete rebotes y siete asistencias",
-    "Victoria de los Thunder por 98-108",
-    "Actuación récord en la NBA"
+    "Victoria de los Thunder 98-108 en Nueva Orleans",
+    "Máxima anotación en la NBA"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan del mejor partido de Aday Mara en la NBA y de la victoria de los Thunder ante los Pelicans.",
+   "co": "Todos destacan el mejor partido de Aday Mara en la NBA con los Thunder.",
    "o": [
     "elpais",
     "lavanguardia",
-    "as",
-    "marca"
+    "as"
    ],
    "links": {
     "elpais": "https://elpais.com/us/2026-12-24/aday-mara-firma-el-mejor-partido-de-su-carrera-en-la-nba.html",
     "as": "https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/baloncesto/nba/20261224/11716281/aday-mara-supera-dar-triunfo-thunder-pelicans.html",
-    "marca": "https://www.marca.com/baloncesto/nba/2026/12/24/todas-acciones-mejor-partido-aday-mara-nba-video.html"
+    "lavanguardia": "https://www.lavanguardia.com/deportes/baloncesto/nba/20261224/11716281/aday-mara-supera-dar-triunfo-thunder-pelicans.html"
    },
-   "ts": 1798102619
-  },
-  {
-   "id": "h502e6cabb2",
-   "c": "Deportes",
-   "min": 1,
-   "t": "La Euroliga firma con Skai el mayor contrato televisivo de su historia, por 230 millones",
-   "l": "Skai Media Group compra los derechos televisivos de la Euroliga para Grecia de 2028 a 2033 por 230 millones de euros. Es la cifra más alta de la historia de la competición.",
-   "x": "MARCA indica que los 13 clubes propietarios recibirán el 40% de los ingresos y que Panathinaikos y Olympiakos se repartirán el 60%. AS destaca que el acuerdo es histórico para el baloncesto europeo.",
-   "e": [
-    "230 millones de euros",
-    "Derechos para Grecia de 2028 a 2033",
-    "Panathinaikos y Olympiakos reciben el 60%"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos informan del acuerdo de derechos televisivos de la Euroliga con Skai por 230 millones.",
-   "o": [
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/24/euroliga-firma-mayor-contrato-televisivo-historia-230-millones.html",
-    "as": "https://as.com/baloncesto/euroliga/la-euroliga-rompe-la-banca-230-millones-por-sus-derechos-televisivos-f202612-n/"
-   },
-   "ts": 1798106590
+   "ts": 1798100496
   },
   {
    "id": "h06fc570bd3",
    "c": "Deportes",
    "min": 1,
-   "t": "El caso Mastantuono: dudas sobre la continuidad de su cesión en la Fiorentina",
-   "l": "Los medios españoles informan de que no está claro si se interrumpirá la cesión del futbolista argentino. Según Italia, el jugador se quejó a la Fiorentina por su situación en el equipo.",
-   "x": "MARCA recoge que el periodista Quintana desvela en La Pizarra que la situación aún no está definida. AS añade que, según fuentes italianas, Mastantuono trasladó su malestar a la Fiorentina por su papel en el equipo.",
+   "t": "Mercado de fichajes: el Arsenal, el Liverpool y el Betis en el centro de los rumores",
+   "l": "MARCA y AS informan sobre rumores de mercado que afectan al director deportivo del Betis y a otros jugadores. Hay un caso Mastantuono abierto según los dos medios.",
+   "x": "MARCA recoge el interés del conjunto inglés en el director deportivo del Betis, mientras La Razón señala que el Liverpool quiere a Manu Fajardo. AS y MARCA coinciden en que el caso Mastantuono sigue abierto, con dudas sobre la continuidad de la cesión.",
    "e": [
-    "Cesión del jugador en duda",
-    "Malestar del jugador con la Fiorentina",
-    "Fuentes italianas citadas por AS"
+    "Caso Mastantuono abierto según MARCA y AS",
+    "Interés del Liverpool por Manu Fajardo",
+    "Interés inglés en el director deportivo del Betis"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios informan de que el futuro de Mastantuono y la continuidad de su cesión están en duda.",
+   "co": "MARCA y AS informan de que hay un caso Mastantuono abierto.",
    "o": [
+    "larazon",
     "as",
     "marca"
    ],
    "links": {
     "as": "https://as.com/futbol/internacional/hay-caso-mastantuono-f202612-n/",
-    "marca": "https://www.marca.com/radio/2026/12/24/matteo-moretto-fiorentina-contactara-real-madrid-aclarar-situacion-mastantuono.html"
+    "marca": "https://www.marca.com/radio/2026/12/24/matteo-moretto-liverpool-serio-manu-fajardo.html",
+    "larazon": "https://www.larazon.es/deportes/laotraliga/hoja-ruta-liverpool-llevarse-manu-fajardo-betis_202612246b2d0983ca3ee244ee0b03ea.html"
    },
-   "ts": 1798105862
+   "ts": 1798113667
   }
  ]
 }
