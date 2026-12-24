@@ -1,53 +1,23 @@
 {
- "actualizado": "2026-12-24T18:48:27+00:00",
+ "actualizado": "2026-12-24T19:03:29+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
-  {
-   "id": "h000bc017aa",
-   "c": "Política",
-   "min": 2,
-   "t": "Cayetana Álvarez de Toledo preside el Congreso con el apoyo de PP y Vox",
-   "l": "Las Cortes de la XVI legislatura se han constituido y Cayetana Álvarez de Toledo ha sido elegida presidenta del Congreso con los votos del PP y Vox. Su primer discurso ha marcado una reforma del Reglamento para reforzar el control sobre el Ejecutivo.",
-   "x": "La constitución de las Cortes certifica el primer reparto de poder entre la derecha y la extrema derecha tras las elecciones del 29N. Álvarez de Toledo impulsa un plan de regeneración institucional y la derogación de los pinganillos, según recogen los medios. Los medios de izquierda señalan que el PSOE carece de liderazgo y que el gallego pierde presencia en el Congreso. Los medios de derecha destacan la cohesión de la nueva mayoría y el paso al frente de Abascal. Está previsto que Feijóo celebre consultas con los partidos los días 28 y 29 de diciembre.",
-   "e": [
-    "Elegida presidenta del Congreso en la sesión constitutiva del 23 de diciembre",
-    "Propone derogar los pinganillos y reformar el Reglamento",
-    "Felipe VI iniciará la ronda de consultas el 28 y 29 de diciembre"
-   ],
-   "izq": "infoLibre y elDiario.es destacan la debilidad de la izquierda estatal y el recorte del gallego en el Congreso.",
-   "der": "El Español, ABC y Libertad Digital destacan la euforia del PP y el plan de regeneración de la nueva presidenta.",
-   "co": "Todos coinciden en que Álvarez de Toledo ya preside el Congreso con el respaldo de PP y Vox.",
-   "o": [
-    "infolibre",
-    "eldiario",
-    "elespanol",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261224/discurso-alvarez-toledo-paso-frente-abascal-cohesionan-nueva-mayoria-reto-formar-gobierno/1003744506082_0.html",
-    "infolibre": "https://www.infolibre.es/politica/abascal-administra-tiempos-negociacion-urgencia-feijoo-llegar_1_2243272.html",
-    "eldiario": "https://www.eldiario.es/politica/perfil-350-diputados-50-anos-media-177-caras-nuevas-congreso-paritario_1_13756822.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-24/editorial-el-plan-cayetana-se-llama-calidad-democratica-7509652/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "abc": "https://www.abc.es/espana/feijoo-ordena-revertir-ultima-legislatura-sanchez-20261224011350-nt.html"
-   },
-   "ts": 1798126185
-  },
   {
    "id": "h1b13fd839f",
    "c": "Internacional",
    "min": 2,
-   "t": "Trump descarta por ahora una intervención militar en Cuba porque la isla no tiene petróleo",
-   "l": "Donald Trump ha rebajado las expectativas sobre una operación militar en Cuba. Ha afirmado que la isla no tiene petróleo, a diferencia de Venezuela.",
-   "x": "Según The Wall Street Journal, el presidente sopesa varias opciones para forzar un cambio político en la isla. Varios asesores, entre ellos Marco Rubio, le han recomendado actuar con cautela. Un informe recogido por medios estadounidenses menciona planes que incluyen matar o capturar a líderes cubanos, aunque las discusiones están en fase inicial. La Casa Blanca considera que una intervención sería menos rentable que la operación que propició el cambio en Venezuela. Cuba acusa a los grandes medios estadounidenses de crear una sensación de agresión inminente.",
+   "t": "Trump rebaja la amenaza militar sobre Cuba y dice que la isla \"no tiene petróleo\"",
+   "l": "Donald Trump ha rebajado las expectativas de una intervención militar en Cuba al afirmar que la isla \"no tiene petróleo\". Varios asesores, entre ellos Marco Rubio, le habrían recomendado cautela.",
+   "x": "Las declaraciones, hechas al 'The Wall Street Journal', contrastan con la operación que derivó en el cambio político en Venezuela, según recogen los medios. El mismo diario informó de que Washington maneja varios planes para forzar un cambio político en la isla, incluidos escenarios que los medios describen como de máxima presión. Los textos no detallan plazos ni decisiones concretas. La Casa Blanca considera que una intervención sería menos rentable que la de Venezuela.",
    "e": [
-    "Trump: \"Cuba no tiene petróleo. Tiene una costa preciosa\"",
-    "Rubio rebaja las expectativas de una operación inminente",
-    "Según el WSJ, se barajan opciones como capturar o matar a líderes"
+    "Trump afirma que Cuba \"tiene una costa preciosa\" pero no petróleo",
+    "Marco Rubio y otros asesores recomiendan cautela",
+    "Estados Unidos envía tropas a la base de Guantánamo, según El Español",
+    "Cuba acusa a los grandes medios de EEUU de crear una sensación de agresión inminente"
    ],
-   "izq": "El País subraya que Rubio rebaja las expectativas sobre una operación inminente.",
-   "der": "El Español y The Objective destacan la rebaja de la amenaza militar y la duda de Rubio sobre una estrategia de salida.",
-   "co": "Todos recogen que Trump ha rebajado la posibilidad de una intervención militar en Cuba.",
+   "izq": "El País subraya que Rubio rebaja las expectativas sobre una operación inminente, sin entrar en los planes de fondo.",
+   "der": "El Confidencial, El Español y La Razón destacan la frase sobre el petróleo; El Mundo subraya que se contemplan planes para 'matar' o 'capturar' a los líderes cubanos.",
+   "co": "Todos coinciden en que Trump ha rebajado la posibilidad de una intervención militar inminente en Cuba.",
    "o": [
     "elpais",
     "20minutos",
@@ -55,34 +25,98 @@
     "elconfidencial",
     "elespanol",
     "elmundo",
-    "theobjective"
+    "theobjective",
+    "larazon"
    ],
    "links": {
     "elmundo": "https://www.elmundo.es/internacional/2026/12/24/6b2d28c2e9cf4a901c8b4583.html",
     "elpais": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-24/cuba-medios-eeuu-agresion-inminente/",
     "lavanguardia": "https://www.lavanguardia.com/internacional/20261224/11716739/trump-enfria-opcion-militar-cuba-falta-petroleo-isla.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/trump-evalua-intervencion-militar-cuba-1tps_4493825/",
     "20minutos": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-24/trump-enfria-posible-intervencion-cuba-no-tiene-petroleo/",
+    "larazon": "https://www.larazon.es/internacional/trump-rebaja-expectativas-intervencion-cuba-porque-tiene-petroleo_202612246b2d5429ca3ee244ee0b2615.html",
     "elespanol": "https://www.elespanol.com/mundo/america/20261224/cuba-no-petroleo-trump-rebaja-amenaza-militar-isla-evita-comprometerse-tutelar-transicion-politica/1003744507207_0.html"
    },
    "ts": 1798136697
+  },
+  {
+   "id": "ha47e265d89",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Rusia y Ucrania se acusan de violar la tregua navideña",
+   "l": "Rusia y Ucrania se acusan mutuamente de violar la tregua navideña, con cifras de infracciones que difieren. Zelenski pide alargar el alto el fuego hasta el 8 de enero.",
+   "x": "La tregua navideña es la primera de tres pausas acordadas entre ambos países, según recogen los medios. Moscú habla de 346 presuntas violaciones por parte ucraniana, mientras el Estado Mayor ucraniano contabiliza más de cien infracciones rusas con drones y artillería. Zelenski no considera que el alto el fuego se haya roto, aunque denuncia varios muertos. Putin ofreció a Trump un alto el fuego por las fiestas, y el Kremlin no ha respondido a la propuesta de prolongarlo.",
+   "e": [
+    "Rusia denuncia 346 violaciones del alto el fuego por parte ucraniana",
+    "Ucrania contabiliza más de 100 infracciones rusas",
+    "Zelenski propone alargar la tregua hasta el 8 de enero"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos bandos se acusan de violar la tregua navideña, pero no se considera roto el alto el fuego.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "elconfidencial",
+    "elespanol",
+    "larazon"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/internacional/ucrania-rusia-acusan-mutuamente-violar-tregua-navidad_1_13758322.html",
+    "elpais": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/ucrania-rusia-tregua-alto-fuego-1tps_4493791/",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261224/tregua-llega-ucrania-navidad-zelenski-pide-alargarla-enero-acusar-rusia-infringirla-veces/1003744507152_0.html",
+    "larazon": "https://www.larazon.es/internacional/tregua-navidena-rusia-ucrania-respiro-ciudades_202612246b2d6978a7447d0a78c989cc.html"
+   },
+   "ts": 1798138232
+  },
+  {
+   "id": "h1934a5ea58",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Un atentado suicida durante un funeral en Pakistán deja al menos 27 muertos",
+   "l": "Un atentado suicida durante un funeral en la provincia paquistaní de Jáiber Pastunjuá ha causado al menos 27 muertos y decenas de heridos. Las autoridades atribuyen el ataque a los talibanes paquistaníes.",
+   "x": "La explosión se produjo en la zona fronteriza con Afganistán, escenario de una escalada entre ambos países en los últimos meses, según recogen los medios. Los talibanes paquistaníes se desvinculan de la autoría, según La Vanguardia. Los medios no dan cifras definitivas de heridos, que varían entre 37 y más de 50. El Español recuerda una explosión previa en un tren con 29 muertos.",
+   "e": [
+    "Al menos 27 muertos",
+    "Entre 37 y más de 50 heridos",
+    "Atentado suicida en un funeral",
+    "Zona fronteriza con Afganistán"
+   ],
+   "izq": "",
+   "der": "El Español atribuye el ataque al grupo Tehrik-i-Taliban Pakistán y recuerda otro atentado con 29 muertos.",
+   "co": "Todos informan de un atentado suicida durante un funeral en Pakistán con al menos 27 muertos.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elespanol",
+    "theobjective"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/internacional/2026-12-24/27-muertos-37-heridos-atentado-pakistan/",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261224/11716582/muertos-explosion-suicida-funeral-pakistan.html",
+    "elpais": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
+    "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261224/muertos-heridos-atentado-suicida-oracion-funebre-pakistan/1003744507162_0.html"
+   },
+   "ts": 1798128807
   },
   {
    "id": "h40ed2f39ac",
    "c": "Mundo online",
    "min": 1,
    "t": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
-   "l": "Un tribunal de Ámsterdam ha ordenado a Meta suspender la venta de sus gafas inteligentes con Ray-Ban en Países Bajos. Considera que facilitan las grabaciones ocultas.",
-   "x": "El tribunal considera que el diseño discreto del dispositivo y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas. Señala que su uso obliga a las personas a desconfiar de cualquier gafa aparentemente normal. La medida se da para proteger la intimidad de las personas, aunque el Gobierno neerlandés se ha mostrado contrario. La orden de cese es con efecto inmediato.",
+   "l": "Un tribunal de Ámsterdam ha ordenado a Meta suspender la comercialización de sus gafas inteligentes en Países Bajos. El tribunal considera que facilitan las grabaciones ocultas.",
+   "x": "Según los medios, el tribunal señala que el diseño discreto del dispositivo y la escasa eficacia de su luz LED de aviso permiten grabar sin que se note. Añade que su uso obliga a las personas a desconfiar de cualquier gafa aparentemente normal. La medida se ha tomado para proteger la intimidad de terceros, aunque el Gobierno neerlandés se ha mostrado contrario, según La Vanguardia. La orden exige el cese comercial con efecto inmediato.",
    "e": [
-    "Orden de cese inmediato de la comercialización en Países Bajos",
-    "La luz LED de aviso resulta poco eficaz según el tribunal",
-    "El Gobierno neerlandés se ha mostrado contrario a la medida"
+    "Tribunal de Distrito de Ámsterdam",
+    "Orden de cese con efecto inmediato",
+    "Luz LED de aviso poco eficaz",
+    "Gobierno neerlandés contrario a la medida"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que un tribunal neerlandés ha prohibido vender las gafas de Meta por vulnerar la privacidad.",
+   "co": "Todos coinciden en que un tribunal neerlandés prohíbe vender las gafas inteligentes de Meta por privacidad.",
    "o": [
     "eldiario",
     "elpais",
@@ -98,182 +132,90 @@
    "ts": 1798129854
   },
   {
-   "id": "ha47e265d89",
-   "c": "Internacional",
-   "min": 2,
-   "t": "Ucrania y Rusia se acusan mutuamente de violar la tregua navideña",
-   "l": "Rusia y Ucrania se acusan de violar la primera tregua navideña. Moscú denuncia 346 infracciones y Kiev asegura que no se ha roto el alto el fuego.",
-   "x": "La tregua forma parte de tres treguas navideñas acordadas entre Rusia y Ucrania. Zelenski acusa a Moscú de causar varios muertos y de usar drones y artillería, aunque no considera roto el alto el fuego. El Estado Mayor ucraniano contabiliza más de cien infracciones. Zelenski busca alargar la pausa hasta el 8 de enero, mientras el Kremlin guarda silencio.",
-   "e": [
-    "Rusia denuncia 346 violaciones del alto el fuego",
-    "Zelenski pide alargar la tregua hasta el 8 de enero",
-    "Hay víctimas y daños en infraestructuras según Kiev"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que la tregua navideña entre Rusia y Ucrania está siendo acusada de violaciones por ambas partes.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/ucrania-rusia-acusan-mutuamente-violar-tregua-navidad_1_13758322.html",
-    "elpais": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/ucrania-rusia-tregua-alto-fuego-1tps_4493791/",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261224/tregua-llega-ucrania-navidad-zelenski-pide-alargarla-enero-acusar-rusia-infringirla-veces/1003744507152_0.html"
-   },
-   "ts": 1798130909
-  },
-  {
-   "id": "hb430aaf045",
-   "c": "Sociedad",
+   "id": "h3f0108b82a",
+   "c": "Política",
    "min": 1,
-   "t": "El cuerpo de un hombre hallado en Cangas de Foz podría ser el segundo ocupante de una planeadora",
-   "l": "La Guardia Civil ha localizado un cadáver en una cala de Cangas de Foz (Lugo). Se investiga si es el segundo ocupante de una embarcación que volcó tras huir de los agentes.",
-   "x": "La embarcación volcó el domingo en Burela mientras huía de la Guardia Civil. Días antes se encontró un traje de neopreno en la misma zona. El primer ocupante fue hallado muerto y el segundo estaba desaparecido. Los agentes investigan la relación con las planeadoras de A Mariña.",
+   "t": "Una jueza de Badalona admite a trámite una querella contra el alcalde Albiol",
+   "l": "Una jueza de Badalona ha admitido a trámite una querella contra el alcalde, Xavier García Albiol, por sus declaraciones sobre los migrantes. La querella la presentaron Guanyem Badalona y la CUP.",
+   "x": "Los medios sostienen que la acusación apunta a un presunto delito de discriminación por un patrón de discurso que vincula a los migrantes con la delincuencia. La Fiscalía había archivado antes otra causa por delito de odio por las mismas declaraciones, según elDiario.es. El juez ha pedido a los Mossos un informe sobre el discurso político del alcalde. Los medios no informan de una resolución sobre el fondo.",
    "e": [
-    "Cadáver hallado en una cala de Cangas de Foz (Lugo)",
-    "La lancha volcó el domingo en Burela",
-    "Se investiga si es el segundo ocupante"
+    "Querella de Guanyem Badalona y la CUP",
+    "Admitida a trámite por un juzgado de Badalona",
+    "La Fiscalía había archivado otra causa por delito de odio",
+    "Informe de los Mossos solicitado"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que se ha hallado un cadáver que puede pertenecer al segundo ocupante de la planeadora.",
+   "co": "Todos informan de que un juzgado de Badalona admite a trámite la querella contra Albiol por sus declaraciones sobre migrantes.",
    "o": [
     "eldiario",
-    "elmundo"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/galicia/encontrado-cadaver-cala-costa-lugo-volco-domingo-planeadora-huia-guardia-civil_1_13758302.html",
-    "elmundo": "https://www.elmundo.es/galicia/2026/12/24/6b2d5722fc6c83a36b8b4585.html"
-   },
-   "ts": 1798133565
-  },
-  {
-   "id": "h0a55107bca",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La Audiencia de Valencia rebaja a 233 las víctimas mortales de la dana",
-   "l": "La Audiencia de Valencia ha estimado un recurso y deja en 233 las víctimas mortales de la dana. Descarta la relación causal en el caso de una mujer con leucemia.",
-   "x": "El auto estima el recurso de apelación del ex secretario autonómico de Emergencias, Emilio Argüeso. El tribunal descarta la relación de causalidad entre la muerte de la mujer y la falta de oxígeno los días 29 y 30 de octubre de 2024. Antes la jueza de Catarroja había elevado a 228 los fallecidos en la causa.",
-   "e": [
-    "Víctimas de la dana bajan de 234 a 233",
-    "El recurso lo presentó Emilio Argüeso",
-    "La mujer padecía leucemia"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que la Audiencia de Valencia reduce en uno el número de víctimas de la dana.",
-   "o": [
-    "eldiario",
-    "elespanol",
+    "20minutos",
+    "lavanguardia",
+    "elmundo",
     "theobjective"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/valencia/20261224/victimas-mortales-dana-bajan-estimar-recurso-audiencia-valencia/1003744506662_0.html",
-    "eldiario": "https://www.eldiario.es/comunitat-valenciana/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia_1_13758025.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-24/justicia-numero-muertos-dana-valencia/"
+    "eldiario": "https://www.eldiario.es/catalunya/jueza-badalona-investiga-albiol-declaraciones-migrantes-b9_1_13757634.html",
+    "elmundo": "https://www.elmundo.es/cataluna/2026/12/24/6b2d26abfdddffb3308b4578.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-24/juez-albiol-delito-discriminacion-inmigrantes/",
+    "lavanguardia": "https://www.lavanguardia.com/local/barcelones-nord/20261224/11716683/juzgado-badalona-abre-diligencias-albiol-declaraciones-migrantes.html",
+    "20minutos": "https://www.20minutos.es/cataluna/barcelona/un-juez-badalona-admite-una-querella-contra-xavier-garcia-albiol-por-presunta-discriminacion-inmigrantes_7077613_0.html"
    },
-   "ts": 1798115523
+   "ts": 1798128910
   },
   {
-   "id": "h0c6c6e0594",
-   "c": "Sociedad",
+   "id": "h000bc017aa",
+   "c": "Política",
    "min": 2,
-   "t": "La Justicia de Argentina condena a seis sanitarios por la muerte de Maradona",
-   "l": "Un tribunal de San Isidro ha condenado a seis profesionales sanitarios por homicidio simple en la muerte de Diego Armando Maradona. Los jueces atribuyen la muerte a omisiones de cada uno de ellos.",
-   "x": "La sentencia de 256 páginas relata lo ocurrido en los días previos al fallecimiento del astro argentino en su casa. Las penas van de tres a diez años y ninguno ingresará en prisión hasta que la sentencia sea firme. El médico de Maradona ha sido condenado a diez años por homicidio simple.",
+   "t": "Álvarez de Toledo preside el Congreso y anuncia un viaje a Ucrania \"cuanto antes\"",
+   "l": "La XVI legislatura se ha constituido con Cayetana Álvarez de Toledo como presidenta del Congreso. Tras hablar con su homólogo ucraniano, ha anunciado un viaje a Kiev.",
+   "x": "Los medios recogen que la constitución de las Cortes certifica el primer reparto de poder entre PP y Vox tras las elecciones del 29N. La nueva presidenta impulsa una reforma del Reglamento y quiere eliminar los pinganillos, según El Español y La Razón. En la conversación telefónica con Ruslán Stefanchuk expresó apoyo a Ucrania. Feijóo quería llegar antes al Gobierno, según infoLibre, y Abascal sugiere integrarse en el Ejecutivo si culmina el pacto con el PP.",
    "e": [
-    "Seis profesionales condenados por homicidio simple",
-    "Penas de entre tres y diez años de prisión",
-    "Ninguno entrará en prisión hasta que la sentencia sea firme"
+    "Constitución de las Cortes el 23 de diciembre",
+    "Álvarez de Toledo, presidenta del Congreso",
+    "Viaje a Ucrania anunciado",
+    "Propone eliminar los pinganillos"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que los jueces condenan a seis sanitarios por la muerte de Maradona.",
+   "izq": "infoLibre se centra en la dificultad del PP para cumplir su calendario y en la presencia del gallego en el Congreso.",
+   "der": "El Español y ABC destacan el discurso de la presidenta y la euforia del PP; Libertad Digital lo presenta como un plan de regeneración.",
+   "co": "Todos coinciden en que Álvarez de Toledo ha sido elegida presidenta del Congreso y anuncia un viaje a Ucrania.",
    "o": [
-    "lavanguardia",
-    "elespanol",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/2026/12/24/mataron-maradona.html",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261224/mataron-maradona-culpables-omisiones-jueces-dejaron-morir-casa/1003744507042_0.html",
-    "as": "https://as.com/futbol/internacional/asi-fue-la-muerte-de-maradona-homicidio-simole-f202612-n/",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261224/11716702/maradona-murio-como-sentencia-jueces.html"
-   },
-   "ts": 1798126115
-  },
-  {
-   "id": "h00b1becf06",
-   "c": "Economía",
-   "min": 1,
-   "t": "EEUU y China prorrogan seis meses su tregua comercial, hasta julio de 2027",
-   "l": "Estados Unidos y China acuerdan extender seis meses su tregua comercial, hasta julio de 2027. Pekín mantiene la amenaza de represalias por la ley de chips.",
-   "x": "La prórroga permite mantener la tregua comercial mientras Washington impulsa leyes que restringen las exportaciones de semiconductores a China. Pekín reitera su intención de adoptar contramedidas si esas leyes siguen adelante. El Ibex 35 cerró la semana de Nochebuena con una subida del 2,8% gracias al acuerdo.",
-   "e": [
-    "Tregua comercial extendida hasta julio de 2027",
-    "Pekín amenaza con contramedidas por la ley de chips",
-    "El Ibex 35 sube un 2,8% la semana de Nochebuena"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que EEUU y China amplían su tregua comercial pese a las tensiones por los semiconductores.",
-   "o": [
-    "elpais",
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/china-eeuu-chips-inteligencia-artificial-1tps_4493683/",
-    "elespanol": "https://www.elespanol.com/invertia/mercados/20261224/ibex-toca-puntos-busca-firmar-sexta-sesion-consecutiva-alza-puertas-navidad/1003744506426_0.html",
-    "elpais": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html"
-   },
-   "ts": 1798103751
-  },
-  {
-   "id": "h8accf61b23",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "El Observatorio Curiosity de Marte supera los 5.000 días de exploración",
-   "l": "El robot Curiosity de la NASA acumula 5.112 jornadas marcianas de exploración. Es la nave que más tiempo ha permanecido operativa sobre otro planeta.",
-   "x": "Desde su llegada en 2012, Curiosity ha recorrido el cráter Gale para determinar si Marte reunió las condiciones ambientales necesarias para albergar vida microbiana. Mantiene su actividad científica pese a la disminución progresiva de la electricidad que produce su generador de plutonio.",
-   "e": [
-    "5.112 jornadas marcianas de exploración",
-    "Llegó a Marte en 2012",
-    "Su generador produce cada vez menos electricidad"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que Curiosity bate un récord de permanencia operativa sobre otro planeta.",
-   "o": [
+    "infolibre",
     "eldiario",
-    "20minutos"
+    "elconfidencial",
+    "elespanol",
+    "theobjective",
+    "abc",
+    "libertaddigital",
+    "europapress"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/spin/robot-curiosity-acaba-batir-record-historico-nave-tiempo-permanecido-operativa-planeta-pm_1_13757590.html",
-    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/rover-curiosity-supera-5-00-dias-exploracion-superficie-marte_7077459_0.html"
+    "elespanol": "https://www.elespanol.com/espana/politica/20261224/discurso-alvarez-toledo-paso-frente-abascal-cohesionan-nueva-mayoria-reto-formar-gobierno/1003744506082_0.html",
+    "infolibre": "https://www.infolibre.es/politica/hablado-congreso-oficial-ue-recorte-gallego-viene-29n_1_2243234.html",
+    "eldiario": "https://www.eldiario.es/politica/perfil-350-diputados-50-anos-media-177-caras-nuevas-congreso-paritario_1_13756822.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-24/alvarez-toledo-ucrani-soberania-agresiones-rusas/",
+    "europapress": "https://www.europapress.es/nacional/noticia-alvarez-toledo-traslada-apoyo-presidente-parlamento-ucrania-asegura-viajara-pais-cuanto-antes-20261224131808.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-24/alvarez-de-toledo-traslada-su-apoyo-al-presidente-del-parlamento-de-ucrania-y-asegura-que-viajara-al-pais-cuanto-antes-7509687/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/congreso-ucrania-apoyo-espana-1tps_4493771/",
+    "abc": "https://www.abc.es/espana/feijoo-ordena-revertir-ultima-legislatura-sanchez-20261224011350-nt.html"
    },
-   "ts": 1798137000
+   "ts": 1798126185
   },
   {
    "id": "h5e83a00d42",
    "c": "Política",
    "min": 1,
-   "t": "El PSOE estudiará acudir al Constitucional si se eliminan las lenguas cooficiales del Congreso",
-   "l": "El PSOE estudia recurrir al Tribunal Constitucional si el Congreso elimina la traducción simultánea en lenguas cooficiales. Consideran la medida muy grave.",
-   "x": "La presidenta del Congreso, Cayetana Álvarez de Toledo, quiere eliminar los pinganillos. El PSOE considera que la mayoría de PP y Vox revierte el uso del catalán, gallego y euskera en las Cortes. El diputado Alfonso Rodríguez Gómez de Celis ha avanzado la posibilidad de recurrir.",
+   "t": "El PSOE estudiará recurrir al Constitucional si se eliminan las lenguas cooficiales en el Congreso",
+   "l": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso elimina la traducción simultánea de las lenguas cooficiales. Lo considera \"muy grave\".",
+   "x": "La medida de la nueva presidenta del Congreso, Cayetana Álvarez de Toledo, consiste en eliminar los pinganillos, según recogen los medios. Los socialistas consideran que la mayoría de PP y Vox revierte el uso del catalán, gallego y euskera en las Cortes. El exvicepresidente de la Mesa, Alfonso Rodríguez Gómez de Celis, lo ha avanzado. Algunos medios recuerdan que Álvarez de Toledo defiende reducir asignaciones a los partidos.",
    "e": [
-    "Medida impulsada por Álvarez de Toledo",
-    "PSOE estudia recurrir al Constitucional",
-    "Afecta al catalán, gallego y euskera"
+    "Propuesta de eliminar los pinganillos en el Congreso",
+    "PSOE estudia recurrir al Tribunal Constitucional",
+    "Socialistas hablan de medida \"muy grave\""
    ],
-   "izq": "El País y elDiario.es subrayan que el PSOE considera la medida muy grave.",
-   "der": "El Español señala que el PSOE se sorprende de que Feijóo agreda a su propia lengua.",
-   "co": "Todos coinciden en que el PSOE estudia acudir al Tribunal Constitucional por la eliminación de las lenguas cooficiales.",
+   "izq": "",
+   "der": "El Español critica que Feijóo \"sea gallego y agreda a su propia lengua\".",
+   "co": "Todos coinciden en que el PSOE estudia acudir al Constitucional si se eliminan las lenguas cooficiales del Congreso.",
    "o": [
     "elpais",
     "elespanol",
@@ -289,20 +231,47 @@
    "ts": 1798112766
   },
   {
+   "id": "h5f3201eccf",
+   "c": "Política",
+   "min": 2,
+   "t": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud",
+   "l": "El Consejo de Gobierno de la Comunidad de Madrid ha aprobado 426 millones de euros adicionales para Quirón y Ribera Salud. El anuncio no figuró en la rueda de prensa posterior.",
+   "x": "Según El País y elDiario.es, el pago se aprobó en el último Consejo de Gobierno de 2026 y aumenta en casi 46 millones la financiación del hospital Jiménez Díaz. Los medios recuerdan que el Ejecutivo desiste en 27 litigios con Quirón y acepta pagarle otros 175 millones. El portavoz destacó gastos menores, como una rotonda en Aranjuez, según El País. No se informa de cómo se justifican los pagos.",
+   "e": [
+    "426 millones de euros para Quirón y Ribera Salud",
+    "Casi 46 millones más para el Jiménez Díaz",
+    "Desistimiento en 27 litigios con Quirón",
+    "Pago de 175 millones en litigios"
+   ],
+   "izq": "elDiario.es y El País subrayan que el portavoz omitió los pagos en la rueda de prensa.",
+   "der": "",
+   "co": "Ambos medios informan de 426 millones de euros para Quirón y Ribera Salud aprobados por el Gobierno madrileño.",
+   "o": [
+    "eldiario",
+    "elpais"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/madrid/gobierno-ayuso-aprueba-426-millones-euros-quiron-ribera-salud_1_13757614.html",
+    "elpais": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
+   },
+   "ts": 1798121206
+  },
+  {
    "id": "h3e100b107b",
-   "c": "Mundo online",
+   "c": "Economía",
    "min": 1,
-   "t": "Endesa informa del ciberataque a un proveedor que compromete datos de clientes",
-   "l": "Endesa ha avisado a sus clientes de que un proveedor de firma digital sufrió un incidente de seguridad. Se han visto comprometidos datos personales como números de teléfono, pero no información bancaria.",
-   "x": "La compañía tuvo conocimiento del incidente el 9 de diciembre y lo ha notificado a la Agencia Española de Protección de Datos. El proveedor presta el servicio de firma digital de contratos. La empresa ya había sufrido otros ciberataques en el mes de diciembre.",
+   "t": "Endesa informa del robo de datos de clientes tras un ciberataque a un proveedor",
+   "l": "Endesa ha avisado a sus clientes de que un proveedor de firma digital sufrió un ciberataque que comprometió sus datos personales y números de teléfono. La compañía lo notificó a Protección de Datos.",
+   "x": "Según los medios, Endesa tuvo conocimiento del incidente el 9 de diciembre, y el proveedor presta el servicio de firma digital de contratos. Los textos precisan que no se ha comprometido la información bancaria. El Español recuerda que Endesa aumentó su beneficio un 15% hasta septiembre. El País la sitúa en una lista de empresas atacadas en diciembre.",
    "e": [
     "Incidente conocido el 9 de diciembre",
-    "Datos afectados: nombres y números de teléfono",
-    "No se ha visto comprometida la información bancaria"
+    "Proveedor de firma digital de contratos",
+    "Datos personales y teléfonos comprometidos",
+    "No afecta a la información bancaria"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que un proveedor de Endesa sufrió un incidente de seguridad que afecta a datos de clientes.",
+   "co": "Todos coinciden en que Endesa avisa a sus clientes de un ciberataque a un proveedor que compromete datos personales.",
    "o": [
     "eldiario",
     "elpais",
@@ -322,78 +291,21 @@
    "ts": 1798113037
   },
   {
-   "id": "hb77ab9d68c",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Muere Clint Eastwood a los 96 años",
-   "l": "El actor y director Clint Eastwood ha muerto a los 96 años. Su hija Alison le ha dedicado una despedida pública.",
-   "x": "Los medios recuerdan su carrera en Hollywood y lo describen como un maverick que conectó lo clásico con la modernidad. Escritores y actores han publicado homenajes. Alison Eastwood asegura que tras su coraza dura había una persona amante de los animales y de las causas benéficas.",
-   "e": [
-    "Clint Eastwood murió a los 96 años",
-    "Su hija Alison le ha dedicado una despedida",
-    "Arturo Pérez-Reverte le ha dedicado un homenaje"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que ha muerto Clint Eastwood a los 96 años.",
-   "o": [
-    "lavanguardia",
-    "elespanol",
-    "as"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261224/manera-clint/1003744506450_12.html",
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261224/11716579/emotiva-despedida-alison-eastwood-padre-clint-eastwood-horas-muerte-te-querre-siempre-papa.html",
-    "as": "https://as.com/meristation/cine/arturo-perez-reverte-cita-a-asclepiades-para-despedirse-de-clint-eastwood-fue-un-poeta-superior-a-la-envidia-f202612-n/"
-   },
-   "ts": 1798121700
-  },
-  {
-   "id": "h3f0108b82a",
-   "c": "Política",
-   "min": 1,
-   "t": "Querella contra Albiol por presunta discriminación a migrantes",
-   "l": "Un juzgado de Badalona ha admitido a trámite una querella contra el alcalde Xavier García Albiol por presunta discriminación a migrantes. Se investigan sus declaraciones sobre la inmigración.",
-   "x": "La querella fue presentada por Guanyem Badalona y la CUP, que consideran racistas las declaraciones del alcalde. La Fiscalía había archivado otra causa por delito de odio por las mismas afirmaciones. El magistrado ha pedido a los Mossos un informe sobre el discurso político del alcalde.",
-   "e": [
-    "Querella presentada por Guanyem Badalona y la CUP",
-    "La Fiscalía archivó otra causa por las mismas declaraciones",
-    "El juez pide un informe a los Mossos"
-   ],
-   "izq": "elDiario.es subraya que el juez investiga al alcalde por declaraciones contra los migrantes del B9.",
-   "der": "El Mundo y The Objective informan de la admisión de la querella por presunto delito de discriminación.",
-   "co": "Todos coinciden en que una jueza de Badalona investiga al alcalde Albiol por sus declaraciones sobre migrantes.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "lavanguardia",
-    "elmundo",
-    "theobjective"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/catalunya/jueza-badalona-investiga-albiol-declaraciones-migrantes-b9_1_13757634.html",
-    "elmundo": "https://www.elmundo.es/cataluna/2026/12/24/6b2d26abfdddffb3308b4578.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-24/juez-albiol-delito-discriminacion-inmigrantes/",
-    "lavanguardia": "https://www.lavanguardia.com/local/barcelones-nord/20261224/11716683/juzgado-badalona-abre-diligencias-albiol-declaraciones-migrantes.html",
-    "20minutos": "https://www.20minutos.es/cataluna/barcelona/un-juez-badalona-admite-una-querella-contra-xavier-garcia-albiol-por-presunta-discriminacion-inmigrantes_7077613_0.html"
-   },
-   "ts": 1798128910
-  },
-  {
    "id": "h88a6a23251",
    "c": "Economía",
    "min": 1,
-   "t": "Nissan sube con fuerza en Tokio ante posibles alianzas con Toyota y Honda",
-   "l": "Las acciones de Nissan se disparan un 12,7% en la Bolsa de Tokio por la posibilidad de alianzas con Toyota y Honda. Medios japoneses han informado de estas conversaciones.",
-   "x": "El fabricante, en pleno proceso de reestructuración, explora alianzas con sus rivales tras la fusión fallida con Honda. Toyota, Nissan y Honda valoran cooperar para enfrentarse a la competencia china. Las acciones se revalorizan por los rumores de acuerdo.",
+   "t": "Nissan se dispara en Bolsa ante posibles alianzas con Toyota y Honda",
+   "l": "Las acciones de Nissan han subido cerca de un 13% en la Bolsa de Tokio tras informaciones sobre posibles alianzas con Toyota y Honda. La empresa está en plena reestructuración.",
+   "x": "Medios japoneses citados por elDiario.es señalan que la compañía podría firmar alianzas con sus rivales. Honda y Nissan ya acordaron colaborar en software tras una fusión fallida, según el mismo medio. Toyota, Nissan y Honda valoran estas alianzas para competir con China, según La Vanguardia. Los textos no concretan acuerdos cerrados.",
    "e": [
-    "Subida del 12,7% en la Bolsa de Tokio",
-    "Medios japoneses hablan de posibles alianzas",
-    "Competencia de China como motivo"
+    "Subida de alrededor del 12,7% en Tokio",
+    "Posibles alianzas con Toyota y Honda",
+    "Fusión fallida con Honda",
+    "Colaboración en software"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Nissan se dispara en bolsa ante rumores de alianzas con Toyota y Honda.",
+   "co": "Todos coinciden en que Nissan sube en Bolsa por la posibilidad de alianzas con Toyota y Honda.",
    "o": [
     "eldiario",
     "lavanguardia"
@@ -406,15 +318,16 @@
   },
   {
    "id": "h1d761496f1",
-   "c": "Mundo online",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Hacienda amplía los plazos de trámites de la DGT tras el ciberataque",
-   "l": "La DGT ha publicado una resolución que amplía los plazos de todos sus procedimientos tras el ciberataque sufrido el lunes. El servicio electrónico sigue suspendido.",
-   "x": "La medida, con efectividad desde el 22 de diciembre, abarca las gestiones de vehículos, conductores y sanciones. Los concesionarios de León piden información clara ante la paralización de trámites. El servicio se mantendrá suspendido hasta que se solvente el problema.",
+   "t": "La DGT amplía todos sus plazos administrativos tras el ciberataque a sus sistemas",
+   "l": "La DGT ha ampliado los plazos de todos sus trámites tras el ciberataque sufrido el lunes. Los servicios de sede electrónica y de la aplicación siguen suspendidos.",
+   "x": "Según El País, el servicio ha quedado suspendido de forma indefinida hasta resolver el problema. La resolución publicada el jueves abarca gestiones sobre vehículos, conductores y sanciones, con efectos desde el 22 de diciembre, según ABC. El Confidencial precisa que no habrá recargos en las sanciones pagadas fuera de plazo. Los concesionarios de León piden información clara, según La Razón.",
    "e": [
-    "Ampliación de plazos desde el 22 de diciembre",
-    "Afecta a vehículos, conductores y sanciones",
-    "Servicio electrónico suspendido"
+    "Ciberataque el lunes 22 de diciembre",
+    "Ampliación de plazos de vehículos, conductores y sanciones",
+    "Sede electrónica y app suspendidas",
+    "Sin recargos por pagos fuera de plazo"
    ],
    "izq": "",
    "der": "",
@@ -436,20 +349,97 @@
    "ts": 1798135216
   },
   {
-   "id": "h6e33f781d8",
-   "c": "Deportes",
+   "id": "h0a55107bca",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Campazzo se pierde el Clásico con una fractura en una costilla",
-   "l": "El Real Madrid ha confirmado que Facundo Campazzo sufre una fractura en una costilla y no jugará el Clásico ante el Barça de este domingo. Estará varias semanas de baja.",
-   "x": "La baja se suma a las de Usman Garuba, Gabriel Deck, Olivier Sarr y Timothé Luwawu-Cabarrot. El club anunció oficialmente la lesión del base argentino. El partido ante el Barça se juega este domingo a las 21:00.",
+   "t": "Mueren 233 víctimas de la dana tras estimar la Audiencia de Valencia un recurso",
+   "l": "La Audiencia de Valencia ha sobreseído el caso de una mujer que figuraba como víctima de la dana, lo que reduce a 233 el número de fallecidos. La causa la instruye una jueza de Catarroja.",
+   "x": "El auto estima el recurso del exsecretario autonómico de Emergencias Emilio Argüeso, según elDiario.es. El Español señala que la mujer padecía leucemia y que el tribunal descarta la relación con la falta de oxígeno. Esa cifra había subido a 234 según la jueza. La dana del 29 de octubre de 2024 dejó la mayor tragedia de la Comunitat Valenciana.",
    "e": [
-    "Fractura en una costilla",
-    "Se pierde el Clásico ante el Barça este domingo",
-    "Varias semanas de baja"
+    "De 234 a 233 víctimas mortales",
+    "Recurso de Emilio Argüeso estimado",
+    "La mujer tenía leucemia, según El Español",
+    "Dana del 29 de octubre de 2024"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Campazzo no jugará el Clásico por una fractura en una costilla.",
+   "co": "Todos coinciden en que la Audiencia de Valencia rebaja de 234 a 233 las víctimas mortales de la dana.",
+   "o": [
+    "eldiario",
+    "elespanol",
+    "theobjective"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/valencia/20261224/victimas-mortales-dana-bajan-estimar-recurso-audiencia-valencia/1003744506662_0.html",
+    "eldiario": "https://www.eldiario.es/comunitat-valenciana/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia_1_13758025.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-24/justicia-numero-muertos-dana-valencia/"
+   },
+   "ts": 1798115523
+  },
+  {
+   "id": "haa6e50e494",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un hospital de Valencia abre investigación por la muerte de una menor en Psiquiatría",
+   "l": "Sanidad ha abierto un expediente para esclarecer la muerte de una joven de 15 años ingresada en Psiquiatría Infantil del hospital La Fe de Valencia. Su madre ha denunciado negligencia.",
+   "x": "Según 20minutos, la joven ingresó voluntariamente para recibir atención especializada, y su madre considera que permaneció sin supervisión. La Vanguardia señala que se habría suicidado seis horas después de su ingreso. Los textos no indican conclusiones de la investigación.",
+   "e": [
+    "Joven de 15 años",
+    "Ingreso voluntario en Psiquiatría Infantil",
+    "Murió seis horas después de ingresar, según La Vanguardia",
+    "Denuncia por negligencia de la madre"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que se investiga la muerte de una menor de 15 años en Psiquiatría del hospital La Fe.",
+   "o": [
+    "20minutos",
+    "lavanguardia"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261224/11716710/sanidad-abre-expediente-esclarecer-muerte-menor-psiquiatria-fe.html",
+    "20minutos": "https://www.20minutos.es/comunidad-valenciana/abren-una-investigacion-por-muerte-una-menor-15-anos-psiquiatria-infantil-hospital-fe-valencia_7077623_0.html"
+   },
+   "ts": 1798131985
+  },
+  {
+   "id": "h33c19d4659",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Un tribunal rebaja el valor del Bono Cultural Joven: \"No puede acreditarse su eficacia\"",
+   "l": "El Tribunal de Cuentas concluye que no puede acreditarse la eficacia del Bono Cultural Joven. Uno de cada tres jóvenes con derecho a los 400 euros no lo solicita.",
+   "x": "Según elDiario.es, el informe de fiscalización solo se gasta un 41% de la partida prevista. Señala que la medida tiene límites en su impacto. El mismo medio recoge en la misma página la compra de cinco mil cartas de Ana María Matute por las instituciones públicas.",
+   "e": [
+    "Un de cada tres jóvenes no solicita el bono",
+    "Solo se gasta el 41% de la partida",
+    "Cita de 400 euros por joven"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "",
+   "o": [
+    "eldiario"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/cultura/varapalo-tribunal-cuentas-bono-cultural-joven-no-acreditarse-eficacia_1_13758057.html"
+   },
+   "ts": 1798111392
+  },
+  {
+   "id": "h6e33f781d8",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Campazzo sufre una fractura de costilla y se pierde el Clásico ante el Barça",
+   "l": "El Real Madrid ha comunicado que Facundo Campazzo sufre una fractura en una costilla y se pierde el Clásico de este domingo. Queda pendiente de evolución.",
+   "x": "Según El Español y AS, la baja se suma a la de Usman Garuba, Gabriel Deck, Olivier Sarr y Timothé Luwawu-Cabarrot. MARCA informa de que el jugador estará varias semanas de baja. El partido ante el Barça se juega este domingo a las 21:00.",
+   "e": [
+    "Fractura de costilla",
+    "Se pierde el Clásico del domingo a las 21:00",
+    "Estará varias semanas de baja"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Campazzo se pierde el Clásico por una fractura de costilla.",
    "o": [
     "elespanol",
     "as",
@@ -463,20 +453,45 @@
    "ts": 1798135300
   },
   {
-   "id": "h18fb46a469",
+   "id": "h03f3c38b56",
    "c": "Deportes",
    "min": 1,
-   "t": "El Trabzonspor ficha a Richarlison tras salir del Tottenham",
-   "l": "El Trabzonspor turco ha fichado a Richarlison, que apenas jugaba en el Tottenham. El club ha realizado una importante inversión en traspaso y salario.",
-   "x": "La operación incluye un traspaso y un sueldo elevado para el internacional brasileño. Richarlison ha salido del Tottenham en pleno mercado de invierno.",
+   "t": "La Asobal responde al CSD tras su requerimiento sobre la economía de la liga",
+   "l": "La liga profesional de balonmano Asobal ha emitido un comunicado tras el requerimiento del Consejo Superior de Deportes sobre la situación económica de la competición.",
+   "x": "MARCA señala que el CSD trasladó dudas sobre la situación económica de la competición. AS revela una carta firmada por el presidente Rodríguez Uribes el pasado lunes y añade que la Asobal califica de preocupante la actuación del organismo. El texto no detalla medidas concretas.",
    "e": [
-    "Fichaje por el Trabzonspor",
-    "Apenas jugaba en el Tottenham",
-    "Importante inversión en traspaso y salario"
+    "Requerimiento del CSD sobre la situación económica",
+    "Carta del presidente Rodríguez Uribes",
+    "La Asobal considera preocupante la actuación del CSD"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Richarlison ficha por el Trabzonspor tras salir del Tottenham.",
+   "co": "Ambos medios informan de la respuesta de la Asobal al CSD por dudas sobre la economía de la competición.",
+   "o": [
+    "marca",
+    "as"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/balonmano/liga-asobal/2026/12/24/asobal-responde-ocasionar-perjuicio-considerable-alcance-balonmano-profesional-espanol.html",
+    "as": "https://as.com/masdeporte/la-asobal-contesta-al-csd-su-actuacion-es-preocupante-f202612-n/"
+   },
+   "ts": 1798124962
+  },
+  {
+   "id": "h18fb46a469",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Trabzonspor ficha a Richarlison, que apenas jugaba en el Tottenham",
+   "l": "El Trabzonspor ha fichado al internacional brasileño Richarlison procedente del Tottenham. El jugador apenas jugaba en el club inglés.",
+   "x": "La Razón detalla la inversión que el club turco ha hecho en concepto de traspaso y salario. MARCA recoge el fichaje destacando que el delantero tenía poco protagonismo en Londres.",
+   "e": [
+    "Fichaje de Richarlison por el Trabzonspor",
+    "Procede del Tottenham",
+    "Apenas jugaba en Londres"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios informan del fichaje de Richarlison por el Trabzonspor.",
    "o": [
     "larazon",
     "marca"
@@ -486,31 +501,6 @@
     "larazon": "https://www.larazon.es/deportes/laotraliga/dinero-que-pagado-trabzonspor-tottenham-richarlison-sueldo-que-cobrara-turquia_202612246b2d5770ca3ee244ee0b275d.html"
    },
    "ts": 1798133616
-  },
-  {
-   "id": "h3289afcb92",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Copa Nadal de natación en Barcelona en su 117 edición",
-   "l": "La Copa Nadal alcanza su 117 edición con una travesía de 200 metros en el puerto de Barcelona. Participan 414 nadadores, entre ellos 162 mujeres.",
-   "x": "La tradicional prueba de aguas abiertas se celebra cada mañana de Navidad desde 1907. Guillem Pujol y Laura Rodríguez encabezan una edición con más participación femenina.",
-   "e": [
-    "117ª edición el 25 de diciembre",
-    "414 participantes, 162 mujeres",
-    "Travesía de 200 metros en el puerto de Barcelona"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que la Copa Nadal se celebra en el puerto de Barcelona con más de 400 participantes.",
-   "o": [
-    "eldiario",
-    "marca"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/natacion/2026/12/24/guillem-pujol-laura-rodriguez-encabezan-copa-nadal-participacion-femenina.html",
-    "eldiario": "https://www.eldiario.es/spin/deportes/barcelona-celebra-navidad-competicion-natacion-pleno-invierno-nacio-1907-pm_1_13758128.html"
-   },
-   "ts": 1798118114
   }
  ]
 }
