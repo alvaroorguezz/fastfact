@@ -1,32 +1,34 @@
 {
- "actualizado": "2026-12-24T13:30:49+00:00",
+ "actualizado": "2026-12-24T13:45:50+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h2b012b907e",
    "c": "Internacional",
-   "min": 2,
-   "t": "Ucrania y Rusia se acusan de violar la tregua navideña",
-   "l": "Rusia denuncia 346 violaciones del alto el fuego por parte de Ucrania y Kiev responde con acusaciones similares. La UE pide prolongar la tregua dos semanas.",
-   "x": "La tregua navideña entre Rusia y Ucrania, negociada con EEUU, incluye tres pausas festivas y la primera entró en vigor el jueves. Moscú sostiene que Kiev ha violado más de 300 veces el alto el fuego, mientras las autoridades ucranianas denuncian la entrada de un dron ruso y ataques en Zaporiyia y Donetsk. El Kremlin niega planes para prolongar la tregua hasta el 8 de enero, aunque Kiev respalda esa extensión. La Unión Europea respalda a Zelenski y pide ampliar la pausa dos semanas.",
+   "min": 1,
+   "t": "Rusia y Ucrania se acusan de violar la tregua navideña",
+   "l": "Rusia y Ucrania se acusan mutuamente de violar la primera de las tres treguas navideñas acordadas. Moscú denuncia unas 346 violaciones del alto el fuego, mientras Kiev señala ataques rusos en Zaporiyia y Donetsk.",
+   "x": "La tregua, negociada con mediación de Estados Unidos, entró en vigor en plena guerra y debía prolongarse hasta el 8 de enero según la UE, aunque el Kremlin dice que solo ha aceptado los periodos pactados. La Fuerza Aérea ucraniana denunció la entrada de un dron ruso horas después de que Moscú acusara a Kiev de incumplir el alto el fuego. El Confidencial recoge además un ataque ucraniano contra la región rusa de Rostov, denunciado por su gobernador. La UE respalda a Zelenski y pide ampliar la tregua dos semanas.",
    "e": [
-    "Rusia denuncia 346 violaciones del alto el fuego",
-    "Kiev denuncia ataques en Zaporiyia y Donetsk",
-    "La UE pide extender la tregua dos semanas",
-    "El Kremlin niega planes para prolongarla hasta el 8 de enero"
+    "Primera de tres treguas navideñas entre Rusia y Ucrania",
+    "Rusia denuncia 346 presuntas violaciones por parte de Ucrania",
+    "Kiev denuncia ataques rusos en Zaporiyia y Donetsk",
+    "La UE pide extender la tregua dos semanas"
    ],
-   "izq": "elDiario.es y El País se centran en el intercambio de acusaciones y en los ataques con drones durante la tregua.",
-   "der": "El Mundo y La Razón destacan la denuncia rusa de violaciones y la negativa del Kremlin a prolongar la pausa.",
-   "co": "Ambas partes se acusan mutuamente de incumplir la tregua navideña.",
+   "izq": "elDiario.es centra la información en la denuncia ucraniana de un dron ruso y en las acusaciones cruzadas.",
+   "der": "El Mundo destaca el llamamiento europeo a prolongar la tregua hasta el 8 de enero, y El Confidencial, el ataque ucraniano en Rostov denunciado por Moscú.",
+   "co": "Ambas partes se acusan de incumplir la tregua de Navidad.",
    "o": [
     "eldiario",
     "20minutos",
     "lavanguardia",
+    "elconfidencial",
     "elmundo",
     "theobjective",
     "larazon"
    ],
    "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/ataque-drones-ucranianos-rostov-tregua-1tps_4493655/",
     "lavanguardia": "https://www.lavanguardia.com/internacional/20261224/11716394/la-ue-respalda-a-zelenski-y-pide-extender-dos-semanas-la-tregua-de-navidad-entre-ucrania-y-rusia.html",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/24/6b2cf7b7fdddff183b8b457c.html",
     "theobjective": "https://theobjective.com/internacional/2026-12-24/rusia-violaciones-alto-fuego-ucrania/",
@@ -40,18 +42,17 @@
    "id": "h1288f9430b",
    "c": "Política",
    "min": 1,
-   "t": "Álvarez de Toledo anuncia que viajará a Ucrania tras hablar con el presidente de su Parlamento",
-   "l": "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, ha hablado por teléfono con el presidente del Parlamento ucraniano. Ha prometido visitar Kiev cuanto antes.",
-   "x": "Álvarez de Toledo fue elegida el miércoles presidenta del Congreso tras la constitución de las Cortes salidas de las elecciones del 29N. En la conversación telefónica con Ruslán Stefanchuk, expresó el apoyo de España al pueblo ucraniano frente a la invasión rusa. Afirmó que si caen las fronteras de Ucrania ninguna frontera europea estará segura. Su viaje a Kiev será una de las primeras actuaciones internacionales de la nueva presidencia.",
+   "t": "Álvarez de Toledo anuncia un viaje a Ucrania tras hablar con el presidente de su Parlamento",
+   "l": "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, ha hablado por teléfono con el presidente del Parlamento ucraniano, Ruslán Stefanchuk. Ha prometido viajar a Kiev \"cuanto antes\" para expresar el apoyo de España.",
+   "x": "La conversación se produce días después de la constitución de las Cortes, en la que Álvarez de Toledo fue elegida presidenta del Congreso con los votos del PP y Vox. Según los medios, en la llamada afirmó que \"si caen las fronteras de Ucrania, ninguna frontera europea estará segura\". La agencia Europa Press y The Objective recogen el mensaje de apoyo a la soberanía ucraniana frente a las agresiones rusas. El Español y Libertad Digital subrayan el mismo anuncio de viaje.",
    "e": [
-    "Elegida presidenta del Congreso el miércoles 23 de diciembre",
-    "Conversación con Ruslán Stefanchuk",
-    "Viajará a Kiev 'cuanto antes'",
-    "Frase: si caen las fronteras de Ucrania, ninguna frontera europea estará segura"
+    "Conversación telefónica con Ruslán Stefanchuk",
+    "Compromiso de viajar a Ucrania \"cuanto antes\"",
+    "Frase: \"Si caen las fronteras de Ucrania, ninguna frontera europea estará segura\""
    ],
    "izq": "",
-   "der": "El Español y The Objective destacan el mensaje de apoyo a Ucrania y la frase sobre las fronteras europeas.",
-   "co": "Álvarez de Toledo ha trasladado a su homólogo ucraniano el apoyo de España y anunciado un viaje a Kiev.",
+   "der": "El Español y Libertad Digital destacan la nueva presidencia del Congreso y su mensaje de apoyo a Kiev.",
+   "co": "Álvarez de Toledo ha trasladado a Ucrania el apoyo de España y anunciado un viaje al país.",
    "o": [
     "20minutos",
     "elespanol",
@@ -69,25 +70,26 @@
    "ts": 1798118851
   },
   {
-   "id": "h5e83a00d42",
+   "id": "h5705534dce",
    "c": "Política",
    "min": 2,
-   "t": "El PSOE estudia recurrir al Constitucional si el Congreso elimina los pinganillos",
-   "l": "El PSOE considera 'muy grave' la propuesta de PP y Vox de revertir el uso de lenguas cooficiales en el Congreso. Estudia acudir al Tribunal Constitucional.",
-   "x": "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, planteó reducir a la mitad la asignación de los grupos parlamentarios y eliminar la traducción simultánea mediante pinganillos. El PSOE, a través de Alfonso Rodríguez Gómez de Celis, acusó a la presidenta de actuar como 'buena marquesa'. Los partidos separatistas han advertido que seguirán usando catalán y euskera. El debate reabre la discusión sobre el uso de las lenguas cooficiales en la cámara.",
+   "t": "El PSOE estudia recurrir al Constitucional si el Congreso elimina las lenguas cooficiales",
+   "l": "El PSOE ha anunciado que estudiará acudir al Tribunal Constitucional si el Congreso suprime la traducción simultánea en lenguas cooficiales. La medida, impulsada por Cayetana Álvarez de Toledo, reduce los pinganillos en la Cámara.",
+   "x": "La propuesta plantea derogar el uso de catalán, gallego y euskera en las sesiones del Congreso con el apoyo de PP y Vox. El diputado socialista Alfonso Rodríguez Gómez de Celis calificó la decisión de \"muy grave\" y acusó a la presidenta de actuar como \"buena marquesa\" al plantear también recortar a la mitad la asignación de los grupos. Los socialistas creen que la medida revierte el uso de estas lenguas, mientras los partidos separatistas han amenazado con seguir usándolas. El debate se abre al inicio de la XVI legislatura.",
    "e": [
-    "PSOE estudia recurrir al Tribunal Constitucional",
-    "Propuesta de eliminar los pinganillos de la presidenta del Congreso",
-    "Gómez de Celis la acusa de actuar como 'buena marquesa'",
-    "ERC, Junts y otros advierten de que seguirán usando sus lenguas"
+    "PSOE estudiará acudir al Tribunal Constitucional",
+    "Medida que suprime la traducción simultánea en cooficiales",
+    "Propuesta de reducir a la mitad la asignación a grupos parlamentarios",
+    "ERC, Junts y Bildu advierten que seguirán usando sus lenguas"
    ],
-   "izq": "El País subraya que el PSOE considera muy grave que PP y Vox reviertan el uso del catalán, gallego y euskera.",
-   "der": "El Español y El Mundo recogen la crítica del PSOE y la sorpresa por la postura de Feijóo, y El Mundo recalca la acusación de 'buena marquesa'.",
-   "co": "El PSOE estudia acudir al Constitucional si se eliminan las lenguas cooficiales del Congreso.",
+   "izq": "El País y elDiario.es destacan la advertencia socialista de que la medida es \"muy grave\" y el riesgo de revertir el uso del catalán, gallego y euskera.",
+   "der": "El Español y El Mundo recogen la sorpresa de Feijóo por la medida y la crítica socialista a Álvarez de Toledo como \"buena marquesa\".",
+   "co": "El PSOE estudia recurrir al Constitucional si se eliminan las lenguas cooficiales del Congreso.",
    "o": [
     "elpais",
     "elespanol",
     "elmundo",
+    "theobjective",
     "abc",
     "libertaddigital",
     "europapress"
@@ -97,311 +99,111 @@
     "abc": "https://www.abc.es/espana/psoe-estudia-recurrir-constitucional-alvarez-toledo-elimina-20261224104347-nt.html",
     "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-24/el-psoe-amenaza-con-ir-al-constitucional-si-pp-y-vox-prohiben-los-pinganillos-7509570/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elespanol": "https://www.elespanol.com/espana/politica/20261224/psoe-amenaza-recurrir-tribunal-constitucional-pp-vox-eliminan-lenguas-cooficiales-congreso/1003744506665_0.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-24/encuesta-prohiban-lenguas-cooficiales-congreso/",
     "elmundo": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
     "elpais": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
    },
    "ts": 1798112766
   },
   {
-   "id": "h05c9de5b0a",
+   "id": "h0304745197",
    "c": "Política",
    "min": 1,
-   "t": "Un diputado de ERC acude al Congreso en chándal y provoca polémica",
-   "l": "El diputado de ERC Àlex Ramon ha ido al Congreso en chándal durante la constitución de las Cortes. Su imagen ha generado reacciones de otros partidos.",
-   "x": "Ramon, recién estrenado diputado, acudió a la sesión constitutiva con un chándal, según recogen los medios, mientras en eventos privados había lucido traje y corbata. Su gesto ha provocado críticas de la oposición y de otros grupos. Rufián defendió que es 'mejor una persona decente con camiseta que un corrupto con corbata'. Villacís le reprochó que el escaño exige respeto. El Confidencial no recoge el episodio.",
+   "t": "Sánchez se despide de las tropas españolas en el exterior en su último mensaje navideño",
+   "l": "El presidente del Gobierno en funciones ha felicitado la Navidad a los militares desplegados en misiones internacionales en una videoconferencia. Les ha dado las gracias con el mensaje \"Ha sido un inmenso honor\".",
+   "x": "El mensaje se emitió en la tradicional videoconferencia navideña con los militares en el exterior, acompañado de la ministra de Defensa, Margarita Robles, también en funciones. Sánchez afirmó que el contexto internacional obliga a España a \"redoblar\" su compromiso con la democracia y el derecho internacional. Libertad Digital recuerda que la misión ha costado la vida a 175 militares en 37 años. Es el último mensaje de Nochebuena de Sánchez antes de la investidura de un nuevo gobierno.",
    "e": [
-    "Àlex Ramon, diputado de ERC, acude en chándal",
-    "Constitución de las Cortes el 23 de diciembre",
-    "Rufián lo defiende frente a las críticas",
-    "Begoña Villacís: el escaño exige respeto"
+    "Videoconferencia navideña con militares desplegados en misiones",
+    "Frase: \"Ha sido un inmenso honor\"",
+    "Sánchez habla de \"redoblar\" el compromiso internacional",
+    "175 militares fallecidos en 37 años, según Libertad Digital"
    ],
-   "izq": "",
-   "der": "El Español y The Objective cargan contra el diputado y recogen las críticas de Villacís, mientras ABC y Libertad Digital destacan el episodio y el coste de su sueldo.",
-   "co": "Todos recogen que el diputado de ERC acudió al Congreso en chándal y que su imagen generó polémica.",
+   "izq": "El País y La Vanguardia recogen el mensaje sin añadir valoraciones distintas.",
+   "der": "ABC y El Mundo presentan el mensaje como una despedida emocionada en tono de fin de etapa.",
+   "co": "Sánchez se despide de las tropas en el exterior con un mensaje de agradecimiento.",
    "o": [
-    "elespanol",
-    "theobjective",
+    "elpais",
+    "lavanguardia",
+    "elmundo",
     "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/reportajes/20261224/traje-amigos-chandal-congreso-indepe-alex-ramon-grita-puta-espana-cobrara/1003744506170_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/politica/2026-12-24/el-diputado-de-erc-que-gritaba-puta-espana-llega-en-chandal-de-260-euros-al-congreso-7509504/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "abc": "https://www.abc.es/recreo/begona-villacis-contundente-diputado-erc-acudio-congreso-20261224112428-nt.html",
-    "theobjective": "https://theobjective.com/gente/2026-12-24/rufian-opina-alex-ramon-diputado-chandal-decente-camiseta-corrupto-corbata/"
-   },
-   "ts": 1798113137
-  },
-  {
-   "id": "h1934a5ea58",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Pakistán: atentado suicida durante un funeral deja decenas de muertos",
-   "l": "Un atentado suicida durante un funeral en la provincia paquistaní de Jáiber Pastunjua deja al menos 19 muertos según El País y 27 según The Objective. Hay decenas de heridos.",
-   "x": "La explosión se produjo cerca de la frontera con Afganistán, escenario de una escalada de tensión entre ambos países en los últimos meses. Las cifras de víctimas varían entre los medios, que reflejan la evolución del balance a lo largo del día. No se ha aclarado quién está detrás del ataque en las informaciones recibidas.",
-   "e": [
-    "Al menos 19 muertos y 20 heridos según El País",
-    "27 muertos y 37 heridos según The Objective",
-    "Atentado suicida durante un funeral",
-    "Zona fronteriza con Afganistán"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Un atentado suicida durante un funeral en Pakistán ha causado decenas de muertos y heridos cerca de la frontera con Afganistán.",
-   "o": [
-    "elpais",
-    "theobjective"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-24/27-muertos-37-heridos-atentado-pakistan/"
-   },
-   "ts": 1798114749
-  },
-  {
-   "id": "h00b1becf06",
-   "c": "Internacional",
-   "min": 1,
-   "t": "EEUU y China prorrogan seis meses su tregua comercial hasta julio de 2027",
-   "l": "Washington y Pekín acuerdan extender la tregua comercial hasta julio de 2027. China advierte, sin embargo, de represalias por la nueva ley de semiconductores.",
-   "x": "La prórroga mantiene la pausa en el pulso arancelario entre ambas potencias hasta el 10 de julio. Pekín confirma la extensión y dice que buscará el desarrollo estable de las relaciones bilaterales. Sin embargo, reitera su intención de adoptar contramedidas si Washington avanza con las leyes que restringen las exportaciones de chips a China. La Bolsa española subió el viernes apoyándose en el acuerdo.",
-   "e": [
-    "Tregua comercial prorrogada seis meses",
-    "Vigente hasta el 10 de julio de 2027",
-    "China amenaza con contramedidas por la ley de chips",
-    "El Ibex 35 sube un 2,8% en la semana"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "EEUU y China prorrogan seis meses su tregua comercial, pero China amenaza con represalias por la ley de chips.",
-   "o": [
-    "elpais",
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-23/estados-unidos-china-tregua-comercial-1tps_4493612/",
-    "elespanol": "https://www.elespanol.com/invertia/mercados/20261224/ibex-toca-puntos-busca-firmar-sexta-sesion-consecutiva-alza-puertas-navidad/1003744506426_0.html",
-    "elpais": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html"
-   },
-   "ts": 1798103751
-  },
-  {
-   "id": "h087ef6003a",
-   "c": "Economía",
-   "min": 1,
-   "t": "La Lotería de Navidad 2026 supera los 647 millones pagados en premios",
-   "l": "Loterías y Apuestas del Estado ha abonado 647.265.040 euros del Sorteo de Navidad celebrado el 22 de diciembre. El Gordo, el 11.076, deja 328.000 euros netos por décimo.",
-   "x": "El Sorteo Extraordinario de Navidad se celebró el martes 22 de diciembre con el canto de los niños de San Ildefonso. Los pagos avanzan a través de las administraciones y ya superan los 647 millones de euros hasta este jueves. Libertad Digital y Europa Press coinciden en las cifras del pago y en el número del Gordo.",
-   "e": [
-    "647.265.040 euros pagados hasta el jueves",
-    "Sorteo celebrado el 22 de diciembre",
-    "El Gordo: 11.076",
-    "328.000 euros netos por décimo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Loterías ha pagado más de 647 millones de euros del Sorteo de Navidad 2026, y el Gordo es el 11.076.",
-   "o": [
     "libertaddigital",
     "europapress"
    ],
    "links": {
-    "europapress": "https://www.europapress.es/sociedad/noticia-loterias-ya-pagado-mas-647-millones-euros-premios-sorteo-navidad-2026-20261224112213.html",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-24/loterias-ya-ha-abonado-mas-de-647-millones-de-euros-del-sorteo-de-navidad-2026-7509663/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    "elmundo": "https://www.elmundo.es/espana/2026/12/24/6b2cde10fc6c83a11b8b45f7.html",
+    "europapress": "https://www.europapress.es/seguridad-y-defensa/noticia-sanchez-despide-tropas-militares-extranjero-ultimo-mensaje-navideno-sido-inmenso-honor-20261224101731.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261224/11716363/sanchez-despide-tropas-espanolas-exterior-sido-inmenso-honor.html",
+    "elpais": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
+    "libertaddigital": "https://www.libertaddigital.com/defensa/2026-12-24/sanchez-se-despide-por-videoconferencia-de-los-militares-desplegados-en-el-exterior-ha-sido-un-inmenso-honor-7509610/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "abc": "https://www.abc.es/espana/sanchez-elogia-abordaje-buque-flota-fantasma-rusa-20261224102702-nt.html"
    },
-   "ts": 1798116303
+   "ts": 1798113320
   },
   {
-   "id": "hcfe64d2d9f",
-   "c": "Economía",
-   "min": 1,
-   "t": "El Gobierno prorroga el impuesto a la banca para 2027",
-   "l": "El BOE publica el real decreto que extiende para 2027 el impuesto sobre los beneficios de la banca, establecido en 2023. El Gobierno calcula que recaudará 1.400 millones más.",
-   "x": "El impuesto sobre los beneficios de la banca se estableció en 2023 y el Real Decreto-ley publicado en el BOE lo amplía un año más. Libertad Digital lo presenta como un 'sablazo fiscal' del Gobierno en funciones, que se despide con la prórroga. The Objective se limita a informar de la publicación en el BOE. La medida mantiene la presión fiscal sobre las entidades financieras.",
-   "e": [
-    "Real Decreto-ley publicado en el BOE",
-    "Extiende el impuesto a la banca a 2027",
-    "Recaudación estimada de 1.400 millones más",
-    "Establecido en 2023"
-   ],
-   "izq": "",
-   "der": "Libertad Digital lo presenta como un sablazo fiscal del Gobierno de Sánchez.",
-   "co": "El impuesto sobre los beneficios de la banca queda prorrogado para 2027 mediante un real decreto publicado en el BOE.",
-   "o": [
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/economia/2026-12-24/boe-prorroga-impuesto-banca-2027/",
-    "libertaddigital": "https://www.libertaddigital.com/libremercado/2026-12-24/sanchez-se-despide-con-otro-sablazo-fiscal-el-gobierno-prorroga-el-impuesto-a-la-banca-para-recaudar-1-400-millones-mas-7509586/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1798110174
-  },
-  {
-   "id": "h737385f410",
-   "c": "Economía",
+   "id": "h5f3201eccf",
+   "c": "Política",
    "min": 2,
-   "t": "Hacienda prevé recaudar unos 160.000 millones por IRPF, casi el doble que en 2018",
-   "l": "Hacienda espera recaudar unos 160.000 millones con el IRPF en 2026, un máximo histórico impulsado por el empleo, los salarios y la inflación.",
-   "x": "Según El País, el crecimiento del empleo y de los salarios, junto al efecto de la inflación, impulsa la recaudación del impuesto de la renta hasta un nuevo récord. El Confidencial añade que las retenciones sobre pensiones y sueldos públicos crecen casi el doble que sus subidas, y que el Estado absorbe el grueso del excedente frente a las autonomías. Ambos datos corresponden a 2026, frente a unos 80.000 millones en 2018 según el propio titular.",
+   "t": "El Gobierno de Ayuso aprueba 426 millones para Quirón y Ribera Salud sin informar en rueda de prensa",
+   "l": "El Consejo de Gobierno de la Comunidad de Madrid ha aprobado 426 millones de euros para Quirón y Ribera Salud en su última reunión del año. El portavoz no mencionó esos pagos en la rueda de prensa posterior.",
+   "x": "Según El País, el Ejecutivo destacó en la rueda de prensa gastos menores, como una rotonda en Aranjuez, pero omitió los pagos a los hospitales privados. elDiario.es añade que la financiación de la Jiménez Díaz aumenta en casi 46 millones. Ambos medios recuerdan que el Gobierno madrileño ha desistido en 27 litigios con Quirón y acepta pagarle otros 175 millones. La operación se produce en un contexto de debate sobre la gestión sanitaria privada en la región.",
    "e": [
-    "Unos 160.000 millones de IRPF en 2026",
-    "Casi el doble que en 2018",
-    "Máximo histórico impulsado por empleo, salarios e inflación",
-    "El Estado absorbe el grueso del excedente"
+    "426 millones para Quirón y Ribera Salud",
+    "Casi 46 millones más para la Jiménez Díaz",
+    "Desistimiento en 27 litigios con Quirón",
+    "Pagos no mencionados en la rueda de prensa"
    ],
-   "izq": "El País subraya el crecimiento de la recaudación impulsado por el empleo y los salarios.",
-   "der": "El Confidencial destaca el golpe oculto de la inflación en las rentas medias y la absorción del excedente por el Estado.",
-   "co": "Hacienda espera recaudar unos 160.000 millones por IRPF en 2026, casi el doble que en 2018.",
-   "o": [
-    "elpais",
-    "elconfidencial"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
-    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-24/hacienda-record-irpf-rentas-medias_4493661/"
-   },
-   "ts": 1798098420
-  },
-  {
-   "id": "h0a55107bca",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "La dana baja a 233 las víctimas mortales tras un recurso en la Audiencia de Valencia",
-   "l": "La Audiencia de Valencia estima un recurso y excluye de la lista de víctimas mortales de la dana a una mujer de 73 años con leucemia. El cómputo queda en 233.",
-   "x": "El auto estima el recurso de apelación del exsecretario autonómico de Emergencias, Emilio Argüeso, y acuerda sobreseer el caso de la mujer que figuraba como víctima. El Tribunal descarta la relación de causalidad entre su muerte y la falta de oxígeno los días 29 y 30 de octubre de 2024, según un informe forense. La jueza de Catarroja había elevado previamente la cifra a 228 fallecidos en la causa que instruye.",
-   "e": [
-    "Víctimas de la dana: de 234 a 233",
-    "Mujer de 73 años con leucemia excluida",
-    "Recurso de Emilio Argüeso estimado",
-    "Riada del 29 de octubre de 2024"
-   ],
-   "izq": "elDiario.es informa de la estimación del recurso de Argüeso y del sobreseimiento de las actuaciones.",
-   "der": "El Español y The Objective destacan la exclusión de una víctima por el informe forense que descarta la relación causal.",
-   "co": "La Audiencia de Valencia reduce de 234 a 233 el número de víctimas mortales de la dana.",
+   "izq": "elDiario.es y El País critican que el Gobierno de Ayuso no informara de los pagos en la rueda de prensa.",
+   "der": "",
+   "co": "El Gobierno madrileño aprueba nuevos pagos millonarios a hospitales privados sin mencionarlos en la rueda de prensa.",
    "o": [
     "eldiario",
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "theobjective"
+    "elpais"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/valencia/20261224/victimas-mortales-dana-bajan-estimar-recurso-audiencia-valencia/1003744506662_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261224/11716451/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia.html",
-    "eldiario": "https://www.eldiario.es/comunitat-valenciana/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia_1_13758025.html",
-    "20minutos": "https://www.20minutos.es/comunidad-valenciana/valencia/audiencia-valencia-excluye-una-mujer-lista-victimas-mortales-dana-reduce-cifra-233_7077533_0.html",
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-24/justicia-numero-muertos-dana-valencia/"
+    "eldiario": "https://www.eldiario.es/madrid/gobierno-ayuso-aprueba-426-millones-euros-quiron-ribera-salud_1_13757614.html",
+    "elpais": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
    },
-   "ts": 1798115523
+   "ts": 1798110453
   },
   {
-   "id": "h0dc4461e55",
-   "c": "Sociedad",
+   "id": "h33c19d4659",
+   "c": "Cultura",
    "min": 1,
-   "t": "Sanidad amplía la alerta por semillas tóxicas y ya se han retirado más de 80 productos",
-   "l": "La Aesan amplía la alerta por semillas de Abrus precatorius en sazonadores de pimienta y platos preparados. Las autoridades han retirado más de 80 productos.",
-   "x": "La Agencia Española de Seguridad Alimentaria ha ampliado la alerta alimentaria por la presencia de semillas altamente tóxicas en productos a base de pimienta, procedentes de Brasil según La Vanguardia. Consumo indica que no se han registrado casos clínicos hasta ahora. La directora de la Aesan recomienda acudir al centro de salud en caso de haber consumido alguno de estos productos y presentar síntomas. La lista de marcas afectadas sigue creciendo.",
+   "t": "El Tribunal de Cuentas critica el Bono Cultural Joven por falta de eficacia acreditada",
+   "l": "Un informe del Tribunal de Cuentas señala que no puede acreditarse la eficacia del Bono Cultural Joven. Uno de cada tres jóvenes con derecho a los 400 euros no lo solicita.",
+   "x": "El informe de fiscalización analiza una de las medidas culturales del Gobierno dirigidas a los jóvenes. Según elDiario.es, solo se ha gastado un 41% de la partida prevista. El Tribunal concluye que no se puede demostrar que la medida haya cumplido sus objetivos. La noticia llega en un momento en que el Ministerio de Cultura prepara nuevas líneas de ayudas.",
    "e": [
-    "Más de 80 productos retirados",
-    "Semilla Abrus precatorius",
-    "Afecta a sazonadores de pimienta y platos preparados",
-    "Sin casos clínicos registrados según Consumo"
+    "Uno de cada tres jóvenes con derecho no lo solicita",
+    "Solo se gasta el 41% de la partida prevista",
+    "Bono de 400 euros para jóvenes"
    ],
    "izq": "",
    "der": "",
-   "co": "La Aesan amplía la alerta por semillas tóxicas en productos de pimienta y ya se han retirado más de 80 productos.",
+   "co": "",
    "o": [
-    "eldiario",
-    "20minutos",
-    "lavanguardia"
+    "eldiario"
    ],
    "links": {
-    "eldiario": "https://www.eldiario.es/consumoclaro/consumo-alerta-nuevos-productos-afectados-presencia-semillas-altamente-toxicas-marcas-sazonadores-aceite-no-deben-consumir_1_13757684.html",
-    "lavanguardia": "https://www.lavanguardia.com/vida/20261224/11716482/retirados-mas-80-productos-pimienta-rosa-contaminada-semilla-toxica.html",
-    "20minutos": "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html"
+    "eldiario": "https://www.eldiario.es/cultura/varapalo-tribunal-cuentas-bono-cultural-joven-no-acreditarse-eficacia_1_13758057.html"
    },
-   "ts": 1798116598
-  },
-  {
-   "id": "h1d761496f1",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "La DGT amplía los plazos de sus trámites tras el ciberataque que paralizó sus sistemas",
-   "l": "La DGT amplía los plazos de todos sus procedimientos tras el ciberataque del lunes. Los servicios de la sede electrónica y la aplicación siguen suspendidos.",
-   "x": "El ciberataque afectó a los sistemas informáticos de la Dirección General de Tráfico el lunes 22 de diciembre. Una resolución publicada el jueves amplía los plazos de las gestiones relativas a vehículos, conductores y sanciones, con efectos desde esa fecha. Según El País, el servicio en la sede electrónica y en la aplicación ha quedado suspendido de forma indefinida. La Razón informa de bloqueos en matriculaciones y transferencias que afectan a concesionarios y transportistas.",
-   "e": [
-    "Ciberataque el lunes 22 de diciembre",
-    "Ampliación de plazos desde el 22 de diciembre",
-    "Sede electrónica y app suspendidas",
-    "Afecta a matriculaciones y transferencias"
-   ],
-   "izq": "El País se centra en la suspensión indefinida del servicio y la ampliación de plazos.",
-   "der": "La Razón destaca el caos en concesionarios y transportistas por el bloqueo de matriculaciones.",
-   "co": "La DGT amplía los plazos de sus trámites tras el ciberataque que ha afectado a sus sistemas.",
-   "o": [
-    "elpais",
-    "elconfidencial",
-    "abc",
-    "larazon",
-    "europapress",
-    "marca"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
-    "marca": "https://www.marca.com/coches-y-motos/trafico/2026/12/24/dgt-apuros-ciberataque-capacidad-multar-matricular-expedir-permisos-conducir.html",
-    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-24/dgt-amplia-plazos-tras-ciberataque-1tps_4493728/",
-    "abc": "https://www.abc.es/motor/economia/dgt-amplia-plazos-administrativos-tras-grave-ciberataque-20261224104123-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
-    "larazon": "https://www.larazon.es/sociedad/caos-dgt-ciberataque-concesionarios-acumulan-vehiculos-vendidos-poder-entregar-transportistas-pueden-matricular-transferir-unidades-b50m_202612246b2d0f78e379b114e4e3c1a1.html"
-   },
-   "ts": 1798115192
-  },
-  {
-   "id": "h4f91509c3d",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
-   "l": "Un tribunal de Ámsterdam ordena suspender la venta de las gafas inteligentes de Meta y Ray-Ban. Considera que su diseño discreto facilita las grabaciones ocultas.",
-   "x": "El tribunal considera que el diseño discreto del dispositivo y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas, según elDiario.es y El País. La sentencia señala que su uso obliga a las personas a desconfiar de cualquier gafa aparentemente normal. La Vanguardia añade que el Gobierno neerlandés se ha mostrado contrario a la medida, que busca proteger la intimidad de las personas.",
-   "e": [
-    "Tribunal de Ámsterdam ordena suspender las ventas",
-    "Gafas de Meta y Ray-Ban",
-    "Luz LED de aviso poco eficaz",
-    "El Gobierno neerlandés se opone a la medida"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Un tribunal de Países Bajos prohíbe la venta de las gafas inteligentes de Meta y Ray-Ban por vulnerar la privacidad.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261224/11716575/golpe-meta-paises-bajos-tribunal-ordena-suspender-ventas-gafas-inteligentes.html",
-    "eldiario": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
-    "elpais": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
-   },
-   "ts": 1798117582
+   "ts": 1798111392
   },
   {
    "id": "h3e100b107b",
-   "c": "Mundo online",
+   "c": "Economía",
    "min": 1,
-   "t": "Endesa informa de un ciberataque a un proveedor que compromete datos de clientes",
-   "l": "Endesa avisa a sus clientes de que un proveedor de firma digital ha sufrido un incidente de seguridad. Se han robado datos personales y números de teléfono.",
-   "x": "La compañía tuvo conocimiento del incidente el 9 de diciembre, según elDiario.es, en el proveedor que presta el servicio de firma digital de contratos. Endesa lo ha notificado a la Agencia Española de Protección de Datos y ha informado a sus clientes por correo electrónico. El Mundo precisa que no ha afectado a los datos bancarios. El ataque se suma a otras empresas ciberatacadas este diciembre.",
+   "t": "Endesa denuncia un ciberataque a un proveedor que compromete datos de clientes",
+   "l": "Endesa ha informado a sus clientes de un incidente de seguridad en uno de sus proveedores tecnológicos. Los datos afectados incluyen nombres, números de teléfono y datos personales, pero no los bancarios.",
+   "x": "La compañía tuvo conocimiento del incidente el 9 de diciembre, según recogen varios medios. El proveedor presta el servicio de firma digital de contratos. Endesa ha notificado el caso a la Agencia Española de Protección de Datos. El Mundo y El País añaden que la eléctrica es una de las empresas que han sufrido ciberataques este diciembre, en una ola de incidentes en el sector.",
    "e": [
     "Incidente conocido el 9 de diciembre",
-    "Afecta a un proveedor de firma digital",
-    "Datos personales y teléfonos comprometidos",
-    "No afecta a datos bancarios"
+    "Afecta a datos personales y números de teléfono",
+    "No afecta a datos bancarios",
+    "Notificado a la Agencia Española de Protección de Datos"
    ],
-   "izq": "elDiario.es y El País relacionan el ataque con la ola de ciberataques de diciembre.",
-   "der": "El Español y El Mundo informan del incidente y de la notificación a Protección de Datos.",
-   "co": "Endesa informa de un ciberataque a un proveedor que compromete datos personales de sus clientes, pero no datos bancarios.",
+   "izq": "elDiario.es vincula el caso a una ola de ciberataques y a la falta de transparencia de las empresas.",
+   "der": "El Español y El Mundo destacan el alcance para los clientes y la notificación a la Agencia de Protección de Datos.",
+   "co": "Un proveedor de Endesa ha sufrido un ciberataque que compromete datos personales de clientes.",
    "o": [
     "eldiario",
     "elpais",
@@ -423,21 +225,228 @@
    "ts": 1798113037
   },
   {
-   "id": "hb77ab9d68c",
-   "c": "Cultura",
+   "id": "h88a6a23251",
+   "c": "Economía",
    "min": 1,
-   "t": "Muere Clint Eastwood a los 96 años y su hija le despide",
-   "l": "El actor y director Clint Eastwood ha fallecido a los 96 años. Su hija Alison le ha dedicado una emotiva despedida en redes.",
-   "x": "El actor y director estadounidense falleció el martes a los 96 años, según elDiario.es. La Asociación Cultural Sad Hill, impulsora del cementerio de la película 'El bueno, el feo y el malo' en Burgos, le ha colocado una lápida con inscripción, poncho y sombrero. La Vanguardia recoge el mensaje de su hija Alison, que asegura que tras su coraza dura había una persona amante de los animales y de las causas benéficas. El Español lo recuerda como ejemplo de cómo cumplir años sin apartarse.",
+   "t": "Nissan se dispara en Bolsa ante posibles alianzas con Toyota y Honda",
+   "l": "Las acciones de Nissan han subido un 12,7% en la Bolsa de Tokio tras informaciones sobre posibles alianzas con Toyota y Honda. La compañía está en pleno proceso de reestructuración.",
+   "x": "Medios japoneses han informado de que el fabricante podría firmar acuerdos con sus rivales. Honda y Nissan ya habían anunciado colaboración en software tras la fusión fallida entre ambas. La Vanguardia recoge que Toyota, Nissan y Honda valoran alianzas para competir con los fabricantes chinos. El movimiento se produce en un contexto de presión de la competencia china en el mercado del automóvil.",
    "e": [
-    "Fallecido a los 96 años",
-    "Lápida en el cementerio Sad Hill de Burgos",
-    "Mensaje de su hija Alison",
-    "Director y actor estadounidense"
+    "Subida del 12,7% en la Bolsa de Tokio",
+    "Posibles alianzas con Toyota y Honda",
+    "Honda y Nissan colaboran ya en software",
+    "Competencia de los fabricantes chinos"
    ],
    "izq": "",
    "der": "",
-   "co": "Clint Eastwood ha fallecido a los 96 años y es recordado por su legado en el cine.",
+   "co": "Toyota, Honda y Nissan estudian alianzas que impulsan las acciones de Nissan.",
+   "o": [
+    "eldiario",
+    "lavanguardia"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/economia/nissan-dispara-12-7-bolsa-tokio-posibles-alianzas-toyota-honda_1_13757621.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261224/11716513/toyota-nissan-honda-valoran-alianzas-enfrentarse-competencia-china.html"
+   },
+   "ts": 1798113000
+  },
+  {
+   "id": "h00b1becf06",
+   "c": "Economía",
+   "min": 1,
+   "t": "EEUU y China prorrogan seis meses su tregua comercial, pero Pekín amenaza con represalias",
+   "l": "Estados Unidos y China extienden seis meses su tregua comercial, hasta julio de 2027. Pekín, sin embargo, advierte de nuevas represalias si Washington aplica las leyes que restringen las exportaciones de chips.",
+   "x": "La prórroga mantiene la pausa en el pulso arancelario entre ambas potencias. El Confidencial y El Español señalan que la normativa estadounidense sobre semiconductores preocupa por su impacto en las cadenas mundiales. China reitera su intención de adoptar \"contramedidas\" si la ley sigue adelante. El Ibex 35 subió un 2,8% en la semana tras el anuncio, según El Español.",
+   "e": [
+    "Tregua comercial prorrogada hasta julio de 2027",
+    "Pekín advierte de \"contramedidas\"",
+    "Restricciones a exportaciones de semiconductores",
+    "Ibex 35 sube un 2,8% en la semana"
+   ],
+   "izq": "",
+   "der": "El Confidencial y El Español destacan el efecto de la ley de chips y la subida de la Bolsa.",
+   "co": "EEUU y China prorrogan la tregua comercial hasta julio de 2027.",
+   "o": [
+    "elpais",
+    "elconfidencial",
+    "elespanol"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-23/estados-unidos-china-tregua-comercial-1tps_4493612/",
+    "elespanol": "https://www.elespanol.com/invertia/mercados/20261224/ibex-toca-puntos-busca-firmar-sexta-sesion-consecutiva-alza-puertas-navidad/1003744506426_0.html",
+    "elpais": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html"
+   },
+   "ts": 1798103751
+  },
+  {
+   "id": "h1d761496f1",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "El ciberataque a la DGT obliga a ampliar los plazos de todos sus trámites",
+   "l": "La Dirección General de Tráfico amplía los plazos de todos sus procedimientos tras el ciberataque sufrido el lunes. La medida afecta a gestiones de vehículos, conductores y sanciones.",
+   "x": "La DGT publicó una resolución con efecto desde el 22 de diciembre para ampliar los términos administrativos. El Confidencial señala que no habrá recargos en sanciones abonadas fuera de plazo durante la interrupción. La Razón describe caos en los concesionarios, que no pueden entregar vehículos vendidos ni los transportistas matricular. El servicio en la sede electrónica y en la aplicación MiDGT sigue suspendido.",
+   "e": [
+    "Ciberataque sufrido el lunes 22 de diciembre",
+    "Ampliación de plazos para todos los trámites",
+    "Sin recargos por sanciones fuera de plazo",
+    "Sede electrónica y app suspendidas"
+   ],
+   "izq": "",
+   "der": "La Razón describe el caos en concesionarios y transportistas por el bloqueo de matriculaciones.",
+   "co": "La DGT amplía los plazos de sus trámites tras el ciberataque.",
+   "o": [
+    "elpais",
+    "elconfidencial",
+    "abc",
+    "larazon",
+    "europapress",
+    "marca"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
+    "marca": "https://www.marca.com/coches-y-motos/trafico/2026/12/24/dgt-apuros-ciberataque-capacidad-multar-matricular-expedir-permisos-conducir.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-24/dgt-amplia-plazos-tras-ciberataque-1tps_4493728/",
+    "abc": "https://www.abc.es/motor/economia/dgt-amplia-plazos-administrativos-tras-grave-ciberataque-20261224104123-nt.html",
+    "elpais": "https://elpais.com/espana/2026-12-24/la-dgt-amplia-los-plazos-para-pagar-multas-y-hacer-gestiones-tras-sufrir-un-ciberataque.html",
+    "larazon": "https://www.larazon.es/sociedad/caos-dgt-ciberataque-concesionarios-acumulan-vehiculos-vendidos-poder-entregar-transportistas-pueden-matricular-transferir-unidades-b50m_202612246b2d0f78e379b114e4e3c1a1.html"
+   },
+   "ts": 1798115192
+  },
+  {
+   "id": "h0dc4461e55",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Retiran más de 80 productos con pimienta contaminada por semillas tóxicas",
+   "l": "La Aesan ha ampliado la alerta alimentaria por semillas de Abrus precatorius en pimienta y otros productos. Ya se han retirado más de 80 productos de sazonadores, aceites y platos preparados.",
+   "x": "Las semillas tóxicas proceden de Brasil, según ABC. La Aesan recomienda acudir al centro de salud si se ha consumido alguno de los productos y presenta síntomas. Consumo asegura que no se han registrado casos clínicos por ahora. La alerta empezó hace una semana con unos 70 productos retirados y se ha ampliado desde entonces.",
+   "e": [
+    "Más de 80 productos retirados",
+    "Semillas Abrus precatorius procedentes de Brasil",
+    "Recomendación de acudir al centro de salud si hay síntomas",
+    "No se han registrado casos clínicos"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "La Aesan amplía la alerta y ya ha retirado más de 80 productos por semillas tóxicas en pimienta.",
+   "o": [
+    "eldiario",
+    "20minutos",
+    "lavanguardia",
+    "abc"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/consumoclaro/consumo-alerta-nuevos-productos-afectados-presencia-semillas-altamente-toxicas-marcas-sazonadores-aceite-no-deben-consumir_1_13757684.html",
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261224/11716482/retirados-mas-80-productos-pimienta-rosa-contaminada-semilla-toxica.html",
+    "20minutos": "https://www.20minutos.es/salud/aesan-amplia-alerta-por-semillas-toxicas-retira-mas-80-productos-pimienta_7077559_0.html",
+    "abc": "https://www.abc.es/sociedad/retiran-productos-presencia-semillas-venenosas-alimentos-afectados-20261224131100-nt.html"
+   },
+   "ts": 1798117904
+  },
+  {
+   "id": "h0a55107bca",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "La dana baja a 233 las víctimas mortales tras un recurso estimado en la Audiencia de Valencia",
+   "l": "La Audiencia de Valencia ha estimado un recurso y deja fuera de la lista de víctimas de la dana a una mujer de 73 años con leucemia. Las víctimas mortales pasan de 234 a 233.",
+   "x": "El auto estima el recurso de apelación del exsecretario autonómico de Emergencias, Emilio Argüeso, investigado en la causa. El Tribunal descarta la relación causal entre la muerte y la falta de oxígeno durante los días 29 y 30 de octubre de 2024. La jueza de Catarroja había mantenido inicialmente la consideración de víctima. El Español recuerda que la jueza elevó antes a 228 los fallecidos.",
+   "e": [
+    "Víctimas de la dana bajan de 234 a 233",
+    "Mujer de 73 años con leucemia excluida",
+    "Hechos del 29 y 30 de octubre de 2024",
+    "Recurso de Emilio Argüeso estimado"
+   ],
+   "izq": "elDiario.es informa de la estimación del recurso sin valoraciones adicionales.",
+   "der": "El Español y The Objective destacan la reducción de la cifra oficial de víctimas.",
+   "co": "La Audiencia de Valencia reduce a 233 las víctimas mortales de la dana.",
+   "o": [
+    "eldiario",
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "theobjective"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/valencia/20261224/victimas-mortales-dana-bajan-estimar-recurso-audiencia-valencia/1003744506662_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261224/11716451/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia.html",
+    "eldiario": "https://www.eldiario.es/comunitat-valenciana/victimas-dana-bajan-233-estimar-recurso-audiencia-valencia_1_13758025.html",
+    "20minutos": "https://www.20minutos.es/comunidad-valenciana/valencia/audiencia-valencia-excluye-una-mujer-lista-victimas-mortales-dana-reduce-cifra-233_7077533_0.html",
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-24/justicia-numero-muertos-dana-valencia/"
+   },
+   "ts": 1798115523
+  },
+  {
+   "id": "h44b93e6266",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Finaliza la extracción de las 7.000 toneladas de combustible del buque naufragado",
+   "l": "Han terminado los trabajos para extraer las 7.000 toneladas de combustible del buque naufragado. El mal tiempo había retrasado la operación, que sigue con el vaciado de otros hidrocarburos.",
+   "x": "Según El País, todavía habrá que vaciar el combustible de consumo propio del barco. El Confidencial señala que la operación reduce el riesgo de vertidos y dará paso a la retirada de otros hidrocarburos por buzos antes de enderezar el buque. La Vanguardia y The Objective identifican el buque como el Med Emre, en Cartagena, mientras que El País lo sitúa en Ibiza.",
+   "e": [
+    "7.000 toneladas de combustible extraídas",
+    "Retraso por el mal tiempo",
+    "Quedan otros hidrocarburos por retirar"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ha finalizado la extracción de las 7.000 toneladas de combustible del buque naufragado.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elconfidencial",
+    "theobjective"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-24/extraccion-gasoleo-buque-med-emre-1tna-1tps_4493708/",
+    "elpais": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
+    "theobjective": "https://theobjective.com/espana/2026-12-24/finaliza-extraccion-toneladas-gasoleo-med-emre/",
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261224/11716509/finaliza-extraccion-7-000-toneladas-gasoil-buque-med-emre-cartagena.html"
+   },
+   "ts": 1798111983
+  },
+  {
+   "id": "h4f91509c3d",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+   "l": "Un tribunal de Ámsterdam ha ordenado suspender la venta de las gafas inteligentes de Meta y Ray-Ban. Considera que facilitan las grabaciones ocultas por su diseño discreto y su luz LED de aviso poco eficaz.",
+   "x": "Según elDiario.es, el tribunal señala que el uso de estas gafas obliga a las personas a desconfiar de cualquier gafa aparentemente normal. La Vanguardia indica que la medida busca proteger la intimidad, aunque el Gobierno neerlandés se ha mostrado contrario. La decisión afecta a la comercialización del dispositivo en el país y puede marcar precedente en Europa.",
+   "e": [
+    "Tribunal de Ámsterdam ordena suspender la venta",
+    "Afecta a gafas de Meta y Ray-Ban",
+    "Diseño discreto y luz LED poco eficaz",
+    "Gobierno neerlandés contrario a la medida"
+   ],
+   "izq": "elDiario.es y El País centran la noticia en la privacidad y el riesgo de grabaciones ocultas.",
+   "der": "",
+   "co": "Un tribunal neerlandés prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "lavanguardia"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261224/11716575/golpe-meta-paises-bajos-tribunal-ordena-suspender-ventas-gafas-inteligentes.html",
+    "eldiario": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
+    "elpais": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
+   },
+   "ts": 1798117582
+  },
+  {
+   "id": "hb77ab9d68c",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Muere Clint Eastwood a los 96 años y su familia y medios le despiden",
+   "l": "El actor y director Clint Eastwood ha fallecido este martes a los 96 años. Su hija Alison le ha dedicado una despedida pública en redes sociales.",
+   "x": "Medios como El Español lo recuerdan como el maverick de Hollywood que unió lo clásico con la modernidad. elDiario.es informa de que la Asociación Sad Hill ha colocado una lápida en el cementerio de la película \"El bueno, el feo y el malo\". La Vanguardia recoge el mensaje de su hija, que destaca su lado de amante de los animales y de las causas benéficas. Su legado sigue vivo en los escenarios de sus películas.",
+   "e": [
+    "Clint Eastwood muere a los 96 años",
+    "Lápida en el cementerio Sad Hill",
+    "Despedida de su hija Alison Eastwood",
+    "Escenario de 'El bueno, el feo y el malo'"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Clint Eastwood ha fallecido a los 96 años y recibe homenajes de familiares y medios.",
    "o": [
     "eldiario",
     "lavanguardia",
@@ -451,45 +460,20 @@
    "ts": 1798114645
   },
   {
-   "id": "h6e33f781d8",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Campazzo se pierde el Clásico por una fractura de costilla",
-   "l": "El Real Madrid confirma que Facundo Campazzo sufre una fractura en una costilla y estará varias semanas de baja. Se pierde el Clásico ante el Barça.",
-   "x": "El club blanco comunicó la lesión del base argentino, que queda pendiente de evolución. MARCA informa de que estará varias semanas fuera. AS precisa que el partido ante el Barça es este domingo a las 21:00 y que el jugador se pierde el encuentro.",
-   "e": [
-    "Fractura de costilla",
-    "Varias semanas de baja",
-    "Se pierde el Clásico ante el Barça, domingo a las 21:00"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Campazzo sufre una fractura de costilla y se pierde el Clásico.",
-   "o": [
-    "as",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/baloncesto/facundo-campazzo-se-pierde-el-clasico-f202612-n/",
-    "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/24/campazzo-estara-semanas-baja-fractura-costilla.html"
-   },
-   "ts": 1798117581
-  },
-  {
    "id": "h3d78eead54",
    "c": "Deportes",
    "min": 1,
-   "t": "Aday Mara firma 25 puntos en la NBA en la victoria de Oklahoma City ante New Orleans",
-   "l": "El pívot zaragozano Aday Mara firma su mejor partido en la NBA con 25 puntos, 7 rebotes, 7 asistencias y 3 tapones. Los Thunder ganan a los Pelicans.",
-   "x": "En el partido navideño, Oklahoma City Thunder derrotó a New Orleans Pelicans en el Smoothie King Center. Con los Thunder diezmados por las bajas, Mara asumió galones de veterano. 20minutos y AS coinciden en la cifra de 25 puntos, y ABC destaca que el jugador español derriba otra puerta en la liga.",
+   "t": "Aday Mara firma su mejor partido en la NBA con 25 puntos ante los Pelicans",
+   "l": "El pívot zaragozano Aday Mara ha firmado su mejor partido en la NBA con 25 puntos en la victoria de los Oklahoma City Thunder ante los New Orleans Pelicans. El partido se disputó en la noche navideña.",
+   "x": "Según AS, Mara completó 25 puntos, 7 rebotes, 7 asistencias y 3 tapones, su mejor actuación en la liga. ABC señala que el jugador tuvo que asumir galones ante las bajas de los Thunder. 20minutos añade que el partido fue la gran noche navideña del jugador.",
    "e": [
     "25 puntos, 7 rebotes, 7 asistencias y 3 tapones",
-    "Mejor partido de su carrera en la NBA",
-    "Victoria de los Thunder ante los Pelicans"
+    "Victoria de Oklahoma City Thunder ante Pelicans",
+    "Partido disputado la noche de Navidad"
    ],
    "izq": "",
    "der": "",
-   "co": "Aday Mara firma 25 puntos, su mejor partido en la NBA, en la victoria de Oklahoma City sobre New Orleans.",
+   "co": "Aday Mara firma su mejor partido en la NBA con 25 puntos.",
    "o": [
     "20minutos",
     "abc",
@@ -503,21 +487,45 @@
    "ts": 1798112540
   },
   {
-   "id": "h502e6cabb2",
+   "id": "h6e33f781d8",
    "c": "Deportes",
    "min": 1,
-   "t": "La Euroliga firma el mayor contrato televisivo de su historia: 230 millones",
-   "l": "SKAI Media Group compra los derechos de la Euroliga para Grecia de 2028 a 2033 por 230 millones de euros. Es el acuerdo televisivo más alto de su historia.",
-   "x": "MARCA informa de que Skai Media Group compra los derechos para Grecia en esa franja, con ingresos para los 13 clubes propietarios, que se reparten el 40%, y el 60% para Panathinaikos y Olympiakos. AS recoge el mismo acuerdo y lo califica de cifra histórica en el baloncesto europeo.",
+   "t": "Campazzo se pierde el Clásico por la fractura de una costilla",
+   "l": "El Real Madrid ha comunicado que Facundo Campazzo sufre una fractura de costilla y estará varias semanas de baja. Se pierde el Clásico ante el Barcelona.",
+   "x": "Según AS, el club dejó al jugador \"pendiente de evolución\" y el partido ante el Barça se disputará este domingo a las 21:00. MARCA añade que el club anunció oficialmente la lesión del base argentino.",
    "e": [
-    "230 millones por los derechos para Grecia",
-    "Periodo de 2028 a 2033",
-    "Los 13 clubes propietarios reciben el 40%",
-    "Panathinaikos y Olympiakos, el 60%"
+    "Fractura de costilla",
+    "Baja de varias semanas",
+    "Se pierde el Clásico ante el Barcelona"
    ],
    "izq": "",
    "der": "",
-   "co": "La Euroliga cierra con SKAI el mayor contrato televisivo de su historia, por 230 millones de euros para Grecia.",
+   "co": "Campazzo sufre una fractura de costilla y se perderá el Clásico.",
+   "o": [
+    "as",
+    "marca"
+   ],
+   "links": {
+    "as": "https://as.com/baloncesto/facundo-campazzo-se-pierde-el-clasico-f202612-n/",
+    "marca": "https://www.marca.com/baloncesto/euroliga/2026/12/24/campazzo-estara-semanas-baja-fractura-costilla.html"
+   },
+   "ts": 1798117581
+  },
+  {
+   "id": "h502e6cabb2",
+   "c": "Deportes",
+   "min": 1,
+   "t": "La Euroliga firma con Skai el mayor contrato televisivo de su historia por 230 millones",
+   "l": "La Euroliga ha cerrado el mayor contrato televisivo de su historia con Skai Media Group para los derechos en Grecia de 2028 a 2033. La operación supone 230 millones de euros.",
+   "x": "MARCA indica que los ingresos se repartirán entre los 13 clubes propietarios, un 40%, y sobre todo entre Panathinaikos y Olympiakos, con un 60%. AS añade que SKAI/SportFM TV se hace con los derechos de la competición en Grecia en un acuerdo con cifras históricas para el baloncesto europeo.",
+   "e": [
+    "230 millones de euros",
+    "Derechos en Grecia de 2028 a 2033",
+    "40% para los 13 clubes y 60% para Panathinaikos y Olympiakos"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "La Euroliga firma con Skai un contrato televisivo de 230 millones para Grecia.",
    "o": [
     "marca",
     "as"
