@@ -1,69 +1,106 @@
 {
- "actualizado": "2026-12-25T11:36:18+00:00",
+ "actualizado": "2026-12-25T11:51:25+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h0048f86ff6",
    "c": "Política",
    "min": 2,
-   "t": "El Rey pide concordia y pacto de convivencia en su mensaje de Navidad",
-   "l": "Felipe VI pidió no normalizar el enfrentamiento y proteger los derechos de los inmigrantes en su mensaje de Navidad. Destacó también la preocupación por la vivienda y el deterioro del Estado de bienestar.",
-   "x": "El discurso, pronunciado en la noche del 24 de diciembre, apela al pacto de convivencia de la Transición y al cuadro 'El abrazo' de Juan Genovés. Los medios coinciden en que es el primer mensaje tras el inicio de la nueva legislatura. El PP lo celebró como un mensaje de concordia y unidad, mientras que la izquierda criticó su equidistancia y la falta de atención a la violencia machista. Varios medios señalan que el Rey dedicó más espacio a la inmigración que a la vivienda, que según el CIS es la principal preocupación de los ciudadanos.",
+   "t": "Felipe VI pide concordia y convivencia en su mensaje de Navidad",
+   "l": "El Rey llamó en su mensaje navideño a no normalizar el enfrentamiento y la división, y pidió un pacto de convivencia. Se refirió a la inmigración, la vivienda y el deterioro del Estado de bienestar.",
+   "x": "Felipe VI pronunció su discurso de Navidad al inicio de la nueva legislatura, tras las elecciones del 29 de noviembre. Apeló al cuadro El abrazo de Juan Genovés como símbolo de la Transición y reclamó profundidad y sosiego en el debate sobre la inmigración. Medios como El Español y ABC destacaron que también habló de la sensación de deterioro del Estado de bienestar y de la pérdida de poder adquisitivo. El PP, a través de Feijóo, Tellado y varios barones, respaldó el mensaje. El PSOE lo valoró de forma positiva en la voz de Juan Espadas, mientras que ERC, Frente Amplio y BNG lo criticaron.",
    "e": [
-    "Mensaje de Navidad de Felipe VI, con referencias a la inmigración, la vivienda y la violencia machista",
-    "El PP habla de plena sintonía y de discurso lúcido",
-    "PSOE, ERC, Frente Amplio y BNG critican la falta de referencias o la equidistancia"
+    "Discurso de Nochebuena de Felipe VI al inicio de la XVI Legislatura",
+    "Llamamiento a un pacto de convivencia y a no normalizar la división",
+    "Referencias a la inmigración, la vivienda y el Estado de bienestar"
    ],
-   "izq": "elDiario.es, El País e infoLibre destacan la equidistancia del Rey y que pone la inmigración por delante de la vivienda y la violencia machista.",
-   "der": "El Mundo, El Español y Libertad Digital subrayan la llamada a la reconciliación y la concordia, y la respuesta positiva del PP.",
-   "co": "Todos recogen el llamamiento a la convivencia y la reacción dividida de los partidos.",
+   "izq": "elDiario.es y El País critican la equidistancia del Rey y las ausencias del mensaje, como la violencia machista o la corrupción.",
+   "der": "El Mundo, El Español y The Objective destacan el tono conciliador y la reivindicación del abrazo frente al enfrentamiento.",
+   "co": "Todos recogen el llamamiento a la concordia y la mención a la inmigración y la vivienda.",
    "o": [
-    "infolibre",
     "eldiario",
     "elpais",
     "lavanguardia",
     "elespanol",
     "elmundo",
+    "theobjective",
     "abc",
     "larazon",
     "libertaddigital",
     "europapress"
    ],
    "links": {
+    "elespanol": "https://www.elespanol.com/espana/20261224/rey-pide-no-normalice-enfrentamiento-jovenes-mereceis-pais-enfadado-dividido/1003744507155_0.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html",
     "europapress": "https://www.europapress.es/nacional/noticia-rey-llama-no-normalizar-clima-division-pide-respeto-contienda-politica-nueva-legislatura-20261224211042.html",
-    "infolibre": "https://www.infolibre.es/politica/felipe-vi-recurre-retorica-amenaza-migratoria-rebaja-alerta-extremismos_1_2243305.html",
     "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-25/la-izquierda-rabia-con-el-discurso-del-rey-diga-lo-que-diga-derrotaremos-a-la-extrema-derecha-7509726/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "abc": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261225/feijoo-ve-lucido-discurso-rey-colau-previsible-ana-redondo-lamenta-no-hable-feminicidios/1003744507275_0.html",
     "eldiario": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
+    "larazon": "https://www.larazon.es/espana/feijoo-sus-barones-reivindican-discurso-rey-izquierda-critica-equidistancia-complicidad-poder_202612256b2e4898e379b114e4e430d0.html",
     "elpais": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-    "larazon": "https://www.larazon.es/espana/feijoo-sus-barones-reivindican-discurso-rey-izquierda-critica-equidistancia-complicidad-poder_202612256b2e4898e379b114e4e430d0.html"
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-25/psoe-deseo-felipe-vi-avanzar-democracia/"
    },
-   "ts": 1798197724
+   "ts": 1798199356
+  },
+  {
+   "id": "h07775b1e85",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "León XIV pide despertar de las conciencias y denuncia el sufrimiento de los niños",
+   "l": "El Papa León XIV llamó a un despertar de las conciencias en su bendición Urbi et Orbi. Citó el sufrimiento de los niños en Ucrania, Gaza y Sudán y reclamó el poder del derecho frente al derecho de la fuerza.",
+   "x": "En su mensaje de Navidad desde la basílica de San Pedro, León XIV habló de la oscuridad y el frío que sufren los niños en zonas de guerra. Atribuyó las tragedias a la falta de responsabilidad y de conciencia humana. En la misa del gallo había hablado de deshacer los nudos del presente. En la misa de Navidad alertó de los desafíos de la inteligencia artificial y dijo que la raíz de las guerras es el desprecio de la persona. Varios medios recogieron sus palabras en nueve idiomas.",
+   "e": [
+    "Bendición Urbi et Orbi del 25 de diciembre de 2026",
+    "Menciones a Ucrania, Gaza y Sudán",
+    "Aviso sobre la inteligencia artificial en la misa de Navidad"
+   ],
+   "izq": "elDiario.es y El País se centran en el sufrimiento de los niños y en el llamamiento a la paz y al derecho internacional.",
+   "der": "ABC, La Razón y El Mundo destacan que la humanidad ha perdido el rumbo y la advertencia sobre la IA.",
+   "co": "Todos coinciden en que el Papa llamó a la paz y denunció las guerras de Ucrania y Gaza.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elmundo",
+    "abc",
+    "larazon",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/sociedad/noticia-papa-llama-deshacer-nudos-presente-sacar-hilos-esperanza-tejer-futuro-mejor-20261225001135.html",
+    "20minutos": "https://www.20minutos.es/internacional/papa-dice-misa-navidad-que-raiz-las-guerras-es-desprecio-persona_7077693_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
+    "eldiario": "https://www.eldiario.es/sociedad/papa-felicita-navidad-clamando-oscuridad-frio-ninos-ucrania-gaza_1_13759039.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+    "larazon": "https://www.larazon.es/sociedad/leon-xiv-humanidad-descarriada-despierta_202612256b2e554e187d0d4959bf4d8d.html",
+    "abc": "https://www.abc.es/sociedad/leon-xiv-alerta-urbi-orbi-humanidad-perdido-20261225123107-nt.html",
+    "elpais": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html"
+   },
+   "ts": 1798199306
   },
   {
    "id": "h4a1467aef1",
    "c": "Internacional",
-   "min": 1,
-   "t": "Al menos dos muertos y diez heridos en Ucrania en la primera jornada de tregua",
-   "l": "Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad. Al menos dos civiles murieron y una decena resultaron heridos en ataques rusos.",
-   "x": "La tregua de Navidad, pactada con Washington como mediador, incluye tres pausas en las fiestas. Según los medios, Zelenski aseguró que Rusia ha infringido el alto el fuego a lo largo de la línea de contacto, aunque sin ataques a gran escala. Moscú afirmó haber frustrado un atentado contra un alto mando militar ruso. El País recuerda que 2026 es el año más sangriento para la población civil ucraniana desde 2022, con al menos 3.305 muertos entre enero y noviembre.",
+   "min": 2,
+   "t": "Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad",
+   "l": "Ucrania y Rusia se acusaron de cientos de violaciones de la tregua de Navidad durante su primera jornada. Al menos dos civiles murieron y una decena resultaron heridos.",
+   "x": "La tregua de Navidad es la primera de tres pausas en los combates pactadas con Washington como mediador. Durante la noche de Nochebuena ambas partes intercambiaron acusaciones de ataques en el frente. Según el Ministerio de Defensa ruso, Kiev cometió más de 3.500 violaciones. Por su parte, Zelenski aseguró que Rusia infringió la tregua en la línea de contacto, aunque sin ataques a gran escala. Moscú afirmó haber frustrado un atentado contra un alto mando militar. El País recuerda que 2026 es el año más sangriento para los civiles ucranianos desde 2022, con al menos 3.305 muertos entre enero y noviembre.",
    "e": [
-    "Al menos dos civiles muertos y una decena heridos",
-    "Tregua de tres pausas navideñas con Washington como mediador",
-    "Acusaciones cruzadas de violaciones",
-    "Crimea recupera el tráfico por carretera en el puente"
+    "Al menos dos civiles muertos y diez heridos en la primera jornada",
+    "Rusia acusa a Kiev de más de 3.500 violaciones",
+    "2026 es el año más sangriento para civiles ucranianos desde 2022"
    ],
-   "izq": "elDiario.es y El País se centran en las víctimas civiles y en el año más sangriento desde 2022.",
-   "der": "Libertad Digital habla de cientos de violaciones de la tregua y El Mundo destaca la reapertura del puente de Crimea.",
-   "co": "Ambos bandos se acusan de violar la tregua y hay civiles muertos y heridos en la primera jornada.",
+   "izq": "elDiario.es y El País subrayan las víctimas civiles y el balance anual del año más sangriento desde 2022.",
+   "der": "El Mundo, Libertad Digital y La Razón se centran en las acusaciones cruzadas de violaciones de la tregua.",
+   "co": "Todos recogen que ambos bandos se acusan de romper la tregua de Navidad.",
    "o": [
     "eldiario",
     "elpais",
     "lavanguardia",
     "elmundo",
+    "larazon",
     "libertaddigital",
     "europapress"
    ],
@@ -73,26 +110,111 @@
     "europapress": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
     "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11716970/reproches-rusia-ucrania-ataques-primeras-horas-tregua-navidad.html",
     "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-25/ucrania-y-rusia-se-acusan-mutuamente-de-cientos-de-violaciones-de-la-tregua-de-navidad-7509751/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elpais": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html"
+    "elpais": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+    "larazon": "https://www.larazon.es/internacional/rusia-acusa-kiev-mas-3500-violaciones-tregua-navidad_202612256b2e5688ca3ee244ee0b7fe8.html"
    },
-   "ts": 1798196084
+   "ts": 1798198942
+  },
+  {
+   "id": "h0e5784b51f",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Ikea informa de un ciberataque que expone nombres y correos de clientes",
+   "l": "Ikea avisó de un acceso no autorizado a datos personales de clientes en España. El incidente se produjo en un proveedor externo que gestiona las opiniones sobre sus productos.",
+   "x": "Ikea informó a sus clientes de que alguien accedió sin permiso a los sistemas de un proveedor externo que gestiona las valoraciones de sus productos y descargó los datos. Según la compañía, afectó a compras realizadas en 2024 o años anteriores. La empresa pide extremar las precauciones ante posibles estafas. El caso se suma a la oleada de ciberataques contra grandes empresas españolas, entre ellas Endesa, Renfe, Aena, LaLiga o Booking, según recoge El País.",
+   "e": [
+    "Afecta a nombres y correos electrónicos de clientes",
+    "Compras de 2024 o años anteriores",
+    "El acceso se produjo en un proveedor externo"
+   ],
+   "izq": "El País enmarca el caso en una oleada de ciberataques a grandes empresas españolas.",
+   "der": "",
+   "co": "Todos coinciden en que Ikea sufrió un acceso no autorizado a datos de clientes a través de un proveedor.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "theobjective",
+    "abc",
+    "as"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/tecnologia/2026-12-25/ikea-ciberataque-datos-personales-clientes/",
+    "20minutos": "https://www.20minutos.es/tecnologia/ikea-informa-un-incidente-ciberseguridad-que-expone-los-nombres-correos-electronicos-sus-clientes_7077692_0.html",
+    "abc": "https://www.abc.es/economia/ikea-sufre-incidente-ciberseguridad-expone-nombres-correos-20261225112011-nt.html",
+    "elpais": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+    "as": "https://as.com/meristation/betech/ikea-alerta-a-sus-clientes-en-espana-tras-un-ciberataque-estos-son-los-datos-personales-que-han-quedado-expuestos-f202612-n/"
+   },
+   "ts": 1798198013
+  },
+  {
+   "id": "h8b5b28b1db",
+   "c": "Economía",
+   "min": 1,
+   "t": "La inflación de 2026 se mantiene alta y el poder adquisitivo sigue cayendo",
+   "l": "Los precios han vuelto a niveles que no se veían desde el inicio de la guerra en Ucrania. Se espera que la inflación no baje del 3% el próximo año.",
+   "x": "El Español recoge que las subidas de precios han regresado a cifras no vistas desde 2022 y que se prevé que la inflación no baje del 3% en 2027, por encima de lo que el BCE considera prudente. El Mundo añade que en 2027 subirán alimentos, logística, hipotecas, el SMI y la telefonía, arrastrando el shock de los precios energéticos. El Español compara también el encarecimiento de la Navidad, con el cordero un 84% más caro y el turrón un 42%.",
+   "e": [
+    "Inflación por encima del 3% prevista para 2027",
+    "Subidas de alimentos, hipotecas, SMI y telefonía en 2027",
+    "Shock de precios energéticos como factor principal"
+   ],
+   "izq": "",
+   "der": "El Español y El Mundo presentan la inflación como una pérdida de poder adquisitivo y ponen el foco en los precios de la Navidad y de 2027.",
+   "co": "Ambos medios coinciden en que los precios seguirán altos y afectarán al bolsillo de los hogares en 2027.",
+   "o": [
+    "elespanol",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html",
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261224/inflacion-vino-quedarse-precios-altos-hipotecan-poder-adquisitivo/1003744497980_0.html"
+   },
+   "ts": 1798141980
+  },
+  {
+   "id": "h1240bcd246",
+   "c": "Cultura",
+   "min": 1,
+   "t": "La nueva serie de Harry Potter llega a HBO con ocho episodios",
+   "l": "HBO estrena una nueva adaptación de la saga de J. K. Rowling con una nueva generación de actores. La serie tiene ocho episodios y su estreno ha sido muy esperado.",
+   "x": "La serie adapta los libros de J. K. Rowling y vuelve a Hogwarts con actores jóvenes. El Mundo indica que ha tenido acceso a sus dos primeros episodios y que consigue que regresar al colegio parezca una primera vez. La Razón cuenta que HBO pidió a los niños aspirantes condiciones singulares y recibió más de 40.000 vídeos de candidatos. ABC recuerda que la tienda oficial de Harry Potter en Londres acumuló colas durante días.",
+   "e": [
+    "Ocho episodios",
+    "Nueva generación de actores",
+    "Más de 40.000 vídeos de aspirantes para el casting"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que la serie llega a HBO con una nueva generación de actores.",
+   "o": [
+    "lavanguardia",
+    "elmundo",
+    "abc",
+    "larazon"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/papel/cultura/2026/12/24/6b2a7540e4d4d836448b459f.html",
+    "lavanguardia": "https://www.lavanguardia.com/gente/20261225/11714098/nueva-generacion-toma-relevo-harry-potter.html",
+    "abc": "https://www.abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html",
+    "larazon": "https://www.larazon.es/television/series/peculiar-condicion-que-impuso-hbo-max-ninos-que-querian-protagonizar-harry-potter_202612256b2e4ed3187d0d4959bf4a1f.html"
+   },
+   "ts": 1798196947
   },
   {
    "id": "h25c39a7cc2",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un niño de cuatro años es localizado solo en la calle en Mijas en la madrugada de Navidad",
-   "l": "La Guardia Civil y la Policía Local de Mijas localizaron a un niño de cuatro años que caminaba descalzo y en pijama. Tras horas de gestiones, encontraron a su madre.",
-   "x": "Una vecina alertó de que el menor estaba solo en una zona residencial. El niño no podía comunicarse verbalmente, lo que dificultó conocer su identidad. Según El Español y El Mundo, la madre fue localizada cuatro horas después del hallazgo y la Guardia Civil abrió diligencias para esclarecer lo ocurrido. El Español recuerda un caso anterior en el que una madre dejó solo y descalzo a su hijo de tres años durante 12 horas.",
+   "t": "Localizado un niño de cuatro años que deambulaba solo y descalzo en Mijas",
+   "l": "La Guardia Civil y la Policía Local de Mijas (Málaga) localizaron en la madrugada de Navidad a un niño de cuatro años que estaba solo en la calle. Su madre fue localizada cuatro horas después.",
+   "x": "Una vecina alertó de que el menor, que vestía un pijama y no tenía calzado, estaba solo en una zona residencial. El niño no podía comunicarse verbalmente, lo que dificultó conocer su identidad. La Guardia Civil localizó a la madre a las 10:00 horas, cuatro horas después del hallazgo, e instruirá diligencias para esclarecer lo ocurrido. El Español añade que ya se había detenido a una mujer por dejar solo y descalzo en la calle a otro hijo, de tres años, durante doce horas.",
    "e": [
-    "Niño de cuatro años, en pijama y sin zapatos",
-    "Localizado por la Guardia Civil y la Policía Local de Mijas (Málaga)",
-    "La madre fue localizada cuatro horas después",
-    "Se abren diligencias"
+    "Niño de cuatro años con pijama y sin zapatos",
+    "Localizado en la madrugada del 25 de diciembre",
+    "La madre fue localizada cuatro horas después"
    ],
    "izq": "",
    "der": "",
-   "co": "El niño estaba solo, descalzo y en pijama, y la madre fue localizada tras horas de gestiones.",
+   "co": "Todos coinciden en que un niño de cuatro años fue encontrado solo en Mijas en la madrugada de Navidad y que la madre fue localizada después.",
    "o": [
     "eldiario",
     "20minutos",
@@ -110,51 +232,20 @@
    "ts": 1798197066
   },
   {
-   "id": "h0e5784b51f",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Ikea informa de un ciberataque que expone nombres y correos de sus clientes",
-   "l": "Ikea ha avisado a sus clientes de un acceso no autorizado a sus datos personales a través de un proveedor externo. Los datos expuestos son nombres y correos electrónicos.",
-   "x": "El acceso se produjo en el proveedor que gestiona las opiniones y valoraciones de los productos y afectó a compras de 2024 o anteriores. Según El País, Ikea se suma a una oleada de ciberataques que ha golpeado a grandes empresas españolas en las últimas semanas, entre ellas Endesa, Renfe, Aena, la Agencia Tributaria o LaLiga. ABC señala que la compañía comunicó que alguien descargó la información de los sistemas del proveedor.",
-   "e": [
-    "Datos expuestos: nombres y correos electrónicos",
-    "Acceso a través de un proveedor externo de valoraciones",
-    "Afecta a compras de 2024 o anteriores",
-    "Lista de empresas atacadas en las últimas semanas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ikea informa de un acceso no autorizado a datos de clientes a través de un proveedor externo.",
-   "o": [
-    "elpais",
-    "20minutos",
-    "theobjective",
-    "abc"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/tecnologia/2026-12-25/ikea-ciberataque-datos-personales-clientes/",
-    "20minutos": "https://www.20minutos.es/tecnologia/ikea-informa-un-incidente-ciberseguridad-que-expone-los-nombres-correos-electronicos-sus-clientes_7077692_0.html",
-    "abc": "https://www.abc.es/economia/ikea-sufre-incidente-ciberseguridad-expone-nombres-correos-20261225112011-nt.html",
-    "elpais": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
-   },
-   "ts": 1798196743
-  },
-  {
    "id": "h3f237add69",
    "c": "Internacional",
    "min": 2,
-   "t": "Trump deja abierta una posible acción militar contra Cuba en las próximas semanas",
-   "l": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar en Cuba. China pide a Washington que ponga fin a las amenazas contra la isla.",
-   "x": "El presidente estadounidense afirma que 'sucederá algo en Cuba' antes de dejar el cargo en enero de 2029. Según El Español, Trump rebajó después la amenaza y dijo que Cuba no tiene petróleo, mientras que Marco Rubio teme que una intervención sin estrategia de salida obligue a Washington a hacerse cargo de la isla. El Español también informa de que EEUU envió tropas a la base de Guantánamo. Pekín exige el cese de la presión sobre la isla y respalda su soberanía.",
+   "t": "Trump dice que decidirá en semanas si hay acción militar contra Cuba",
+   "l": "Donald Trump aseguró que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba. China pidió a Washington que ponga fin a las amenazas.",
+   "x": "El presidente estadounidense afirmó que sucederá algo en Cuba antes de que deje el cargo en enero de 2029. Según El Español, Trump rebajó después la amenaza militar y dijo que Cuba no tiene petróleo, aunque evitó comprometerse a tutelar su transición política. Marco Rubio teme que una intervención sin estrategia de salida obligue a Washington a hacerse cargo de la isla. EEUU envió tropas a la base de Guantánamo. China exigió el cese de la presión sobre la isla y respaldó su soberanía.",
    "e": [
-    "Trump decidirá en las próximas semanas sobre una acción militar",
-    "Pekín pide el fin de las amenazas contra Cuba",
-    "EEUU envía tropas a Guantánamo, según El Español",
-    "Trump rebaja la amenaza y dice que Cuba no tiene petróleo"
+    "Trump decidirá en las próximas semanas",
+    "Trump dice que Cuba no tiene petróleo",
+    "China pide el fin de las amenazas militares"
    ],
-   "izq": "",
-   "der": "",
-   "co": "Trump no descarta una acción militar en Cuba en las próximas semanas y China pide que cese la presión.",
+   "izq": "El País destaca que Trump decidirá en semanas si hay acción militar.",
+   "der": "El Español subraya que Trump rebaja la amenaza militar sobre la isla.",
+   "co": "Todos recogen que Trump no descarta una acción militar sobre Cuba en las próximas semanas.",
    "o": [
     "elpais",
     "elconfidencial",
@@ -168,21 +259,101 @@
    "ts": 1798191140
   },
   {
-   "id": "hb29cd31622",
-   "c": "Internacional",
+   "id": "h219e1731fe",
+   "c": "Cultura",
    "min": 1,
-   "t": "Finlandia afirma que el objeto derribado era muy probablemente un misil ruso",
-   "l": "Helsinki identifica como un Kh-101 ruso el artefacto abatido tras cruzar su frontera aérea. Por ahora descarta una agresión deliberada.",
-   "x": "El presidente finlandés, Alexander Stubb, cree que el ataque no fue intencionado, aunque lo califica de extremadamente serio. La Razón recoge que los servicios de inteligencia europeos siguen con alerta por la hipótesis de un ataque ruso a Europa, ante el aumento de incidentes sospechosos en el ciberespacio. El Confidencial señala que el objeto cruzó la frontera aérea antes de ser derribado.",
+   "t": "El caso Eastwood: muere Clint Eastwood a los 96 años en su rancho de California",
+   "l": "El actor y director Clint Eastwood murió el 22 de diciembre a los 96 años en su rancho de Carmel, California. La familia confirmó su muerte al New York Times y a CNN.",
+   "x": "La portavoz de su familia, Susie Arons, comunicó la muerte a The New York Times y a CNN, según recoge ABC. Meryl Streep le dedicó un mensaje de despedida. AS incluye a Eastwood entre las estrellas que se apagaron en 2026, junto a Michael Caine o Sam Neill. The Objective recoge que los obituarios de figuras públicas se preparan con antelación en las redacciones.",
    "e": [
-    "Objeto identificado como un Kh-101 ruso",
-    "Cruzó la frontera aérea de Finlandia",
-    "Descartada por ahora una agresión deliberada",
-    "Alerta de los servicios de inteligencia en Europa"
+    "Muerte el 22 de diciembre de 2026",
+    "Edad: 96 años",
+    "Lugar: su rancho de Carmel, California"
    ],
    "izq": "",
    "der": "",
-   "co": "El objeto derribado sería un misil ruso que cruzó la frontera aérea de Finlandia y Helsinki no ve por ahora intención deliberada.",
+   "co": "Todos informan de la muerte de Clint Eastwood a los 96 años en California.",
+   "o": [
+    "theobjective",
+    "abc",
+    "as"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/elsubjetivo/rancho-notorious/2026-12-25/clint-eastwood-murio-rancho-notorious/",
+    "as": "https://as.com/meristation/cine/las-estrellas-que-se-apagaron-en-2026-los-actores-y-actrices-que-nos-dejaron-este-ano-f202612-n/",
+    "abc": "https://www.abc.es/gente/meryl-streep-despide-clint-eastwood-descansa-paz-20261225103813-nt.html"
+   },
+   "ts": 1798193100
+  },
+  {
+   "id": "h1c023451a9",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Un documental de Nathan Fielder sobre Elizabeth Holmes se convierte en fenómeno",
+   "l": "El documental Puedes verlo todo, de Nathan Fielder, aborda el caso de Elizabeth Holmes y su empresa Theranos. Se ha convertido en un fenómeno de taquilla.",
+   "x": "Según El Mundo, el documental fue rodado durante las semanas previas al ingreso en prisión de Holmes y ha devuelto a la actualidad su caso. El Español lo describe como un ejercicio sobre los límites de la ficción y la manipulación de la imagen. Libertad Digital lo critica como una farsa, mientras 20minutos lo considera un documental que no es un documental. Se habla de posibles candidaturas en los Oscar.",
+   "e": [
+    "Documental de Nathan Fielder",
+    "Aborda el caso de Elizabeth Holmes y Theranos",
+    "Rodado antes del ingreso en prisión de Holmes"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el documental trata el caso de Elizabeth Holmes y Theranos.",
+   "o": [
+    "20minutos",
+    "elespanol",
+    "elmundo",
+    "libertaddigital"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/dinero-inversion/2026/12/24/6b2ce7b0e85ecec77a8b4570.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261224/puedes-verlo-nathan-fielder-entrega-brillante-inquietante-tratado-mentira-sociopatia/1003744505231_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-25/critica-de-puedes-verlo-todo-la-inquietante-mentira-de-elizabeth-holmes-y-nathan-fielder-7509671/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/cinemania/criticas/critica-puedes-verlo-todo-you-can-see-everything-estreno-espana_7074190_3.html"
+   },
+   "ts": 1798192802
+  },
+  {
+   "id": "h1a232acaeb",
+   "c": "Economía",
+   "min": 1,
+   "t": "Huelga de repartidores a domicilio el 25 de diciembre con llamamiento de CC OO",
+   "l": "CC OO convoca la primera huelga nacional del reparto a domicilio, que afecta a unos 27.000 asalariados, el 25 de diciembre. UGT y otras centrales no la respaldan.",
+   "x": "El País explica que la convocatoria la lidera CC OO y que no la respaldan ni UGT ni centrales con las que hay abierto un conflicto, como SLT y Fetico. La Vanguardia recoge que el sindicato pide a la sociedad no realizar pedidos durante la Navidad y el Año Nuevo, mientras los riders denuncian su precariedad.",
+   "e": [
+    "Primera huelga nacional del reparto a domicilio",
+    "Unos 27.000 asalariados llamados a parar",
+    "Convocada por CC OO para el 25 de diciembre"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios coinciden en que CC OO convoca una huelga de repartidores en Navidad por la precariedad del sector.",
+   "o": [
+    "elpais",
+    "lavanguardia"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261225/11716961/huelga-sector-delivery-navidad-ano-nuevo-riders-denuncian-precariedad.html"
+   },
+   "ts": 1798185643
+  },
+  {
+   "id": "hb29cd31622",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Finlandia cree que el objeto derribado era un misil de crucero ruso",
+   "l": "Finlandia identificó como un misil de crucero ruso Kh-101 el objeto abatido tras cruzar su frontera aérea. El presidente Stubb lo calificó de extremadamente serio.",
+   "x": "Helsinki identifica el artefacto como un Kh-101 ruso, aunque por ahora descarta una agresión deliberada, según El Confidencial. La Razón recoge que el presidente Alexander Stubb cree que el ataque no fue intencionado pero lo califica de extremadamente serio. Según El Confidencial, el caso se produce en un contexto de temor a una ofensiva rusa contra territorio europeo.",
+   "e": [
+    "Objeto identificado como un Kh-101 ruso",
+    "Abatido tras cruzar la frontera aérea finlandesa",
+    "Stubb cree que el ataque no fue intencionado"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios coinciden en que el objeto era muy probablemente un misil ruso y que no se descarta una agresión deliberada.",
    "o": [
     "elconfidencial",
     "larazon"
@@ -191,24 +362,52 @@
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-25/finlandia-misil-crucero-ruso-espacio-aereo-1tps_4493987/",
     "larazon": "https://www.larazon.es/internacional/finlandia-dice-que-objeto-derribado-miercoles-era-muy-probablemente-misil-ruso_202612256b2e51d9182d56027db87170.html"
    },
-   "ts": 1798197994
+   "ts": 1798197742
+  },
+  {
+   "id": "h0ed7c56ac4",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "Nochebuena violenta en Madrid: agresiones, reyertas e intoxicaciones se disparan",
+   "l": "Emergencias 112 Madrid recibió 1.996 llamadas entre la medianoche y las 9 horas de Nochebuena, un 14% más que en 2025. Las agresiones casi se triplicaron y los accidentes subieron un 57%.",
+   "x": "Según el balance oficial del 112 de la Comunidad de Madrid, la central gestionó 1.996 llamadas, frente a 1.747 el año anterior. ABC indica que las agresiones subieron casi un 300% y los accidentes de tráfico un 57%. El Mundo habla de una Nochebuena de mucha actividad, con avisos por alcohol que crecen un 700%. El único accidente grave se produjo en Guardarrama, según El Mundo, y Libertad Digital sitúa un choque frontal en la N-VI con un conductor herido grave.",
+   "e": [
+    "1.996 llamadas al 112 entre medianoche y las 9 horas",
+    "Agresiones que suben casi un 300%",
+    "Avisos por alcohol que crecen un 700%"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que la Nochebuena en Madrid registró un fuerte aumento de agresiones, intoxicaciones y accidentes.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/madrid/2026-12-25/nochebuena-en-madrid-las-agresiones-suben-casi-un-300-por-ciento-y-el-112-recibe-1-996-llamadas-7509754/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elespanol": "https://www.elespanol.com/madrid/sociedad/20261225/cara-nochebuena-madrid-disparan-agresiones-reyertas-intoxicaciones-incendios/1003744507343_0.html",
+    "abc": "https://www.abc.es/espana/madrid/suben-300-agresiones-nochebuena-madrid-accidentes-20261225115101-nt.html",
+    "elmundo": "https://www.elmundo.es/madrid/2026/12/25/6b2e52a0fc6c83227d8b457a.html"
+   },
+   "ts": 1798198673
   },
   {
    "id": "h0051f026bd",
    "c": "Política",
-   "min": 1,
-   "t": "Puigdemont y Junqueras cargan contra Álvarez de Toledo en la ofrenda a Macià",
-   "l": "En la ofrenda a Francesc Macià en Montjuïc, Puigdemont llamó a plantar cara a los herederos de los duques de Alba. Junqueras criticó la obsesión de la presidenta del Congreso contra el catalán.",
-   "x": "La ofrenda anual al primer presidente de la Generalitat en el exilio se produjo tras la elección de Cayetana Álvarez de Toledo como presidenta del Congreso. Según El Confidencial y El Español, Puigdemont pidió un espíritu combativo y Junqueras habló de la persecución del catalán. Illa, por su parte, apeló a la afirmación del catalanismo y a las lecciones de Macià en el cambio de ciclo político, según La Vanguardia.",
+   "min": 2,
+   "t": "Puigdemont y Junqueras cargan contra Cayetana Álvarez de Toledo en la ofrenda a Macià",
+   "l": "En la ofrenda al presidente Macià en Montjuïc, Puigdemont llamó a plantar cara a los herederos de los duques de Alba. Junqueras criticó la obsesión de la nueva presidenta del Congreso con el catalán.",
+   "x": "La ofrenda anual a Francesc Macià en el cementerio de Montjuïc, con motivo del aniversario de su muerte, sirvió a los líderes independentistas para criticar a Cayetana Álvarez de Toledo, recién elegida presidenta del Congreso. Puigdemont invocó el espíritu combativo de Macià. Junqueras acusó a la presidenta de una persecución del catalán. El presidente de la Generalitat, Salvador Illa, reivindicó en el mismo acto la afirmación del catalanismo.",
    "e": [
-    "Ofrenda a Macià en el cementerio de Montjuïc",
-    "Puigdemont: plantar cara a los nuevos duques de Alba",
-    "Junqueras critica la obsesión contra el catalán",
-    "Illa habla de la afirmación del catalanismo"
+    "Ofrenda a Macià en Montjuïc",
+    "Puigdemont: plantar cara a los herederos de los duques de Alba",
+    "Junqueras critica la obsesión contra el catalán"
    ],
    "izq": "",
-   "der": "",
-   "co": "Puigdemont y Junqueras atacan a Álvarez de Toledo en el homenaje a Macià en Montjuïc.",
+   "der": "El Mundo, ABC y El Español recogen la confrontación de Puigdemont y Junqueras con Álvarez de Toledo, con foco en sus palabras.",
+   "co": "Todos recogen las críticas de Puigdemont y Junqueras contra Cayetana Álvarez de Toledo en el homenaje a Macià.",
    "o": [
     "lavanguardia",
     "elconfidencial",
@@ -230,141 +429,45 @@
    "ts": 1798198214
   },
   {
-   "id": "h1240bcd246",
-   "c": "Cultura",
+   "id": "h04d801c809",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Harry Potter vuelve a Hogwarts con una serie de ocho episodios en HBO",
-   "l": "HBO estrena una nueva adaptación de la saga de J. K. Rowling con actores nuevos. La serie tiene ocho episodios.",
-   "x": "La serie adapta los libros de J. K. Rowling con una nueva generación de actores. Según El Mundo, que tuvo acceso a los dos primeros episodios, la serie logra que volver a Hogwarts sea como descubrirlo por primera vez. ABC y La Razón informan de que HBO recibió más de 40.000 vídeos de aspirantes para el casting. 20minutos publicó una crítica que cuestiona el legado de la saga, y AS la ve como una mezcla de nostalgia y renovación.",
+   "t": "Año negro en las carreteras: 2026 deja más de mil fallecidos",
+   "l": "Al menos 1.015 personas han muerto en vías interurbanas en 2026 hasta el 16 de diciembre, un 7% menos que en el mismo periodo de 2025. El año incluye reformas de tráfico como la baliza V16.",
+   "x": "Europa Press recoge que la cifra de fallecidos en carreteras interurbanas es de al menos 1.015 a fecha 16 de diciembre, frente a 1.089 en el mismo periodo de 2025. 20minutos califica el año de negro y repasa las reformas de tráfico, como la polémica baliza V16, el Registro Nacional de Vehículos Personales Ligeros y la reforma del Reglamento de Circulación.",
    "e": [
-    "Serie de ocho episodios en HBO",
-    "Nueva generación de actores",
-    "Más de 40.000 vídeos recibidos en el casting",
-    "Dos primeros episodios revisados por El Mundo"
+    "Al menos 1.015 fallecidos hasta el 16 de diciembre",
+    "Un 7% menos que en el mismo periodo de 2025",
+    "Reformas: baliza V16 y Registro de Vehículos Personales Ligeros"
    ],
    "izq": "",
    "der": "",
-   "co": "HBO estrena hoy la serie de Harry Potter con un nuevo reparto y ocho episodios.",
+   "co": "Ambos medios coinciden en que la cifra de fallecidos en carreteras supera el millar en 2026.",
    "o": [
     "20minutos",
-    "lavanguardia",
-    "elmundo",
-    "abc",
-    "larazon"
+    "europapress"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/papel/cultura/2026/12/24/6b2a7540e4d4d836448b459f.html",
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261225/11714098/nueva-generacion-toma-relevo-harry-potter.html",
-    "abc": "https://www.abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html",
-    "20minutos": "https://www.20minutos.es/cinemania/series/critica-harry-potter-piedra-filosofal-hbo-max-serie_7074689_0.html",
-    "larazon": "https://www.larazon.es/television/series/peculiar-condicion-que-impuso-hbo-max-ninos-que-querian-protagonizar-harry-potter_202612256b2e4ed3187d0d4959bf4a1f.html"
+    "europapress": "https://www.europapress.es/sociedad/noticia-ano-2026-deja-mas-1000-fallecidos-carreteras-20261225104450.html",
+    "20minutos": "https://www.20minutos.es/nacional/ano-2026-deja-mas-1-000-fallecidos-las-carreteras_7077708_0.html"
    },
-   "ts": 1798196947
-  },
-  {
-   "id": "h219e1731fe",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Muere Clint Eastwood a los 96 años en su rancho de Carmel, California",
-   "l": "Clint Eastwood murió el martes 22 de diciembre a los 96 años en su rancho de Carmel, California. Según su familia, falleció pacíficamente.",
-   "x": "La portavoz de su familia, Susie Arons, informó al New York Times y a CNN de la muerte. Meryl Streep le dedicó un mensaje de despedida. La Razón recuerda una entrevista de 1996 con su segunda esposa, y AS incluye a Eastwood entre las estrellas que se apagaron en 2026, junto a Michael Caine o Sam Neill.",
-   "e": [
-    "Murió el martes 22 de diciembre",
-    "Tenía 96 años",
-    "Falleció en su rancho de Carmel, California",
-    "Su familia lo comunicó al New York Times y CNN"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Clint Eastwood murió a los 96 años en su rancho de Carmel el 22 de diciembre.",
-   "o": [
-    "elespanol",
-    "theobjective",
-    "abc",
-    "larazon",
-    "as"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261224/puedes-verlo-nathan-fielder-entrega-brillante-inquietante-tratado-mentira-sociopatia/1003744505231_0.html",
-    "theobjective": "https://theobjective.com/elsubjetivo/rancho-notorious/2026-12-25/clint-eastwood-murio-rancho-notorious/",
-    "as": "https://as.com/meristation/cine/las-estrellas-que-se-apagaron-en-2026-los-actores-y-actrices-que-nos-dejaron-este-ano-f202612-n/",
-    "abc": "https://www.abc.es/gente/meryl-streep-despide-clint-eastwood-descansa-paz-20261225103813-nt.html",
-    "larazon": "https://www.larazon.es/gente/famosos/clint-eastwood-que-nunca-vimos-confesiones-segunda-esposa_202612256b2e4cbde379b114e4e432a5.html"
-   },
-   "ts": 1798196413
-  },
-  {
-   "id": "h1c023451a9",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Puedes verlo todo, el documental de Nathan Fielder sobre la mentira y Elizabeth Holmes",
-   "l": "El documental de Nathan Fielder y Lance Oppenheim sobre Elizabeth Holmes, condenada por Theranos, es un fenómeno de taquilla. Las críticas coinciden en su brillantez y su ambigüedad.",
-   "x": "El documental fue rodado durante las semanas previas al ingreso en prisión de Holmes. El Mundo lo presenta como un fenómeno que podría hacer historia en los Oscar. El Español destaca su análisis sobre los límites de la ficción y la manipulación de la imagen. 20minutos y Libertad Digital lo critican como un documental que no es lo que parece, mientras que The Objective y El Español lo consideran brillante.",
-   "e": [
-    "Documental de Nathan Fielder y Lance Oppenheim",
-    "Aborda el caso de Elizabeth Holmes y Theranos",
-    "Fenómeno de taquilla según El Mundo",
-    "Posible candidatura a los Oscar"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el documental trata sobre Elizabeth Holmes y la manipulación de la realidad.",
-   "o": [
-    "20minutos",
-    "elespanol",
-    "elmundo",
-    "libertaddigital"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/dinero-inversion/2026/12/24/6b2ce7b0e85ecec77a8b4570.html",
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261224/puedes-verlo-nathan-fielder-entrega-brillante-inquietante-tratado-mentira-sociopatia/1003744505231_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-25/critica-de-puedes-verlo-todo-la-inquietante-mentira-de-elizabeth-holmes-y-nathan-fielder-7509671/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/cinemania/criticas/critica-puedes-verlo-todo-you-can-see-everything-estreno-espana_7074190_3.html"
-   },
-   "ts": 1798192802
-  },
-  {
-   "id": "h1a232acaeb",
-   "c": "Economía",
-   "min": 1,
-   "t": "Huelga nacional del reparto a domicilio en Navidad convocada por CC.OO.",
-   "l": "CC.OO. convoca un paro de 27.000 asalariados del reparto a domicilio el 25 de diciembre. UGT y otras centrales no lo respaldan.",
-   "x": "Es la primera huelga nacional del sector. Según El País, CC.OO. lidera el paro, mientras que UGT y centrales como SLT y Fetico, con las que CC.OO. está en conflicto abierto, no lo respaldan. La Vanguardia recoge el llamamiento de CC.OO. a la sociedad para que no realice pedidos durante la Navidad y el Año Nuevo, y los riders denuncian su precariedad.",
-   "e": [
-    "Primera huelga nacional del reparto a domicilio",
-    "Convocada para el 25 de diciembre",
-    "Afecta a 27.000 asalariados",
-    "CC.OO. pide no hacer pedidos el 25 de diciembre y el 1 de enero"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "CC.OO. convoca una huelga de los riders en Navidad para denunciar su precariedad.",
-   "o": [
-    "elpais",
-    "lavanguardia"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261225/11716961/huelga-sector-delivery-navidad-ano-nuevo-riders-denuncian-precariedad.html"
-   },
-   "ts": 1798185643
+   "ts": 1798198594
   },
   {
    "id": "h2a6b21599d",
    "c": "Deportes",
    "min": 1,
-   "t": "Jake Paul pierde por KO ante Doumbé en Dubái, tras la pelea con Lamine Yamal en ringside",
-   "l": "Jake Paul cayó por KO ante Cédric Doumbé en el sexto asalto en Dubái. Después bromeó en redes sobre su derrota.",
-   "x": "MARCA describe que el boxeador llegó en un Batmóvil y salió en ambulancia de la pelea. AS añade que Jake Paul ironizó en redes con la frase 'He ganado, ¿no?'. AS también informa de que el futbolista Lamine Yamal fue visto en el combate, sentado cerca del ring junto a Diomande.",
+   "t": "Jake Paul, noqueado por Doumbé en Dubái tras una dura derrota",
+   "l": "Jake Paul perdió por KO ante Cédric Doumbé, que le derribó en el sexto asalto. El estadounidense ironizó después en redes sociales sobre el combate.",
+   "x": "MARCA resume que el combate terminó con Paul en ambulancia tras encajar otra derrota ante Doumbé. AS recoge que Paul bromeó en redes sociales diciendo he ganado, no. El combate se celebró en Dubái en la Nochebuena, donde también estaban de vacaciones futbolistas como Lamine Yamal y Diomande.",
    "e": [
-    "Derrota de Jake Paul por KO ante Cédric Doumbé",
-    "KO en el sexto asalto",
-    "Combate celebrado en Dubái en Nochebuena",
-    "Lamine Yamal presente en el combate"
+    "Derrota por KO en el sexto asalto",
+    "Combate ante Cédric Doumbé en Dubái",
+    "Paul ironiza en redes sociales"
    ],
    "izq": "",
    "der": "",
-   "co": "Jake Paul pierde por KO en el sexto asalto ante Doumbé en Dubái.",
+   "co": "Ambos medios coinciden en la derrota por KO de Jake Paul ante Doumbé en el sexto asalto.",
    "o": [
     "as",
     "marca"
@@ -373,33 +476,32 @@
     "as": "https://as.com/masdeporte/polideportivo/jake-paul-bromea-tras-su-dura-derrota-con-doumbe-he-ganado-no-f202612-n/",
     "marca": "https://www.marca.com/coches-y-motos/2026/12/25/llego-batmovil-salio-ambulancia-doumbe-noquea-jake-paul-lamine-yamal.html"
    },
-   "ts": 1798196670
+   "ts": 1798193981
   },
   {
-   "id": "h6c4787bbb0",
+   "id": "h5382cc1e11",
    "c": "Deportes",
    "min": 1,
-   "t": "Marruecos confirma eliminatorias en febrero y su pulso con España por la final de 2030",
-   "l": "La FIFA da a Marruecos citas en su calendario mientras decide la sede de la final del Mundial de 2030. España y Marruecos compiten por el escenario del partido decisivo.",
-   "x": "Según ABC, la confirmación de las eliminatorias del 26 de febrero para el Mundial femenino de 2027 en Brasil es un detalle menor frente al pulso por la final de 2030. El Español detalla que Rabat acogerá la repesca femenina, un congreso electoral y Mundiales juveniles, y que el proyecto marroquí propone final en Casablanca.",
+   "t": "Doncic no jugará contra los Sixers en Navidad por una lesión",
+   "l": "El esloveno Luka Doncic se pierde el partido de Navidad de la NBA ante los Sixers de LeBron James. La lesión sufrida ante los Nuggets se considera menor pero inoportuna.",
+   "x": "MARCA destaca que la NBA ofrece partidos estelares el 25 de diciembre, con Knicks-Spurs y Lakers-Sixers, pero sin Doncic. AS recuerda que la lesión sufrida contra los Nuggets parece menor, aunque no estará contra los Sixers de LeBron.",
    "e": [
-    "Marruecos acogerá eliminatorias el 26 de febrero",
-    "Competencia con España por la final del Mundial 2030",
-    "Propuesta marroquí: final en Casablanca",
-    "La FIFA decidirá la sede"
+    "Doncic baja ante los Sixers",
+    "Lesión sufrida contra los Nuggets",
+    "Partidos del 25 de diciembre en la NBA"
    ],
    "izq": "",
    "der": "",
-   "co": "Marruecos gana peso en el calendario de la FIFA mientras compite con España por la final del Mundial 2030.",
+   "co": "Ambos medios coinciden en que Doncic no jugará el partido de Navidad ante los Sixers por lesión.",
    "o": [
-    "elespanol",
-    "abc"
+    "marca",
+    "as"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261224/marruecos-mejor-aliado-infantino-fifa-llena-citas-calendario-espera-decidir-final/1003744507069_0.html",
-    "abc": "https://www.abc.es/deportes/futbol/marruecos-confirma-amenaza-mundial-espana-20261224010741-nt.html"
+    "marca": "https://www.marca.com/baloncesto/nba/2026/12/25/nba-regalo-navidad-doncic.html",
+    "as": "https://as.com/baloncesto/nba/una-navidad-sin-luka-doncic-f202612-n/"
    },
-   "ts": 1798182293
+   "ts": 1798198537
   }
  ]
 }
