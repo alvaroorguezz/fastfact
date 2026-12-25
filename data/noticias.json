@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T06:34:38+00:00",
+ "actualizado": "2026-12-25T06:49:26+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
@@ -7,16 +7,17 @@
    "c": "Política",
    "min": 2,
    "t": "Felipe VI pide concordia y no normalizar el enfrentamiento en su mensaje de Nochebuena",
-   "l": "El Rey pidió en su discurso de Nochebuena respeto y concordia en la nueva legislatura y advirtió contra normalizar la división. Recordó a las víctimas de Adamuz y Urda y a la situación de Ceuta.",
-   "x": "Felipe VI pronunció su tradicional mensaje de Navidad, que este año abordó la inmigración, la vivienda y el poder adquisitivo. Los medios citan su llamamiento al pacto de convivencia, la referencia al cuadro 'El abrazo' de la Transición y su alusión al deterioro del Estado de bienestar. Algunos titulares subrayan que el mensaje llega tras las elecciones y el cambio de Gobierno. Según infoLibre, el discurso dedicó mucho espacio a la inmigración y dejó en segundo plano la vivienda y la violencia machista.",
+   "l": "El Rey Felipe VI ha pedido en su discurso de Nochebuena no normalizar el enfrentamiento y la división política al inicio de la nueva legislatura. Ha recordado a las víctimas de Adamuz y Urda y ha citado la vivienda y la pérdida de poder adquisitivo.",
+   "x": "El mensaje tradicional de Navidad, pronunciado en el Palacio Real, llama al respeto y a la concordia sin renunciar al debate de ideas. Según recogen los medios, el Rey apela al pacto de convivencia de la Transición y a la imagen de 'El abrazo'. Varios diarios destacan que también aborda la inmigración y la crisis de Ceuta, y que menciona el deterioro del Estado de bienestar. Algunos titulares subrayan que el discurso llega tras unas elecciones con alta participación y en plena investidura.",
    "e": [
-    "Mensaje de Nochebuena pronunciado en el Palacio Real de Madrid",
-    "Menciones a Adamuz, Urda y Ceuta",
-    "Llamamiento a un 'pacto de convivencia' y a superar la división"
+    "Discurso de Nochebuena de Felipe VI",
+    "Recuerdo a las víctimas de Adamuz y Urda",
+    "Llamada a la concordia y al pacto de convivencia",
+    "Referencias a la vivienda y al poder adquisitivo"
    ],
-   "izq": "infoLibre critica que el discurso se centre en la inmigración y relegue la vivienda y la violencia machista.",
-   "der": "El Español y El Mundo destacan la petición de no normalizar el enfrentamiento; ABC subraya el deterioro del Estado de bienestar.",
-   "co": "Todos recogen el llamamiento del Rey a la concordia y la convivencia entre españoles.",
+   "izq": "infoLibre y elDiario.es subrayan que el Rey se centra en la inmigración y relega la vivienda y la violencia machista.",
+   "der": "El Español, El Mundo y Libertad Digital destacan el llamamiento a no normalizar la división y el mensaje contra el sanchismo.",
+   "co": "Todos coinciden en que el Rey pidió convivencia, respeto y superar la crispación política.",
    "o": [
     "infolibre",
     "20minutos",
@@ -41,31 +42,90 @@
     "infolibre": "https://www.infolibre.es/politica/felipe-vi-recurre-retorica-amenaza-migratoria-rebaja-alerta-extremismos_1_2243305.html",
     "abc": "https://www.abc.es/espana/casa-real/ignacio-camacho-mensaje-calma-pais-enfadado-20261225015751-nt.html"
    },
-   "ts": 1798180103
+   "ts": 1798180248
+  },
+  {
+   "id": "h1288f9430b",
+   "c": "Política",
+   "min": 2,
+   "t": "Cayetana Álvarez de Toledo asume la presidencia del Congreso y anuncia viaje a Kiev",
+   "l": "Cayetana Álvarez de Toledo ha sido elegida presidenta del Congreso en la sesión constitutiva de la XVI Legislatura. Ha anunciado que viajará pronto a Ucrania tras hablar con el presidente del Parlamento ucraniano.",
+   "x": "La sesión constitutiva se celebró el 23 de diciembre, 24 días después de las elecciones generales. Varios medios destacan un diputado de ERC que acudió en chándal y la reacción de la nueva presidenta. Cayetana Álvarez de Toledo ha planteado reducir a la mitad las subvenciones a los grupos parlamentarios, propuesta que el PSOE estudia recurrir ante el Tribunal Constitucional. La presidenta ha anunciado un viaje a Kiev para mostrar el apoyo de España.",
+   "e": [
+    "Elegida presidenta del Congreso",
+    "Sesión constitutiva el 23 de diciembre",
+    "Anuncia viaje a Kiev",
+    "Propone recortar las subvenciones a grupos parlamentarios"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos recogen su elección como presidenta del Congreso y su anuncio de viajar a Ucrania.",
+   "o": [
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-24/alvarez-de-toledo-traslada-su-apoyo-al-presidente-del-parlamento-de-ucrania-y-asegura-que-viajara-al-pais-cuanto-antes-7509687/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/congreso-ucrania-apoyo-espana-1tps_4493771/",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261224/ucrania-primer-viaje-alvarez-toledo-practicara-diplomacia-parlamentaria-defender-democracia-todas-partes/1003744507204_0.html",
+    "abc": "https://www.abc.es/recreo/begona-villacis-contundente-diputado-erc-acudio-congreso-20261224112428-nt.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11716771/pp-vox-impulsan-recorte-subvenciones-grupos-congreso.html"
+   },
+   "ts": 1798174800
+  },
+  {
+   "id": "h771cc1e263",
+   "c": "Política",
+   "min": 1,
+   "t": "El PSOE decidirá el relevo de Sánchez tras la investidura de Feijóo",
+   "l": "El PSOE fijará la fecha para el relevo de Sánchez al frente del partido, según informa La Vanguardia. Los partidarios de acelerar plazos siguen en pie, aunque su margen se reduce.",
+   "x": "La información se enmarca en la cuenta atrás tras la investidura de Feijóo. El Rey recibirá la próxima semana a los partidos antes de proponer candidato, mientras Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán a las reuniones. Sánchez abandona la Moncloa con un récord de gasto en nombramientos, según El Confidencial.",
+   "e": [
+    "Relevo de Sánchez en el PSOE pendiente de fecha",
+    "Nueve consultas del Rey antes de proponer candidato",
+    "Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Coinciden en que el proceso de investidura y el cambio en el poder ejecutivo marcan el inicio de la nueva etapa.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "elconfidencial"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-25/sanchez-de-moncloa-record-gasto-nombrados-dedo_4493080/",
+    "elpais": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11716770/psoe-decidira-fecha-relevo-sanchez-investidura-feijoo.html"
+   },
+   "ts": 1798174800
   },
   {
    "id": "h3f237add69",
    "c": "Internacional",
    "min": 1,
-   "t": "Trump rebaja la expectativa de una intervención militar en Cuba",
-   "l": "Trump dijo que no sabe si será necesaria una intervención militar en Cuba y que lo averiguará en las próximas semanas. Varios asesores le recomiendan cautela.",
-   "x": "Según los medios, la Casa Blanca considera que una operación militar en la isla sería poco rentable porque Cuba no tiene petróleo. Marco Rubio, entre otros asesores, ha pedido prudencia ante una eventual operación. Las declaraciones se produjeron en una llamada telefónica con la cadena NBC en Nochebuena. Algunos medios recuerdan que la operación en Venezuela sirve de referencia para Washington.",
+   "t": "Trump rebaja la amenaza militar sobre Cuba y deja abierta una decisión en semanas",
+   "l": "Trump ha dicho que decidirá en las próximas semanas si es necesaria una intervención militar en Cuba. Ha afirmado que la isla no tiene petróleo y varios asesores piden cautela.",
+   "x": "Las declaraciones se hicieron en una llamada con la cadena NBC News en Nochebuena. Según recogen los medios, Marco Rubio ha recomendado actuar con cautela ante una eventual operación. El Español informa de que EEUU ha enviado tropas a la base de Guantánamo, según sus datos.",
    "e": [
-    "Declaraciones de Trump a NBC News en Nochebuena",
-    "Plazo de unas dos semanas para decidir",
+    "Trump decidirá en unas dos semanas",
+    "\"No tiene petróleo\", según el presidente",
     "Marco Rubio recomienda cautela"
    ],
    "izq": "",
-   "der": "El Confidencial y El Español recogen tanto el plazo de decisión como la rebaja de la amenaza militar.",
-   "co": "Todos coinciden en que Trump no descarta una intervención militar en Cuba, pero la ha rebajado por ahora.",
+   "der": "",
+   "co": "Todos cuentan que Trump rebaja las expectativas de una intervención militar en Cuba.",
    "o": [
     "20minutos",
-    "lavanguardia",
     "elconfidencial",
-    "elespanol"
+    "elespanol",
+    "libertaddigital"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261224/11716739/trump-enfria-opcion-militar-cuba-falta-petroleo-isla.html",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-24/ian-vasquez-cuba-en-la-antesala-7509676/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/trump-evalua-intervencion-militar-cuba-1tps_4493825/",
     "20minutos": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html",
     "elespanol": "https://www.elespanol.com/mundo/america/20261224/cuba-no-petroleo-trump-rebaja-amenaza-militar-isla-evita-comprometerse-tutelar-transicion-politica/1003744507207_0.html"
@@ -73,20 +133,69 @@
    "ts": 1798136697
   },
   {
+   "id": "h970a508ac2",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "El Rey: la Navidad lleva a reconocer la dignidad de cada persona y el papa pide lo mismo",
+   "l": "León XIV ha pedido en su misa de Nochebuena reconocer el valor de cada persona. Su mensaje coincide en la misma noche con el discurso del Rey sobre la convivencia.",
+   "x": "El Papa ha oficiado su segunda misa de Nochebuena en el Vaticano. ABC recoge que pidió que la Navidad no se quede en un recuerdo. Los medios no aportan más datos sobre el impacto de este mensaje en España.",
+   "e": [
+    "Segunda misa de Nochebuena de León XIV",
+    "Llamada a reconocer la dignidad de cada persona"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Se trata de un mensaje religioso en la noche de Navidad.",
+   "o": [
+    "elespanol",
+    "abc"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261224/misa-navidad-unica-iglesia-gaza-patriarca-jerusalen-necesitamos-paz-reconstruccion-solucion/1003744503717_0.html",
+    "abc": "https://www.abc.es/sociedad/leon-xiv-pide-celebrar-navidad-lleve-reconocer-20261224225846-nt.html"
+   },
+   "ts": 1798180550
+  },
+  {
+   "id": "h997f5a6692",
+   "c": "Economía",
+   "min": 1,
+   "t": "Bruselas avanza hacia una tasa digital del 3% al 5% a las grandes tecnológicas",
+   "l": "Bruselas avanza hacia una tasa digital a las grandes tecnológicas que subiría del 3% al 5%. Estados Unidos rechaza el impuesto.",
+   "x": "La Vanguardia informa de que el impacto previsto es modesto, pese al rechazo de Washington. El Parlamento brasileño también ha aprobado leyes que aprietan a las grandes tecnológicas, con un impuesto sobre sus ingresos, según elDiario.es.",
+   "e": [
+    "Tasa digital del 3% al 5%",
+    "Estados Unidos rechaza el impuesto",
+    "Impacto descrito como modesto"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Coinciden en que Bruselas avanza en la tasa digital y que Estados Unidos se opone.",
+   "o": [
+    "eldiario",
+    "lavanguardia"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/tecnologia/brasil-lanza-ofensiva-grandes-tecnologicas-control-impuesto-ingresos_1_13756581.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261225/11716686/bruselas-avanza-tasa-digital-grandes-tecnologicas-3-5.html"
+   },
+   "ts": 1798174800
+  },
+  {
    "id": "h17f801eff0",
    "c": "Economía",
    "min": 2,
-   "t": "Los precios de la Navidad y de 2027 mantienen la presión sobre el poder adquisitivo",
-   "l": "Las comidas de Navidad subieron casi un 9% en el último año. Los pronósticos apuntan a una inflación que no bajaría del 3% en 2027.",
-   "x": "ABC informa de que las comidas navideñas se disparan casi un 9% respecto al año anterior, aunque los menús básicos apenas cambian. El Español señala que la inflación de 2026 ha vuelto a niveles no vistos desde el inicio de la guerra de Ucrania y que se espera que no baje del 3% el próximo año. El Mundo añade que 2027 arrastra el shock de los precios energéticos y que el resto de costes seguirán subiendo, aunque a menor ritmo. Hipotecas, alimentos y transporte figuran entre los gastos que se encarecerán.",
+   "t": "La inflación y los precios de Navidad alimentan la preocupación de los hogares",
+   "l": "El Español prevé que la inflación no baje del 3% el próximo año. Las comidas de Navidad suben casi un 9% en el último año según ABC.",
+   "x": "El Español señala que los precios han vuelto a niveles no vistos desde el inicio de la guerra en Ucrania. El Mundo avisa de que en 2027 subirán alimentos, hipotecas y SMI. ABC informa de que las comidas de Navidad se disparan casi un 9%.",
    "e": [
-    "Comidas de Navidad: +9% en el último año (ABC)",
-    "Inflación prevista por encima del 3% en 2027 (El Español)",
-    "Shock de precios energéticos según El Mundo"
+    "Inflación previsiblemente por encima del 3% en 2027",
+    "Comidas de Navidad +9% en el último año",
+    "El Mundo anticipa subidas en alimentos, hipotecas y SMI"
    ],
    "izq": "",
-   "der": "El Español, El Mundo y ABC se centran en el encarecimiento de la vida y la pérdida de poder adquisitivo.",
-   "co": "Todos coinciden en que los precios seguirán subiendo y afectarán a la compra de la Navidad y al gasto de 2027.",
+   "der": "",
+   "co": "Todos coinciden en que los precios seguirán subiendo.",
    "o": [
     "elespanol",
     "elmundo",
@@ -100,128 +209,20 @@
    "ts": 1798160583
   },
   {
-   "id": "h27ab7d9f10",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Muere Clint Eastwood a los 96 años",
-   "l": "El actor y director Clint Eastwood ha fallecido a los 96 años. Varios medios recuerdan su carrera, que combinó el western clásico con el cine moderno.",
-   "x": "Los medios recogen la noticia del fallecimiento del cineasta y actor estadounidense y repasan su trayectoria. The Objective y El Español destacan su capacidad para conectar lo clásico con la modernidad. AS incluye la reacción de Arturo Pérez-Reverte, que lo despide con una cita de Asclepíades. La Vanguardia publica una columna sobre su primera Navidad sin él.",
-   "e": [
-    "Fallecido a los 96 años",
-    "Figura del western y del cine moderno de Hollywood",
-    "Reacciones de escritores y columnistas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que ha muerto Clint Eastwood a los 96 años y en el reconocimiento a su carrera.",
-   "o": [
-    "lavanguardia",
-    "elespanol",
-    "theobjective",
-    "as"
-   ],
-   "links": {
-    "as": "https://as.com/meristation/cine/arturo-perez-reverte-cita-a-asclepiades-para-despedirse-de-clint-eastwood-fue-un-poeta-superior-a-la-envidia-f202612-n/",
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261224/puedes-verlo-nathan-fielder-entrega-brillante-inquietante-tratado-mentira-sociopatia/1003744505231_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/opinion/20261225/11716334/primera-navidad-clint.html",
-    "theobjective": "https://theobjective.com/elsubjetivo/rancho-notorious/2026-12-25/clint-eastwood-murio-rancho-notorious/"
-   },
-   "ts": 1798172700
-  },
-  {
-   "id": "haa6e50e494",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Abren investigación por la muerte de una menor de 15 años en Psiquiatría de La Fe",
-   "l": "La Fe de Valencia investiga la muerte de una adolescente de 15 años ingresada en Psiquiatría Infantil. Su madre ha denunciado negligencia.",
-   "x": "La joven había ingresado voluntariamente para recibir atención especializada. Según 20minutos, su madre denuncia que permaneció sin supervisión y ha presentado una denuncia por negligencia contra el equipo médico. La Vanguardia informa de que Sanidad ha abierto un expediente y que la chica se habría suicidado seis horas después de su ingreso. Los medios no citan conclusiones todavía.",
-   "e": [
-    "Adolescente de 15 años fallecida en Psiquiatría Infantil",
-    "Ingreso voluntario en el hospital La Fe",
-    "Expediente de Sanidad y denuncia de la madre"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en la muerte de la menor, la apertura de una investigación y la denuncia de la madre.",
-   "o": [
-    "20minutos",
-    "lavanguardia"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261224/11716710/sanidad-abre-expediente-esclarecer-muerte-menor-psiquiatria-fe.html",
-    "20minutos": "https://www.20minutos.es/comunidad-valenciana/abren-una-investigacion-por-muerte-una-menor-15-anos-psiquiatria-infantil-hospital-fe-valencia_7077623_0.html"
-   },
-   "ts": 1798131985
-  },
-  {
-   "id": "hd3b2ceb49c",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Brasil avanza con dos leyes para controlar a las grandes tecnológicas y gravar sus ingresos",
-   "l": "El Congreso brasileño ha aprobado dos proyectos de ley que aumentan el control sobre las Big Tech. Uno de ellos crea un impuesto sobre sus ingresos.",
-   "x": "Según elDiario.es, las dos normas se aprobaron tras las injerencias de las redes en las elecciones presidenciales que ganó Lula da Silva. El texto apunta a más control de las plataformas y a un tributo sobre sus ingresos. El mismo medio compara la medida con el veto a redes sociales para menores de 16 años en Australia, cuyo primer año se valora como poco efectivo.",
-   "e": [
-    "Dos proyectos de ley aprobados por el Congreso de Brasil",
-    "Impuesto sobre los ingresos de las grandes tecnológicas",
-    "Contexto: injerencias en las elecciones presidenciales"
-   ],
-   "izq": "elDiario.es destaca el control a las grandes tecnológicas y el impuesto sobre sus ingresos.",
-   "der": "",
-   "co": "Solo elDiario.es recoge la noticia, por lo que no hay coincidencias entre medios.",
-   "o": [
-    "eldiario"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/tecnologia/brasil-lanza-ofensiva-grandes-tecnologicas-control-impuesto-ingresos_1_13756581.html"
-   },
-   "ts": 1798143236
-  },
-  {
-   "id": "h1288f9430b",
-   "c": "Política",
-   "min": 2,
-   "t": "Felipe VI y los partidos: Cayetana Álvarez de Toledo preside el Congreso y prepara su viaje a Kiev",
-   "l": "Cayetana Álvarez de Toledo ya preside el Congreso y anuncia un viaje a Ucrania. Su reforma de los pinganillos centra el debate en la Cámara.",
-   "x": "La nueva presidenta del Congreso ha hablado por teléfono con el presidente del Parlamento ucraniano y ha anunciado que viajará a Kiev 'cuanto antes'. El Español la presenta como impulsora de una 'diplomacia parlamentaria'. ABC recoge que el PSOE estudia recurrir al Tribunal Constitucional si elimina los pinganillos, y elDiario.es se centra en la defensa del euskera y las lenguas del Estado. Libertad Digital habla de un 'plan Cayetana' de calidad democrática.",
-   "e": [
-    "Cayetana Álvarez de Toledo presidenta del Congreso",
-    "Viaje anunciado a Kiev",
-    "Debate sobre los pinganillos y posible recurso del PSOE al TC"
-   ],
-   "izq": "elDiario.es cuestiona la retirada de los pinganillos y defiende las lenguas cooficiales.",
-   "der": "Libertad Digital y El Español destacan su proyecto de regeneración institucional y su agenda exterior.",
-   "co": "Todos recogen su elección como presidenta del Congreso y su intención de viajar a Ucrania.",
-   "o": [
-    "eldiario",
-    "elconfidencial",
-    "elespanol",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-24/alvarez-de-toledo-traslada-su-apoyo-al-presidente-del-parlamento-de-ucrania-y-asegura-que-viajara-al-pais-cuanto-antes-7509687/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/congreso-ucrania-apoyo-espana-1tps_4493771/",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261224/ucrania-primer-viaje-alvarez-toledo-practicara-diplomacia-parlamentaria-defender-democracia-todas-partes/1003744507204_0.html",
-    "eldiario": "https://www.eldiario.es/opinion/tribuna-abierta/cayetana-pinganillos_129_13758534.html",
-    "abc": "https://www.abc.es/recreo/begona-villacis-contundente-diputado-erc-acudio-congreso-20261224112428-nt.html"
-   },
-   "ts": 1798160215
-  },
-  {
    "id": "hcfa3f80c13",
    "c": "Ciencia",
    "min": 1,
-   "t": "Ciencia: El Niño se intensifica y amenaza la vida marina y el reparto de lluvias",
-   "l": "El Niño en el Pacífico es el más intenso en 150 años, con temperaturas hasta 8 grados por encima de la media. Puede aumentar el riesgo de sequías e inundaciones.",
-   "x": "Según infoLibre, las temperaturas superficiales del Pacífico frente a Sudamérica superan en al menos 4 grados los valores medios de la estación, y en algunos puntos la diferencia llega a 8 grados. El fenómeno es natural, pero el texto advierte de su impacto en la vida marina y en el riesgo de sequías e inundaciones. No se citan otros medios sobre este asunto.",
+   "t": "El Niño más intenso en 150 años amenaza la vida marina y dispara riesgo de sequías",
+   "l": "El Niño se muestra como un pico de aguas cálidas en el Pacífico, con temperaturas superiores en al menos 4 grados a la media. Puede afectar a la vida marina y aumentar las sequías e inundaciones.",
+   "x": "infoLibre explica que se trata de un fenómeno oceanográfico natural que se produce periódicamente. Las temperaturas superficiales en ese punto superan en al menos 4 °C los valores medios para la estación, con más de 8 °C en algunos puntos.",
    "e": [
     "Temperaturas al menos 4 °C por encima de la media",
     "Diferencias de más de 8 °C en algunos puntos",
     "Riesgo de sequías e inundaciones"
    ],
-   "izq": "infoLibre subraya el impacto ambiental del fenómeno para la vida marina y el clima.",
+   "izq": "",
    "der": "",
-   "co": "Solo infoLibre recoge la noticia.",
+   "co": "Un único medio lo cubre.",
    "o": [
     "infolibre"
    ],
@@ -231,45 +232,95 @@
    "ts": 1798174861
   },
   {
-   "id": "h11a380e14e",
-   "c": "Cultura",
+   "id": "heb5db0c440",
+   "c": "Ciencia",
    "min": 1,
-   "t": "Rosalía cede sus zapatillas de ballet de la gira 'Lux' a una subasta benéfica",
-   "l": "La cantante Rosalía ha cedido a una subasta benéfica las zapatillas de ballet de su gira 'Lux', firmadas y dedicadas. Las puntas se venden en la campaña 'Cap Nen Sense Joguina'.",
-   "x": "La Vanguardia informa de que las puntas están firmadas y dedicadas con un 'con amor' de la artista. MARCA añade que las zapatillas alcanzan los 3.050 euros en la campaña benéfica 'Cap Nen Sense Joguina' y las compara con el valor de la camiseta firmada de la Selección. El hecho se enmarca en la gira 'Lux Tour'.",
+   "t": "El rover Curiosity supera los 5.000 días de exploración en Marte",
+   "l": "El rover Curiosity ha superado los 5.000 días sobre la superficie de Marte. Desde su llegada en 2012 ha recorrido el cráter Gale.",
+   "x": "20minutos recuerda que la misión busca determinar si Marte reunió condiciones para albergar vida microbiana. El texto no incluye más datos sobre resultados recientes.",
    "e": [
-    "Zapatillas de ballet firmadas de la gira 'Lux Tour'",
-    "Subasta benéfica 'Cap Nen Sense Joguina'",
-    "Precio alcanzado: 3.050 euros (MARCA)"
+    "Más de 5.000 días de exploración",
+    "Llegada en 2012",
+    "Cráter Gale"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios recogen que Rosalía cede las zapatillas firmadas a una subasta benéfica.",
+   "co": "Un único medio la cubre.",
    "o": [
-    "lavanguardia",
-    "marca"
+    "20minutos"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261224/11716741/rosalia-cede-zapatillas-ballet-gira-lux-subasta-benefica.html",
-    "marca": "https://www.marca.com/tiramillas/musica/2026/12/24/rosalia-arrasa-subasta-solidaria-navidad-puntas-ballet-valen-doble-camiseta-firmada-seleccion.html"
+    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/rover-curiosity-supera-5-00-dias-exploracion-superficie-marte_7077459_0.html"
    },
-   "ts": 1798135455
+   "ts": 1798137000
+  },
+  {
+   "id": "h24e2ac0b17",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Un documental de Nathan Fielder sobre Elizabeth Holmes se convierte en fenómeno",
+   "l": "El documental 'Puedes verlo todo', de Nathan Fielder, aborda a Elizabeth Holmes y el caso Theranos. Se ha convertido en un fenómeno de taquilla.",
+   "x": "El Mundo informa de que fue rodado en las semanas previas al ingreso en prisión de Holmes. El Español lo describe como un tratado sobre la mentira y la manipulación de la imagen. Libertad Digital lo analiza como una farsa.",
+   "e": [
+    "Documental de Nathan Fielder",
+    "Protagonizado por Elizabeth Holmes y Theranos",
+    "Éxito de taquilla"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que el documental trata sobre Holmes y la mentira.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "libertaddigital"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/economia/dinero-inversion/2026/12/24/6b2ce7b0e85ecec77a8b4570.html",
+    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261224/puedes-verlo-nathan-fielder-entrega-brillante-inquietante-tratado-mentira-sociopatia/1003744505231_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-25/critica-de-puedes-verlo-todo-la-inquietante-mentira-de-elizabeth-holmes-y-nathan-fielder-7509671/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1798174833
+  },
+  {
+   "id": "h9451b62977",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Harry Potter vuelve a Hogwarts con una nueva serie de HBO",
+   "l": "HBO estrena una adaptación de los libros de J. K. Rowling con Harry Potter. El Mundo ha visto sus dos primeros episodios.",
+   "x": "La serie llega 25 años después de la primera película. AS indica que sus primeros episodios llegan a HBO Max el fin de semana del 25 al 27 de diciembre.",
+   "e": [
+    "Nueva serie de HBO sobre Harry Potter",
+    "Dos primeros episodios disponibles",
+    "25 años después de la primera película"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Coinciden en que la serie de HBO llega en estos días.",
+   "o": [
+    "elmundo",
+    "as"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/papel/cultura/2026/12/24/6b2a7540e4d4d836448b459f.html",
+    "as": "https://as.com/meristation/series/que-ver-el-fin-de-semana-del-25-al-27-de-diciembre-en-netflix-disney-prime-video-hbo-max-y-resto-de-plataformas-f202612-n/"
+   },
+   "ts": 1798180200
   },
   {
    "id": "h6e33f781d8",
    "c": "Deportes",
    "min": 1,
-   "t": "Facundo Campazzo se pierde El Clásico con una fractura en una costilla",
-   "l": "El base argentino del Real Madrid sufre una fractura en una costilla y no jugará el Clásico ante el Barça. Se suma a otras bajas del equipo.",
-   "x": "El Real Madrid ha comunicado que Campazzo queda pendiente de evolución tras la lesión. El Español recuerda que se une a las bajas de Usman Garuba, Gabriel Deck, Olivier Sarr y Timothé Luwawu-Cabarrot. MARCA informa de que el jugador estará varias semanas de baja. El partido se juega este domingo a las 21:00.",
+   "t": "Campazzo se pierde el Clásico tras fracturarse una costilla",
+   "l": "El Real Madrid anuncia que Facundo Campazzo sufre una fractura en una costilla y no jugará el Clásico ante el Barça. El base queda pendiente de evolución.",
+   "x": "El Español y AS informan de la baja del base argentino, que se suma a las de Usman Garuba, Gabriel Deck, Olivier Sarr y Timothé Luwawu-Cabarrot. MARCA indica que estará varias semanas de baja. El partido se juega este domingo a las 21:00.",
    "e": [
     "Fractura en una costilla",
-    "Se pierde el Clásico ante el Barça este domingo",
-    "Baja de varias semanas según MARCA"
+    "Partido ante el Barça este domingo a las 21:00",
+    "Otras bajas: Garuba, Deck, Sarr y Luwawu-Cabarrot"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Campazzo no jugará el Clásico por una fractura en una costilla.",
+   "co": "Todos cuentan la baja de Campazzo para el Clásico.",
    "o": [
     "elespanol",
     "as",
@@ -283,56 +334,29 @@
    "ts": 1798135300
   },
   {
-   "id": "h6c4787bbb0",
+   "id": "h7ba003d83a",
    "c": "Deportes",
-   "min": 2,
-   "t": "Marruecos, con más citas en su calendario y la final del Mundial 2030 en disputa",
-   "l": "Marruecos acogerá varias competiciones de la FIFA y pelea con España por la final del Mundial 2030. Medios de derecha critican la gestión de la candidatura.",
-   "x": "El Español informa de que Rabat acogerá la repesca femenina, un congreso electoral y Mundiales juveniles, mientras España y Marruecos compiten por el partido decisivo. ABC señala que la cita del 26 de febrero sirve para completar el cuadro del Mundial femenino de Brasil 2027. AS recoge fuentes del PP que se quejan de la gestión del anterior Gobierno y creen que la final se encamina hacia Marruecos.",
+   "min": 1,
+   "t": "Felipe VI pone el deporte como ejemplo de cohesión en su mensaje",
+   "l": "Felipe VI ha citado el Mundial como ejemplo para superar las divisiones en su mensaje de Nochebuena. Dice que el deporte revela la capacidad de sintonizar con lo que nos une.",
+   "x": "MARCA y AS recogen que el monarca pone de ejemplo el Mundial. AS cita sus palabras sobre el deporte como forma de encontrar lo común.",
    "e": [
-    "Repesca femenina en Rabat el 26 de febrero",
-    "Competición por la final del Mundial 2030 con España",
-    "Críticas del PP a la gestión del anterior Gobierno"
+    "Mundial como ejemplo de cohesión",
+    "Mensaje de Nochebuena",
+    "Llamada a superar divisiones"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Marruecos gana peso en la organización del fútbol internacional y compite con España por la final de 2030.",
+   "co": "Coinciden en que el Rey cita el deporte y el Mundial en su mensaje.",
    "o": [
-    "elespanol",
-    "abc",
+    "marca",
     "as"
    ],
    "links": {
-    "as": "https://as.com/futbol/mundial/el-mundial-preocupa-en-genova-f202612-n/",
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261224/marruecos-mejor-aliado-infantino-fifa-llena-citas-calendario-espera-decidir-final/1003744507069_0.html",
-    "abc": "https://www.abc.es/deportes/futbol/marruecos-confirma-amenaza-mundial-espana-20261224010741-nt.html"
+    "marca": "https://www.marca.com/tiramillas/sociedad/2026/12/24/felipe-vi-pide-superar-divisiones-advierte-deterioro-bienestar-mereceis-heredar-pais-enfadado-dividido.html",
+    "as": "https://as.com/actualidad/sociedad/felipe-vi-envia-un-mensaje-de-cohesion-y-se-fija-en-el-deporte-tiene-capacidad-de-sintonizar-con-lo-que-nos-une-f202612-n/"
    },
-   "ts": 1798159740
-  },
-  {
-   "id": "h137aa1ad03",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Un tribunal condena a seis sanitarios por la muerte de Maradona",
-   "l": "Los jueces han culpado de homicidio a seis profesionales sanitarios por la muerte de Diego Maradona. La sentencia se basa en las omisiones de cada uno.",
-   "x": "La Vanguardia informa de que la sentencia se fundamenta en las omisiones cometidas por cada profesional que debía asistir al astro argentino. MARCA resume que los jueces culpan a seis profesionales de homicidio. Los medios no detallan penas en los textos recibidos.",
-   "e": [
-    "Seis profesionales sanitarios culpados de homicidio",
-    "Sentencia basada en omisiones de cada uno",
-    "Muerte de Diego Maradona"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios coinciden en que la sentencia culpa a seis sanitarios por la muerte de Maradona.",
-   "o": [
-    "lavanguardia",
-    "marca"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/futbol/2026/12/24/mataron-maradona.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261224/11716702/maradona-murio-como-sentencia-jueces.html"
-   },
-   "ts": 1798126115
+   "ts": 1798143318
   }
  ]
 }
