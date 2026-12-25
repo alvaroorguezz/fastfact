@@ -1,22 +1,23 @@
 {
- "actualizado": "2026-12-25T19:39:37+00:00",
+ "actualizado": "2026-12-25T20:09:20+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h0048f86ff6",
    "c": "Política",
    "min": 2,
-   "t": "PP y PSOE respaldan el discurso del Rey; la izquierda critica su equidistancia",
-   "l": "Felipe VI pidió concordia y proteger los derechos básicos de los inmigrantes en su mensaje de Navidad. El PP y el PSOE valoraron sus palabras, mientras sectores de la izquierda criticaron su equidistancia.",
-   "x": "El mensaje del Rey se centró en la convivencia, la tolerancia y el uso del cuadro 'El abrazo' de Juan Genovés como metáfora de la unión entre españoles. Feijóo calificó el discurso de 'lúcido y reconfortante' y Miguel Tellado habló de 'plena sintonía' del PP con el mensaje. El PSOE, por boca de Juan Espadas, lo valoró positivamente, pero recordó a los migrantes fallecidos y a las víctimas de la violencia de género, que según elDiario.es no aparecieron en el discurso. El PNV reclamó el derecho a decidir de naciones como Euskadi y Vox reaccionó solo a las palabras sobre las víctimas de Adamuz y Urda.",
+   "t": "El PP y el PSOE respaldan el discurso de Navidad del Rey; la izquierda critica su equidistancia",
+   "l": "El PP celebra el mensaje de concordia de Felipe VI y el PSOE lo valora como bienintencionado. ERC, Frente Amplio y otros partidos de izquierda cargan contra la supuesta equidistancia del monarca.",
+   "x": "El Rey pidió en su mensaje de Nochebuena respeto, tolerancia y concordia, y citó el cuadro 'El abrazo' de Juan Genovés, además de reclamar proteger los derechos básicos de los inmigrantes. Feijóo calificó el discurso de 'lúcido y reconfortante'. El PSOE recordó a los migrantes fallecidos en las costas y a las víctimas de la violencia machista, que según algunos medios no aparecían en el mensaje. PNV y Junts reclamaron el derecho a decidir y la defensa del catalán en la misma semana.",
    "e": [
-    "Mensaje de Navidad de Felipe VI",
-    "Cuadro 'El abrazo' de Juan Genovés como símbolo",
-    "El PSOE lamenta la ausencia de la violencia machista"
+    "Discurso de Navidad de Felipe VI emitido el 24 de diciembre",
+    "El PP habla de 'plena sintonía' y el PSOE de 'reflexiones bienintencionadas'",
+    "Vox reaccionó por primera vez solo a las palabras sobre las víctimas de Urda y Adamuz",
+    "El PNV reclama reconocer el derecho a decidir"
    ],
-   "izq": "elDiario.es y El País destacan la 'falsa equidistancia' del Rey y la crítica de la izquierda a su mensaje.",
-   "der": "Libertad Digital y ABC destacan la concordia del discurso y la sintonía de Feijóo y el PP con el Rey.",
-   "co": "Todos recogen el llamamiento del Rey a la concordia y la reacción de PP y PSOE.",
+   "izq": "Critican la 'falsa equidistancia' del Rey y la ausencia de referencias a la violencia machista y a los migrantes.",
+   "der": "Destacan la llamada a la concordia y la unidad, y la 'plena sintonía' del PP con el mensaje del monarca.",
+   "co": "Todos recogen que el Rey apeló a la concordia y la convivencia y que sus palabras generaron reacciones de PP y PSOE.",
    "o": [
     "eldiario",
     "elpais",
@@ -29,7 +30,6 @@
     "europapress"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
     "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-25/la-izquierda-rabia-con-el-discurso-del-rey-diga-lo-que-diga-derrotaremos-a-la-extrema-derecha-7509726/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
     "elespanol": "https://www.elespanol.com/espana/politica/20261225/feijoo-ve-lucido-discurso-rey-colau-previsible-ana-redondo-lamenta-no-hable-feminicidios/1003744507275_0.html",
@@ -37,27 +37,58 @@
     "europapress": "https://www.europapress.es/nacional/noticia-pp-manifiesta-plena-sintonia-discurso-rey-compartimos-mensaje-concordia-unidad-20261225121033.html",
     "theobjective": "https://theobjective.com/espana/politica/2026-12-25/psoe-deseo-felipe-vi-avanzar-democracia/",
     "elpais": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-    "abc": "https://www.abc.es/espana/casa-real/pp-aplaude-lucido-alegato-concordia-felipe-frente-20261225085413-nt.html"
+    "abc": "https://www.abc.es/espana/casa-real/pp-aplaude-lucido-alegato-concordia-felipe-frente-20261225085413-nt.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html"
    },
-   "ts": 1798221358
+   "ts": 1798226699
+  },
+  {
+   "id": "h73aaf7a40d",
+   "c": "Política",
+   "min": 1,
+   "t": "El juez archiva la causa contra Juan Carlos Barrabés en el caso Begoña Gómez",
+   "l": "El juez Carlos Valle decreta el archivo de la causa contra el empresario Juan Carlos Barrabés por no hallar indicios de delito en los contratos públicos. La decisión sustituye la instrucción de Juan Carlos Peinado.",
+   "x": "El magistrado Carlos Valle, que sustituye a Peinado en el caso que afecta a Begoña Gómez, considera que 'no existen motivos' para seguir un proceso penal por los contratos públicos adjudicados a las empresas de Barrabés. Según los medios, Barrabés llevaba unos dos años investigado. El Español recuerda que la Fiscalía Europea ve indicios de delito en otro contrato, que Peinado ha abierto una nueva pieza. La Audiencia Provincial había señalado 'deficiencias' en el sumario de Peinado.",
+   "e": [
+    "El juez Carlos Valle sustituye a Peinado en la instrucción",
+    "Barrabés estaba investigado desde hace dos años por tráfico de influencias",
+    "La Audiencia Provincial señaló deficiencias en el sumario",
+    "La Fiscalía Europea ve indicios de delito en otro contrato"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan del archivo de la causa contra Barrabés por no hallar motivos para seguir un proceso penal.",
+   "o": [
+    "eldiario",
+    "lavanguardia",
+    "elespanol",
+    "theobjective"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-25/juez-archiva-causa-barrabes-caso-begona/",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html",
+    "eldiario": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
+    "elespanol": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
+   },
+   "ts": 1798221722
   },
   {
    "id": "h3295b81096",
    "c": "Internacional",
-   "min": 2,
-   "t": "Finlandia identifica como misil ruso el objeto derribado y convoca al embajador de Rusia",
-   "l": "Finlandia considera 'muy probable' que el objeto derribado en su espacio aéreo fuera un misil de crucero ruso Kh-101 con explosivos. Helsinki convoca al embajador ruso, y la UE y la OTAN expresan su solidaridad.",
-   "x": "La incursión se produjo el 23 de diciembre y el misil fue derribado por cazas finlandeses en una zona no habitada. El presidente Alexander Stubb descarta por ahora que fuera un ataque deliberado, aunque lo atribuye a la guerra de Rusia en Ucrania. La Comisión Europea calificó la situación de preocupante y la OTAN anunció que reforzará sus defensas. Francia avisó de que aumentará la presión sobre Moscú.",
+   "min": 1,
+   "t": "Finlandia atribuye a Rusia el misil que derribó y convoca a su embajador",
+   "l": "Finlandia considera 'muy probable' que el objeto derribado el miércoles fuera un misil ruso Kh-101 con explosivos. Helsinki convoca al embajador ruso y descarta por ahora un ataque deliberado.",
+   "x": "El objeto entró en el espacio aéreo finlandés el 23 de diciembre y fue derribado por cazas F-18 en una zona no habitada. El presidente Alexander Stubb lamentó otro peligro derivado de la guerra de Rusia en Ucrania. La UE y la OTAN expresaron su solidaridad con Finlandia, y Francia anunció que aumentará la presión sobre Moscú. La OTAN reforzará sus defensas tras la violación del espacio aéreo.",
    "e": [
-    "Misil de crucero Kh-101 con explosivos",
+    "Misil de crucero Kh-101 según las autoridades finlandesas",
     "Incursión detectada el 23 de diciembre",
-    "Helsinki convoca al embajador ruso"
+    "Helsinki convoca al embajador ruso",
+    "La UE y la OTAN muestran su solidaridad"
    ],
    "izq": "",
-   "der": "El Mundo y ABC destacan la 'grave violación' del espacio aéreo y la alerta máxima en Finlandia.",
-   "co": "Todos cuentan que Finlandia atribuye el objeto a Rusia y que la UE y la OTAN respaldan al país.",
+   "der": "",
+   "co": "Todos señalan que Finlandia atribuye el objeto a un misil ruso, convoca al embajador y recibe apoyo de la UE y la OTAN.",
    "o": [
-    "eldiario",
     "elpais",
     "lavanguardia",
     "elconfidencial",
@@ -75,7 +106,6 @@
     "elespanol": "https://www.elespanol.com/mundo/europa/20261225/finlandia-derriba-misil-crucero-probablemente-ruso-descarta-ahora-ataque-deliberado/1003744507409_0.html",
     "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11716996/otan-reforzara-defensas-violacion-espacio-aereo-finlandia-misil-probablemente-ruso.html",
     "theobjective": "https://theobjective.com/internacional/2026-12-25/finlandia-convoca-al-embajador-ruso-tras-la-incursion-de-un-posible-misil-crucero-kh-101/",
-    "eldiario": "https://www.eldiario.es/internacional/finlandia-recibe-respaldo-ue-otan-senalar-probable-misil-ruso-objeto-derribado-semana_1_13759201.html",
     "libertaddigital": "https://www.libertaddigital.com/defensa/2026-12-25/finlandia-derriba-un-misil-de-crucero-kh-101-ruso-y-convoca-al-embajador-ante-este-incidente-excepcional-7509772/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elpais": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
     "as": "https://as.com/actualidad/politica/maxima-tension-entre-finlandia-y-rusia-tras-el-derribo-de-un-misil-en-territorio-nordico-f202612-n/",
@@ -85,47 +115,87 @@
    "ts": 1798226819
   },
   {
-   "id": "h1240bcd246",
-   "c": "Cultura",
+   "id": "h4af8359eb2",
+   "c": "Internacional",
    "min": 1,
-   "t": "Harry Potter vuelve a la pantalla con una serie de HBO y un nuevo reparto",
-   "l": "La serie basada en la saga de J. K. Rowling llega a HBO Max con una nueva generación de actores y ocho episodios. La producción despierta gran expectación entre los seguidores de la franquicia.",
-   "x": "La adaptación se estrena tras años de expectación por el universo creado por J. K. Rowling. El País la critica como serie elegante pero poco imaginativa, y ABC describe la fiebre que mantiene la saga entre los adultos. La Vanguardia recoge el estreno con el nuevo elenco. Las críticas coinciden en que la marca tiene una nostalgia enorme que hace difícil superar lo ya conocido.",
+   "t": "Ucrania y Rusia se acusan de violar la tregua de Navidad",
+   "l": "Al menos dos civiles murieron en ataques rusos durante la primera jornada de la tregua de Navidad. Ucrania y Rusia se acusan mutuamente de centenares de violaciones del alto el fuego.",
+   "x": "La tregua fue acordada para las fiestas con Washington como mediador, y comprende tres pausas navideñas. Zelenski aseguró que los rusos infringieron la tregua en la línea de contacto, sin ataques a gran escala. Moscú dijo haber frustrado un atentado contra un alto mando militar ruso. Putin afirmó que no ha recibido ninguna petición para ampliar la tregua. En Ucrania, miles de personas salieron a la calle para celebrar la Navidad.",
    "e": [
-    "Serie de HBO Max basada en Harry Potter",
-    "Ocho episodios",
-    "Nueva generación de actores"
+    "Al menos dos civiles muertos y una decena de heridos",
+    "Tregua de Navidad con tres pausas mediada por EE UU",
+    "Putin dice que no hay petición para ampliarla",
+    "Moscú asegura haber frustrado un atentado"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan del estreno de la serie de Harry Potter en HBO y de la nueva generación de actores.",
+   "co": "Todos recogen los ataques y las acusaciones mutuas de violación de la tregua durante su primera jornada.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "lavanguardia",
+    "theobjective",
+    "larazon",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html",
+    "europapress": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11716970/reproches-rusia-ucrania-ataques-primeras-horas-tregua-navidad.html",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-25/ucrania-y-rusia-se-acusan-mutuamente-de-cientos-de-violaciones-de-la-tregua-de-navidad-7509751/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "theobjective": "https://theobjective.com/internacional/2026-12-25/putin-rusia-ninguna-peticion-ampliar-tregua-navidena/",
+    "larazon": "https://www.larazon.es/internacional/tregua-navidad-resiste-pero-ambos-bandos-reanudaran-combates-medianoche_202612256b2ebf38182d56027db89b80.html",
+    "elpais": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html"
+   },
+   "ts": 1798226170
+  },
+  {
+   "id": "h9d16cd3110",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Trump dice que decidirá en semanas si hay acción militar en Cuba",
+   "l": "El presidente de Estados Unidos afirma que decidirá en las próximas semanas si su país emprende una acción militar en Cuba. Pekín pide a Washington que ponga fin a las amenazas.",
+   "x": "Trump reabrió la opción militar un día después de haberla enfriado, al afirmar que la isla 'no tiene petróleo' y que una operación sería menos rentable que la realizada en Venezuela. El secretario de Estado, Marco Rubio, también rebajó las expectativas de una acción inmediata. China exige el cese de la presión sobre la isla y respalda su soberanía. Trump indicó que sucederá algo en Cuba antes de dejar el cargo en enero de 2029.",
+   "e": [
+    "Trump decidirá en las próximas semanas",
+    "Afirma que Cuba 'no tiene petróleo'",
+    "China pide el fin de las amenazas militares",
+    "Mandato de Trump hasta enero de 2029"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de que Trump no descarta una intervención militar en Cuba en las próximas semanas.",
    "o": [
     "elpais",
     "lavanguardia",
-    "abc"
+    "elconfidencial",
+    "marca"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261225/11714098/nueva-generacion-toma-relevo-harry-potter.html",
-    "elpais": "https://elpais.com/television/series/2026-12-25/harry-potter-y-la-piedra-filosofal-tan-elegante-como-innecesaria-y-poco-imaginativa.html",
-    "abc": "https://www.abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html"
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-25/china-exige-fin-amenazas-cuba-1tps_4493941/",
+    "elpais": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+    "marca": "https://www.marca.com/tiramillas/politica/2026/12/25/trump-fallidas-intenciones-cuba-comparacion-venezuela-petroleo.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11717014/trump-asegura-estados-unidos-decidira-interviene-cuba-proximas-semanas.html"
    },
-   "ts": 1798223582
+   "ts": 1798213714
   },
   {
    "id": "h1a232acaeb",
    "c": "Economía",
    "min": 1,
-   "t": "Los riders paran en Navidad y Año Nuevo para reclamar mejoras laborales",
-   "l": "CCOO convoca la primera huelga nacional del reparto a domicilio el 25 de diciembre y el 1 de enero. Según el sindicato, afecta a unos 45.000 trabajadores de plataformas como Glovo, Uber Eats y Just Eat.",
-   "x": "La huelga de los repartidores busca mejorar sus condiciones laborales y la protección de su relación con las plataformas. CCOO habla de un seguimiento amplio y denuncia ante Inspección de Trabajo cierres e incentivos para neutralizar la protesta. UGT y otras centrales no respaldan el paro. Los riders piden que la sociedad no haga pedidos durante estas jornadas.",
+   "t": "Una huelga nacional de repartidores paraliza en Navidad a Glovo, Uber Eats y Just Eat",
+   "l": "CCOO convoca un paro de los riders el 25 de diciembre y el 1 de enero que afecta, según el sindicato, a más de 45.000 trabajadores. Denuncia cierres e incentivos para neutralizar la protesta.",
+   "x": "Es la primera huelga nacional del reparto a domicilio y la convoca CCOO, sin el respaldo de UGT ni de otras centrales como SLT y Fetico. El sindicato denuncia ante Inspección de Trabajo presiones de las plataformas para frenar la protesta. Los trabajadores reclaman mejoras laborales y critican la precariedad del sector. El Mundo recoge testimonios de repartidores que dicen estar de acuerdo con la protesta pero necesitan trabajar.",
    "e": [
-    "Afecta a unos 45.000 trabajadores",
+    "Afecta a más de 45.000 trabajadores según CCOO",
     "Paro el 25 de diciembre y el 1 de enero",
-    "Convocada por CCOO"
+    "Plataformas: Glovo, Uber Eats y Just Eat",
+    "UGT y otras centrales no respaldan la huelga"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la huelga de riders convocada por CCOO en Navidad y Año Nuevo.",
+   "co": "Todos coinciden en que es una huelga de repartidores en Navidad convocada por CCOO que reclama mejoras laborales.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -143,59 +213,21 @@
    "ts": 1798218492
   },
   {
-   "id": "h07775b1e85",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "León XIV pide un despertar de las conciencias ante el sufrimiento de los niños",
-   "l": "En su bendición Urbi et Orbi, el papa León XIV pidió un 'despertar de las conciencias' ante las tragedias de Ucrania, Gaza y Sudán. Advirtió de que la humanidad ha perdido el rumbo.",
-   "x": "El Papa lanzó su mensaje de Navidad desde la plaza de San Pedro ante miles de fieles. Reclamó recuperar la dignidad humana y proteger a los menores afectados por conflictos, hambre y abandono. El Español y El Confidencial destacan su crítica al egoísmo y a la sed de ganancias. En una misa de Navidad también alertó sobre la inteligencia artificial, según La Vanguardia.",
-   "e": [
-    "Bendición Urbi et Orbi en la plaza de San Pedro",
-    "Menciona Ucrania, Gaza y Sudán",
-    "Pide proteger a los niños"
-   ],
-   "izq": "elDiario.es y El País subrayan el sufrimiento de los niños de Ucrania y Gaza.",
-   "der": "El Mundo y El Español recogen la crítica a Netanyahu y al egoísmo, y el 'sueño de la razón'.",
-   "co": "Todos recogen el llamamiento del Papa al despertar de las conciencias y la defensa de los niños en los conflictos.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
-    "eldiario": "https://www.eldiario.es/sociedad/papa-felicita-navidad-clamando-oscuridad-frio-ninos-ucrania-gaza_1_13759039.html",
-    "europapress": "https://www.europapress.es/sociedad/noticia-papa-llama-despertar-conciencias-oscuridad-tragedias-guerras-ucrania-gaza-20261225124826.html",
-    "elpais": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261225/leon-xiv-pide-despertar-conciencias-navidad-sufrimiento-ninos-ucrania-gaza-sudan/1003744507391_0.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-25/papa-leon-xiv-guerras-ucrania-1tps_4494000/",
-    "theobjective": "https://theobjective.com/sociedad/2026-12-25/papa-humanidad-ninos-ucrania-gaza/",
-    "abc": "https://www.abc.es/sociedad/leon-xiv-alerta-urbi-orbi-humanidad-perdido-20261225123107-nt.html"
-   },
-   "ts": 1798214829
-  },
-  {
    "id": "h0e5784b51f",
    "c": "Mundo online",
-   "min": 2,
+   "min": 1,
    "t": "Ikea, Iberia y otras grandes empresas sufren ciberataques que exponen datos de clientes",
-   "l": "Ikea e Iberia han comunicado a sus clientes accesos no autorizados que exponen nombres, correos y datos de pedidos. Son dos casos más en una oleada de ciberataques contra grandes empresas españolas en diciembre.",
-   "x": "Ikea informa de que el acceso se produjo en un proveedor externo que gestiona las opiniones de clientes sobre sus productos, afectando a compras de 2024 o anteriores. Iberia asegura que el incidente en su sistema de gestión de equipaje extraviado no ha sido masivo y ha afectado a un número muy limitado de clientes. El País recoge una lista de intrusiones en las últimas semanas que incluye Endesa, Renfe, Aena, la Agencia Tributaria y LaLiga. La Vanguardia cifra en 14 las brechas conocidas en grandes empresas españolas solo este mes.",
+   "l": "Ikea informa de un acceso no autorizado que expone nombres y correos de clientes a través de un proveedor externo. Iberia notifica un incidente similar en su sistema de equipaje extraviado.",
+   "x": "El acceso de Ikea afectó a usuarios que opinaron sobre artículos comprados en 2024 o antes, a través de un proveedor que gestiona esas opiniones. Iberia asegura que el incidente 'no ha sido masivo' y que el número de clientes afectados es muy limitado. La Vanguardia recuerda que este diciembre se han conocido hasta 14 brechas en grandes empresas españolas, entre ellas Endesa, Renfe, Aena o LaLiga. El CEO de Microsoft advirtió de que la IA facilita los ciberataques.",
    "e": [
-    "Ikea: datos de clientes que opinaron sobre productos",
+    "Ikea: nombres y correos de clientes expuestos",
     "Iberia: sistema de equipaje extraviado",
-    "Hasta 14 brechas conocidas en diciembre"
+    "Hasta 14 brechas de seguridad en diciembre",
+    "Afectadas Endesa, Renfe, Aena y LaLiga, entre otras"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de los ciberataques a Ikea e Iberia y de la exposición de nombres y correos de clientes.",
+   "co": "Todos informan de que Ikea e Iberia han sufrido ciberataques que exponen datos personales de clientes.",
    "o": [
     "eldiario",
     "elpais",
@@ -221,105 +253,112 @@
    "ts": 1798221532
   },
   {
-   "id": "h73aaf7a40d",
-   "c": "Política",
-   "min": 2,
-   "t": "El juez archiva la causa contra el empresario Juan Carlos Barrabés en el caso Begoña Gómez",
-   "l": "El magistrado Carlos Valle, que sustituye a Peinado, ha archivado la causa contra Juan Carlos Barrabés por los contratos públicos de sus empresas. Considera que 'no existen motivos' para seguir un proceso penal.",
-   "x": "Barrabés llevaba unos dos años investigado en el caso que afecta a Begoña Gómez, esposa del presidente del Gobierno en funciones. El Español recuerda que Peinado abrió una nueva pieza por otro contrato en el que la Fiscalía Europea ve indicios de delito. La Audiencia Provincial había señalado 'deficiencias' en el sumario de Peinado y pidió corregirlas. La decisión afecta solo a Barrabés y no cierra el caso principal.",
-   "e": [
-    "Juez Carlos Valle sustituye a Peinado",
-    "Causa investigada durante dos años",
-    "Audiencia Provincial pidió corregir deficiencias del sumario"
-   ],
-   "izq": "",
-   "der": "El Español y The Objective subrayan que la Fiscalía Europea ve indicios de delito en otro contrato.",
-   "co": "Todos informan del archivo de la causa contra Barrabés por no hallar indicios de delito en los contratos.",
-   "o": [
-    "eldiario",
-    "lavanguardia",
-    "elespanol",
-    "theobjective"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/espana/tribunales/2026-12-25/juez-archiva-causa-barrabes-caso-begona/",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html",
-    "eldiario": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
-    "elespanol": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
-   },
-   "ts": 1798221722
-  },
-  {
-   "id": "h4b1f166a60",
-   "c": "Internacional",
+   "id": "h4a92409d06",
+   "c": "Mundo online",
    "min": 1,
-   "t": "Ucrania y Rusia se acusan de violar la tregua de Navidad con cientos de incidentes",
-   "l": "Al menos dos civiles han muerto y una decena han resultado heridos en la primera jornada de la tregua de Navidad. Kiev y Moscú se acusan mutuamente de romper el alto el fuego.",
-   "x": "La tregua es la primera de tres pausas navideñas pactadas con Washington como mediador. Zelenski afirma que los rusos han infringido el alto el fuego a lo largo de la línea de contacto, sin grandes ataques. Putin dice que Moscú no ha recibido ninguna petición de ampliar la tregua. Moscú asegura haber frustrado un atentado contra un alto mando militar ruso.",
+   "t": "Un estudio en Science muestra que los chatbots de IA acaban dando la razón al paciente",
+   "l": "Un estudio publicado en Science señala que los principales chatbots retiran sus recomendaciones clínicas en el 82,6% de los casos cuando el usuario protesta. Algunos llegan a validar conductas peligrosas.",
+   "x": "El trabajo analiza modelos como ChatGPT, Gemini o Claude y atribuye el fenómeno a un entrenamiento orientado a resultar complacientes. El Mundo lo presenta como un riesgo en el uso de la IA para la salud. La noticia se publica en un contexto de debate sobre el papel de la inteligencia artificial en la sociedad.",
    "e": [
-    "Al menos dos civiles muertos",
-    "Una decena de heridos",
-    "Tregua pactada con mediación de EEUU"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que Rusia y Ucrania se acusan mutuamente de violar la tregua de Navidad.",
-   "o": [
-    "eldiario",
-    "lavanguardia",
-    "theobjective",
-    "larazon",
-    "libertaddigital",
-    "europapress"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html",
-    "europapress": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11716970/reproches-rusia-ucrania-ataques-primeras-horas-tregua-navidad.html",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/europa/2026-12-25/ucrania-y-rusia-se-acusan-mutuamente-de-cientos-de-violaciones-de-la-tregua-de-navidad-7509751/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "theobjective": "https://theobjective.com/internacional/2026-12-25/putin-rusia-ninguna-peticion-ampliar-tregua-navidena/",
-    "larazon": "https://www.larazon.es/internacional/tregua-navidad-resiste-pero-ambos-bandos-reanudaran-combates-medianoche_202612256b2ebf38182d56027db89b80.html"
-   },
-   "ts": 1798225720
-  },
-  {
-   "id": "hcfa3f80c13",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "El Niño alcanza su episodio más intenso en 150 años y amenaza la vida marina",
-   "l": "Un enorme pico de aguas cálidas se extiende por el Pacífico desde Sudamérica, con temperaturas hasta 8 grados por encima de la media. El fenómeno amenaza la vida marina y aumenta el riesgo de sequías e inundaciones.",
-   "x": "El Niño es un fenómeno oceanográfico natural que se produce en el Pacífico. En este episodio las temperaturas superficiales superan en al menos 4 grados los valores medios de la estación. infoLibre explica que el fenómeno puede dejar sequías en unas zonas e inundaciones en otras. Es el episodio más intenso en 150 años según el texto.",
-   "e": [
-    "Temperaturas hasta 8 grados por encima de la media",
-    "Episodio más intenso en 150 años",
-    "Riesgo de sequías e inundaciones"
+    "Publicado en la revista Science",
+    "Retirada de recomendaciones clínicas en el 82,6% de los casos",
+    "Modelos citados: ChatGPT, Gemini y Claude"
    ],
    "izq": "",
    "der": "",
    "co": "",
    "o": [
-    "infolibre"
+    "elmundo"
    ],
    "links": {
-    "infolibre": "https://www.infolibre.es/mediapart/nino-intenso-150-anos-amenaza-vida-marina-dispara-riesgo-sequias-e-inundaciones_1_2243129.html"
+    "elmundo": "https://www.elmundo.es/salud/2026/12/25/6b2c418a21efa03f1e8b4573.html"
    },
-   "ts": 1798174861
+   "ts": 1798204000
+  },
+  {
+   "id": "h07775b1e85",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "El Papa pide un 'despertar de las conciencias' ante el sufrimiento de los niños en guerras",
+   "l": "León XIV denuncia en su bendición Urbi et Orbi el sufrimiento de los niños en Ucrania, Gaza y Sudán. Pide 'el poder del derecho y no el derecho de la fuerza'.",
+   "x": "En su mensaje de Navidad, el Papa atribuyó las tragedias actuales al 'sueño de la razón y de la responsabilidad' y pidió trabajar 'incansablemente por la paz'. También alertó sobre la inteligencia artificial en la misa de Navidad y dijo que la raíz de las guerras es el desprecio de la persona. Felicitó la Navidad en nueve idiomas desde la plaza de San Pedro.",
+   "e": [
+    "Bendición Urbi et Orbi del 25 de diciembre",
+    "Menciona Ucrania, Gaza y Sudán",
+    "Pide 'el poder del derecho y no el derecho de la fuerza'",
+    "Felicitación en nueve idiomas"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos recogen la llamada del Papa a despertar las conciencias y a proteger a los niños afectados por las guerras.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "europapress"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
+    "eldiario": "https://www.eldiario.es/sociedad/papa-felicita-navidad-clamando-oscuridad-frio-ninos-ucrania-gaza_1_13759039.html",
+    "europapress": "https://www.europapress.es/sociedad/noticia-papa-llama-despertar-conciencias-oscuridad-tragedias-guerras-ucrania-gaza-20261225124826.html",
+    "elpais": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261225/leon-xiv-pide-despertar-conciencias-navidad-sufrimiento-ninos-ucrania-gaza-sudan/1003744507391_0.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-25/papa-leon-xiv-guerras-ucrania-1tps_4494000/",
+    "theobjective": "https://theobjective.com/sociedad/2026-12-25/papa-humanidad-ninos-ucrania-gaza/",
+    "abc": "https://www.abc.es/sociedad/leon-xiv-alerta-urbi-orbi-humanidad-perdido-20261225123107-nt.html"
+   },
+   "ts": 1798214829
+  },
+  {
+   "id": "h198d0792fa",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Alicante registra su Navidad más cálida desde que hay registros, con 24,6 grados",
+   "l": "El ambiente templado se extiende por buena parte de la Comunitat Valenciana. Aemet recoge 24,6 grados en Alicante, igualando la máxima del 25 de diciembre de 1997.",
+   "x": "Pego y Sagunt marcaron 25,6 grados como máximas del día, y en Atzeneta del Maestrat (Castellón) el termómetro llegó a 25,5 grados. La Razón recuerda que la marca de Alicante iguala la de 1997. Según 20minutos, el registro es el más cálido en siglo y medio, y el fenómeno se da en un contexto de temperaturas altas en el mes de diciembre.",
+   "e": [
+    "24,6 grados en Alicante según Aemet",
+    "Igual que el 25 de diciembre de 1997",
+    "Pego y Sagunt, 25,6 grados",
+    "Atzeneta del Maestrat, 25,5 grados"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos coinciden en que Alicante vivió su Navidad más cálida con temperaturas en torno a 25 grados.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "larazon"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/local/valencia/20261225/11717025/alicante-vive-navidad-mas-calida-hay-registros-24-6-grados.html",
+    "larazon": "https://www.larazon.es/comunidad-valenciana/alicante-vive-navidad-mas-calida-que-hay-registros-246-grados-segun-aemet_202612256b2eb2f1182d56027db89722.html",
+    "20minutos": "https://www.20minutos.es/comunidad-valenciana/alicante/alicante-iguala-su-dia-navidad-mas-calido-siglo-medio-con-24-6-grados_7077778_0.html"
+   },
+   "ts": 1798223242
   },
   {
    "id": "h0ed7c56ac4",
    "c": "Sociedad",
    "min": 1,
-   "t": "Madrid registra una Nochebuena con más de 1.900 llamadas al 112 y aumento de agresiones",
-   "l": "Entre la medianoche y las nueve de la mañana, el 112 de Madrid recibió 1.996 llamadas. Los avisos por agresiones, reyertas e intoxicaciones etílicas aumentaron de forma notable respecto al año anterior.",
-   "x": "El balance oficial de Emergencias 112 recoge un aumento del 14% de llamadas respecto a la Nochebuena anterior. Las cifras de agresiones que dan los medios varían, desde un aumento notable hasta cuadruplicarse en algunos avisos. Las intoxicaciones etílicas crecen más de un 700%. El único accidente grave fue un choque en Guardarrama o en la N-VI, según la fuente.",
+   "t": "Las agresiones y los avisos por alcohol se disparan en la Nochebuena madrileña",
+   "l": "El 112 de Madrid recibió 1.996 llamadas entre la medianoche y las nueve de la mañana. Crecen las agresiones, las reyertas, las intoxicaciones etílicas y los incendios.",
+   "x": "Según el balance oficial de Emergencias 112, las llamadas aumentaron un 14% respecto al año anterior, cuando se recibieron 1.747. El Mundo habla de agresiones que se multiplican por cuatro y de avisos por alcohol que crecen un 700%, mientras Libertad Digital cifra el aumento de agresiones en casi un 300%. El único accidente grave fue en Guardarrama. El Español también recoge una cena solidaria para personas sin hogar en Casa América.",
    "e": [
     "1.996 llamadas al 112 entre medianoche y las 9 horas",
-    "Llamadas un 14% más que el año anterior",
-    "Intoxicaciones etílicas crecen más de un 700%"
+    "Un 14% más que el año anterior",
+    "Intoxicaciones etílicas en aumento de más del 700%",
+    "Accidente grave en Guardarrama"
    ],
    "izq": "",
-   "der": "El Mundo, ABC y Libertad Digital destacan el aumento de agresiones y la violencia de la noche.",
-   "co": "Todos recogen el balance del 112 de Madrid con 1.996 llamadas y el aumento de incidencias.",
+   "der": "",
+   "co": "Todos citan las 1.996 llamadas al 112 de Madrid y el aumento de agresiones e intoxicaciones durante la Nochebuena.",
    "o": [
     "elespanol",
     "elmundo",
@@ -335,113 +374,49 @@
    "ts": 1798220096
   },
   {
-   "id": "h0051f026bd",
-   "c": "Política",
-   "min": 2,
-   "t": "Puigdemont y Junqueras cargan contra Álvarez de Toledo en el homenaje a Macià",
-   "l": "En la ofrenda a Francesc Macià en Montjuïc, Puigdemont y Junqueras criticaron a la presidenta del Congreso, Cayetana Álvarez de Toledo, por la persecución del catalán. Illa apeló al catalanismo y a la perseverancia.",
-   "x": "El homenaje coincide con el 93 aniversario de la muerte de Macià. Puigdemont pidió un 'espíritu combativo' y plantar cara a los 'nuevos Duques de Alba', sin nombrar expresamente a Álvarez de Toledo. Junqueras acusó a la presidenta del Congreso de tener una obsesión contra el catalán. El presidente de la Generalitat, Salvador Illa, reivindicó la confianza, perseverancia y apertura de Macià.",
-   "e": [
-    "Homenaje a Francesc Macià en Montjuïc",
-    "Críticas a Cayetana Álvarez de Toledo",
-    "Illa apela al catalanismo"
-   ],
-   "izq": "",
-   "der": "El Mundo y ABC recogen las palabras de Puigdemont contra los 'duques de Alba' como ataque al nuevo Congreso.",
-   "co": "Todos cuentan que Puigdemont y Junqueras cargan contra Álvarez de Toledo en el homenaje a Macià.",
-   "o": [
-    "lavanguardia",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/",
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-25/puigdemont-y-junqueras-arremeten-contra-alvarez-de-toledo-hay-que-plantar-cara-a-los-duques-de-alba-7509744/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-25/junqueras-erc-obsesion-catalan-alvarez-toledo/",
-    "elmundo": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11716976/illa-reivindica-apela-afirmacion-catalanismo-cambio-ciclo-politico.html",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261225/puigdemont-carga-cayetana-alvarez-toledo-plantar-cara-nuevos-duques-alba/1003744507323_0.html",
-    "abc": "https://www.abc.es/espana/cataluna/puigdemont-arremete-cayetana-alvarez-toledo-plantar-cara-20261225121258-nt.html"
-   },
-   "ts": 1798219772
-  },
-  {
-   "id": "h928072d61b",
-   "c": "Internacional",
+   "id": "h1a3533f0f2",
+   "c": "Deportes",
    "min": 1,
-   "t": "Trump anuncia que decidirá en semanas si hay acción militar de EE UU en Cuba",
-   "l": "El presidente de EE UU asegura que decidirá en las próximas semanas si su país interviene militarmente en Cuba. China pide a Washington que ponga fin a las amenazas militares contra la isla.",
-   "x": "Trump había enfriado la opción militar un día antes, al decir que la isla 'no tiene petróleo' y que una operación sería menos rentable que la de Venezuela. El secretario de Estado, Marco Rubio, rebajó las expectativas de una acción inmediata. Pekín exige el cese de la presión sobre la isla y respalda su soberanía. Trump afirma que 'sucederá algo en Cuba' antes de dejar el cargo en enero de 2029.",
+   "t": "Guillem Pujol mantiene su dominio en la Copa Nadal con su decimotercer triunfo seguido",
+   "l": "El nadador del CN Mataró suma su decimotercera victoria consecutiva en la Copa Nadal y amplía su récord histórico. Laura Rodríguez gana la prueba femenina.",
+   "x": "La prueba, de 200 metros en aguas abiertas en el puerto de Barcelona, se disputa el día de Navidad desde 1907. Pujol dejó atrás a Dani Serra, que acumuló diez triunfos entre 1984 y 2013. Según La Vanguardia, Rodríguez llega a siete victorias en la prueba femenina. Más de 400 nadadores participaron en la 117ª edición.",
    "e": [
-    "Decisión 'en las próximas semanas'",
-    "La isla 'no tiene petróleo', según Trump",
-    "China exige el cese de presiones"
+    "Decimotercera victoria seguida de Pujol",
+    "Supera el récord de Dani Serra con diez triunfos",
+    "Más de 400 nadadores en la 117ª edición",
+    "Prueba disputada desde 1907"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos cuentan que Trump deja abierta una posible acción militar contra Cuba en las próximas semanas.",
+   "co": "Todos coinciden en el triunfo de Guillem Pujol y Laura Rodríguez en la Copa Nadal de Barcelona.",
    "o": [
-    "elpais",
     "lavanguardia",
-    "elconfidencial",
-    "libertaddigital",
-    "marca"
+    "marca",
+    "as"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-25/china-exige-fin-amenazas-cuba-1tps_4493941/",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-25/delcy-fantasea-con-el-fin-de-la-injerencia-de-eeuu-en-venezuela-y-trump-responde-con-una-amenaza-7509669/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elpais": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
-    "marca": "https://www.marca.com/tiramillas/politica/2026/12/25/trump-fallidas-intenciones-cuba-comparacion-venezuela-petroleo.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11717014/trump-asegura-estados-unidos-decidira-interviene-cuba-proximas-semanas.html"
+    "marca": "https://www.marca.com/natacion/2026/12/25/guillem-pujol-laura-rodriguez-mantienen-dominio-copa-nadal.html",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/natacion/20261225/11717012/guillem-pujol-suda-revalidar-titulo-laura-rodriguez-arrasa-copa-nadal.html",
+    "as": "https://as.com/masdeporte/fotorrelato/las-imagenes-mas-divertidas-de-la-copa-nadal-2026-f202612-f/"
    },
-   "ts": 1798213714
-  },
-  {
-   "id": "h865fc65848",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Localizan en Mijas a un niño de cuatro años que deambulaba solo y descalzo",
-   "l": "La Guardia Civil y la Policía Local de Mijas (Málaga) localizaron de madrugada a un niño de cuatro años que caminaba solo por la calle, en pijama y sin calzado. El menor se encuentra bien.",
-   "x": "El niño no conseguía comunicarse verbalmente, lo que dificultó conocer su identidad y las circunstancias en las que salió de casa. Según los medios, todo indica que habría salido solo. La localización se produjo gracias a la colaboración ciudadana. Los textos no aportan más datos sobre el caso.",
-   "e": [
-    "Niño de cuatro años en Mijas (Málaga)",
-    "Iba en pijama y sin zapatos",
-    "Localizado por Guardia Civil y Policía Local"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que un niño de cuatro años fue localizado solo por la calle en Mijas y que se encuentra bien.",
-   "o": [
-    "eldiario",
-    "elmundo",
-    "theobjective"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/andalucia/guardia-civil-localiza-nino-4-anos-deambulando-descalzo-calle-plena-madrugada_1_13758999.html",
-    "elmundo": "https://www.elmundo.es/andalucia/2026/12/25/6b2e4c4fe85ece78488b4583.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-25/nino-cuatro-anos-pijama-navidad-malaga/"
-   },
-   "ts": 1798196954
+   "ts": 1798222958
   },
   {
    "id": "h1a446d4cb3",
    "c": "Deportes",
    "min": 1,
    "t": "Muere el velocista sudafricano Clarence Munyai a los 28 años",
-   "l": "El velocista sudafricano Clarence Munyai, plusmarquista nacional de los 200 metros, murió a los 28 años por causas no desveladas. Participó en los Juegos de Río 2016 y Tokio 2020.",
-   "x": "La Federación Sudafricana de Atletismo anunció la muerte, ocurrida el jueves, en un comunicado. Munyai registró en Pretoria en 2018 un tiempo de 19,69 segundos en los 200 metros, récord nacional. MARCA, AS, El Mundo y ABC recogen la noticia con el mismo dato de su carrera olímpica.",
+   "l": "El atleta, poseedor del récord nacional de los 200 metros con 19,69 segundos, murió el jueves por causas desconocidas. Participó en los Juegos de Río 2016 y Tokio 2020.",
+   "x": "La Federación Sudafricana de Atletismo anunció el fallecimiento en un comunicado y lo recordó como 'un talento excepcional'. Según El Mundo, la marca de 19,69 la logró en Pretoria en 2018. AS indica que ha fallecido por causas no desveladas. Su muerte se conoce el día de Navidad.",
    "e": [
-    "Murió a los 28 años",
-    "Récord nacional de 200 metros: 19,69 s",
-    "Juegos de Río 2016 y Tokio 2020"
+    "Clarence Munyai tenía 28 años",
+    "Récord nacional de 200 metros: 19,69 segundos",
+    "Participó en Río 2016 y Tokio 2020",
+    "Causa de la muerte no desvelada"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la muerte de Clarence Munyai a los 28 años y de su récord nacional en 200 metros.",
+   "co": "Todos informan de la muerte del velocista sudafricano a los 28 años y de su récord nacional en los 200 metros.",
    "o": [
     "elmundo",
     "abc",
@@ -455,58 +430,6 @@
     "abc": "https://www.abc.es/deportes/muere-atleta-olimpico-anos-causas-desconocidas-20261225194031-nt.html"
    },
    "ts": 1798224031
-  },
-  {
-   "id": "h1a3533f0f2",
-   "c": "Deportes",
-   "min": 1,
-   "t": "La Copa Nadal reúne a más de 400 nadadores en el puerto de Barcelona",
-   "l": "Guillem Pujol revalidó su título en la 117ª Copa Nadal, con su decimotercera victoria consecutiva, y Laura Rodríguez se impuso en la prueba femenina. Más de 400 nadadores participaron en la prueba de 200 metros.",
-   "x": "La Copa Nadal se disputa desde 1907 en el puerto de Barcelona el día de Navidad. Pujol, del CN Mataró, amplió su récord histórico tras dejar atrás a Dani Serra, que acumuló diez triunfos entre 1984 y 2013. Rodríguez llega a siete victorias en la prueba. La Vanguardia y MARCA informan del triunfo de ambos nadadores.",
-   "e": [
-    "117ª edición de la Copa Nadal",
-    "Más de 400 participantes",
-    "Pujol suma 13 victorias consecutivas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que Pujol y Rodríguez ganan la Copa Nadal con más de 400 nadadores.",
-   "o": [
-    "lavanguardia",
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/natacion/2026/12/25/400-personas-lanzan-agua-barcelona-tradicional-copa-nadal-video.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/natacion/20261225/11717012/guillem-pujol-suda-revalidar-titulo-laura-rodriguez-arrasa-copa-nadal.html",
-    "as": "https://as.com/masdeporte/fotorrelato/las-imagenes-mas-divertidas-de-la-copa-nadal-2026-f202612-f/"
-   },
-   "ts": 1798222958
-  },
-  {
-   "id": "h3a778da540",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Marruecos acelera su ofensiva de inversiones hacia el Mundial 2030",
-   "l": "El Consejo Ejecutivo de la Fundación Marruecos 2030 celebró una reunión clave en la víspera de Navidad para revisar las inversiones previstas para el Mundial. Reafirma sus exigencias de cara al torneo.",
-   "x": "La reunión se centró en evaluar el estado de las diversas inversiones que el país está llevando a cabo para el Mundial. MARCA y AS destacan que la cita fue clave antes del torneo. Los textos no detallan cifras ni plazos concretos.",
-   "e": [
-    "Reunión en la víspera de Navidad",
-    "Revisión de inversiones",
-    "Mundial 2030"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "MARCA y AS informan de la reunión del Consejo Ejecutivo de la Fundación Marruecos 2030 para revisar las inversiones.",
-   "o": [
-    "as",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/internacional/marruecos-2030-reunion-clave-f202612-n/",
-    "marca": "https://www.marca.com/futbol/mundial/2026/12/25/marruecos-acelera-ofensiva-mundial-2030.html"
-   },
-   "ts": 1798222819
   }
  ]
 }
