@@ -1,147 +1,131 @@
 {
- "actualizado": "2026-12-25T09:51:59+00:00",
+ "actualizado": "2026-12-25T10:06:20+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h0048f86ff6",
    "c": "Política",
    "min": 2,
-   "t": "El Rey pide concordia y convivencia en su mensaje de Navidad",
-   "l": "Felipe VI pidió no normalizar el enfrentamiento ni la división en su discurso de Nochebuena y apeló al pacto de convivencia de la Constitución. Habló de inmigración, vivienda y deterioro del Estado de bienestar.",
-   "x": "El mensaje se emitió a tres días de las consultas con los partidos para la investidura de Alberto Núñez Feijóo. Según los textos, el Rey se refirió al cuadro 'El abrazo' de Genovés, a los derechos básicos de los inmigrantes y a la pérdida de poder adquisitivo. El Español recoge su llamada a no normalizar el enfrentamiento tras el 29-N. infoLibre señala que la vivienda, la principal preocupación según el CIS, quedó en segundo plano. El PP celebró el discurso y el PSOE lamentó que no hablara de violencia machista.",
+   "t": "El Rey pide concordia en su mensaje de Navidad y los partidos reaccionan con críticas y elogios",
+   "l": "Felipe VI pidió recuperar el abrazo de la Transición y no normalizar el enfrentamiento político en la nueva legislatura. El PP celebró el mensaje, mientras la izquierda lo criticó por su tratamiento de la inmigración y la violencia machista.",
+   "x": "El mensaje navideño del monarca llegó poco después de la constitución de las nuevas Cortes y en plena preparación de la investidura de Alberto Núñez Feijóo. Según los medios, el Rey reclamó proteger los derechos básicos de los inmigrantes, habló de la sensación de deterioro del Estado de bienestar y de la crisis de la vivienda, y citó el cuadro 'El abrazo' de Juan Genovés. El PP y varios barones celebraron el discurso, y ERC, Frente Amplio y BNG lo rechazaron. infoLibre y elDiario.es señalaron que el discurso dedicó más espacio a la inmigración que a la vivienda o a la violencia machista.",
    "e": [
-    "Discurso de Nochebuena de Felipe VI",
-    "Llamada a no normalizar el enfrentamiento ni la división",
-    "Menciones a inmigración, vivienda y Estado de bienestar",
-    "Consultas con los partidos a tres días del mensaje"
+    "Discurso de Navidad de Felipe VI, emitido el 24 de diciembre",
+    "Llamamiento a 'no normalizar el enfrentamiento' tras el 29-N",
+    "Referencias a la inmigración, la vivienda y el Estado de bienestar",
+    "El PP y varios presidentes autonómicos lo respaldaron"
    ],
-   "izq": "infoLibre y elDiario.es critican la fijación en la inmigración y la equidistancia, y echan en falta la vivienda y la violencia machista.",
-   "der": "El Español, El Mundo y Libertad Digital destacan el llamamiento a la concordia y al abrazo entre españoles, que Feijóo calificó de alegato inapelable.",
-   "co": "Todos recogen el llamamiento del Rey a la convivencia y al respeto en la nueva legislatura.",
+   "izq": "Critican la 'falsa equidistancia' del Rey y su tratamiento de la inmigración frente a la vivienda y la violencia machista.",
+   "der": "Destacan el llamamiento a la concordia y el respaldo de Feijóo, que lo calificó de lúcido y reconfortante.",
+   "co": "Todos recogen que el Rey pidió concordia y superar la división política tras las elecciones.",
    "o": [
     "infolibre",
     "eldiario",
     "elpais",
     "20minutos",
     "lavanguardia",
+    "elconfidencial",
     "elespanol",
     "elmundo",
     "abc",
     "libertaddigital",
-    "europapress",
-    "as"
+    "europapress"
    ],
    "links": {
-    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-24/el-rey-da-por-amortizado-el-sanchismo-y-abre-una-nueva-etapa-de-esperanza-y-convivencia-7509712/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "elespanol": "https://www.elespanol.com/espana/20261224/rey-pide-no-normalice-enfrentamiento-jovenes-mereceis-pais-enfadado-dividido/1003744507155_0.html",
     "elmundo": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html",
     "europapress": "https://www.europapress.es/nacional/noticia-rey-llama-no-normalizar-clima-division-pide-respeto-contienda-politica-nueva-legislatura-20261224211042.html",
-    "as": "https://as.com/actualidad/sociedad/felipe-vi-envia-un-mensaje-de-cohesion-y-se-fija-en-el-deporte-tiene-capacidad-de-sintonizar-con-lo-que-nos-une-f202612-n/",
     "infolibre": "https://www.infolibre.es/politica/felipe-vi-recurre-retorica-amenaza-migratoria-rebaja-alerta-extremismos_1_2243305.html",
+    "libertaddigital": "https://www.libertaddigital.com/espana/2026-12-25/la-izquierda-rabia-con-el-discurso-del-rey-diga-lo-que-diga-derrotaremos-a-la-extrema-derecha-7509726/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "abc": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html",
     "20minutos": "https://www.20minutos.es/nacional/elogio-pp-critica-izquierda-las-reacciones-politicas-discurso-navidad-rey-felipe-vi_7077678_0.html",
     "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
     "elpais": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-    "eldiario": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html"
+    "eldiario": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-25/feijoo-hace-suya-la-llamada-a-la-concordia-de-felipe-vi-frente-a-las-criticas-de-la-izquierda_4493953/"
    },
-   "ts": 1798191576
+   "ts": 1798192920
   },
   {
    "id": "h3f237add69",
    "c": "Internacional",
    "min": 2,
-   "t": "Trump dice que decidirá en semanas si hay acción militar de EEUU en Cuba",
-   "l": "Trump afirmó que en las próximas semanas sabrá si es necesaria una intervención militar en Cuba y que algo sucederá en la isla antes de dejar el cargo. China pidió a Washington que cese sus amenazas militares.",
-   "x": "Trump hizo estas declaraciones en una llamada con la cadena NBC News en Nochebuena. El País recoge que sucederá algo en Cuba antes de que deje el cargo en enero de 2029. El Confidencial añade la respuesta de Pekín, que exige el cese de la presión sobre la isla y respalda su soberanía. El Español señala que Trump rebajó la amenaza al afirmar que Cuba no tiene petróleo, mientras EEUU envía tropas a Guantánamo.",
+   "t": "Trump no descarta una acción militar en Cuba y rebaja el tono de su amenaza",
+   "l": "Donald Trump aseguró que decidirá en las próximas semanas si es necesaria una intervención militar en Cuba. Su secretario de Estado, Marco Rubio, mantiene conversaciones con la isla según el presidente.",
+   "x": "Trump hizo estas declaraciones en una llamada telefónica con la cadena NBC en Nochebuena y dijo que 'en las próximas dos semanas lo averiguaremos'. Según Europa Press, afirmó que Rubio conversa con Cuba y que la isla no puede albergar ninguna 'pequeña amenaza' para Estados Unidos. El Español recogió que el presidente sostiene que Cuba no tiene petróleo y evita comprometerse a tutelar la transición política. China pidió a Washington que ponga fin a las amenazas militares contra la isla.",
    "e": [
-    "Llamada con NBC News en Nochebuena",
-    "Decisión prevista en las próximas dos semanas",
-    "China exige el cese de las amenazas militares contra Cuba",
-    "Trump afirma que Cuba no tiene petróleo"
+    "Trump decidirá en unas semanas si hay intervención militar",
+    "Rubio mantiene conversaciones con Cuba, según Trump",
+    "China pide el cese de las amenazas militares",
+    "Trump dijo que Cuba 'no tiene petróleo'"
    ],
-   "izq": "El País destaca que Trump anuncia que algo sucederá en Cuba antes de dejar el cargo.",
-   "der": "El Español subraya que Trump rebaja la amenaza militar, y El Confidencial pone el foco en la respuesta de China.",
-   "co": "Todos recogen que Trump decidirá en las próximas semanas si hay intervención militar en Cuba.",
+   "izq": "El País subraya que Trump decidirá en las próximas semanas si hay acción militar antes de dejar el cargo.",
+   "der": "El Confidencial destaca la petición china de poner fin a las amenazas; El Español subraya que Trump rebaja la amenaza militar.",
+   "co": "Todos coinciden en que Trump sopesa una posible intervención militar en Cuba en las próximas semanas.",
    "o": [
     "elpais",
     "elconfidencial",
-    "elespanol"
+    "elespanol",
+    "europapress"
    ],
    "links": {
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-24/trump-evalua-intervencion-militar-cuba-1tps_4493825/",
     "elespanol": "https://www.elespanol.com/mundo/america/20261224/cuba-no-petroleo-trump-rebaja-amenaza-militar-isla-evita-comprometerse-tutelar-transicion-politica/1003744507207_0.html",
+    "europapress": "https://www.europapress.es/internacional/noticia-trump-afirma-rubio-conversa-cuba-advierte-no-tolerara-pequena-amenaza-contra-eeuu-20261225025054.html",
     "elpais": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html"
    },
    "ts": 1798191140
   },
   {
-   "id": "h8b5b28b1db",
-   "c": "Economía",
+   "id": "h20b2ac0b6c",
+   "c": "Internacional",
    "min": 2,
-   "t": "La inflación no bajará del 3% en 2027 y subirán alimentos, hipotecas y telefonía",
-   "l": "Los precios han vuelto a niveles no vistos desde el inicio de la guerra en Ucrania y se espera que la inflación no baje del 3% el próximo año. El Mundo recoge las subidas previstas en alimentos, logística, hipotecas, SMI y telefonía.",
-   "x": "El Español señala que la inflación de 2026 hipoteca el poder adquisitivo y que se sitúa muy por encima de lo que el BCE considera prudente. Según El Mundo, el próximo año arrastra el shock de los precios energéticos y el resto de costes seguirán aumentando, aunque a un ritmo menor. El Español compara también el encarecimiento de la Navidad desde que gobierna Sánchez: el cordero sube un 84%, el marisco un 20% y el turrón un 42%.",
+   "t": "Rusia y Ucrania se acusan de violar la tregua de Navidad con ataques en la primera jornada",
+   "l": "Al menos dos civiles murieron y una decena resultaron heridos en Ucrania durante la primera jornada de la tregua navideña. Ucrania y Rusia se acusan mutuamente de violar el alto el fuego.",
+   "x": "La tregua de Navidad fue el primero de tres ceses de hostilidades acordados para estas fiestas. Según elDiario.es, Zelenski aseguró que los rusos la infringieron a lo largo de la línea de contacto, aunque sin lanzar ataques a gran escala. Europa Press apuntó a centenares de presuntas violaciones durante la noche de Nochebuena. Rusia afirmó haber frustrado un atentado contra un alto mando militar con la detonación de un coche bomba. El País recordó que 2026 es el año más sangriento para los civiles ucranianos desde 2022, con al menos 3.305 muertos entre enero y noviembre.",
    "e": [
-    "Inflación no bajaría del 3% en 2027",
-    "Cordero +84%, marisco +20% y turrón +42% en Navidad según El Español",
-    "Subidas previstas en alimentos, logística, hipotecas, SMI y telefonía",
-    "Shock de precios energéticos"
+    "Al menos dos civiles muertos y unos diez heridos en Ucrania",
+    "Tregua de Navidad: primera de tres jornadas de alto el fuego",
+    "Rusia dice haber frustrado un atentado con coche bomba",
+    "3.305 civiles muertos entre enero y noviembre de 2026, según El País"
    ],
    "izq": "",
-   "der": "El Español vincula el encarecimiento de la Navidad a los años de Sánchez en el Gobierno.",
-   "co": "Ambos anticipan que los precios seguirán subiendo en 2027, aunque a menor ritmo.",
-   "o": [
-    "elespanol",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html",
-    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261224/inflacion-vino-quedarse-precios-altos-hipotecan-poder-adquisitivo/1003744497980_0.html"
-   },
-   "ts": 1798141980
-  },
-  {
-   "id": "hbf4edc685c",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "Migrantes y menores siguen en la calle en Ceuta durante la Navidad",
-   "l": "Más de 3.500 personas continúan en campamentos temporales en Ceuta y unas 11.000 viven fuera de los recursos habilitados, según cálculos de la ciudad autónoma. Hay cientos de migrantes y menores en situación de calle.",
-   "x": "elDiario.es describe una Nochebuena con normalidad en la ciudad, salvo por los cientos de migrantes y menores en situación de calle desde hace meses. El Español recoge la batalla política por los 4.000 menores: el PP pide devolverlos a Marruecos y el PSOE repartirlos entre las comunidades. También denuncia que se impide cruzar el Tarajal a ciudadanos marroquíes con visado Schengen en vigor, por nuevas trabas como exigir 1.000 euros y hotel.",
-   "e": [
-    "Más de 3.500 personas en campamentos temporales",
-    "Unas 11.000 fuera de los recursos según la ciudad",
-    "4.000 menores: el PP pide devolverlos y el PSOE repartirlos",
-    "Nuevas trabas en el Tarajal para marroquíes con visado Schengen"
-   ],
-   "izq": "elDiario.es se centra en las personas que viven en la calle desde hace meses.",
-   "der": "El Español pone el foco en la batalla política por los menores y en las nuevas trabas en la frontera.",
-   "co": "Ambos describen la presión sobre Ceuta y la situación de migrantes y menores durante las fiestas.",
+   "der": "",
+   "co": "Todos recogen los ataques en la primera jornada de la tregua y las acusaciones mutuas entre Rusia y Ucrania.",
    "o": [
     "eldiario",
-    "elespanol"
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elmundo",
+    "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/reportajes/20261224/amarga-navidad-ceuta-migrantes-campamentos-pisos-patera-militares-sin-vacaciones-obligados-patrullar/1003744505889_0.html",
-    "eldiario": "https://www.eldiario.es/desalambre/navidad-raso-migrantes-atrapados-ceuta_1_13758869.html"
+    "elpais": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+    "20minutos": "https://www.20minutos.es/internacional/rusia-dice-haber-frustrado-atentado-contra-alto-militar-moscu-orquestado-por-ucrania_7077679_0.html",
+    "eldiario": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/25/6b2e329021efa03f038b4582.html",
+    "europapress": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11716970/reproches-rusia-ucrania-ataques-primeras-horas-tregua-navidad.html"
    },
-   "ts": 1798189006
+   "ts": 1798190948
   },
   {
    "id": "h2241545ab9",
    "c": "Mundo online",
    "min": 1,
-   "t": "Ikea informa a sus clientes de un acceso no autorizado a sus datos personales",
-   "l": "Ikea alertó a sus clientes de un acceso no autorizado a datos personales tras un incidente de seguridad en un proveedor externo que gestiona las opiniones sobre sus productos. Se expusieron nombres y correos electrónicos.",
-   "x": "La Razón indica que la brecha afectó a compras de 2024 o años anteriores. The Objective informa de que el acceso no permitido se produjo en el proveedor externo que gestiona las opiniones de los productos. La Razón señala que se han podido ver expuestos nombres y correos electrónicos de los clientes.",
+   "t": "Un ciberataque expone datos personales de clientes de Ikea",
+   "l": "Ikea ha informado a sus clientes de un acceso no autorizado a sus datos personales. La brecha afectó a un proveedor externo que gestiona las opiniones sobre sus productos.",
+   "x": "Según The Objective, la empresa comunicó a sus clientes el acceso no permitido a datos personales tras un incidente de seguridad en un proveedor externo. La Razón precisó que la brecha afectó a compras realizadas en 2024 o en años anteriores y que pudieron verse expuestos nombres y correos electrónicos. Ikea se suma a otras organizaciones afectadas por ciberataques en las últimas semanas, como Redsys o la DGT, según las informaciones recogidas.",
    "e": [
-    "Acceso no autorizado a datos de clientes",
-    "Proveedor externo que gestiona las opiniones",
+    "Acceso no autorizado a datos personales de clientes",
     "Afecta a compras de 2024 o anteriores",
-    "Nombres y correos electrónicos expuestos"
+    "Se expusieron nombres y correos electrónicos",
+    "Origen en un proveedor externo que gestiona opiniones"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos cuentan el acceso no autorizado a datos de clientes a través de un proveedor externo.",
+   "co": "Ambos medios coinciden en que la brecha procede de un proveedor externo y expuso nombres y correos de clientes.",
    "o": [
     "theobjective",
     "larazon"
@@ -153,83 +137,47 @@
    "ts": 1798192181
   },
   {
-   "id": "h20b2ac0b6c",
-   "c": "Internacional",
+   "id": "h8b5b28b1db",
+   "c": "Economía",
    "min": 2,
-   "t": "Ucrania y Rusia se acusan de violar la tregua de Navidad con al menos dos muertos",
-   "l": "Al menos dos civiles murieron y una decena resultaron heridos en ataques rusos durante la primera jornada de la tregua de Navidad. Ucrania y Rusia se acusan mutuamente de violarla.",
-   "x": "Zelenski aseguró que los rusos han infringido la tregua a lo largo de la línea de contacto, aunque sin ataques a gran escala. Moscú afirma que frustró un atentado contra un alto mando militar con la detonación de un coche bomba. Según El País, Ucrania vive su año más sangriento desde 2022, con al menos 3.305 civiles muertos entre enero y noviembre de 2026. El Mundo recoge la reapertura de la circulación en el puente de Crimea, suspendida desde noviembre.",
+   "t": "La inflación de 2026 se mantendrá por encima del 3% y encarece la vida en 2027",
+   "l": "Los precios han vuelto a niveles no vistos desde el inicio de la guerra de Ucrania. Se espera que la inflación no baje del 3% el próximo año.",
+   "x": "El Español señaló que la inflación de 2026 ha reducido el poder adquisitivo y que se espera que no baje del 3% en 2027, muy por encima de lo que el BCE considera prudente. Según el mismo medio, la Navidad se ha encarecido desde la llegada de Sánchez al Gobierno, con subidas del 84% en el cordero, del 20% en el marisco y del 42% en el turrón. El Mundo recogió que en 2027 subirán alimentos, logística, hipotecas, el SMI y la telefonía, arrastrados por el shock de los precios energéticos.",
    "e": [
-    "Al menos dos muertos y diez heridos",
-    "Ataque frustrado contra un alto cargo ruso según Moscú",
-    "3.305 civiles muertos entre enero y noviembre de 2026",
-    "Reapertura del puente de Crimea"
-   ],
-   "izq": "elDiario.es y El País ponen el foco en las víctimas civiles y en el año más sangriento desde 2022.",
-   "der": "El Mundo destaca la reapertura del puente de Crimea.",
-   "co": "Todos recogen las muertes de civiles y las acusaciones cruzadas de violar la tregua.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elmundo"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
-    "20minutos": "https://www.20minutos.es/internacional/rusia-dice-haber-frustrado-atentado-contra-alto-militar-moscu-orquestado-por-ucrania_7077679_0.html",
-    "eldiario": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/25/6b2e329021efa03f038b4582.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261225/11716970/reproches-rusia-ucrania-ataques-primeras-horas-tregua-navidad.html"
-   },
-   "ts": 1798190948
-  },
-  {
-   "id": "h1240bcd246",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Harry Potter llega a HBO con una nueva generación de actores y ocho episodios",
-   "l": "HBO Max estrena la serie de Harry Potter, que adapta la saga de J. K. Rowling con una nueva generación de actores. Los primeros episodios llegan a la plataforma hoy.",
-   "x": "El Mundo ha tenido acceso a los dos primeros episodios y explica que la serie logra que volver a Hogwarts sea como descubrirlo por primera vez. La Vanguardia recoge que el universo de J. K. Rowling vuelve a la pantalla con una ambiciosa serie de HBO Max. ABC indica que la serie tiene 8 episodios y recuerda que la tienda oficial de Harry Potter de Londres tuvo colas de horas de espera.",
-   "e": [
-    "Ocho episodios",
-    "Adaptación de la saga de J. K. Rowling",
-    "Nueva generación de actores",
-    "Primeros episodios disponibles en HBO Max"
+    "Inflación prevista por encima del 3% en 2027",
+    "Precios al nivel más alto desde 2022",
+    "El cordero sube un 84% y el turrón un 42% en la Navidad",
+    "Subirán alimentos, hipotecas, SMI y telefonía"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que la serie de HBO adapta la saga de J. K. Rowling con nuevos actores.",
+   "co": "Ambos coinciden en que los precios energéticos y de otros costes seguirán presionando al alza en 2027.",
    "o": [
-    "lavanguardia",
-    "elmundo",
-    "abc",
-    "as"
+    "elespanol",
+    "elmundo"
    ],
    "links": {
-    "elmundo": "https://www.elmundo.es/papel/cultura/2026/12/24/6b2a7540e4d4d836448b459f.html",
-    "lavanguardia": "https://www.lavanguardia.com/gente/20261225/11714098/nueva-generacion-toma-relevo-harry-potter.html",
-    "as": "https://as.com/meristation/series/que-ver-el-fin-de-semana-del-25-al-27-de-diciembre-en-netflix-disney-prime-video-hbo-max-y-resto-de-plataformas-f202612-n/",
-    "abc": "https://www.abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html"
+    "elmundo": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html",
+    "elespanol": "https://www.elespanol.com/invertia/economia/macroeconomia/20261224/inflacion-vino-quedarse-precios-altos-hipotecan-poder-adquisitivo/1003744497980_0.html"
    },
-   "ts": 1798183153
+   "ts": 1798141980
   },
   {
    "id": "h0051f026bd",
    "c": "Política",
-   "min": 1,
-   "t": "La oposición de Junts y ERC a Cayetana Álvarez de Toledo en el homenaje a Macià",
-   "l": "Junqueras criticó la obsesión de la nueva presidenta del Congreso con el catalán y Puigdemont invocó el espíritu de confrontación de Macià. Ambos hablaron durante la ofrenda en Montjuïc.",
-   "x": "Cayetana Álvarez de Toledo fue elegida presidenta del Congreso en la sesión constitutiva del 23 de diciembre. 20minutos explica que ha iniciado una reforma para prohibir el uso de lenguas cooficiales en la Cámara. La ofrenda a Francesc Macià, primer presidente de la Generalitat republicana, se celebró en su tumba de Montjuïc. La Vanguardia recoge que Junqueras reclamó mayorías amplias para Catalunya, y Libertad Digital que Puigdemont pidió plantar cara a los duques de Alba.",
+   "min": 2,
+   "t": "Puigdemont, Junqueras y Cayetana Álvarez de Toledo se enfrentan por el catalán y el homenaje a Macià",
+   "l": "Puigdemont y Junqueras cargaron contra la presidenta del Congreso por su reforma sobre las lenguas cooficiales. Ambos invocaron el legado de Francesc Macià en el homenaje de Montjuïc.",
+   "x": "Cayetana Álvarez de Toledo fue elegida presidenta del Congreso en la sesión constitutiva del 23 de diciembre. Según 20minutos, ha iniciado una reforma para prohibir el uso de lenguas cooficiales en la Cámara Baja. Junqueras criticó 'la obsesión' de la presidenta con el catalán y dijo que Catalunya tiene retos que requieren mayorías amplias. En la ofrenda a Macià en Montjuïc, Puigdemont llamó al 'espíritu de confrontación' y habló de plantar cara a los herederos de los duques de Alba, según La Vanguardia.",
    "e": [
+    "Cayetana Álvarez de Toledo presidenta del Congreso",
+    "Reforma para limitar el uso de lenguas cooficiales",
     "Ofrenda a Macià en Montjuïc",
-    "Álvarez de Toledo presidenta del Congreso",
-    "Reforma para prohibir lenguas cooficiales en el Congreso",
-    "Puigdemont habla de plantar cara a los duques de Alba"
+    "Críticas de Junqueras y Puigdemont"
    ],
    "izq": "",
-   "der": "Libertad Digital subraya el arremetimiento de Puigdemont y Junqueras contra Álvarez de Toledo.",
-   "co": "Todos recogen las críticas de Junqueras y Puigdemont a Álvarez de Toledo en la ofrenda a Macià.",
+   "der": "El Confidencial y Libertad Digital recogen el tono de confrontación de Puigdemont y Junqueras contra la presidenta del Congreso.",
+   "co": "Todos recogen que Junqueras y Puigdemont critican a Álvarez de Toledo por su postura sobre el catalán.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -247,47 +195,21 @@
    "ts": 1798190841
   },
   {
-   "id": "h1a232acaeb",
-   "c": "Economía",
-   "min": 1,
-   "t": "CC OO convoca la primera huelga nacional del reparto a domicilio el 25 de diciembre",
-   "l": "CC OO lidera la primera huelga nacional del reparto a domicilio, que llama a parar a 27.000 asalariados el 25 de diciembre. UGT, SLT y Fetico no la respaldan.",
-   "x": "El País explica que el paro se produce en un momento de abierto conflicto de CC OO con otras centrales. La Vanguardia recoge que los riders denuncian su precariedad y que el sindicato pide a la sociedad no hacer pedidos durante Navidad y Año Nuevo.",
-   "e": [
-    "Primera huelga nacional del reparto a domicilio",
-    "27.000 asalariados llamados a parar",
-    "Paro el 25 de diciembre",
-    "Llamamiento a no hacer pedidos en Navidad y Año Nuevo"
-   ],
-   "izq": "El País pone el foco en el conflicto sindical, con UGT y otras centrales que no respaldan el paro.",
-   "der": "",
-   "co": "Ambos recogen la convocatoria de CC OO y la denuncia de precariedad de los riders.",
-   "o": [
-    "elpais",
-    "lavanguardia"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-    "lavanguardia": "https://www.lavanguardia.com/economia/20261225/11716961/huelga-sector-delivery-navidad-ano-nuevo-riders-denuncian-precariedad.html"
-   },
-   "ts": 1798185643
-  },
-  {
    "id": "h78745405da",
    "c": "Sociedad",
    "min": 1,
    "t": "El Supremo condena a una mujer por difundir fotos sexuales de un hombre sin consentimiento",
-   "l": "El Tribunal Supremo condena a una mujer a una multa de 1.620 euros por enviar a un grupo de WhatsApp fotos sexuales de un hombre sin su consentimiento. Las imágenes las había obtenido en una videollamada.",
-   "x": "La Vanguardia recoge la multa y explica que en el grupo estaba también la entonces pareja de la víctima. 20minutos indica que las fotos se enviaron a ese grupo de WhatsApp. El Confidencial señala que la resolución considera delito enviar a terceros imágenes de desnudez captadas en una conversación privada, aunque la grabación inicial fuera consentida.",
+   "l": "El Tribunal Supremo condenó a una mujer a pagar 1.620 euros de multa por difundir fotos sexuales de un hombre. Las imágenes se enviaron a un grupo de WhatsApp.",
+   "x": "Según La Vanguardia, las imágenes se habían obtenido en una videollamada y se compartieron en un grupo de WhatsApp en el que estaba la entonces pareja de la víctima. 20minutos explicó que la mujer las envió a esa pareja. El Confidencial precisó que la resolución considera delito enviar a terceros imágenes de desnudez capturadas en una conversación privada, aunque la grabación inicial fuera consentida.",
    "e": [
     "Multa de 1.620 euros",
     "Fotos obtenidas en una videollamada",
-    "Envío a un grupo de WhatsApp con la pareja de la víctima",
-    "El Supremo considera delito la difusión a terceros"
+    "Difundidas en un grupo de WhatsApp",
+    "La sentencia considera delito compartirlas sin consentimiento"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos recogen la condena del Supremo por difundir fotos sexuales sin consentimiento.",
+   "co": "Todos coinciden en que el Supremo condenó a la mujer por difundir las fotos sin consentimiento.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -301,48 +223,181 @@
    "ts": 1798186688
   },
   {
-   "id": "h219e1731fe",
+   "id": "hbf4edc685c",
+   "c": "Sociedad",
+   "min": 2,
+   "t": "Migrantes y menores pasan la Navidad en la calle en Ceuta",
+   "l": "Más de 3.500 personas siguen en campamentos temporales en Ceuta y unas 11.000 viven fuera de los recursos del Estado, según cálculos de la ciudad. Hay también cientos de menores en situación de calle.",
+   "x": "El Español recogió que la ciudad vive la Navidad con militares obligados a patrullar y con la batalla política por los 4.000 menores, donde el PP pide devolverlos a Marruecos y el PSOE repartirlos entre comunidades. elDiario.es describió que cientos de migrantes y menores llevan meses en situación de calle. Otros medios señalaron que marroquíes con visado Schengen denuncian trabas para cruzar el Tarajal.",
+   "e": [
+    "Más de 3.500 personas en campamentos temporales",
+    "Unas 11.000 personas fuera de los recursos oficiales",
+    "Unos 4.000 menores en debate político",
+    "Quejas de marroquíes por nuevas trabas en el Tarajal"
+   ],
+   "izq": "elDiario.es describe la situación de los migrantes y menores en la calle desde hace meses.",
+   "der": "El Español pone el foco en la batalla política por los menores y en el despliegue militar.",
+   "co": "Ambos coinciden en la presencia de miles de migrantes y menores sin alojamiento adecuado en Ceuta durante las fiestas.",
+   "o": [
+    "eldiario",
+    "elespanol"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/reportajes/20261224/amarga-navidad-ceuta-migrantes-campamentos-pisos-patera-militares-sin-vacaciones-obligados-patrullar/1003744505889_0.html",
+    "eldiario": "https://www.eldiario.es/desalambre/navidad-raso-migrantes-atrapados-ceuta_1_13758869.html"
+   },
+   "ts": 1798189006
+  },
+  {
+   "id": "h1240bcd246",
    "c": "Cultura",
    "min": 1,
-   "t": "Muere Clint Eastwood a los 96 años",
-   "l": "El actor y director Clint Eastwood murió a los 96 años. El Español lo recuerda como el maverick de Hollywood que conectó lo clásico con la modernidad.",
-   "x": "AS incluye a Eastwood en la lista de once artistas que nos dejaron en 2026, junto a Michael Caine, Sam Neill y Catherine O'Hara. The Objective sitúa su muerte en diciembre.",
+   "t": "Harry Potter vuelve a Hogwarts con una serie de ocho episodios en HBO",
+   "l": "HBO estrena una serie de ocho episodios basada en la saga de J. K. Rowling con una nueva generación de actores. La serie llega 25 años después de la primera película.",
+   "x": "La Vanguardia informó del estreno de la serie en HBO Max con una nueva generación de actores. ABC recordó que la saga sigue siendo un fenómeno y que hace unas semanas se abrió en Londres la tienda oficial más grande del mundo. El Mundo tuvo acceso a los dos primeros episodios y destacó que la serie consigue que regresar a Hogwarts vuelva a ser como descubrirlo por primera vez. 20minutos publicó una crítica titulada 'bendita nostalgia', que llama a acallar a Rowling para disfrutarla.",
    "e": [
-    "Murió a los 96 años",
-    "AS recopila once artistas fallecidos en 2026",
-    "Michael Caine, Sam Neill y Catherine O'Hara entre ellos"
+    "Serie de ocho episodios en HBO",
+    "Nueva generación de actores",
+    "Estreno el 25 de diciembre",
+    "Veinticinco años después de la primera película"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos recogen la muerte de Clint Eastwood.",
+   "co": "Todos coinciden en que la serie adapta la saga de J. K. Rowling con un reparto nuevo.",
    "o": [
-    "elespanol",
-    "theobjective",
-    "as"
+    "20minutos",
+    "lavanguardia",
+    "elmundo",
+    "abc"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/el-cultural/cine/20261224/puedes-verlo-nathan-fielder-entrega-brillante-inquietante-tratado-mentira-sociopatia/1003744505231_0.html",
-    "theobjective": "https://theobjective.com/elsubjetivo/rancho-notorious/2026-12-25/clint-eastwood-murio-rancho-notorious/",
-    "as": "https://as.com/meristation/cine/las-estrellas-que-se-apagaron-en-2026-los-actores-y-actrices-que-nos-dejaron-este-ano-f202612-n/"
+    "elmundo": "https://www.elmundo.es/papel/cultura/2026/12/24/6b2a7540e4d4d836448b459f.html",
+    "lavanguardia": "https://www.lavanguardia.com/gente/20261225/11714098/nueva-generacion-toma-relevo-harry-potter.html",
+    "abc": "https://www.abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html",
+    "20minutos": "https://www.20minutos.es/ciencia/puedes-atravesar-un-muro-como-anden-9-3-4-harry-potter-efecto-tunel-cuantico_7041125_0.html"
    },
-   "ts": 1798187443
+   "ts": 1798189200
+  },
+  {
+   "id": "h1a232acaeb",
+   "c": "Economía",
+   "min": 1,
+   "t": "Los repartidores convocan la primera huelga nacional del reparto a domicilio en Navidad",
+   "l": "CC OO convoca un paro del reparto a domicilio el 25 de diciembre, que afecta a unos 27.000 asalariados. UGT y otras centrales no lo respaldan.",
+   "x": "Según El País, la huelga es la primera de carácter nacional del sector y no cuenta con el apoyo de UGT ni de centrales como SLT y Fetico. La Vanguardia recogió que CC OO hace un llamamiento a la sociedad para no hacer pedidos durante estas dos jornadas y que los riders denuncian precariedad. La convocatoria llega en Navidad y Año Nuevo, fechas de alto volumen de pedidos.",
+   "e": [
+    "Primera huelga nacional del reparto a domicilio",
+    "Unos 27.000 asalariados llamados a parar",
+    "Convoca CC OO el 25 de diciembre",
+    "Sin apoyo de UGT, SLT y Fetico"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos coinciden en que CC OO convoca un paro en el reparto a domicilio en Navidad y que los riders denuncian precariedad.",
+   "o": [
+    "elpais",
+    "lavanguardia"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261225/11716961/huelga-sector-delivery-navidad-ano-nuevo-riders-denuncian-precariedad.html"
+   },
+   "ts": 1798185643
+  },
+  {
+   "id": "hcfa3f80c13",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Un instituto de la Universidad recoge un nuevo episodio de El Niño, el más intenso en 150 años",
+   "l": "El Niño, un fenómeno oceanográfico natural, alcanza temperaturas superficiales en el Pacífico que superan en al menos 4 grados los valores medios. Amenaza la vida marina y eleva el riesgo de sequías e inundaciones.",
+   "x": "infoLibre explicó que las temperaturas superficiales en el Pacífico, frente a Sudamérica, superan en al menos 4 grados los valores medios de la estación y que en algunos puntos la diferencia llega a más de 8 grados. El fenómeno es natural y su intensidad se describe como la más alta en 150 años. El texto advierte de impactos sobre la vida marina y sobre el riesgo de sequías e inundaciones en distintas regiones.",
+   "e": [
+    "Temperaturas al menos 4 grados por encima de la media",
+    "En algunos puntos, más de 8 grados de diferencia",
+    "Es el episodio más intenso en 150 años",
+    "Riesgo de sequías e inundaciones"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "infoLibre describe el episodio como el más intenso en 150 años con riesgos para la vida marina y el clima.",
+   "o": [
+    "infolibre"
+   ],
+   "links": {
+    "infolibre": "https://www.infolibre.es/mediapart/nino-intenso-150-anos-amenaza-vida-marina-dispara-riesgo-sequias-e-inundaciones_1_2243129.html"
+   },
+   "ts": 1798174861
+  },
+  {
+   "id": "h771cc1e263",
+   "c": "Política",
+   "min": 2,
+   "t": "Feijóo comienza las consultas con el Rey antes de la investidura, sin Adelante, ERC, Junts, Bildu y BNG",
+   "l": "Felipe VI recibirá la próxima semana a los representantes de los partidos antes de proponer un candidato a la investidura. Cinco formaciones no acudirán a las reuniones.",
+   "x": "El País explicó que el Rey mantendrá nueve consultas y que Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán. 20minutos recordó que las consultas se producen a tres días del discurso navideño y de cara a la eventual investidura de Feijóo como presidente del Gobierno. La Vanguardia añadió que el PSOE decidirá la fecha para el relevo de Sánchez tras la investidura de Feijóo, aunque los partidarios de acelerar plazos ven menguar su margen.",
+   "e": [
+    "Nueve consultas con el Rey",
+    "Cinco formaciones no acudirán",
+    "Feijóo como candidato previsto a la investidura",
+    "El PSOE decidirá la fecha del relevo de Sánchez"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos recogen que el Rey ronda las consultas antes de proponer candidato a la investidura de Feijóo.",
+   "o": [
+    "elpais",
+    "20minutos",
+    "lavanguardia"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
+    "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11716770/psoe-decidira-fecha-relevo-sanchez-investidura-feijoo.html",
+    "20minutos": "https://www.20minutos.es/nacional/elogio-pp-critica-izquierda-las-reacciones-politicas-discurso-navidad-rey-felipe-vi_7077678_0.html"
+   },
+   "ts": 1798186557
+  },
+  {
+   "id": "h1e51ff6fd7",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Carreteras cierran 2026 con más de 1.000 fallecidos, un 7% menos que en 2025",
+   "l": "Al menos 1.015 personas han muerto en vías interurbanas en 2026 hasta el 16 de diciembre. La cifra es un 7% inferior a la del mismo periodo de 2025.",
+   "x": "Europa Press informó de que el año 2026 ha registrado 1.015 fallecidos en las carreteras interurbanas hasta el 16 de diciembre, frente a 1.089 en el mismo periodo de 2025. La Razón añadió que los meses de mayor mortalidad se concentraron en el verano. Las cifras corresponden a fallecidos en vías interurbanas, no al total de accidentes.",
+   "e": [
+    "1.015 fallecidos hasta el 16 de diciembre",
+    "1.089 en el mismo periodo de 2025",
+    "Descenso del 7%",
+    "Pico de mortalidad en verano"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios coinciden en que la cifra supera los 1.000 fallecidos en carreteras en 2026.",
+   "o": [
+    "larazon",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/sociedad/noticia-ano-2026-deja-mas-1000-fallecidos-carreteras-20261225104450.html",
+    "larazon": "https://www.larazon.es/sociedad/2026-deja-mas-1000-fallecidos-carreteras_202612256b2e3e18182d56027db86837.html"
+   },
+   "ts": 1798192664
   },
   {
    "id": "h92995d56d7",
    "c": "Sociedad",
    "min": 1,
-   "t": "La línea 6 de Metro de Madrid permanecerá cerrada hasta el 4 de enero",
-   "l": "La L6 cierra entre Plaza Elíptica y Ciudad Universitaria y no reabrirá hasta el 4 de enero. El corte afecta a una decena de estaciones por pruebas de los nuevos trenes y de seguridad.",
-   "x": "20minutos explica que la clausura afecta al arco oeste de la Circular y se lleva a cabo para realizar más pruebas de los nuevos trenes. El Confidencial señala que las pruebas de seguridad para la futura automatización de la Circular obligarán a modificar los desplazamientos de miles de viajeros durante las fiestas, con autobuses alternativos.",
+   "t": "Corte de la línea 6 de Metro de Madrid durante diez días por pruebas de los nuevos trenes",
+   "l": "La L6 queda cerrada entre Plaza Elíptica y Ciudad Universitaria hasta el 4 de enero. El corte afecta a una decena de estaciones por las pruebas de seguridad de la futura automatización de la Circular.",
+   "x": "20minutos informó de que la nueva clausura del arco oeste de la Circular afecta a una decena de estaciones y se lleva a cabo para realizar más pruebas de los nuevos trenes. El Confidencial añadió que las pruebas obligarán a modificar los desplazamientos de miles de viajeros durante las fiestas navideñas y que se prevén autobuses alternativos.",
    "e": [
     "Cierre entre Plaza Elíptica y Ciudad Universitaria",
-    "Reapertura prevista el 4 de enero",
+    "Hasta el 4 de enero",
     "Afecta a una decena de estaciones",
-    "Autobuses alternativos durante el corte"
+    "Autobuses alternativos durante las fiestas"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos recogen el cierre de la L6 hasta el 4 de enero por pruebas.",
+   "co": "Ambos coinciden en el cierre de la L6 entre Plaza Elíptica y Ciudad Universitaria por pruebas de los nuevos trenes.",
    "o": [
     "20minutos",
     "elconfidencial"
@@ -352,84 +407,6 @@
     "20minutos": "https://www.20minutos.es/madrid/l6-cierra-este-sabado-entre-plaza-eliptica-ciudad-universitaria-no-abrira-hasta-4-enero-un-bus-especial-sustituira-metro_7077517_0.html"
    },
    "ts": 1798183333
-  },
-  {
-   "id": "h771cc1e263",
-   "c": "Política",
-   "min": 1,
-   "t": "El Supremo y la tregua: Consultas con el Rey para activar la investidura de Feijóo",
-   "l": "Felipe VI recibirá la próxima semana a los partidos antes de proponer candidato a la investidura. Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán a las reuniones.",
-   "x": "El País explica que las consultas son el paso previo a la propuesta de candidato y activan la cuenta atrás de la investidura. La Vanguardia recoge que el PSOE decidirá la fecha para el relevo de Sánchez tras la investidura de Feijóo, aunque los partidarios de acelerar plazos ven estrechar su margen.",
-   "e": [
-    "Nueve consultas con el Rey",
-    "Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán",
-    "Feijóo candidato a la investidura",
-    "El PSOE decidirá la fecha del relevo de Sánchez"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos sitúan la investidura de Feijóo como el siguiente paso político.",
-   "o": [
-    "elpais",
-    "lavanguardia"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
-    "lavanguardia": "https://www.lavanguardia.com/politica/20261225/11716770/psoe-decidira-fecha-relevo-sanchez-investidura-feijoo.html"
-   },
-   "ts": 1798174800
-  },
-  {
-   "id": "h6c4787bbb0",
-   "c": "Deportes",
-   "min": 2,
-   "t": "Marruecos y España compiten por la final del Mundial 2030 entre citas de la FIFA",
-   "l": "La FIFA llena el calendario de Marruecos con citas como la repesca femenina y un congreso electoral, mientras la final del Mundial de 2030 aún no está decidida. España y Marruecos compiten por la sede.",
-   "x": "El Español indica que la final podría disputarse en Casablanca y las semifinales en Rabat o Tánger. ABC recoge que el 26 de febrero se disputan tres eliminatorias para completar el cuadro del Mundial femenino que organizará Brasil en 2027.",
-   "e": [
-    "Final del Mundial 2030 aún sin decidir",
-    "Marruecos propone final en Casablanca",
-    "Repesca femenina el 26 de febrero",
-    "Mundial femenino de 2027 en Brasil"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos sitúan a Marruecos como competidor de España en la organización del Mundial de 2030.",
-   "o": [
-    "elespanol",
-    "abc"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/deportes/futbol/20261224/marruecos-mejor-aliado-infantino-fifa-llena-citas-calendario-espera-decidir-final/1003744507069_0.html",
-    "abc": "https://www.abc.es/deportes/futbol/marruecos-confirma-amenaza-mundial-espana-20261224010741-nt.html"
-   },
-   "ts": 1798182293
-  },
-  {
-   "id": "h9164116b3b",
-   "c": "Deportes",
-   "min": 2,
-   "t": "El Barça cierra 2026 con títulos y 17 canteranos debutados con Flick",
-   "l": "El Barça termina 2026 como campeón de Liga y Supercopa, con la cuarta Champions femenina y premios individuales para Lamine Yamal y Cubarsí. Flick ha hecho debutar a 17 jugadores de las categorías inferiores.",
-   "x": "AS repasa los premios del año, con el Kopa masculino para Lamine Yamal y el Golden Boy para Cubarsí, y recuerda que hay ocho campeones del mundo en el Barça. La Vanguardia destaca que el técnico alemán ha dado oportunidades a jóvenes en un Barça cada vez más competitivo.",
-   "e": [
-    "Campeón de Liga y Supercopa",
-    "Cuarta Champions femenina",
-    "17 canteranos debutados con Flick",
-    "Golden Boy para Cubarsí"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos repasan el año del Barça con el peso de la cantera.",
-   "o": [
-    "lavanguardia",
-    "as"
-   ],
-   "links": {
-    "lavanguardia": "https://www.lavanguardia.com/deportes/20261225/11716708/hijos-flick-exito-dar-oportunidades-barca-vez-mas-competitivo.html",
-    "as": "https://as.com/futbol/navidad-de-campeones-en-can-barca-f202612-n/"
-   },
-   "ts": 1798185854
   }
  ]
 }
