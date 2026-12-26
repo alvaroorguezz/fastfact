@@ -1,23 +1,22 @@
 {
- "actualizado": "2026-12-26T19:30:10+00:00",
+ "actualizado": "2026-12-26T19:45:04+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
    "id": "h27fba0fd73",
    "c": "Internacional",
    "min": 1,
-   "t": "Cazas polacos interceptan un avión militar ruso sobre aguas internacionales del Báltico",
-   "l": "Cazas polacos despegados de Malbork interceptaron un avión militar ruso sin transpondedor ni plan de vuelo. Según el ministro de Defensa polaco, la aeronave no llegó a violar el espacio aéreo de Polonia.",
-   "x": "La intercepción se produjo en aguas internacionales del Báltico. El ministro de Defensa polaco, Kosiniak-Kamysz, acusó a Rusia de volver a provocar a la defensa aérea de su país. Los medios citan el contexto de tensión por el derribo de un misil ruso en Finlandia, que ha llevado a la UE y la OTAN a respaldar a Helsinki. Finlandia ha vuelto a citar al embajador ruso por una supuesta violación de su espacio aéreo.",
+   "t": "Cazas polacos interceptan un avión militar ruso sobre el Báltico",
+   "l": "Cazas polacos interceptaron un avión militar ruso en aguas internacionales del Báltico. El aparato volaba sin transpondedor activado ni plan de vuelo.",
+   "x": "Según el ministro de Defensa polaco, Kosiniak-Kamysz, el avión no llegó a violar el espacio aéreo de Polonia, pero la intervención se produjo igualmente desde la base de Malbork. Los medios recuerdan la tensión reciente en la zona, con Finlandia denunciando también incursiones rusas y el derribo de un misil cerca de su territorio.",
    "e": [
-    "Avión militar ruso sin transpondedor ni plan de vuelo",
-    "Interceptado por cazas polaco",
-    "No entró en el espacio aéreo polaco, según Varsovia",
-    "Finlandia recibe respaldo de la UE y la OTAN tras el incidente del misil"
+    "Avión ruso sin transpondedor ni plan de vuelo",
+    "No violó el espacio aéreo polaco",
+    "Despegaron cazas desde la base de Malbork"
    ],
-   "izq": "elDiario.es y El País recogen la acusación del ministro polaco de que Rusia vuelve a provocar a su defensa aérea.",
-   "der": "El Español titula con la frase de que los rusos vuelven a provocar, mientras El Confidencial y El Mundo se centran en los datos técnicos del vuelo.",
-   "co": "Todos coinciden en que el avión ruso volaba sin transpondedor ni plan de vuelo y que no violó el espacio aéreo polaco.",
+   "izq": "elDiario.es y El País subrayan la provocación rusa y la respuesta de la defensa aérea polaca.",
+   "der": "El Confidencial, El Español y El Mundo destacan la tensión en el Báltico y la denuncia de que Rusia vuelve a provocar.",
+   "co": "Un avión militar ruso fue interceptado por cazas polacos en aguas internacionales sin violar el espacio aéreo de Polonia.",
    "o": [
     "eldiario",
     "elpais",
@@ -39,85 +38,81 @@
    "ts": 1798309511
   },
   {
-   "id": "h382586ad14",
+   "id": "h43f62ef6e8",
    "c": "Sociedad",
    "min": 1,
-   "t": "Apuñalan a tres ancianos en el Parque Etxebarria de Bilbao y detienen a un hombre de 38 años",
-   "l": "Tres hombres de 81, 86 y 91 años resultaron heridos tras ser apuñalados en el Parque Etxebarria de Bilbao. La Ertzaintza detuvo poco después a un hombre de 38 años.",
-   "x": "El ataque ocurrió a primera hora de la mañana del sábado. El detenido, de 38 años, estaría en tratamiento psiquiátrico y no tendría antecedentes, según el Departamento vasco de Seguridad. Varios medios señalan que exigió dinero a los ancianos cuando estaban sentados en un banco. El de 86 años presenta las heridas más graves.",
+   "t": "Detenido un hombre de 38 años por apuñalar a tres ancianos en Bilbao",
+   "l": "Tres ancianos de 81, 86 y 91 años resultaron heridos en un parque de Bilbao. La Ertzaintza detuvo poco después a un hombre de 38 años.",
+   "x": "El ataque ocurrió por la mañana en el Parque Etxebarria. Según el Departamento vasco de Seguridad, el sospechoso está en tratamiento psiquiátrico y no tiene antecedentes. El Mundo indica que exigió dinero a las víctimas, que estaban sentadas en un banco. El de 86 años presenta las heridas más graves.",
    "e": [
     "Víctimas de 81, 86 y 91 años",
-    "Agresor de 38 años detenido por la Ertzaintza",
-    "El de 86 años tiene las heridas más graves",
-    "El detenido estaría en tratamiento psiquiátrico"
+    "Detenido un hombre de 38 años",
+    "Ataque a las 11.25 horas en el Parque Etxebarria",
+    "Sospechoso con tratamiento psiquiátrico"
    ],
-   "izq": "elDiario.es y El País se limitan a informar del arresto y de los datos del agresor.",
-   "der": "El Mundo y Libertad Digital destacan el origen del detenido y el carácter a plena luz del día del ataque.",
-   "co": "Todos coinciden en que tres ancianos fueron apuñalados en el parque y que un hombre de 38 años fue detenido.",
+   "izq": "elDiario.es y El País se centran en la detención y en los datos oficiales del Departamento de Seguridad.",
+   "der": "El Mundo, The Objective y Libertad Digital destacan el origen del detenido y la gravedad del ataque.",
+   "co": "Un hombre de 38 años apuñaló a tres ancianos en el parque y fue detenido por la Ertzaintza.",
    "o": [
     "eldiario",
     "elpais",
     "elmundo",
     "theobjective",
     "abc",
-    "libertaddigital",
-    "marca"
+    "libertaddigital"
    ],
    "links": {
     "eldiario": "https://www.eldiario.es/euskadi/tres-ancianos-81-86-91-anos-heridos-apunalados-varon-38-parque-bilbao_1_13760065.html",
     "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-26/arrestado-hombre-apunalar-bilbao/",
     "elpais": "https://elpais.com/espana/2026-12-26/tres-ancianos-heridos-en-un-apunalamiento-en-el-parque-etxebarria-de-bilbao.html",
     "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-26/detenido-por-apunalar-a-tres-ancianos-en-un-parque-de-bilbao-a-plena-luz-del-dia-7509899/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "marca": "https://www.marca.com/tiramillas/sucesos/2026/12/26/apunalados-tres-ancianos-81-86-91-anos-parque-etxebarria-bilbao-hay-detenido.html",
     "elmundo": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html",
     "abc": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html"
    },
    "ts": 1798311801
   },
   {
-   "id": "h500dc4e089",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Un incendio en una residencia de ancianos del sur de Brasil deja al menos 13 o 14 muertos",
-   "l": "Un incendio en una residencia de mayores del sur de Brasil ha causado al menos 14 muertos y varios heridos. Los bomberos rescataron a siete personas.",
-   "x": "Las causas del incendio aún se desconocen, según los bomberos. Estos apuntan a que cilindros de oxígeno podrían haber contribuido a propagar las llamas. La estructura permanece bajo vigilancia por riesgo de colapso, y los forenses trabajan en la identificación oficial de las víctimas.",
+   "id": "hccfa0a5e29",
+   "c": "Política",
+   "min": 2,
+   "t": "Vox y el PP alargan la negociación de su pacto programático",
+   "l": "PP y Vox retrasan el pacto programático mientras Abascal no aclara si gobernará con Feijóo. Reconocen diferencias en inmigración, UE y clima.",
+   "x": "Según Europa Press, ambos partidos admiten fricciones y altibajos, aunque se ven capaces de superarlos. El Español detalla que el equipo de Tellado rechaza el término remigración, mientras el sector de Garriga lo defiende. También se menciona el choque sobre la prioridad nacional en autonomías, cuyo desarrollo en Valencia fue suspendido por el Tribunal Constitucional.",
    "e": [
-    "Al menos 13 o 14 muertos según las fuentes",
-    "Siete personas rescatadas y trasladadas a centros de salud",
-    "Los bomberos apuntan a cilindros de oxígeno",
-    "La estructura está bajo vigilancia por riesgo de colapso"
+    "Pacto PP-Vox sin fecha cerrada",
+    "Diferencias en inmigración legal, UE y clima",
+    "Rechazo del término remigración en el PP",
+    "Prioridad nacional suspendida por el TC en Valencia"
    ],
    "izq": "",
-   "der": "",
-   "co": "Todos informan de un incendio en una residencia de ancianos del sur de Brasil con decenas de víctimas mortales en cifras similares.",
+   "der": "El Español pone el foco en las diferencias internas sobre inmigración y en la acercamiento entre Feijóo y Abascal.",
+   "co": "PP y Vox reconocen diferencias y retrasan el pacto programático.",
    "o": [
-    "elpais",
-    "elconfidencial",
-    "elespanol"
+    "elespanol",
+    "europapress"
    ],
    "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/incendio-residencia-ancianos-porto-belo-1tps_4494154/",
-    "elespanol": "https://www.elespanol.com/mundo/america/20261226/incendio-residencia-mayores-brasil-deja-catorce-muertos-obliga-evacuar-decenas-personas/1003744507725_0.html",
-    "elpais": "https://elpais.com/america/2026-12-26/un-incendio-en-una-residencia-de-ancianos-deja-14-muertos-en-el-sur-de-brasil.html"
+    "elespanol": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html"
    },
-   "ts": 1798312123
+   "ts": 1798273791
   },
   {
    "id": "h26eaeb57dd",
    "c": "Internacional",
    "min": 2,
-   "t": "EEUU refuerza su despliegue militar cerca de Cuba y crece la amenaza de un ataque",
-   "l": "Estados Unidos realiza ejercicios anfibios en el Caribe cerca de Guantánamo y un buque de transporte de helicópteros rodea la isla. Trump no descarta una acción militar.",
-   "x": "El Mando Sur de EEUU habla de ejercicios de entrenamiento marítimo y anfibio. Un buque fue avistado a unos 12 kilómetros de la costa norte cubana en Nochebuena. La FAA modificó durante 24 horas las rutas de llegada de vuelos a Miami por operaciones especiales. Medios recuerdan que el presidente lleva un año de amenazas a la isla, junto a un cerco energético que agrava la situación de la población. La Habana advierte de que un ataque sería un verdadero infierno.",
+   "t": "Estados Unidos estrecha el cerco militar sobre Cuba con un buque en la zona",
+   "l": "Un buque de transporte de helicópteros de EEUU se acerca a Cuba en plena amenaza de ataque de Trump. El Mando Sur habla de ejercicios de entrenamiento.",
+   "x": "El buque fue avistado cerca de la base de Guantánamo y, según ABC, se desplazaba a apenas doce kilómetros de la costa norte de la isla. La FAA modificó durante 24 horas las rutas de vuelos hacia Miami por unas operaciones especiales. El País recuerda que Trump lleva un año de amenazas y que mantiene un cerco energético que agrava la situación de la población cubana.",
    "e": [
-    "Ejercicios anfibios en el Caribe cerca de Guantánamo",
-    "Buque a unos 12 kilómetros de la costa cubana",
-    "FAA modifica rutas a Miami durante 24 horas",
-    "La Habana advierte de que un ataque sería un verdadero infierno"
+    "Buque a unos 12 km de la costa norte de Cuba",
+    "Rutas aéreas a Miami modificadas 24 horas",
+    "Mando Sur habla de ejercicios de entrenamiento",
+    "Cerco energético sobre la isla"
    ],
-   "izq": "El País recuerda un año de amenazas de Trump y el cerco energético que agudiza la miseria de la población cubana.",
-   "der": "ABC habla de una presión sobre el régimen castrista y El Español de un cerco que se estrecha. Libertad Digital la llama dictadura sanchunera de Cuba en otro contexto.",
-   "co": "Todos coinciden en que EEUU despliega ejercicios militares cerca de Cuba y que la amenaza de un ataque sigue presente.",
+   "izq": "elDiario.es y El País insisten en la amenaza de ataque y en el impacto sobre la población cubana.",
+   "der": "ABC, El Mundo, El Español y Libertad Digital hablan de presión militar y cerco a la dictadura cubana.",
+   "co": "EEUU despliega un buque militar cerca de Cuba y el Mando Sur lo presenta como ejercicios de entrenamiento.",
    "o": [
     "eldiario",
     "elpais",
@@ -127,8 +122,7 @@
     "elmundo",
     "abc",
     "libertaddigital",
-    "europapress",
-    "as"
+    "europapress"
    ],
    "links": {
     "eldiario": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
@@ -139,27 +133,79 @@
     "europapress": "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/26/6b2fe89e21efa0dc578b458f.html",
     "20minutos": "https://www.20minutos.es/internacional/despliegue-militar-eeuu-frente-cuba-un-gigantesco-barco-guerra-con-helicopteros-como-los-empleados-con-maduro_7077941_0.html",
-    "abc": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
-    "as": "https://as.com/actualidad/politica/un-congresista-estadounidense-advierte-de-los-planes-de-trump-para-atacar-cuba-es-inaceptable-f202612-n/"
+    "abc": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html"
    },
-   "ts": 1798312354
+   "ts": 1798307413
+  },
+  {
+   "id": "h07e97a4480",
+   "c": "Economía",
+   "min": 1,
+   "t": "BMW llama a revisión hasta dos millones de coches por riesgo de incendio",
+   "l": "BMW debe revisar hasta dos millones de vehículos por un fallo técnico que puede provocar incendios. Se recomienda aparcar lejos de edificios.",
+   "x": "La avería se atribuye a un componente del proveedor Valeo, según cita La Vanguardia. El Confidencial indica que en Alemania hay unos 214.000 afectados y que el fallo podría provocar fuegos incluso con el coche apagado. La revisión supondrá pasar por el taller para los conductores afectados.",
+   "e": [
+    "Hasta dos millones de vehículos afectados",
+    "Posible componente del proveedor Valeo",
+    "Unos 214.000 afectados en Alemania",
+    "Recomendación de aparcar lejos de edificios"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "BMW debe revisar hasta dos millones de coches por un fallo técnico que puede causar incendios.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "elconfidencial"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/economia/2026-12-26/bmw-revision-motor-arranque-incendio-1tps_4494329/",
+    "lavanguardia": "https://www.lavanguardia.com/economia/20261226/11717258/dos-millones-bmw-deben-pasar-taller-riesgo-incendio.html",
+    "20minutos": "https://www.20minutos.es/motor/hasta-dos-millones-coches-bmw-deberian-pasar-por-un-taller-debido-un-fallo-tecnico_7077958_0.html"
+   },
+   "ts": 1798312129
+  },
+  {
+   "id": "h530f9bfd6a",
+   "c": "Economía",
+   "min": 1,
+   "t": "Los precios seguirán subiendo en 2027, aunque con menos intensidad",
+   "l": "El Banco de España prevé una inflación del 3,23% en 2027. La vivienda seguirá encareciéndose, mientras suben pensiones y salario mínimo.",
+   "x": "El País detalla que el nuevo año traerá subidas en pensiones, salario mínimo y sueldos públicos, pero también en peajes, energía, cuotas sociales y tarifas de telefonía. 20minutos cita la previsión del Banco de España, que sitúa la inflación por encima de la de 2026 en intensidad menor.",
+   "e": [
+    "Inflación prevista del 3,23% en 2027",
+    "Subidas en pensiones y salario mínimo",
+    "La vivienda seguirá encareciéndose",
+    "Subirán peajes, energía y tarifas de telefonía"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "La inflación se modera en 2027, pero suben pensiones, salario mínimo y vivienda.",
+   "o": [
+    "elpais",
+    "20minutos"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+    "20minutos": "https://www.20minutos.es/lainformacion/economia-y-finanzas/vivienda-salarios-alimentos-electricidad-gas-que-sube-que-baja-2027_7077937_0.html"
+   },
+   "ts": 1798313548
   },
   {
    "id": "h09cf13edd7",
    "c": "Internacional",
    "min": 1,
-   "t": "Zelenski avisa de un ataque masivo ruso tras acabar la tregua navideña",
-   "l": "Zelenski advierte de que Rusia podría lanzar un ataque masivo antes de Fin de Año, tras expirar la tregua navideña. Rusia ha reanudado los bombardeos sobre Ucrania.",
-   "x": "Rusia se negó a prolongar la tregua y atacó Kiev con misiles balísticos. Los ataques han causado al menos cuatro muertos en Kiev, Zaporiyia y Donetsk, según El País. Zelenski pidió a EEUU un papel más activo para salvaguardar los esfuerzos diplomáticos y acusó a Putin de socavarlos. Las dos siguientes treguas serán del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+   "t": "Rusia reanuda los bombardeos sobre Ucrania tras la tregua navideña",
+   "l": "Rusia retomó los ataques sobre Ucrania al concluir la primera fase de la tregua navideña. Zelenski advierte de un ataque masivo inminente.",
+   "x": "Según El País, al menos cuatro personas murieron en ataques sobre Kiev, Zaporiyia y Donetsk. Zelenski pide a EEUU un papel más activo para proteger los esfuerzos diplomáticos. El Mundo informa de que las dos siguientes treguas serán del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
    "e": [
-    "Al menos cuatro muertos en ataques sobre Kiev, Zaporiyia y Donetsk",
-    "Rusia no prolonga la tregua navideña",
-    "Próximas treguas: 31 de diciembre a 2 de enero y 6 a 8 de enero",
-    "Zelenski pide a EEUU un papel más activo"
+    "Al menos cuatro muertos en Kiev, Zaporiyia y Donetsk",
+    "Zelenski advierte de un ataque masivo",
+    "Próximas treguas: 31 dic-2 ene y 6-8 ene"
    ],
-   "izq": "El País se centra en los bombardeos y en los muertos registrados tras la tregua.",
-   "der": "El Español pone el acento en la petición de Zelenski a EEUU y The Objective en la acusación contra Putin.",
-   "co": "Todos coinciden en que Rusia reanudó los ataques tras la tregua navideña y que Zelenski advierte de una ofensiva masiva.",
+   "izq": "",
+   "der": "",
+   "co": "Rusia reanuda los ataques sobre Ucrania y Zelenski advierte de un ataque masivo inminente.",
    "o": [
     "elpais",
     "20minutos",
@@ -179,75 +225,123 @@
    "ts": 1798311094
   },
   {
-   "id": "h84190ac8f7",
-   "c": "Política",
+   "id": "h500dc4e089",
+   "c": "Internacional",
    "min": 1,
-   "t": "Bildu, en el punto de mira del PP y Vox según su portavoz en el Congreso",
-   "l": "El portavoz de Bildu en el Congreso, Oskar Matute, dice que su formación será el enemigo a batir para PP y Vox. Asume que avanzar será más difícil con el nuevo Ejecutivo.",
-   "x": "Matute afirma que no afronta la nueva etapa con miedo sino con la adversidad de saber que es más difícil avanzar a la velocidad que querrían. Según El Español, pide convertir el miedo en rabia contra el Gobierno de Feijóo. Los medios recogen que el dirigente de Bildu ve como un honor ser el enemigo a batir.",
+   "t": "Incendio en una residencia de ancianos de Brasil deja al menos 13 muertos",
+   "l": "Un incendio en una residencia de mayores del sur de Brasil causó al menos 13 o 14 muertos. Los bomberos rescataron a siete personas.",
+   "x": "Según El País, los bomberos apuntan a que los cilindros de oxígeno podrían haber ayudado a propagar las llamas, aunque las causas aún se desconocen. El Confidencial indica que la estructura sigue bajo vigilancia por riesgo de colapso y que los forenses trabajan en la identificación.",
    "e": [
-    "Oskar Matute, portavoz de Bildu en el Congreso",
-    "Bildu se considera el enemigo a batir de PP y Vox",
-    "Asume que avanzar será más difícil",
-    "Europa Press recoge la frase sobre el muro que acabará cayendo"
-   ],
-   "izq": "",
-   "der": "El Español y The Objective enfatizan la petición de Bildu de convertir el miedo en rabia contra el Gobierno de Feijóo.",
-   "co": "Todos coinciden en que Oskar Matute considera a Bildu el enemigo a batir de PP y Vox.",
-   "o": [
-    "elespanol",
-    "theobjective",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/matute-bildu-enemigo-pp-vox/",
-    "elespanol": "https://www.elespanol.com/espana/politica/20261226/bildu-pide-convertir-miedo-rabia-gobierno-feijoo-intentara-reespanolizar-pais-vasco/1003744507823_0.html"
-   },
-   "ts": 1798292814
-  },
-  {
-   "id": "hccfa0a5e29",
-   "c": "Política",
-   "min": 2,
-   "t": "PP y Vox alargan los plazos de su pacto programático y dudas sobre Abascal",
-   "l": "PP y Vox retrasan su pacto programático mientras Abascal mantiene la incógnita de si gobernará con Feijóo. Reconocen fricciones en algunas cuestiones.",
-   "x": "Ambos partidos reconocen fricciones y altibajos porque son partidos distintos, pero se ven con capacidad de superarlos. El Español recoge que el equipo de Tellado rechaza el término remigración y defiende la inmigración legal, frente al plantel de Garriga. Los medios señalan que cuestiones como el arraigo, los menas y el burka generan coincidencias entre ambos.",
-   "e": [
-    "Pacto programático PP-Vox con plazos alargados",
-    "Abascal mantiene la incógnita sobre gobernar con Feijóo",
-    "Diferencias en inmigración legal, UE y clima",
-    "Coincidencias en arraigo, menas y burka"
+    "Al menos 13-14 muertos",
+    "Siete personas rescatadas",
+    "Cilindros de oxígeno, posible factor de propagación",
+    "Causas aún sin determinar"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en que PP y Vox tienen fricciones y que el pacto programático no está cerrado.",
+   "co": "Un incendio en una residencia de ancianos del sur de Brasil causó al menos 13 o 14 muertos.",
    "o": [
-    "elespanol",
-    "europapress"
+    "elpais",
+    "elconfidencial",
+    "elespanol"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html"
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/incendio-residencia-ancianos-porto-belo-1tps_4494154/",
+    "elespanol": "https://www.elespanol.com/mundo/america/20261226/incendio-residencia-mayores-brasil-deja-catorce-muertos-obliga-evacuar-decenas-personas/1003744507725_0.html",
+    "elpais": "https://elpais.com/america/2026-12-26/un-incendio-en-una-residencia-de-ancianos-deja-14-muertos-en-el-sur-de-brasil.html"
    },
-   "ts": 1798273791
+   "ts": 1798312123
+  },
+  {
+   "id": "h02e491946d",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Lanzarote activa la prealerta tras encallar un barco con combustible",
+   "l": "Un barco varado con 1.500 litros de combustible obliga a declarar la prealerta por contaminación marítima en Lanzarote.",
+   "x": "Salvamento Marítimo y Capitanía Marítima coordinan las actuaciones para desencallar la embarcación, según El Español. El Mundo indica que la maniobra de traslado al puerto de Arrecife se ha suspendido porque el barco se ha llenado de agua. The Objective precisa que el Cabildo declara el Plan de Emergencias Insular en fase de prealerta.",
+   "e": [
+    "Barco con 1.500 litros de combustible",
+    "Prealerta por riesgo de contaminación",
+    "Traslado a Arrecife suspendido",
+    "Coordinan Salvamento Marítimo y Capitanía"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Un barco varado con 1.500 litros de combustible en Lanzarote activa la prealerta por contaminación.",
+   "o": [
+    "elespanol",
+    "elmundo",
+    "theobjective"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/20261226/barco-encallado-lanzarote-litros-combustible-declarar-emergencia-contaminacion/1003744507829_0.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/26/6b2fd71be9cf4a6e398b4575.html",
+    "theobjective": "https://theobjective.com/espana/2026-12-26/lanzarote-prealerta-combustible-barco/"
+   },
+   "ts": 1798304601
+  },
+  {
+   "id": "h5fd97e9016",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Hallan una nueva especie de musaraña en las montañas de Colorado",
+   "l": "Investigadores han identificado nueve ejemplares de una nueva especie de musaraña. Es el primer hallazgo similar en 88 años en Estados Unidos.",
+   "x": "Según elDiario.es, la musaraña pesa apenas tres gramos y habita en las montañas de Colorado. El equipo que la identificó pertenece a una universidad estadounidense. El texto señala que no se registraba un hallazgo parecido de mamífero terrestre desde hace 88 años.",
+   "e": [
+    "Nueve ejemplares identificados",
+    "Pesa unos tres gramos",
+    "Habita en las montañas de Colorado",
+    "Primer hallazgo similar en 88 años"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Investigadores identifican una nueva especie de musaraña en Colorado.",
+   "o": [
+    "eldiario"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/mundo-animal/descubren-nueva-especie-mamifero-terrestre-estados-unidos-88-anos-hallazgo-similar-pm_1_13759945.html"
+   },
+   "ts": 1798291857
+  },
+  {
+   "id": "hd62af0dcaf",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Cultura compra el archivo de Ana María Matute por 130.000 euros",
+   "l": "El Ministerio de Cultura ha adquirido el fondo personal de la escritora Ana María Matute por 130.000 euros.",
+   "x": "The Objective informa de que el archivo está muy vinculado a Mansilla de la Sierra, localidad riojana de la autora. La compra recoge el fondo personal de la escritora, según el mismo medio.",
+   "e": [
+    "Compra por 130.000 euros",
+    "Fondo personal de Ana María Matute",
+    "Vinculado a Mansilla de la Sierra"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "El Ministerio de Cultura compra el archivo personal de Ana María Matute.",
+   "o": [
+    "theobjective"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/cultura/2026-12-26/cultura-compra-archivo-matute/"
+   },
+   "ts": 1798290010
   },
   {
    "id": "haacd08ca88",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un niño de cuatro años muere ahogado en una piscina de una finca de Mallorca",
-   "l": "Un niño de cuatro años murió ahogado en la piscina de una finca de Son Carrió, en Mallorca, el día de Navidad. Una niña de un año falleció también en una piscina en Cádiz.",
-   "x": "El accidente ocurrió poco antes de las 18:00 horas del día de Navidad, según informó la Guardia Civil. El niño se precipitó a la piscina. Un día después, una niña de alrededor de un año falleció tras caer a una piscina en Medina Sidonia, Cádiz.",
+   "t": "Mueren dos niños ahogados en piscinas de Mallorca y Cádiz el día de Navidad",
+   "l": "Un niño de cuatro años murió ahogado en una piscina de una finca de Son Carrió, en Mallorca. Una niña de un año falleció también en Medina Sidonia.",
+   "x": "Según El Mundo, el accidente ocurrió poco antes de las 18:00 horas del día de Navidad y lo informó la Guardia Civil. La muerte de la niña de un año en Cádiz ocurrió el mismo día, tras caer a una piscina, según El País.",
    "e": [
-    "Niño de cuatro años ahogado en Son Carrió (Mallorca)",
-    "Ocurrió poco antes de las 18:00 del día de Navidad",
-    "Niña de un año fallecida en Medina Sidonia (Cádiz)",
-    "Informa la Guardia Civil"
+    "Niño de cuatro años ahogado en Son Carrió",
+    "Niña de un año fallecida en Medina Sidonia",
+    "Ambos casos el día de Navidad"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de la muerte del niño de cuatro años en una piscina de Son Carrió, Mallorca.",
+   "co": "Un niño de cuatro años murió ahogado en una piscina de Mallorca el día de Navidad.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -261,21 +355,47 @@
    "ts": 1798297838
   },
   {
+   "id": "h84190ac8f7",
+   "c": "Política",
+   "min": 1,
+   "t": "Bildu se prepara para ser el enemigo a batir de PP y Vox",
+   "l": "El portavoz de Bildu en el Congreso, Oskar Matute, asegura que su formación será el enemigo a batir de PP y Vox.",
+   "x": "Europa Press recoge sus palabras y señala que considera el papel como un honor y que la etapa será más difícil. El Español añade que Bildu pide convertir el miedo en rabia contra el Gobierno de Feijóo, que intentaría reespañolizar el País Vasco.",
+   "e": [
+    "Oskar Matute, portavoz de Bildu en el Congreso",
+    "Se ve como enemigo a batir de PP y Vox",
+    "Avanzar será más difícil"
+   ],
+   "izq": "",
+   "der": "El Español destaca el llamamiento a convertir el miedo en rabia contra el Gobierno de Feijóo.",
+   "co": "Matute considera a Bildu el enemigo a batir de PP y Vox.",
+   "o": [
+    "elespanol",
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/matute-bildu-enemigo-pp-vox/",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261226/bildu-pide-convertir-miedo-rabia-gobierno-feijoo-intentara-reespanolizar-pais-vasco/1003744507823_0.html"
+   },
+   "ts": 1798292814
+  },
+  {
    "id": "hb27018bfc3",
    "c": "Sociedad",
    "min": 1,
-   "t": "Barcelona registra la noche de Navidad más calurosa en 113 años, con 22,6 grados",
-   "l": "Barcelona alcanzó 22,6 grados la noche de Navidad, el registro más alto de los días de Navidad en 113 años. Cataluña cerrará 2026 con las temperaturas nocturnas más altas desde que hay datos.",
-   "x": "El Observatori Fabra tomó el registro a las 22:24 horas del 25 de diciembre. La Vanguardia y El País recogen que es la cifra más alta de las Navidades anotadas en la serie histórica. Las temperaturas inusuales se suman al calor también registrado en Brasil, según la Vanguardia.",
+   "t": "Una ola de calor atípica eleva las temperaturas de Navidad en Barcelona",
+   "l": "Barcelona registró la noche de Navidad más calurosa en 113 años, con 22,6 grados. Cataluña cerrará 2026 con las temperaturas nocturnas más altas.",
+   "x": "La Vanguardia informa de que el registro se tomó a las 22:24 horas del 25 de diciembre en el Observatori Fabra. El País añade que Cataluña cerrará el año con los registros más altos desde que hay datos.",
    "e": [
-    "22,6 grados a las 22:24 del 25 de diciembre",
-    "Registro más alto de Navidad en 113 años",
-    "Cataluña cierra 2026 con los registros nocturnos más altos",
-    "Observatori Fabra como fuente del dato"
+    "22,6 grados en Barcelona",
+    "Registro a las 22:24 horas del 25 de diciembre",
+    "Noche de Navidad más calurosa en 113 años"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios coinciden en que Barcelona vivió la noche de Navidad más calurosa de los últimos 113 años.",
+   "co": "Barcelona vivió la noche de Navidad más cálida con 22,6 grados.",
    "o": [
     "elpais",
     "lavanguardia"
@@ -287,149 +407,20 @@
    "ts": 1798302252
   },
   {
-   "id": "h1997fd3dbb",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "El mensaje del Rey de Nochebuena, el menos visto de la historia pero con mejor cuota",
-   "l": "El discurso navideño de Felipe VI fue el menos visto de su historia, con 5,5 millones de espectadores, pero logró la mejor cuota de pantalla desde la pandemia, con un 66,1 por ciento.",
-   "x": "La 1 fue la cadena más elegida para ver el discurso, que logró su mayor seguimiento en Aragón, Madrid y Andalucía. The Objective recoge que la audiencia media fue de 5.539.000 espectadores. ABC señala que el mensaje tuvo menos palabras que los de años anteriores y puso el acento en la cuestión socioeconómica.",
-   "e": [
-    "Audiencia media de 5.539.000 espectadores",
-    "Cuota de pantalla del 66,1 por ciento",
-    "Discurso más corto que los de años anteriores, según ABC",
-    "Mayor seguimiento en Aragón, Madrid y Andalucía"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en que el mensaje fue el menos visto de la historia pero con una cuota alta.",
-   "o": [
-    "elpais",
-    "theobjective",
-    "abc"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
-    "theobjective": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/",
-    "abc": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html"
-   },
-   "ts": 1798286989
-  },
-  {
-   "id": "h76dfafbf66",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Ciberataque a la plataforma de pagos italiana Nexi con 42.000 transacciones afectadas",
-   "l": "La compañía italiana de pagos digitales Nexi confirmó un ataque informático que afectó a 42.000 transacciones con tarjeta. La empresa asegura que se trata de un caso limitado.",
-   "x": "Según The Objective, Nexi ha confirmado que sufrió el ataque y que afectó a esas transacciones, aunque la compañía sostiene que se trata de un caso acotado. La noticia llega en un momento de filtraciones y ataques a empresas y servicios de uso extendido.",
-   "e": [
-    "Ataque informático a Nexi",
-    "42.000 transacciones con tarjeta afectadas",
-    "Empresa italiana de pagos digitales",
-    "Nexi lo califica como un caso limitado"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo hay una fuente, por lo que no se pueden comparar coincidencias.",
-   "o": [
-    "theobjective"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/internacional/2026-12-26/ciberataque-plataforma-pagos-italiana/"
-   },
-   "ts": 1798288890
-  },
-  {
-   "id": "hd62af0dcaf",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Cultura compra el archivo de Ana María Matute por 130.000 euros",
-   "l": "El Ministerio de Cultura ha adquirido el fondo personal de la escritora Ana María Matute por 130.000 euros. El archivo está muy vinculado a Mansilla de la Sierra, en La Rioja.",
-   "x": "The Objective informa de la compra del fondo personal de la escritora, muy ligada a la localidad riojana de Mansilla de la Sierra. La noticia se suma a otras operaciones culturales del Ministerio, aunque la fuente disponible no detalla más.",
-   "e": [
-    "Ministerio de Cultura compra el archivo por 130.000 euros",
-    "Archivo personal de Ana María Matute",
-    "Vinculación con Mansilla de la Sierra (La Rioja)"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo hay una fuente, por lo que no se pueden comparar coincidencias.",
-   "o": [
-    "theobjective"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/cultura/2026-12-26/cultura-compra-archivo-matute/"
-   },
-   "ts": 1798290010
-  },
-  {
-   "id": "h851ff741ff",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Detectan por primera vez señales de radio procedentes directamente de un exoplaneta",
-   "l": "Un equipo de astrónomos ha detectado por primera vez señales de radio procedentes directamente de un exoplaneta. Según el estudio, la señal revelaría un campo magnético muy intenso.",
-   "x": "La Razón informa de que el equipo apunta a que la señal revela un campo magnético al menos 2.500 veces más intenso que el de la Tierra. Es un hallazgo que abre una nueva vía para estudiar mundos fuera del Sistema Solar.",
-   "e": [
-    "Primera detección de señales de radio de un exoplaneta",
-    "Campo magnético al menos 2.500 veces más intenso que el terrestre",
-    "Hallazgo realizado por un equipo de astrónomos"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo hay una fuente, por lo que no se pueden comparar coincidencias.",
-   "o": [
-    "larazon"
-   ],
-   "links": {
-    "larazon": "https://www.larazon.es/ciencia/detectan-primera-vez-senales-radio-procedentes-directamente-exoplaneta_202612266b300306182d56027db90fba.html"
-   },
-   "ts": 1798308614
-  },
-  {
-   "id": "h24512b2c36",
-   "c": "Deportes",
-   "min": 1,
-   "t": "El Brighton golea 0-4 al Fulham y hunde a Arbeloa en la cuerda floja",
-   "l": "El Brighton goleó 4-0 al Fulham en el Boxing Day y el equipo encadena nueve jornadas sin ganar en la Premier League. El entrenador español Arbeloa está en una situación delicada.",
-   "x": "El Fulham se queda 17º y se acerca a los puestos de descenso. Arbeloa admitió que ha sido un día duro y que este no es su equipo. Los aficionados del Fulham le dedicaron una canción según MARCA, mientras la prensa habla de su futuro en discusión.",
-   "e": [
-    "Brighton 4 - Fulham 0",
-    "Nueve jornadas sin ganar en la Premier League",
-    "El Fulham queda 17º",
-    "Arbeloa admite que este no es su equipo"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos coinciden en la derrota del Fulham y en la delicada situación de Arbeloa.",
-   "o": [
-    "lavanguardia",
-    "abc",
-    "as",
-    "marca"
-   ],
-   "links": {
-    "as": "https://as.com/futbol/internacional/arbeloa-al-borde-del-abismo-f202612-n/",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261226/11717224/resumen-boxing-day-premier-league-arbeloa-liverpool-manchester-city.html",
-    "marca": "https://www.marca.com/futbol/premier-league/2026/12/26/arbeloa-primera-vez-siento-mi-equipo-son-mis-jugadores.html",
-    "abc": "https://www.abc.es/deportes/futbol/brighton-amarga-boxing-day-arbeloa-20261226183353-nt.html"
-   },
-   "ts": 1798311334
-  },
-  {
    "id": "h1dc757caae",
    "c": "Deportes",
    "min": 1,
-   "t": "Van der Poel gana en Gavere pese a una caída y logra su 27ª victoria consecutiva",
-   "l": "Mathieu van der Poel ganó el ciclocross de Gavere pese a caerse a dos vueltas del final. Su victoria, por once segundos, es la 27ª consecutiva.",
-   "x": "Según MARCA, una cinta suelta en las vallas lo frenó en seco tras irse largo en una curva. Se impuso a Thibau Nys en el último giro. ABC y AS destacan su dominio en el barro y su exhibición de fuerza.",
+   "t": "Van der Poel gana en Gavere tras una caída y sigue dominando el barro",
+   "l": "Mathieu van der Poel ganó en Gavere pese a caerse a dos vueltas del final. Superó a Thibau Nys por once segundos.",
+   "x": "MARCA cuenta que la caída fue provocada por una cinta suelta en las vallas. AS destaca que alcanzó su 27ª victoria consecutiva tras un ataque demoledor. ABC subraya su hegemonía en el barro y el frío del ciclocross.",
    "e": [
     "Victoria en Gavere por once segundos",
     "Caída a dos vueltas del final",
-    "27ª victoria consecutiva",
-    "Ganó a Thibau Nys"
+    "27ª victoria consecutiva"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que Van der Poel ganó en Gavere tras una caída y en su dominio del barro.",
+   "co": "Van der Poel gana en Gavere tras caerse y sigue imbatible en ciclocross.",
    "o": [
     "abc",
     "marca",
@@ -443,21 +434,51 @@
    "ts": 1798310259
   },
   {
-   "id": "h2d30db4a39",
+   "id": "h24512b2c36",
    "c": "Deportes",
    "min": 1,
-   "t": "LeBron y Bronny James hacen historia como primer padre e hijo que se enfrentan en la NBA",
-   "l": "LeBron James y su hijo Bronny se enfrentaron en la NBA, en el primer duelo entre padre e hijo de la liga. Los Philadelphia 76ers ganaron 104-126 a Los Lakers.",
-   "x": "El Mundo recoge que el duelo se produjo en el regreso de LeBron a Los Ángeles. El País señala que LeBron participó en el triunfo de los 76ers. The Objective destaca que la pareja hace historia en la liga.",
+   "t": "El Brighton golea 4-0 al Fulham de Arbeloa, que se acerca al descenso",
+   "l": "El Fulham de Arbeloa cayó 0-4 ante el Brighton en el Boxing Day. Encadena nueve partidos sin ganar en la Premier League.",
+   "x": "La Vanguardia informa de que el equipo se queda cerca de los puestos de descenso. AS sitúa al Fulham en el puesto 17. MARCA recoge las palabras de Arbeloa: estos no son mis jugadores. 20minutos añade que el club no gana desde finales de octubre.",
    "e": [
-    "Philadelphia 76ers 104-126 Los Lakers",
-    "Primer duelo entre padre e hijo en la NBA",
-    "LeBron tiene casi 42 años",
-    "Bronny juega en Los Lakers"
+    "Brighton 4-0 Fulham",
+    "Nueve partidos sin ganar",
+    "Fulham 17º de la Premier"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos coinciden en que LeBron y Bronny James se enfrentaron por primera vez en la NBA y que el duelo es histórico.",
+   "co": "El Brighton golea 4-0 al Fulham de Arbeloa, que encadena nueve jornadas sin ganar.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "abc",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "as": "https://as.com/futbol/internacional/arbeloa-al-borde-del-abismo-f202612-n/",
+    "lavanguardia": "https://www.lavanguardia.com/deportes/futbol/20261226/11717224/resumen-boxing-day-premier-league-arbeloa-liverpool-manchester-city.html",
+    "marca": "https://www.marca.com/futbol/premier-league/2026/12/26/arbeloa-primera-vez-siento-mi-equipo-son-mis-jugadores.html",
+    "abc": "https://www.abc.es/deportes/futbol/brighton-amarga-boxing-day-arbeloa-20261226183353-nt.html",
+    "20minutos": "https://www.20minutos.es/deportes/futbol/fulham-alvaro-arbeloa-caida-libre-goleado-por-revelacion-premier-league-rozando-descenso_7077956_0.html"
+   },
+   "ts": 1798313474
+  },
+  {
+   "id": "h2d30db4a39",
+   "c": "Deportes",
+   "min": 1,
+   "t": "LeBron y Bronny James hacen historia al enfrentarse como padre e hijo en la NBA",
+   "l": "LeBron James y su hijo Bronny se enfrentaron por primera vez en la NBA. Los 76ers ganaron 104-126 a los Lakers.",
+   "x": "El País indica que LeBron participó en el triunfo de Philadelphia frente a los Lakers, donde juega su hijo. El Mundo recoge las palabras del jugador sobre el duelo, que calificó de algo con lo que ni siquiera soñaba.",
+   "e": [
+    "Primer duelo padre-hijo en la NBA",
+    "Philadelphia 104-126 Lakers",
+    "Partido en Los Ángeles"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "LeBron y Bronny James se enfrentan por primera vez en la NBA en un duelo histórico.",
    "o": [
     "elpais",
     "elmundo",
