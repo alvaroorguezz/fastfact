@@ -1,22 +1,65 @@
 {
- "actualizado": "2026-12-26T16:13:34+00:00",
+ "actualizado": "2026-12-26T16:28:41+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h0be84c2ccb",
-   "c": "Internacional",
+   "id": "h1cea8fb1da",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Rusia reanuda los bombardeos sobre Ucrania tras la primera tregua navideña",
-   "l": "Rusia ha reanudado los ataques contra Ucrania al terminar la primera fase de la tregua navideña. Varios medios cifran en al menos cuatro los muertos en Kiev, Zaporiyia y Donetsk.",
-   "x": "Los medios sitúan los ataques tras expirar la tregua acordada por Navidad con la mediación de Estados Unidos. Según los textos, Rusia bombardeó una central eléctrica en Kiev y un barco en el mar Negro que transportaba suministros para las fuerzas ucranianas, y los cortes de agua y luz afectaron a amplias zonas de la capital. Zelenski denunció que Moscú socava la vía diplomática. Las dos siguientes treguas se fijaron del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+   "t": "Detenido un hombre de 38 años por apuñalar a tres ancianos en un parque de Bilbao",
+   "l": "Tres ancianos de 81, 86 y 91 años resultaron heridos tras ser apuñalados en el Parque Etxebarria de Bilbao. La Ertzaintza detuvo poco después a un hombre de 38 años.",
+   "x": "El ataque ocurrió a plena luz del día en el Parque Etxebarria. Según los medios, el presunto agresor huyó del lugar y fue arrestado poco después por una patrulla de la Ertzaintza. El hombre de 86 años tiene las heridas más graves. El detenido, de 38 años, está en tratamiento psiquiátrico y no tiene antecedentes, según el Departamento vasco de Seguridad.",
    "e": [
-    "Al menos cuatro muertos en Kiev, Zaporiyia y Donetsk según El País",
-    "Un muerto y 13 heridos en Kiev según El Confidencial",
-    "Próximas treguas: 31 de diciembre a 2 de enero y 6 a 8 de enero"
+    "Víctimas de 81, 86 y 91 años",
+    "Presunto agresor de 38 años detenido por la Ertzaintza",
+    "El de 86 años tiene las heridas más graves",
+    "El detenido está en tratamiento psiquiátrico"
    ],
-   "izq": "El País destaca el fin de la tregua y el balance de muertos en tres ciudades.",
-   "der": "El Mundo, El Español y The Objective subrayan los misiles balísticos y el papel de Moscú frente a la diplomacia de Estados Unidos.",
-   "co": "Rusia atacó Kiev y otras ciudades nada más acabar la tregua navideña, con víctimas y daños en infraestructuras.",
+   "izq": "",
+   "der": "",
+   "co": "Tres ancianos apuñalados en un parque de Bilbao y un hombre de 38 años detenido poco después.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "20minutos",
+    "lavanguardia",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "larazon",
+    "libertaddigital",
+    "marca"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/pais-vasco/detenido-un-hombre-por-apunalar-tres-personas-una-ellas-estado-grave-un-parque-bilbao_7077891_0.html",
+    "lavanguardia": "https://www.lavanguardia.com/local/paisvasco/20261226/11717156/apunalan-tres-personas-edad-avanzada-parque-bilbao-plena-luz-dia.html",
+    "elmundo": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html",
+    "eldiario": "https://www.eldiario.es/euskadi/tres-ancianos-81-86-91-anos-heridos-apunalados-varon-38-parque-bilbao_1_13760065.html",
+    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-26/arrestado-hombre-apunalar-bilbao/",
+    "abc": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html",
+    "larazon": "https://www.larazon.es/sucesos/tres-ancianos-apunalados-bilbao_202612266b2fd617182d56027db8fedf.html",
+    "elpais": "https://elpais.com/espana/2026-12-26/tres-ancianos-heridos-en-un-apunalamiento-en-el-parque-etxebarria-de-bilbao.html",
+    "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-26/detenido-por-apunalar-a-tres-ancianos-en-un-parque-de-bilbao-a-plena-luz-del-dia-7509899/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "marca": "https://www.marca.com/tiramillas/sucesos/2026/12/26/apunalados-tres-ancianos-81-86-91-anos-parque-etxebarria-bilbao-hay-detenido.html"
+   },
+   "ts": 1798301351
+  },
+  {
+   "id": "h09cf13edd7",
+   "c": "Internacional",
+   "min": 2,
+   "t": "Rusia reanuda los bombardeos sobre Ucrania al terminar la tregua navideña",
+   "l": "Rusia atacó Kiev, Zaporiyia y Donetsk al expirar la primera tregua de Navidad. Al menos cuatro personas han muerto, según El País.",
+   "x": "Los ataques se produjeron tras concluir la primera fase de la tregua navideña, acordada con la mediación de Trump. Los medios citan bombardeos sobre infraestructuras energéticas en Kiev y un barco en el mar Negro con suministros para las fuerzas ucranianas. Zelenski denunció que Moscú obstaculiza la vía diplomática y advirtió de que Rusia acumula misiles para un ataque masivo. Algunos medios recogen que Rusia no quiere prolongar la tregua y que habrá nuevas treguas en enero.",
+   "e": [
+    "Ataques en Kiev, Zaporiyia y Donetsk",
+    "Al menos cuatro muertos según El País",
+    "Corte de agua y electricidad en amplias zonas de Kiev",
+    "Zelenski pide a EEUU un papel más activo"
+   ],
+   "izq": "",
+   "der": "Los medios de derecha subrayan el corte de suministros en Kiev y la acusación de Zelenski contra Putin.",
+   "co": "Rusia reanudó los bombardeos sobre Ucrania al expirar la tregua navideña, con víctimas en Kiev.",
    "o": [
     "elpais",
     "elconfidencial",
@@ -28,107 +71,29 @@
    "links": {
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/rusia-confirma-ataque-kiev-fin-tregua-navidena_4494149/",
     "elespanol": "https://www.elespanol.com/mundo/20261226/rusia-vuelve-atacar-ucrania-expirar-primera-tregua-navidena-acordada-mediacion-trump/1003744507640_0.html",
-    "theobjective": "https://theobjective.com/internacional/2026-12-26/heridos-kiev-ataque-ruso/",
     "europapress": "https://www.europapress.es/internacional/noticia-zelenski-denuncia-nuevos-ataques-rusos-pese-tregua-navidena-acusa-moscu-socavar-diplomacia-20261226152826.html",
     "elpais": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+    "theobjective": "https://theobjective.com/internacional/2026-12-26/zelenski-acusa-putin-socavar-esfuerzos-eeuu-paz/",
     "elmundo": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
    },
-   "ts": 1798300112
-  },
-  {
-   "id": "h1cea8fb1da",
-   "c": "Sociedad",
-   "min": 2,
-   "t": "Detenido un hombre de 38 años por apuñalar a tres ancianos en un parque de Bilbao",
-   "l": "Tres ancianos de 81, 86 y 91 años resultaron heridos al ser apuñalados en el Parque Etxebarria de Bilbao. La Ertzaintza detuvo poco después a un hombre de 38 años.",
-   "x": "El ataque se produjo a plena luz del día en el Parque Etxebarria. Según los textos, el sospechoso se acercó a las víctimas para pedirles dinero y, al negarse, las atacó con un cuchillo. El hombre de 86 años tiene las heridas más graves. El detenido, que tiene 38 años, está en tratamiento psiquiátrico y no tiene antecedentes, según el Departamento vasco de Seguridad. Fue arrestado tras huir del lugar.",
-   "e": [
-    "Víctimas de 81, 86 y 91 años",
-    "Detenido un hombre de 38 años",
-    "El de 86 años tiene las heridas más graves",
-    "Está en tratamiento psiquiátrico y sin antecedentes según el Gobierno vasco"
-   ],
-   "izq": "elDiario.es y El País centran la información en la detención y el perfil del detenido.",
-   "der": "Libertad Digital subraya el origen magrebí del agresor, dato que no aparece en el resto de medios.",
-   "co": "Tres ancianos apuñalados en el parque Etxebarria y un hombre de 38 años detenido poco después.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "20minutos",
-    "lavanguardia",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital",
-    "marca"
-   ],
-   "links": {
-    "20minutos": "https://www.20minutos.es/pais-vasco/detenido-un-hombre-por-apunalar-tres-personas-una-ellas-estado-grave-un-parque-bilbao_7077891_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/local/paisvasco/20261226/11717156/apunalan-tres-personas-edad-avanzada-parque-bilbao-plena-luz-dia.html",
-    "elmundo": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html",
-    "eldiario": "https://www.eldiario.es/euskadi/tres-ancianos-81-86-91-anos-heridos-apunalados-varon-38-parque-bilbao_1_13760065.html",
-    "theobjective": "https://theobjective.com/sociedad/suceso/2026-12-26/arrestado-hombre-apunalar-bilbao/",
-    "abc": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html",
-    "elpais": "https://elpais.com/espana/2026-12-26/tres-ancianos-heridos-en-un-apunalamiento-en-el-parque-etxebarria-de-bilbao.html",
-    "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-26/detenido-por-apunalar-a-tres-ancianos-en-un-parque-de-bilbao-a-plena-luz-del-dia-7509899/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "marca": "https://www.marca.com/tiramillas/sucesos/2026/12/26/apunalados-tres-ancianos-81-86-91-anos-parque-etxebarria-bilbao-hay-detenido.html"
-   },
-   "ts": 1798301351
-  },
-  {
-   "id": "h26eaeb57dd",
-   "c": "Internacional",
-   "min": 2,
-   "t": "EEUU refuerza su presencia militar cerca de Cuba y crece la amenaza de ataque",
-   "l": "Estados Unidos ha desplegado un buque de transporte de helicópteros y ejercicios anfibios cerca de Cuba y Guantánamo. La Habana advierte de que un ataque sería \"un verdadero infierno\".",
-   "x": "Los medios sitúan el despliegue en un año de amenazas de Donald Trump hacia la isla. El Mando Sur de Estados Unidos habla de ejercicios de entrenamiento marítimo y anfibio en el Caribe. Un crucero grabó el buque a 12 kilómetros de la costa en Nochebuena, y Reuters verificó las imágenes. El País recuerda que Washington aplica además un cerco energético que agrava la situación de la población cubana.",
-   "e": [
-    "Buque de transporte de helicópteros avistado cerca de Guantánamo",
-    "Mando Sur habla de ejercicios de entrenamiento",
-    "Imágenes tomadas a 12 km de la costa en Nochebuena",
-    "La Habana califica un ataque de \"verdadero infierno\""
-   ],
-   "izq": "El País y elDiario.es insisten en el cerco energético y la miseria de la población cubana.",
-   "der": "ABC, El Mundo y Libertad Digital destacan la presión militar y la posible intervención en la isla.",
-   "co": "Un buque militar estadounidense se ha desplazado cerca de Cuba en plena amenaza de ataque de Trump.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "europapress"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/crucero-graba-buque-guerra-eeuu-cuba-trump_4494158/",
-    "theobjective": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/",
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261226/trump-estrecha-cerco-cuba-crece-tension-militar-despliegue-buques-aviones-eeuu/1003744507671_0.html",
-    "elpais": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html",
-    "europapress": "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html",
-    "abc": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html"
-   },
-   "ts": 1798299310
+   "ts": 1798302225
   },
   {
    "id": "h1101a1205c",
    "c": "Internacional",
    "min": 1,
    "t": "Mueren al menos catorce personas en un incendio en una residencia de ancianos en Brasil",
-   "l": "Un incendio en una residencia de ancianos de Porto Belo, en Santa Catarina, ha causado al menos catorce muertos y varios heridos. Los bomberos siguen buscando víctimas entre los escombros.",
-   "x": "El fuego se produjo en la ciudad costera de Porto Belo, en el estado de Santa Catarina, en el sur de Brasil. Según los textos, siete personas fueron rescatadas y trasladadas a centros sanitarios. La estructura permanece bajo vigilancia por riesgo de colapso, y los forenses trabajan en la identificación oficial de las víctimas. Lula da Silva prometió fiscalizar lo ocurrido.",
+   "l": "Un incendio en una residencia de ancianos en Porto Belo, en el estado de Santa Catarina, causó al menos catorce muertos. Hubo ocho heridos.",
+   "x": "El fuego se produjo en la ciudad de Porto Belo, en el sur de Brasil. Los bomberos controlaron las llamas y siguen buscando posibles víctimas entre los escombros. La estructura permanece bajo vigilancia por riesgo de colapso. Lula da Silva prometió fiscalizar lo ocurrido, según La Razón.",
    "e": [
-    "Al menos 14 muertos",
-    "Entre 7 y 8 heridos según los medios",
-    "Porto Belo, estado de Santa Catarina",
-    "Riesgo de colapso de la estructura"
+    "Al menos 14 muertos según la mayoría de medios",
+    "Entre 7 y 8 heridos",
+    "Ocurrió en Porto Belo, Santa Catarina",
+    "Bomberos siguen buscando víctimas"
    ],
    "izq": "",
    "der": "",
-   "co": "Un incendio en una residencia de ancianos del sur de Brasil ha dejado al menos catorce muertos.",
+   "co": "Incendio en una residencia de ancianos del sur de Brasil con al menos catorce muertos.",
    "o": [
     "lavanguardia",
     "elconfidencial",
@@ -146,77 +111,114 @@
    "ts": 1798299588
   },
   {
-   "id": "h0072a9b27e",
-   "c": "Política",
-   "min": 1,
-   "t": "El discurso de Navidad del Rey logra su mejor cuota desde la pandemia",
-   "l": "El mensaje de Felipe VI en Nochebuena reunió a unos 5,5 millones de espectadores y alcanzó un 66,1% de cuota de pantalla. La 1 fue la cadena más elegida.",
-   "x": "Los medios coinciden en que el mensaje, el decimotercero de su reinado, tuvo la mejor cuota desde la pandemia, aunque registró el menor número de espectadores de su historia según El País. El discurso tuvo una extensión menor que en años anteriores y, según ABC, centró su mensaje en la cuestión socioeconómica. La mayor audiencia se registró en Aragón, Madrid y Andalucía.",
-   "e": [
-    "66,1% de cuota de pantalla",
-    "Unos 5,5 millones de espectadores",
-    "La 1 fue la cadena más elegida",
-    "Mayor seguimiento en Aragón, Madrid y Andalucía"
-   ],
-   "izq": "El País destaca que es el mensaje menos visto de la historia, aunque con la mejor cuota desde la pandemia.",
-   "der": "Libertad Digital y The Objective destacan la cuota y la audiencia como dato positivo.",
-   "co": "El discurso del Rey de Nochebuena logró su mejor cuota de pantalla desde la pandemia.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "theobjective",
-    "libertaddigital"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
-    "lavanguardia": "https://www.lavanguardia.com/television/20261226/11717115/discurso-rey-alcanza-66-1-cuota-pantalla-mejor-dato-pandemia.html",
-    "theobjective": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/",
-    "libertaddigital": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-26/el-discurso-de-nochebuena-de-felipe-vi-firma-su-mejor-cuota-de-pantalla-desde-2020-7509865/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1798286066
-  },
-  {
-   "id": "h7d6b9e716b",
-   "c": "Política",
+   "id": "h26eaeb57dd",
+   "c": "Internacional",
    "min": 2,
-   "t": "PP y Vox alargan las negociaciones de su pacto programático",
-   "l": "El PP y Vox se han dado más margen para cerrar un pacto programático. Abascal mantiene la incógnita sobre si entrará en el Gobierno con Feijóo.",
-   "x": "Según Europa Press, los dos partidos reconocen fricciones en algunas cuestiones porque son formaciones distintas, aunque se ven con capacidad de superarlas. The Objective añade que el acuerdo incluiría la aprobación anual de los Presupuestos Generales del Estado. El Español recoge que el equipo de Tellado rechaza el término \"remigración\" y defiende la inmigración legal, mientras la prioridad nacional en comunidades autónomas exige cambiar leyes.",
+   "t": "Trump intensifica la presión militar sobre Cuba con un buque de guerra cerca de la isla",
+   "l": "Un buque de transporte de tropas y apoyo logístico de EEUU se ha avistado cerca de Cuba en plena amenaza de ataque. El Mando Sur habla de ejercicios de entrenamiento.",
+   "x": "La presencia del buque se produce en la base naval de Guantánamo y cerca de las costas cubanas. Los medios recogen que el Mando Sur de EEUU habla de ejercicios de entrenamiento marítimo y anfibio. El Confidencial, con imágenes verificadas por Reuters, informa de que los pasajeros de un crucero grabaron el buque a 12 kilómetros de la costa en Nochebuena. La Habana advierte de que un ataque sería un infierno. El País recuerda que un año de amenazas de Trump incluye un cerco energético sobre la isla.",
    "e": [
-    "Negociaciones PP-Vox sin fecha cerrada",
-    "Pacto incluiría Presupuestos anuales según The Objective",
-    "Diferencias en inmigración legal, UE y clima según El Español",
-    "Abascal sin decidir si entra en el Gobierno"
+    "Buque de transporte de helicópteros y tropas de EEUU",
+    "Avistado a unos 12 kilómetros de la costa cubana en Nochebuena",
+    "El Mando Sur habla de ejercicios de entrenamiento",
+    "La Habana advierte de consecuencias graves"
    ],
-   "izq": "",
-   "der": "The Objective y El Español se centran en la incógnita de Abascal y las diferencias sobre inmigración.",
-   "co": "PP y Vox amplían los plazos para cerrar un pacto programático y reconocen diferencias.",
+   "izq": "El País subraya el cerco energético que agudiza la miseria de la población cubana.",
+   "der": "Los medios de derecha destacan el riesgo de ataque y la cercanía del buque a la isla.",
+   "co": "Un buque militar de EEUU se acerca a Cuba en medio de las amenazas de ataque de Trump.",
    "o": [
-    "20minutos",
+    "eldiario",
+    "elpais",
+    "elconfidencial",
     "elespanol",
+    "elmundo",
     "theobjective",
+    "abc",
+    "libertaddigital",
     "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/pp-vox-negociaciones-abascal-gobierno/",
-    "20minutos": "https://www.20minutos.es/murcia/psoe-acusa-feijoo-asumir-enfoques-vox-le-pide-que-explique-forma-inmediata-que-significa-remigracion_7077893_0.html"
+    "eldiario": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/crucero-graba-buque-guerra-eeuu-cuba-trump_4494158/",
+    "theobjective": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/",
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261226/trump-estrecha-cerco-cuba-crece-tension-militar-despliegue-buques-aviones-eeuu/1003744507671_0.html",
+    "elpais": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-26/eeuu-restringe-el-trafico-aereo-sobre-miami-por-operaciones-especiales-en-pleno-cerco-militar-a-la-dictadura-de-cuba-7509885/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "europapress": "https://www.europapress.es/internacional/noticia-buque-militar-transporte-helicopteros-eeuu-desplaza-cerca-guantanamo-20261226161511.html",
+    "abc": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html"
    },
-   "ts": 1798295923
+   "ts": 1798299310
+  },
+  {
+   "id": "h858567f04a",
+   "c": "Internacional",
+   "min": 1,
+   "t": "El brote de ébola en el Congo supera los 7.000 muertos",
+   "l": "El brote de ébola en la República Democrática del Congo supera los 7.000 muertos, según el Gobierno congoleño. Hay casi 14.000 casos confirmados.",
+   "x": "La epidemia tiene una tasa de letalidad del 50,3 por ciento y sigue siendo una emergencia sanitaria internacional. La Vanguardia recuerda que este brote solo es superado por el de África Occidental de 2014-2016, que infectó a más de 28.600 personas y causó más de 11.000 muertes en Guinea, Liberia y Sierra Leona.",
+   "e": [
+    "Más de 7.000 muertos",
+    "Casi 14.000 casos confirmados",
+    "Tasa de letalidad del 50,3 por ciento",
+    "Emergencia sanitaria internacional"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "El brote de ébola en el Congo supera los 7.000 muertos.",
+   "o": [
+    "20minutos",
+    "lavanguardia"
+   ],
+   "links": {
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261226/11717152/congo-afirma-numero-fallecidos-brote-ebola-supera-7-000.html",
+    "20minutos": "https://www.20minutos.es/internacional/brote-ebola-republica-democratica-congo-supera-los-7-000-muertos_7077894_0.html"
+   },
+   "ts": 1798290916
+  },
+  {
+   "id": "h02e491946d",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un barco encallado con 1.500 litros de combustible obliga a activar la prealerta en Lanzarote",
+   "l": "Un barco encallado con 1.500 litros de combustible en Lanzarote obliga a declarar la prealerta por contaminación marina. La maniobra de traslado a Arrecife queda suspendida.",
+   "x": "El barco se ha llenado de agua y no puede reflotar, según los medios. No hay indicios de fuga inminente, pero existe riesgo de contaminación del mar. Salvamento Marítimo y Capitanía Marítima coordinan las actuaciones para desencallarlo. El Español recoge que se valora declarar la emergencia.",
+   "e": [
+    "1.500 litros de combustible a bordo",
+    "Prealerta por contaminación marina",
+    "Traslado a Arrecife suspendido",
+    "Salvamento Marítimo coordina el rescate"
+   ],
+   "izq": "",
+   "der": "El Español recoge que se valora declarar la emergencia.",
+   "co": "Un barco encallado con 1.500 litros de combustible en Lanzarote y riesgo de contaminación.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "larazon"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/20261226/barco-encallado-lanzarote-litros-combustible-declarar-emergencia-contaminacion/1003744507829_0.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/26/6b2fd71be9cf4a6e398b4575.html",
+    "larazon": "https://www.larazon.es/sociedad/lanzarote-declarara-prealerta-contaminacion-maritima-encallar-barco-1500-litros-combustible_202612266b2fd72ea7447d0a78ca6f5b.html",
+    "lavanguardia": "https://www.lavanguardia.com/vida/20261226/11717182/lanzarote-declarara-prealerta-contaminacion-maritima-encallar-barco-1-500-litros-combustible.html",
+    "20minutos": "https://www.20minutos.es/canarias/lanzarote-activara-prealerta-por-contaminacion-marina-tras-encallar-un-barco-con-1-500-litros-combustible_7077922_0.html"
+   },
+   "ts": 1798298741
   },
   {
    "id": "haacd08ca88",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un niño de cuatro años muere ahogado en una piscina de una finca de Mallorca",
-   "l": "Un niño de cuatro años ha muerto ahogado en la piscina de una finca de Son Carrió, en Mallorca, el día de Navidad. Ese mismo día murió una niña de un año en una piscina de Medina Sidonia.",
-   "x": "El accidente ocurrió poco antes de las 18:00 horas del día de Navidad, según informó la Guardia Civil. El niño cayó a la piscina de la finca. La Vanguardia recoge que la otra víctima, una niña de un año, murió ahogada también en Cádiz el mismo día. Los textos no aportan más detalles sobre las circunstancias.",
+   "t": "Muere ahogado un niño de cuatro años en una piscina de Son Carrió (Mallorca)",
+   "l": "Un niño de cuatro años murió ahogado en la piscina de una finca de Son Carrió, en Mallorca, el día de Navidad. Una niña de un año falleció también en una piscina en Cádiz.",
+   "x": "El accidente ocurrió poco antes de las 18:00 horas, según informó la Guardia Civil. La Vanguardia añade que también este viernes murió ahogada una niña de un año en una piscina en Medina Sidonia, Cádiz.",
    "e": [
-    "Niño de cuatro años",
-    "Son Carrió, Mallorca",
-    "Ocurrió poco antes de las 18:00 del día de Navidad",
-    "Una niña de un año murió en Medina Sidonia, Cádiz"
+    "Niño de cuatro años en Son Carrió",
+    "Ocurrió el día de Navidad poco antes de las 18:00",
+    "Niña de un año fallecida en Medina Sidonia (Cádiz)"
    ],
    "izq": "",
    "der": "",
@@ -234,47 +236,131 @@
    "ts": 1798297838
   },
   {
-   "id": "h858567f04a",
+   "id": "h1997fd3dbb",
    "c": "Sociedad",
    "min": 1,
-   "t": "Un brote de ébola en el Congo supera los 7.000 muertos",
-   "l": "El Gobierno congoleño cifra en más de 7.000 los fallecidos por el brote de ébola. La epidemia sigue siendo una emergencia sanitaria internacional.",
-   "x": "Según 20minutos, la epidemia suma casi 14.000 casos confirmados con una tasa de letalidad del 50,3%. La Vanguardia señala que solo la superan en magnitud el brote de África Occidental de 2014-2016, que infectó a más de 28.600 personas y causó más de 11.000 muertes en Guinea, Liberia y Sierra Leona.",
+   "t": "El mensaje de Navidad del Rey, el menos visto de su historia pero con mejor cuota desde 2020",
+   "l": "El discurso de Nochebuena de Felipe VI fue el menos visto de su historia, aunque logró la mejor cuota desde la pandemia. La 1 fue la cadena más elegida.",
+   "x": "El mensaje fue seguido por una audiencia media de 5.539.000 espectadores y alcanzó una cuota de pantalla del 66,1 por ciento, según The Objective. La mayor audiencia se registró en Aragón, Madrid y Andalucía. El discurso duró 1.173 palabras, un 23 por ciento menos que la media de sus trece mensajes desde 2014, según ABC.",
    "e": [
-    "Más de 7.000 fallecidos",
-    "Casi 14.000 casos confirmados",
-    "Tasa de letalidad del 50,3%",
-    "Solo superado por el brote de África Occidental 2014-2016"
+    "Audiencia media de 5.539.000 espectadores",
+    "Cuota de pantalla del 66,1 por ciento",
+    "La 1 fue la cadena más elegida",
+    "Discurso de 1.173 palabras"
    ],
    "izq": "",
    "der": "",
-   "co": "El brote de ébola en el Congo ha superado los 7.000 muertos y sigue siendo una emergencia internacional.",
+   "co": "El mensaje de Navidad del Rey fue el menos visto de su historia, con la mejor cuota desde la pandemia.",
    "o": [
-    "20minutos",
-    "lavanguardia"
+    "elpais",
+    "theobjective",
+    "libertaddigital"
    ],
    "links": {
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261226/11717152/congo-afirma-numero-fallecidos-brote-ebola-supera-7-000.html",
-    "20minutos": "https://www.20minutos.es/internacional/brote-ebola-republica-democratica-congo-supera-los-7-000-muertos_7077894_0.html"
+    "elpais": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
+    "theobjective": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/",
+    "libertaddigital": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-26/el-discurso-de-nochebuena-de-felipe-vi-firma-su-mejor-cuota-de-pantalla-desde-2020-7509865/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
    },
-   "ts": 1798290916
+   "ts": 1798286066
+  },
+  {
+   "id": "h0893c5acc2",
+   "c": "Política",
+   "min": 1,
+   "t": "Bildu se presenta como el 'enemigo a batir' de PP y Vox y prepara su estrategia",
+   "l": "El portavoz de Bildu en el Congreso, Oskar Matute, cree que su formación será el enemigo a batir para PP y Vox. Dice que avanzar será más difícil.",
+   "x": "Matute asume que, con el nuevo Ejecutivo, los independentistas vascos tendrán más dificultades para avanzar a la velocidad que querrían. La reunión de las fuerzas soberanistas el 10 de enero en Gernika será, según El País, más simbólica que operativa. El Español recoge que Bildu pide convertir el miedo en rabia contra el Gobierno de Feijóo.",
+   "e": [
+    "Oskar Matute, portavoz de Bildu en el Congreso",
+    "Reunión soberanista el 10 de enero en Gernika",
+    "Bildu se define como enemigo a batir de PP y Vox"
+   ],
+   "izq": "El País describe la reunión de Gernika como simbólica más que operativa.",
+   "der": "El Español destaca el llamamiento a convertir el miedo en rabia contra el Gobierno de Feijóo.",
+   "co": "Oskar Matute asegura que Bildu será el enemigo a batir de PP y Vox.",
+   "o": [
+    "elpais",
+    "elespanol",
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+    "europapress": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/matute-bildu-enemigo-pp-vox/",
+    "elespanol": "https://www.elespanol.com/espana/politica/20261226/bildu-pide-convertir-miedo-rabia-gobierno-feijoo-intentara-reespanolizar-pais-vasco/1003744507823_0.html"
+   },
+   "ts": 1798292814
+  },
+  {
+   "id": "hccfa0a5e29",
+   "c": "Política",
+   "min": 2,
+   "t": "PP y Vox alargan las negociaciones de su pacto programático sin cerrar la entrada de Abascal",
+   "l": "PP y Vox se dan más margen para acordar un pacto programático. Abascal mantiene la incógnita de si entrará en el Gobierno de Feijóo.",
+   "x": "Los dos partidos reconocen fricciones en algunas cuestiones porque son partidos distintos, pero se ven con capacidad para superarlas. El pacto incluiría la aprobación anual de los Presupuestos. El Español señala que el equipo de Tellado rechaza el término remigración y defiende la inmigración legal, mientras que el plantel de Garriga ha usado ese término.",
+   "e": [
+    "Plazos ampliados para el pacto programático",
+    "Incógnita sobre la entrada de Abascal en el Gobierno",
+    "Presupuestos anuales incluidos en el pacto",
+    "Desacuerdo sobre inmigración legal y el término remigración"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "PP y Vox amplían los plazos para cerrar un pacto programático y Abascal no aclara si entrará en el Gobierno.",
+   "o": [
+    "elespanol",
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/pp-vox-negociaciones-abascal-gobierno/"
+   },
+   "ts": 1798275907
+  },
+  {
+   "id": "h6d7ac765c7",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Muere Clint Eastwood a los 96 años",
+   "l": "El actor y director Clint Eastwood ha muerto a los 96 años, según elDiario.es. Libertad Digital publica una columna sobre su figura.",
+   "x": "elDiario.es informa de la muerte del actor a los 96 años en su titular principal. Libertad Digital publica una columna que defiende la figura de Eastwood frente a las críticas del feminismo, que según el artículo tachó su masculinidad de tóxica.",
+   "e": [
+    "Muere a los 96 años",
+    "Noticia recogida por elDiario.es",
+    "Libertad Digital publica una columna sobre su figura"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Clint Eastwood ha muerto a los 96 años.",
+   "o": [
+    "eldiario",
+    "libertaddigital"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/andrew-garfield-lideres-inteligencia-artificial-resulta-importante-cuestionar-pm_1_13757601.html",
+    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-26/santiago-navajas-clint-eastwood-ni-machista-ni-racista-ni-fascista-7509870/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1798296057
   },
   {
    "id": "h58ab590f46",
    "c": "Economía",
    "min": 1,
-   "t": "Renault pide no circular con 1.100 Alpine A390 por riesgo de incendio en el motor",
-   "l": "Renault pide a los dueños de 1.100 Alpine A390 que no circulen con sus vehículos por riesgo de incendio en el motor. La remesa afectada es de 1.800 unidades.",
-   "x": "Según La Vanguardia, la remesa es de 1.800 vehículos, de los que 700 no están en carretera. The Objective precisa que los vehículos afectados son los SUV eléctricos A390 GT y A390 GTS, con un precio cercano a los 67.000 euros, y que la petición es de inmovilizarlos en Francia.",
+   "t": "Alpine pide a los dueños de 1.800 A390 eléctricos que no circulen por riesgo de incendio",
+   "l": "Renault pide a los propietarios de unos 1.800 Alpine A390 eléctricos que no los circulen por riesgo de incendio en el motor. Los vehículos cuestan unos 67.000 euros.",
+   "x": "La remesa afectada son 1.800 vehículos, de los que 700 no están en carretera, según La Vanguardia. The Objective precisa que los modelos afectados son el A390 GT y el A390 GTS, filial de Renault. Ambos medios coinciden en la recomendación de no circular.",
    "e": [
-    "1.800 vehículos en la remesa",
-    "700 no están en carretera",
+    "Unos 1.800 vehículos afectados",
     "Modelos A390 GT y A390 GTS",
+    "Riesgo de incendio en el motor",
     "Precio cercano a 67.000 euros"
    ],
    "izq": "",
    "der": "",
-   "co": "Renault pide no circular con los Alpine A390 afectados por el riesgo de incendio en el motor.",
+   "co": "Renault pide a los dueños de unos 1.800 Alpine A390 que no circulen por riesgo de incendio.",
    "o": [
     "lavanguardia",
     "theobjective"
@@ -286,20 +372,45 @@
    "ts": 1798297436
   },
   {
-   "id": "h6ce5c8130a",
+   "id": "h76dfafbf66",
    "c": "Mundo online",
    "min": 1,
-   "t": "Paula Badosa denuncia la hostilidad en redes sociales en su mensaje navideño",
-   "l": "La tenista Paula Badosa ha compartido en redes un mensaje navideño sobre los comentarios negativos. Lamenta que se haga daño desde el anonimato.",
-   "x": "Según 20minutos, la tenista escribió que \"la vida pasa muy rápido como para perder el tiempo odiando\" y dirigió su reflexión a quienes hacen comentarios negativos bajo el anonimato. La Vanguardia añade que reivindica la necesidad de ser más comprensivos con los demás y denuncia la hostilidad que sufren las deportistas en Internet.",
+   "t": "Un ciberataque a la compañía de pagos Nexi afecta a 42.000 transacciones con tarjeta",
+   "l": "La compañía italiana de pagos Nexi confirma un ciberataque que afecta a 42.000 transacciones con tarjeta. Asegura que los datos robados no bastan para operar.",
+   "x": "Según 20minutos, los datos robados no son suficientes para realizar operaciones que requieran una autenticación reforzada. The Objective recoge la misma cifra de 42.000 transacciones y precisa que la compañía asegura que el ataque no permite operar sin más datos.",
    "e": [
-    "Mensaje en redes sociales en Navidad",
-    "Crítica a los comentarios anónimos",
-    "Denuncia la hostilidad hacia las deportistas en Internet"
+    "Afecta a 42.000 transacciones con tarjeta",
+    "Compañía italiana Nexi",
+    "Datos robados insuficientes para autenticación reforzada"
    ],
    "izq": "",
    "der": "",
-   "co": "Paula Badosa ha usado sus redes en Navidad para criticar los comentarios negativos y el odio en Internet.",
+   "co": "Nexi confirma un ciberataque que afecta a 42.000 transacciones con tarjeta.",
+   "o": [
+    "20minutos",
+    "theobjective"
+   ],
+   "links": {
+    "theobjective": "https://theobjective.com/internacional/2026-12-26/ciberataque-plataforma-pagos-italiana/",
+    "20minutos": "https://www.20minutos.es/tecnologia/actualidad/compania-italiana-pagos-digitales-nexi-confirma-un-ciberataque-que-afecta-42-000-transacciones-con-tarjeta_7077914_0.html"
+   },
+   "ts": 1798296864
+  },
+  {
+   "id": "h6ce5c8130a",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Paula Badosa denuncia la hostilidad hacia las deportistas en internet en su mensaje navideño",
+   "l": "La tenista Paula Badosa ha compartido en redes un mensaje navideño contra los comentarios negativos. Reivindica ser más comprensivos con los demás.",
+   "x": "En su mensaje, Badosa lamenta la negatividad que impera en redes sociales y dice que la vida pasa muy rápido como para perder el tiempo odiando. La Vanguardia añade que denuncia la hostilidad que sufren las deportistas en internet, mientras 20minutos resalta que el mensaje se dirige a quienes comentan bajo el anonimato.",
+   "e": [
+    "Mensaje en redes sociales de la tenista",
+    "Critica los comentarios negativos bajo anonimato",
+    "Denuncia la hostilidad hacia las deportistas"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Paula Badosa lanza un mensaje navideño contra la negatividad y el odio en las redes sociales.",
    "o": [
     "20minutos",
     "lavanguardia"
@@ -311,21 +422,70 @@
    "ts": 1798290338
   },
   {
+   "id": "h5fd97e9016",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Descubren una nueva especie de musaraña terrestre en las montañas de Colorado",
+   "l": "Investigadores han identificado nueve ejemplares de una nueva especie de musaraña en Colorado, tras 88 años sin un hallazgo similar. Pesa apenas tres gramos.",
+   "x": "El equipo de investigadores de una universidad identificó nueve ejemplares de esta pequeña musaraña en las montañas de Colorado. elDiario.es destaca que es el primer hallazgo de un mamífero terrestre similar en 88 años en Estados Unidos.",
+   "e": [
+    "Nueve ejemplares identificados",
+    "Pesa unos tres gramos",
+    "Habita en las montañas de Colorado",
+    "Primer hallazgo similar en 88 años"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Investigadores descubren una nueva especie de musaraña en Colorado.",
+   "o": [
+    "eldiario"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/mundo-animal/descubren-nueva-especie-mamifero-terrestre-estados-unidos-88-anos-hallazgo-similar-pm_1_13759945.html"
+   },
+   "ts": 1798291857
+  },
+  {
+   "id": "hcd21ebbed7",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Gavere de Van der Poel: once segundos de margen tras un ataque final",
+   "l": "Mathieu van der Poel ganó en Gavere con once segundos de margen tras caerse a dos vueltas del final. Consiguió su 27ª victoria consecutiva.",
+   "x": "Van der Poel sufrió ante un gran Thibau Nys y solo lo doblegó por pundonor en el último giro, según MARCA. AS destaca su ataque demoledor, que le permitió alcanzar su 27ª victoria consecutiva a los 31 años.",
+   "e": [
+    "Victoria con once segundos de margen",
+    "Caída a dos vueltas del final",
+    "Thibau Nys, rival principal",
+    "27ª victoria consecutiva"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Van der Poel gana en Gavere tras sufrir una caída y ante la resistencia de Thibau Nys.",
+   "o": [
+    "marca",
+    "as"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/ciclismo/2026/12/26/der-poel-sangra-gavere-mantener-dominio-sobre-barro.html",
+    "as": "https://as.com/ciclismo/mas_ciclismo/que-animal-eres-van-der-poel-f202612-n/"
+   },
+   "ts": 1798300148
+  },
+  {
    "id": "h2d30db4a39",
    "c": "Deportes",
    "min": 1,
    "t": "LeBron y Bronny James hacen historia en la NBA con el primer duelo entre padre e hijo",
-   "l": "LeBron James y su hijo Bronny se han enfrentado en la NBA en el primer duelo entre padre e hijo de la historia de la liga. Los Philadelphia 76ers ganaron a los Lakers, 104-126.",
-   "x": "El partido enfrentó a LeBron, de los 76ers, con Bronny, de los Lakers, en el regreso del veterano a Los Ángeles. Los Lakers le homenajearon con un vídeo. El Mundo recoge una cita de LeBron sobre lo que supone el duelo, y MARCA destaca el saludo entre ambos como momento histórico.",
+   "l": "LeBron James y su hijo Bronny se han enfrentado en la NBA, en la primera vez que un padre y su hijo juegan uno contra otro. Los 76ers ganaron 104-126 a los Lakers.",
+   "x": "El duelo se produjo en el regreso de LeBron a Los Ángeles, donde recibió un homenaje del equipo. El País y El Mundo destacan el carácter histórico del enfrentamiento y las palabras de LeBron sobre la situación. MARCA recoge el saludo entre ambos como momento histórico.",
    "e": [
     "Primer duelo entre padre e hijo en la NBA",
-    "Philadelphia 76ers 104-126 Los Lakers",
-    "LeBron tiene casi 42 años",
+    "Triunfo de los 76ers por 104-126 frente a los Lakers",
     "Homenaje de los Lakers a LeBron"
    ],
    "izq": "",
    "der": "",
-   "co": "LeBron y Bronny James se enfrentaron en la NBA en el primer duelo de padre e hijo de la liga.",
+   "co": "LeBron y Bronny James se enfrentan por primera vez en la NBA, en un partido histórico.",
    "o": [
     "elpais",
     "elmundo",
@@ -339,60 +499,6 @@
     "elpais": "https://elpais.com/deportes/baloncesto/2026-12-26/lebron-james-y-bronny-james-padre-e-hijo-que-hacen-historia-en-la-nba.html"
    },
    "ts": 1798299598
-  },
-  {
-   "id": "hcd21ebbed7",
-   "c": "Deportes",
-   "min": 1,
-   "t": "Van der Poel gana en Gavere tras sufrir ante Thibau Nys",
-   "l": "Mathieu van der Poel ha ganado la carrera de Gavere tras caerse a dos vueltas del final y superar a Thibau Nys en el último giro. Es su 27ª victoria consecutiva.",
-   "x": "MARCA cuenta que el neerlandés sufrió una caída a dos vueltas del final y que solo doblegó a Nys por pundonor en el último giro, con once segundos de margen. AS destaca la exhibición de fuerza y que alcanza su 27ª victoria consecutiva tras un ataque demoledor.",
-   "e": [
-    "Victoria en Gavere",
-    "Caída a dos vueltas del final",
-    "Ventaja de once segundos sobre Nys",
-    "27ª victoria consecutiva"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Van der Poel ganó en Gavere tras una caída y un duelo final con Thibau Nys.",
-   "o": [
-    "marca",
-    "as"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/ciclismo/2026/12/26/der-poel-sangra-gavere-mantener-dominio-sobre-barro.html",
-    "as": "https://as.com/ciclismo/mas_ciclismo/que-animal-eres-van-der-poel-f202612-n/"
-   },
-   "ts": 1798300148
-  },
-  {
-   "id": "h8bf89faf64",
-   "c": "Deportes",
-   "min": 2,
-   "t": "El caso Freire: la defensa recurre el auto de prisión del exciclista",
-   "l": "La defensa de Óscar Freire ha recurrido el auto de prisión del tricampeón del mundo, detenido por la presunta agresión a su expareja y a un hombre que estaba con ella.",
-   "x": "El Español indica que la defensa pide la libertad con medidas de control, mientras la acusación se opone. Su arraigo cántabro y la ausencia de antecedentes graves sustentan la petición. MARCA añade que la abogada de su esposa explica las diferentes posiciones de las acusaciones sobre su posible libertad.",
-   "e": [
-    "Freire fue detenido por la presunta agresión",
-    "La defensa pide libertad con medidas de control",
-    "La acusación se opone",
-    "El caso se tramitará por vía de jurado popular según El Español"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "La defensa de Óscar Freire recurre el auto de prisión y pide su libertad con medidas de control.",
-   "o": [
-    "lavanguardia",
-    "elespanol",
-    "marca"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/ciclismo/2026/12/26/batalla-freire-salir-prision-dilema-expareja-debate-moral.html",
-    "elespanol": "https://www.elespanol.com/deportes/ciclismo/20261226/oscar-freire-recurre-auto-prision-defensa-pide-libertad-medidas-control-acusacion-opone/1003744507766_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/20261226/11717143/defensa-oscar-freire-recurre-auto-prision.html"
-   },
-   "ts": 1798287658
   }
  ]
 }
