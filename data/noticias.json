@@ -1,22 +1,113 @@
 {
- "actualizado": "2026-12-26T13:27:23+00:00",
+ "actualizado": "2026-12-26T13:43:45+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
+  {
+   "id": "h26eaeb57dd",
+   "c": "Internacional",
+   "min": 2,
+   "t": "EEUU refuerza su presencia militar cerca de Cuba y crece la amenaza de un ataque",
+   "l": "El Ejército estadounidense realiza ejercicios anfibios en el Caribe, cerca de Guantánamo, mientras se avista un buque de guerra a 12 kilómetros de la costa cubana. Trump no descarta una intervención militar en la isla.",
+   "x": "Pasajeros del crucero MS Volendam grabaron el 24 de diciembre un buque de guerra estadounidense frente a Cuba, y Reuters verificó las imágenes. El Mando Sur habla de ejercicios de entrenamiento marítimo y anfibio, mientras La Habana advierte de que un ataque sería un verdadero infierno. Los medios recuerdan que Trump lleva un año de amenazas a la isla y aplica un cerco energético que agrava la crisis en el país.",
+   "e": [
+    "Buque de la Armada de EEUU avistado a 12 km de la costa cubana",
+    "Ejercicios cerca de la Base de Guantánamo según el Mando Sur",
+    "Trump mantiene la incógnita sobre una intervención",
+    "Cerco energético y crisis de suministros en Cuba"
+   ],
+   "izq": "elDiario.es y El País se centran en la amenaza de ataque y en el sufrimiento de la población cubana.",
+   "der": "Libertad Digital y ABC se centran en el avistamiento del buque y en la escalada de tensión con La Habana.",
+   "co": "Todos informan del buque de guerra estadounidense cerca de Cuba y del temor a un ataque militar.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "lavanguardia",
+    "elconfidencial",
+    "elespanol",
+    "elmundo",
+    "theobjective",
+    "abc",
+    "libertaddigital"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/crucero-graba-buque-guerra-eeuu-cuba-trump_4494158/",
+    "libertaddigital": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-26/avistan-un-buque-de-guerra-de-estados-unidos-cerca-de-cuba-7509804/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "theobjective": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/",
+    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261226/trump-estrecha-cerco-cuba-crece-tension-militar-despliegue-buques-aviones-eeuu/1003744507671_0.html",
+    "abc": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
+    "elpais": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html"
+   },
+   "ts": 1798279253
+  },
+  {
+   "id": "hd35c47a81a",
+   "c": "Política",
+   "min": 1,
+   "t": "PP y Vox alargan las negociaciones de su pacto programático",
+   "l": "PP y Vox se dan más margen para cerrar un acuerdo programático. Abascal no ha aclarado si entrará en el Gobierno.",
+   "x": "Según The Objective y Europa Press, las dos formaciones reconocen fricciones y diferencias en algunos asuntos, aunque se ven capaces de superarlas. El acuerdo incluiría la aprobación anual de un proyecto de Presupuestos Generales del Estado.",
+   "e": [
+    "Negociación PP-Vox en curso sin fecha cerrada",
+    "Presupuestos anuales incluidos en el pacto",
+    "Abascal mantiene la incógnita sobre su entrada en el Gobierno"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios coinciden en que las negociaciones se alargan y que Abascal no aclara si entrará en el Gobierno.",
+   "o": [
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/pp-vox-negociaciones-abascal-gobierno/"
+   },
+   "ts": 1798275907
+  },
+  {
+   "id": "h500dc4e089",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un incendio en una residencia de ancianos de Brasil deja al menos 13 muertos",
+   "l": "Un incendio en una residencia de mayores del sur de Brasil ha causado al menos 13 muertos y ocho heridos. La estructura sigue vigilada por riesgo de colapso.",
+   "x": "Los bomberos rescataron a siete personas y las trasladaron a centros de salud, según El Español. El Confidencial señala que los forenses trabajan en la identificación oficial de las víctimas mientras los afectados reciben atención.",
+   "e": [
+    "Al menos 13 o 14 muertos según la cifra de cada medio",
+    "Ocho o siete heridos",
+    "Estructura bajo vigilancia por riesgo de colapso"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios informan de un incendio en una residencia de mayores del sur de Brasil con varios muertos y heridos.",
+   "o": [
+    "elconfidencial",
+    "elespanol"
+   ],
+   "links": {
+    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/incendio-residencia-ancianos-porto-belo-1tps_4494154/",
+    "elespanol": "https://www.elespanol.com/mundo/america/20261226/incendio-residencia-mayores-brasil-deja-catorce-muertos-obliga-evacuar-decenas-personas/1003744507725_0.html"
+   },
+   "ts": 1798281582
+  },
   {
    "id": "h03b46aaea4",
    "c": "Internacional",
    "min": 2,
-   "t": "Rusia reanuda los bombardeos sobre Kiev tras acabar la tregua navideña",
-   "l": "Rusia atacó Kiev y Zaporiyia nada más expirar la primera tregua navideña. Los medios recogen varios muertos y heridos, y ambos países se acusan de violar el alto el fuego.",
-   "x": "La Vanguardia señala que el alto el fuego se cumplió en general, sin ataques masivos, aunque ambas partes se acusaron de miles de violaciones. El Confidencial indica que el ataque interrumpió el suministro de agua y electricidad en amplias zonas de Kiev. El Mundo recuerda que las dos siguientes treguas serán del 31 de diciembre al 2 de enero y del 6 al 8 de enero. El Español vincula la primera tregua a la mediación de Trump.",
+   "t": "Rusia reanuda los bombardeos sobre Ucrania al terminar la tregua de Navidad",
+   "l": "Rusia ataca Kiev y otras ciudades ucranianas nada más expirar la tregua navideña. Los ataques dejan muertos y heridos, y ambos países se acusan de violar el alto el fuego.",
+   "x": "Según El País, al menos dos personas murieron en ataques con drones en Kiev y Zaporiyia. El Confidencial y El Mundo hablan de un muerto y 13 heridos, y The Objective de al menos 11 heridos. La tregua fue la primera de tres acordadas con mediación de EEUU, y las siguientes son del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
    "e": [
-    "Ataques con drones en Kiev y Zaporiyia según El País",
-    "Corte de agua y electricidad en zonas de Kiev",
-    "Próximas treguas: 31 de diciembre al 2 de enero y 6 al 8 de enero"
+    "Tregua navideña de 48 horas concluida",
+    "Al menos uno o dos muertos según el medio",
+    "Cortes de agua y luz en Kiev según El Confidencial",
+    "Dos treguas más previstas en enero"
    ],
-   "izq": "El País destaca los dos muertos y la denuncia mutua de vulneraciones del alto el fuego.",
-   "der": "El Confidencial y El Mundo se centran en los cortes de suministro y en las próximas treguas; El Español recuerda la mediación de Trump.",
-   "co": "Todos informan de ataques rusos sobre Kiev tras el fin de la tregua navideña.",
+   "izq": "",
+   "der": "",
+   "co": "Todos informan de nuevos ataques rusos contra Kiev tras el fin de la tregua, con muertos y heridos.",
    "o": [
     "elpais",
     "lavanguardia",
@@ -36,47 +127,229 @@
    "ts": 1798290992
   },
   {
-   "id": "hccfa0a5e29",
-   "c": "Política",
-   "min": 2,
-   "t": "PP y Vox alargan las negociaciones de su pacto programático",
-   "l": "PP y Vox se han dado más margen para acordar un pacto programático que incluya la aprobación anual de los Presupuestos. Abascal mantiene la incógnita de si entrará en el Gobierno.",
-   "x": "Europa Press recoge que ambos partidos reconocen fricciones y altibajos porque son partidos distintos, pero se ven capaces de superarlos. El Español detalla que el equipo de Tellado rechaza el término remigración y defiende la inmigración legal, frente al plantel de Garriga. Según El Español, la prioridad nacional de los pactos autonómicos exige cambiar leyes y el Tribunal Constitucional suspendió la primera norma valenciana que la desarrolla.",
+   "id": "h19fdb005a5",
+   "c": "Cultura",
+   "min": 1,
+   "t": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+   "l": "El actor y director Clint Eastwood ha fallecido a los 96 años. Su hijo Scott le ha dedicado un homenaje por Nochebuena.",
+   "x": "elDiario.es recoge la noticia de su muerte, mientras 20minutos informa del homenaje de su hijo Scott Eastwood, actor y productor que trabajó a sus órdenes. AS recuerda que dirigió 'Cartas desde Iwo Jima', y Libertad Digital destaca su defensa de la soberanía individual y del cine sin ataduras ideológicas.",
    "e": [
-    "Presupuestos anuales incluidos en el pacto",
-    "Abascal sin decidir si entra en el Gobierno",
-    "Diferencias en inmigración legal, UE y clima"
+    "Fallecido a los 96 años",
+    "Homenaje de su hijo Scott Eastwood por Nochebuena",
+    "Dirigió 'Cartas desde Iwo Jima'"
    ],
    "izq": "",
-   "der": "El Español subraya las discrepancias internas sobre remigración e inmigración legal.",
-   "co": "Ambos confirman que las negociaciones se alargan y que Abascal no ha decidido si entra en el Gobierno.",
+   "der": "Libertad Digital subraya su defensa de la libertad individual frente a la corrección política.",
+   "co": "Todos informan del fallecimiento de Clint Eastwood y destacan su carrera en el cine.",
    "o": [
-    "elespanol",
+    "eldiario",
+    "20minutos",
+    "libertaddigital",
+    "as"
+   ],
+   "links": {
+    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-26/clint-eastwood-el-libertario-incontrolable-que-desespero-al-hollywood-bienpensante-7509689/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "eldiario": "https://www.eldiario.es/spin/andrew-garfield-lideres-inteligencia-artificial-resulta-importante-cuestionar-pm_1_13757601.html",
+    "as": "https://as.com/meristation/cine/clint-eastwood-dirigio-esta-gran-pelicula-de-la-segunda-guerra-mundial-ojala-la-hubiera-visto-mas-gente-f202612-n/",
+    "20minutos": "https://www.20minutos.es/cinemania/noticias/scott-eastwood-homenajea-su-padre-clint-eastwood-por-nochebuena-gracias-por-todo-carino_7077860_0.html"
+   },
+   "ts": 1798282800
+  },
+  {
+   "id": "he0cc7ac497",
+   "c": "Política",
+   "min": 1,
+   "t": "Bildu se presenta como 'enemigo a batir' de PP y Vox en el Congreso",
+   "l": "El portavoz de EH Bildu en el Congreso, Oskar Matute, asegura que su formación será el enemigo a batir para PP y Vox. Dice que no afronta la nueva etapa con miedo.",
+   "x": "Europa Press y The Objective recogen las declaraciones de Matute, que considera este papel un honor y reconoce que avanzar será más difícil de lo que querría. El Ejecutivo de EH Bildu se reunirá el 10 de enero en Gernika, según El País, en una cita que será más simbólica que operativa.",
+   "e": [
+    "Oskar Matute es portavoz de EH Bildu en el Congreso",
+    "Reunión de fuerzas soberanistas el 10 de enero en Gernika"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios recogen que Matute considera a Bildu el enemigo a batir de PP y Vox.",
+   "o": [
     "theobjective",
     "europapress"
    ],
    "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/pp-vox-negociaciones-abascal-gobierno/"
+    "europapress": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/matute-bildu-enemigo-pp-vox/"
    },
-   "ts": 1798275907
+   "ts": 1798283378
+  },
+  {
+   "id": "h1cea8fb1da",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un detenido por apuñalar a tres personas en un parque de Bilbao",
+   "l": "La Ertzaintza ha detenido a un hombre de 38 años que apuñaló a tres personas, una de ellas de gravedad, en el parque de Etxebarria de Bilbao.",
+   "x": "Según 20minutos, el presunto agresor fue arrestado poco después de huir del lugar de los hechos. El Mundo informa de que varias patrullas se desplegaron y comenzaron la búsqueda antes de la detención. Las víctimas son tres ancianos.",
+   "e": [
+    "Presunto agresor de 38 años",
+    "Tres víctimas, una en estado grave",
+    "Detenido poco después de huir"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios informan de la detención de un hombre tras apuñalar a tres personas en Bilbao.",
+   "o": [
+    "20minutos",
+    "elmundo"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html",
+    "20minutos": "https://www.20minutos.es/pais-vasco/detenido-un-hombre-por-apunalar-tres-personas-una-ellas-estado-grave-un-parque-bilbao_7077891_0.html"
+   },
+   "ts": 1798289429
+  },
+  {
+   "id": "h5fd97e9016",
+   "c": "Ciencia",
+   "min": 1,
+   "t": "Descubierta una nueva especie de musaraña en las montañas de Colorado",
+   "l": "Un equipo de investigadores ha identificado nueve ejemplares de una nueva especie de musaraña en las montañas de Colorado. Es el primer hallazgo similar en 88 años.",
+   "x": "Según elDiario.es, los animales pesan apenas tres gramos y habitan en zonas montañosas de Colorado. El hallazgo supone el primer descubrimiento de una especie de mamífero terrestre en Estados Unidos desde hace 88 años.",
+   "e": [
+    "Nueve ejemplares identificados",
+    "Pesan unos tres gramos",
+    "Primer hallazgo similar en 88 años"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Se informa del descubrimiento de la nueva especie de musaraña en Colorado.",
+   "o": [
+    "eldiario"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/spin/mundo-animal/descubren-nueva-especie-mamifero-terrestre-estados-unidos-88-anos-hallazgo-similar-pm_1_13759945.html"
+   },
+   "ts": 1798291857
+  },
+  {
+   "id": "h0c8382de95",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Ormuz: se suceden los incendios de petroleros tras chocar con minas marítimas",
+   "l": "Un tercer petrolero se ha incendiado tras impactar contra una mina marítima en el este del estrecho de Ormuz. La Armada iraní acusa al buque de desatender las advertencias.",
+   "x": "Europa Press recoge que la Armada iraní acusa al buque de entrar en una zona restringida. El Español informa de que los petroleros han provocado incendios tras chocar contra minas en las inmediaciones del estrecho.",
+   "e": [
+    "Tercer petrolero incendiado en Ormuz",
+    "Impacto contra una mina marítima",
+    "Armada iraní acusa al buque de ignorar advertencias"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios informan de un nuevo incendio de un petrolero tras chocar con una mina en Ormuz.",
+   "o": [
+    "elespanol",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/internacional/noticia-tercer-petrolero-incendia-impactar-contra-mina-maritima-estrecho-ormuz-20261226111307.html",
+    "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261226/petroleros-internacionales-llamas-chocar-minas-marinas-cerca-estrecho-ormuz/1003744507750_0.html"
+   },
+   "ts": 1798285691
+  },
+  {
+   "id": "h6ce5c8130a",
+   "c": "Mundo online",
+   "min": 1,
+   "t": "Paula Badosa denuncia el odio en redes sociales en su mensaje navideño",
+   "l": "La tenista Paula Badosa ha compartido un mensaje navideño en el que reclama empatía y denuncia la hostilidad que sufren las deportistas en internet.",
+   "x": "La Vanguardia y MARCA recogen el mensaje de la tenista, en el que lamenta la negatividad que impera en las redes sociales. 20minutos la cita con la frase 'La vida pasa muy rápido como para perder el tiempo odiando'.",
+   "e": [
+    "Mensaje navideño de Paula Badosa",
+    "Denuncia la hostilidad hacia las deportistas en internet",
+    "Reclama más empatía"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos recogen el mensaje navideño de Badosa contra el odio en redes sociales.",
+   "o": [
+    "20minutos",
+    "lavanguardia",
+    "marca"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/tenis/2026/12/26/contundente-mensaje-navideno-paula-badosa-odio-redes-sociales.html",
+    "lavanguardia": "https://www.lavanguardia.com/clic/20261226/11717133/paula-badosa-aprovecha-mensaje-navideno-denunciar-hostilidad-sufren-deportistas-internet-lol.html",
+    "20minutos": "https://www.20minutos.es/deportes/tenis/paula-badosa-felicita-navidad-con-un-mensaje-reflexivo-vida-pasa-muy-rapido-como-para-perder-tiempo-odiando_7077886_0.html"
+   },
+   "ts": 1798290338
+  },
+  {
+   "id": "h2c8374b9fe",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Un matrimonio de octogenarios aparece muerto en un portal de Salamanca",
+   "l": "La Policía Nacional investiga la muerte de un matrimonio de octogenarios hallado en un portal de Salamanca. La hipótesis principal es una caída accidental.",
+   "x": "El Mundo informa de que el aviso llegó al 112 de Castilla y León a las 12:11 horas, tras una alerta vecinal. La Razón indica que no se descarta ninguna hipótesis, aunque todo apunta a una caída fortuita por su edad. 20minutos señala que la investigación continúa.",
+   "e": [
+    "Matrimonio de octogenarios hallado en un portal",
+    "Aviso al 112 de Castilla y León a las 12:11",
+    "Hipótesis principal: caída accidental"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos informan del hallazgo del matrimonio y de que la hipótesis principal es una caída accidental.",
+   "o": [
+    "20minutos",
+    "elmundo",
+    "larazon"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/espana/2026/12/26/6b2fad43fc6c83376a8b4570.html",
+    "20minutos": "https://www.20minutos.es/castilla-y-leon/salamanca/investigan-muerte-un-matrimonio-octogenarios-hallado-un-portal-salamanca_7077879_0.html",
+    "larazon": "https://www.larazon.es/castilla-y-leon/investigan-muerte-matrimonio-octogenarios-hallado-portal-salamanca_202612266b2fc166182d56027db8f6f6.html"
+   },
+   "ts": 1798291814
+  },
+  {
+   "id": "h0072a9b27e",
+   "c": "Política",
+   "min": 1,
+   "t": "El mensaje de Felipe VI en Nochebuena logra su mejor cuota desde la pandemia",
+   "l": "El discurso de Nochebuena del Rey ha sido el menos visto de la historia, aunque ha logrado su mejor cuota de pantalla desde la pandemia, con un 66,1%.",
+   "x": "El País señala que La 1 fue la cadena más elegida y que el mensaje tuvo mayor seguimiento en Aragón, Madrid y Andalucía. La Vanguardia y The Objective cifran la audiencia en unos 5,5 millones de espectadores, cuatro décimas más que el año anterior.",
+   "e": [
+    "Cuota de pantalla de 66,1%",
+    "Unos 5,5 millones de espectadores",
+    "La 1 fue la cadena más vista"
+   ],
+   "izq": "El País destaca que es el mensaje menos visto de la historia.",
+   "der": "Libertad Digital destaca que es la mejor cuota desde 2020.",
+   "co": "Todos coinciden en que el discurso logra la mejor cuota de pantalla desde la pandemia.",
+   "o": [
+    "elpais",
+    "lavanguardia",
+    "theobjective",
+    "libertaddigital"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
+    "lavanguardia": "https://www.lavanguardia.com/television/20261226/11717115/discurso-rey-alcanza-66-1-cuota-pantalla-mejor-dato-pandemia.html",
+    "theobjective": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/",
+    "libertaddigital": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-26/el-discurso-de-nochebuena-de-felipe-vi-firma-su-mejor-cuota-de-pantalla-desde-2020-7509865/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+   },
+   "ts": 1798286066
   },
   {
    "id": "h77d36fc479",
    "c": "Sociedad",
    "min": 2,
-   "t": "La defensa de Óscar Freire recurre el auto de prisión y pide su libertad",
-   "l": "La defensa del exciclista Óscar Freire ha recurrido el auto de prisión y pide su salida con medidas de control. Está investigado por la presunta agresión a su expareja y a un hombre que estaba con ella.",
-   "x": "El Español indica que el arraigo cántabro y la ausencia de antecedentes graves sustentan la petición, mientras la acusación se opone. Según El Español, el caso se tramitará por la vía del jurado popular. AS recoge que la salida podría producirse con la condición de no acercarse a su expareja ni al hombre que la acompañaba. MARCA señala que las acusaciones tienen posiciones distintas sobre su posible libertad.",
+   "t": "La Fiscalía y la defensa de Óscar Freire discrepan sobre su prisión provisional",
+   "l": "La defensa del exciclista Óscar Freire recurre el auto de prisión y pide su salida con medidas de control. La acusación se opone a la petición.",
+   "x": "El Español indica que la defensa alega su arraigo cántabro y la ausencia de antecedentes graves, mientras otro abogado alegará riesgo de reincidencia y de huida. Freire fue detenido por la presunta agresión a su expareja y a un hombre que estaba con ella, según La Vanguardia.",
    "e": [
-    "Recurso contra el auto de prisión",
-    "Presunta agresión a su expareja y a un hombre",
-    "Caso por la vía del jurado popular"
+    "Freire fue detenido por presunta agresión a su expareja y a un hombre",
+    "La defensa pide libertad con medidas de control",
+    "La acusación se opone"
    ],
    "izq": "",
-   "der": "El Español pone el foco en el arraigo y en la petición de libertad con medidas de control.",
-   "co": "Todos informan de que la defensa recurre el auto de prisión y pide la libertad con medidas de control.",
+   "der": "",
+   "co": "Todos informan del recurso de la defensa contra el auto de prisión de Óscar Freire.",
    "o": [
     "20minutos",
     "lavanguardia",
@@ -94,296 +367,20 @@
    "ts": 1798287658
   },
   {
-   "id": "h6ce5c8130a",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Paula Badosa pide menos odio en redes sociales en su mensaje navideño",
-   "l": "La tenista Paula Badosa ha lanzado un mensaje navideño contra la hostilidad en redes sociales. Denuncia que las deportistas sufren ataques en Internet y reclama más empatía.",
-   "x": "20minutos recoge su frase: la vida pasa muy rápido como para perder el tiempo odiando. La Vanguardia señala que lamenta la negatividad que impera en las redes y pide ser más comprensivos con los demás. MARCA añade que denuncia la hostilidad que sufren las deportistas en Internet.",
-   "e": [
-    "Mensaje navideño de Paula Badosa",
-    "Denuncia la hostilidad hacia las deportistas en Internet",
-    "Llamada a la empatía en redes"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recogen el mensaje navideño de Badosa contra el odio en las redes.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "marca"
-   ],
-   "links": {
-    "marca": "https://www.marca.com/tenis/2026/12/26/contundente-mensaje-navideno-paula-badosa-odio-redes-sociales.html",
-    "lavanguardia": "https://www.lavanguardia.com/clic/20261226/11717133/paula-badosa-aprovecha-mensaje-navideno-denunciar-hostilidad-sufren-deportistas-internet-lol.html",
-    "20minutos": "https://www.20minutos.es/deportes/tenis/paula-badosa-felicita-navidad-con-un-mensaje-reflexivo-vida-pasa-muy-rapido-como-para-perder-tiempo-odiando_7077886_0.html"
-   },
-   "ts": 1798290338
-  },
-  {
-   "id": "h26eaeb57dd",
-   "c": "Internacional",
-   "min": 2,
-   "t": "EEUU despliega buques militares cerca de Cuba mientras crece la amenaza de ataque",
-   "l": "Un buque de guerra estadounidense fue grabado a 12 kilómetros de la costa cubana en Nochebuena. El Mando Sur habla de ejercicios de entrenamiento mientras crece el temor a un ataque militar.",
-   "x": "El País recoge que Trump alimenta con su retórica la posibilidad de una intervención, mientras aplica un cerco energético que agudiza la miseria de la población. El Confidencial indica que Reuters verificó las imágenes y que La Habana avisa de que un ataque sería un verdadero infierno. Libertad Digital cita a The Wall Street Journal, que señala la opción de matar a los dirigentes del régimen. El Mundo recoge el temor de los cubanos en vísperas de Navidad.",
-   "e": [
-    "Buque Hershel Woody Williams avistado el 24 de diciembre",
-    "Grabación a 12 kilómetros de la costa cubana",
-    "Mando Sur habla de ejercicios de entrenamiento"
-   ],
-   "izq": "El País subraya el cerco energético y la miseria que sufre la población cubana.",
-   "der": "El Confidencial y El Mundo se centran en el avistamiento y la advertencia de La Habana; Libertad Digital en las opciones que señala The Wall Street Journal.",
-   "co": "Todos recogen la presencia de un buque de guerra estadounidense frente a Cuba y el temor a un ataque.",
-   "o": [
-    "eldiario",
-    "elpais",
-    "lavanguardia",
-    "elconfidencial",
-    "elespanol",
-    "elmundo",
-    "theobjective",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "eldiario": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
-    "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-26/matar-a-los-dirigentes-del-regimen-una-de-las-opciones-de-trump-en-cuba-7509601/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/crucero-graba-buque-guerra-eeuu-cuba-trump_4494158/",
-    "theobjective": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/",
-    "elespanol": "https://www.elespanol.com/mundo/america/eeuu/20261226/trump-estrecha-cerco-cuba-crece-tension-militar-despliegue-buques-aviones-eeuu/1003744507671_0.html",
-    "abc": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
-    "elpais": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html"
-   },
-   "ts": 1798279253
-  },
-  {
-   "id": "h0072a9b27e",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "El discurso navideño del Rey logra un 66,1% de cuota de pantalla",
-   "l": "El mensaje de Felipe VI en Nochebuena fue el menos visto de la historia en audiencia, pero con la mejor cuota desde la pandemia. Reunió a 5,5 millones de espectadores y un 66,1% de cuota.",
-   "x": "La Vanguardia indica que la cuota es cuatro décimas superior a la del año pasado. El País señala que La 1 fue la cadena más elegida y que el mayor seguimiento se dio en Aragón, Madrid y Andalucía. Libertad Digital coincide en la mejor cuota desde 2020 y en el peso de Aragón. ABC destaca que el discurso puso el acento en la cuestión socioeconómica y tuvo menos extensión que en años anteriores.",
-   "e": [
-    "5,5 millones de espectadores",
-    "Cuota del 66,1%",
-    "La 1 fue la cadena más vista"
-   ],
-   "izq": "El País destaca que es el mensaje menos visto de la historia pese a su buena cuota.",
-   "der": "ABC subraya el mensaje socioeconómico; Libertad Digital se fija en la cuota y en Aragón.",
-   "co": "Todos coinciden en la buena cuota de pantalla del mensaje del Rey.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "theobjective",
-    "abc",
-    "libertaddigital"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
-    "lavanguardia": "https://www.lavanguardia.com/television/20261226/11717115/discurso-rey-alcanza-66-1-cuota-pantalla-mejor-dato-pandemia.html",
-    "theobjective": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/",
-    "libertaddigital": "https://www.libertaddigital.com/chic/entretenimiento/2026-12-26/el-discurso-de-nochebuena-de-felipe-vi-firma-su-mejor-cuota-de-pantalla-desde-2020-7509865/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "abc": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html"
-   },
-   "ts": 1798286989
-  },
-  {
-   "id": "h19fdb005a5",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Muere Clint Eastwood a los 96 años",
-   "l": "Muere Clint Eastwood, leyenda del cine, a los 96 años. Su hijo Scott Eastwood le dedicó un homenaje por Nochebuena.",
-   "x": "AS recuerda que dirigió Cartas desde Iwo Jima y que su muerte se produjo recientemente. Libertad Digital lo describe como un libertario que forjó su leyenda frente a la corrección política y en defensa de la soberanía individual. Scott Eastwood, que trabajó con su padre en varias películas, lo despidió con un mensaje de cariño.",
-   "e": [
-    "Clint Eastwood murió a los 96 años",
-    "Dirigió Cartas desde Iwo Jima",
-    "Homenaje de su hijo Scott por Nochebuena"
-   ],
-   "izq": "",
-   "der": "Libertad Digital destaca su defensa de la soberanía individual y del cine sin ataduras ideológicas.",
-   "co": "Todos informan de la muerte de Clint Eastwood.",
-   "o": [
-    "eldiario",
-    "20minutos",
-    "libertaddigital",
-    "as"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-26/clint-eastwood-el-libertario-incontrolable-que-desespero-al-hollywood-bienpensante-7509689/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/spin/andrew-garfield-lideres-inteligencia-artificial-resulta-importante-cuestionar-pm_1_13757601.html",
-    "as": "https://as.com/meristation/cine/clint-eastwood-dirigio-esta-gran-pelicula-de-la-segunda-guerra-mundial-ojala-la-hubiera-visto-mas-gente-f202612-n/",
-    "20minutos": "https://www.20minutos.es/cinemania/noticias/scott-eastwood-homenajea-su-padre-clint-eastwood-por-nochebuena-gracias-por-todo-carino_7077860_0.html"
-   },
-   "ts": 1798282800
-  },
-  {
-   "id": "h0893c5acc2",
-   "c": "Política",
-   "min": 1,
-   "t": "EH Bildu se ve como el enemigo a batir de PP y Vox",
-   "l": "El portavoz de EH Bildu en el Congreso, Oskar Matute, cree que su formación será el enemigo a batir para PP y Vox. Lo considera un honor.",
-   "x": "Europa Press recoge que Matute asegura no afrontar la nueva etapa con miedo y que es más difícil avanzar a la velocidad que querría. El País señala que EH Bildu aprovecha su éxito electoral para tratar de liderar la batalla contra PP y Vox, con una reunión de fuerzas soberanistas el 10 de enero en Gernika. The Objective reproduce la misma idea de Matute sobre el enemigo a batir.",
-   "e": [
-    "Oskar Matute, portavoz de EH Bildu en el Congreso",
-    "Reunión soberanista el 10 de enero en Gernika",
-    "Éxito electoral de EH Bildu"
-   ],
-   "izq": "El País enfoca la reunión de Gernika y el éxito electoral como intento de liderar la oposición.",
-   "der": "The Objective destaca la etiqueta de enemigo a batir.",
-   "co": "Todos recogen que Matute considera a Bildu el enemigo a batir de PP y Vox.",
-   "o": [
-    "elpais",
-    "theobjective",
-    "europapress"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
-    "europapress": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/matute-bildu-enemigo-pp-vox/"
-   },
-   "ts": 1798283378
-  },
-  {
-   "id": "h0c8382de95",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Un tercer petrolero arde tras chocar con una mina en el estrecho de Ormuz",
-   "l": "Un tercer petrolero se ha incendiado tras impactar contra una mina marítima en el estrecho de Ormuz. La Armada iraní acusa al buque de desatender advertencias y normas de navegación.",
-   "x": "El Español habla de una sucesión de incendios de petroleros por impactos contra minas marítimas en las inmediaciones del estrecho. Europa Press precisa que el buque entró en una zona restringida antes de chocar. Ambas informaciones coinciden en el origen del incendio, aunque no en todos los detalles de la secuencia.",
-   "e": [
-    "Tercer petrolero incendiado en Ormuz",
-    "Impacto contra una mina en zona restringida",
-    "Versión de la Armada de Irán"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos cuentan el incendio de un petrolero tras chocar con una mina en Ormuz.",
-   "o": [
-    "elespanol",
-    "europapress"
-   ],
-   "links": {
-    "europapress": "https://www.europapress.es/internacional/noticia-tercer-petrolero-incendia-impactar-contra-mina-maritima-estrecho-ormuz-20261226111307.html",
-    "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261226/petroleros-internacionales-llamas-chocar-minas-marinas-cerca-estrecho-ormuz/1003744507750_0.html"
-   },
-   "ts": 1798285691
-  },
-  {
-   "id": "h500dc4e089",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un incendio en una residencia de ancianos del sur de Brasil deja varios muertos",
-   "l": "Un incendio en una residencia de mayores del sur de Brasil ha causado entre 13 y 14 muertos y entre siete y ocho heridos, según los medios.",
-   "x": "El Confidencial indica que la estructura permanece bajo vigilancia por riesgo de colapso y que los forenses trabajan en la identificación oficial. El Español señala que los bomberos rescataron a siete personas, que fueron trasladadas a centros de salud para recibir atención médica.",
-   "e": [
-    "Entre 13 y 14 muertos según los medios",
-    "Entre siete y ocho heridos",
-    "Estructura bajo vigilancia por riesgo de colapso"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos informan de un incendio en una residencia de ancianos del sur de Brasil con muertos y heridos.",
-   "o": [
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/incendio-residencia-ancianos-porto-belo-1tps_4494154/",
-    "elespanol": "https://www.elespanol.com/mundo/america/20261226/incendio-residencia-mayores-brasil-deja-catorce-muertos-obliga-evacuar-decenas-personas/1003744507725_0.html"
-   },
-   "ts": 1798281582
-  },
-  {
-   "id": "h08c6aa8c9d",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Un incendio hace que la Ebola en el Congo supere los 7.000 muertos",
-   "l": "El brote de ébola en la República Democrática del Congo supera los 7.000 muertos y tiene casi 14.000 casos confirmados. Sigue siendo una emergencia sanitaria internacional.",
-   "x": "20minutos indica que la tasa de letalidad es del 50,3%. La Razón da las mismas cifras de casos confirmados y muertos. Los textos no aportan más antecedentes sobre el brote.",
-   "e": [
-    "Más de 7.000 muertos",
-    "Casi 14.000 casos confirmados",
-    "Tasa de letalidad del 50,3%"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos cifran más de 7.000 muertos y casi 14.000 casos confirmados.",
-   "o": [
-    "20minutos",
-    "larazon"
-   ],
-   "links": {
-    "larazon": "https://www.larazon.es/sociedad/brote-ebola-declarado-congo-supera-umbral-7000-muertos_202612266b2fb070182d56027db8eff1.html",
-    "20minutos": "https://www.20minutos.es/internacional/brote-ebola-republica-democratica-congo-supera-los-7-000-muertos_7077894_0.html"
-   },
-   "ts": 1798290916
-  },
-  {
-   "id": "h2c8374b9fe",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Investigan la muerte de un matrimonio de octogenarios en un portal de Salamanca",
-   "l": "La Policía Nacional investiga la muerte de un matrimonio de octogenarios hallado en un portal de Salamanca. Las primeras hipótesis apuntan a una caída accidental.",
-   "x": "El Mundo recoge que el aviso llegó al 112 de Castilla y León hacia las 12:11 horas, después de que una persona alertara de dos personas tendidas en el interior del inmueble. 20minutos indica que la Policía continúa investigando las circunstancias del fallecimiento de ambos.",
-   "e": [
-    "Matrimonio de octogenarios hallado en un portal",
-    "Aviso al 112 de Castilla y León sobre las 12:11",
-    "Primera hipótesis: caída accidental"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos informan de la muerte del matrimonio y de la investigación policial.",
-   "o": [
-    "20minutos",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/espana/2026/12/26/6b2fad43fc6c83376a8b4570.html",
-    "20minutos": "https://www.20minutos.es/castilla-y-leon/salamanca/investigan-muerte-un-matrimonio-octogenarios-hallado-un-portal-salamanca_7077879_0.html"
-   },
-   "ts": 1798286873
-  },
-  {
-   "id": "h2ef7d3d42e",
-   "c": "Ciencia",
-   "min": 1,
-   "t": "Una científica de la Patagonia encuentra en el mar un alivio para la enfermedad de su hijo",
-   "l": "La bióloga marina Tamara Rubilar investigaba equinodermos en la Patagonia argentina cuando la enfermedad de su hijo cambió el rumbo de su trabajo.",
-   "x": "El País cuenta que Rubilar llevaba años investigando equinodermos en la Patagonia argentina. Según el texto, el padecimiento de su hijo le dio un giro a su trabajo. No hay más datos en la información recibida.",
-   "e": [
-    "Bióloga marina Tamara Rubilar",
-    "Investigación sobre equinodermos en la Patagonia argentina",
-    "Enfermedad de su hijo como punto de inflexión"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Solo El País cubre esta historia.",
-   "o": [
-    "elpais"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/argentina/2026-12-26/la-cientifica-que-encontro-en-el-fondo-del-mar-un-alivio-para-la-enfermedad-de-su-hijo.html"
-   },
-   "ts": 1798277400
-  },
-  {
-   "id": "h2d30db4a39",
+   "id": "h0c439b7422",
    "c": "Deportes",
    "min": 1,
-   "t": "LeBron y Bronny James se enfrentan por primera vez en la NBA",
-   "l": "LeBron James y su hijo Bronny se han enfrentado por primera vez como rivales en la NBA, en el regreso de LeBron a Los Ángeles. Es el primer duelo de padre e hijo en la liga.",
-   "x": "La Vanguardia indica que LeBron anotó 24 puntos en la victoria de los Sixers sobre los Lakers. El Mundo recoge su frase sobre un duelo con el que ni siquiera se sueña. MARCA destaca que el hijo lo defendió en Navidad. The Objective subraya que ambos hacen historia en la NBA.",
+   "t": "LeBron James se enfrenta a su hijo Bronny en el primer duelo de padre e hijo de la NBA",
+   "l": "LeBron James y su hijo Bronny han protagonizado el primer duelo entre padre e hijo en la NBA. Los Sixers ganaron a los Lakers por 126-104.",
+   "x": "La Vanguardia recoge que LeBron anotó 24 puntos en el triunfo de Philadelphia en Los Ángeles. MARCA y The Objective destacan la historia del primer enfrentamiento entre padre e hijo en la liga. El Mundo recoge las palabras de LeBron, que dice que es algo con lo que ni siquiera sueñas.",
    "e": [
-    "Primer duelo entre padre e hijo en la NBA",
-    "LeBron anotó 24 puntos según La Vanguardia",
-    "Partido en Los Ángeles el día de Navidad"
+    "Primer duelo padre-hijo en la NBA",
+    "Sixers 126-104 Lakers",
+    "LeBron anota 24 puntos"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos destacan que padre e hijo se han enfrentado por primera vez en la NBA.",
+   "co": "Todos destacan el duelo histórico entre LeBron James y su hijo Bronny en la NBA.",
    "o": [
     "lavanguardia",
     "elmundo",
@@ -396,32 +393,57 @@
     "theobjective": "https://theobjective.com/deportes/2026-12-26/lebron-bronny-james-historia-nba/",
     "elmundo": "https://www.elmundo.es/deportes/baloncesto/nba/2026/12/26/6b2fbc0dfdddff9e4e8b4573.html"
    },
-   "ts": 1798291044
+   "ts": 1798291594
   },
   {
-   "id": "ha177dca69d",
+   "id": "h8e07bf25aa",
    "c": "Deportes",
    "min": 1,
-   "t": "Morante de la Puebla se anunciará seis tardes en la Maestranza de Sevilla",
-   "l": "Morante de la Puebla toreará seis tardes en el abono de la Maestranza de Sevilla en 2027. Cerrará el cartel del Domingo de Resurrección, el 28 de marzo.",
-   "x": "El País indica que estará acompañado por David de Miranda y Pablo Aguado, con toros de Álvaro Núñez. Libertad Digital señala que los tres toreros salieron por la Puerta del Príncipe en 2026.",
+   "t": "Dumfries reconoce que juega menos de lo que le gustaría en el Real Madrid",
+   "l": "El lateral neerlandés del Real Madrid no ha logrado ganarse el puesto con Mourinho, tras el regreso de Valverde al lateral derecho.",
+   "x": "MARCA y AS coinciden en que el jugador ha perdido su puesto en el once tras el regreso de Valverde al lateral derecho. Dumfries se sincera sobre su situación en las declaraciones recogidas por AS.",
    "e": [
-    "Seis tardes en el abono de la Maestranza",
-    "Domingo de Resurrección, 28 de marzo",
-    "Acompañado por David de Miranda y Pablo Aguado"
+    "Dumfries juega menos de lo que quisiera",
+    "Valverde regresa al lateral derecho",
+    "Mourinho es el entrenador"
    ],
-   "izq": "El País se fija en el cartel con toros de Álvaro Núñez.",
-   "der": "Libertad Digital destaca que los tres toreros salieron por la Puerta del Príncipe en 2026.",
-   "co": "Ambos confirman las seis tardes de Morante en la Maestranza.",
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios recogen las declaraciones de Dumfries sobre su poca participación en el Real Madrid.",
    "o": [
-    "elpais",
-    "libertaddigital"
+    "as",
+    "marca"
    ],
    "links": {
-    "libertaddigital": "https://www.libertaddigital.com/cultura/toros/2026-12-26/morante-de-la-puebla-toreara-seis-tardes-en-la-maestranza-de-sevilla-en-2027-7509813/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elpais": "https://elpais.com/cultura/2026-12-26/morante-de-la-puebla-se-anunciara-seis-tardes-en-el-abono-de-la-maestranza.html"
+    "as": "https://as.com/futbol/primera/dumfries-juego-menos-de-lo-que-me-gustaria-f202612-n/",
+    "marca": "https://www.marca.com/futbol/real-madrid/2026/12/26/dumfries-juego-me-gustaria.html"
    },
-   "ts": 1798277082
+   "ts": 1798291842
+  },
+  {
+   "id": "h77e9754876",
+   "c": "Deportes",
+   "min": 1,
+   "t": "Un gol en propia puerta del Leeds da el segundo tanto al Aston Villa en Boxing Day",
+   "l": "Un error del defensa del Leeds Gruev, que introdujo el balón en su propia portería, dio el segundo gol al Aston Villa en la jornada de Boxing Day de la Premier League.",
+   "x": "MARCA y AS recogen la jugada del gol en propia puerta. AS explica que Gruev no se percató de dónde estaba situado su portero y que acabó introduciendo el balón en su propia portería.",
+   "e": [
+    "Gol en propia puerta de Gruev",
+    "Segundo tanto del Aston Villa",
+    "Partido del Boxing Day de la Premier League"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios informan del gol en propia puerta que dio el segundo tanto al Aston Villa ante el Leeds.",
+   "o": [
+    "marca",
+    "as"
+   ],
+   "links": {
+    "marca": "https://www.marca.com/futbol/premier-league/2026/12/26/01-0106-20261226-7-2-directo.html",
+    "as": "https://as.com/futbol/videos/que-ha-pasado-el-gol-en-propia-del-boxing-day-con-el-que-en-inglaterra-no-dan-credito-f202612-v/"
+   },
+   "ts": 1798290831
   }
  ]
 }
