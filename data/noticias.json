@@ -1,24 +1,59 @@
 {
- "actualizado": "2026-12-26T11:41:59+00:00",
+ "actualizado": "2026-12-26T11:56:53+00:00",
  "modelo": "claude-haiku-5-5",
  "historias": [
   {
-   "id": "h2bc24b703a",
+   "id": "h0072a9b27e",
+   "c": "Política",
+   "min": 1,
+   "t": "El mensaje de Navidad del Rey logra un 66,1% de cuota de pantalla",
+   "l": "El discurso de Felipe VI en Nochebuena fue seguido por 5,5 millones de espectadores de media. Obtuvo un 66,1% de cuota de pantalla, cuatro décimas más que el año anterior.",
+   "x": "El decimotercer mensaje navideño del Rey llegó en pleno traspaso de poderes tras las elecciones. Según El País, fue el menos visto de la historia, aunque con la mejor cuota desde la pandemia. The Objective y ABC recogen los datos de Dos30 sobre Fifty5Blue. ABC subraya que el discurso, de 1.173 palabras, puso la cuestión socioeconómica como mensaje principal y marcó deberes al nuevo Gobierno. El Mundo destaca el papel del Rey como figura que siempre está cuando fallan otras instituciones. elDiario.es recoge las reacciones de PP y PSOE: el PP celebró el mensaje pero no mencionó la inmigración, y el PSOE lamentó que no hablara de violencia machista.",
+   "e": [
+    "5.539.000 espectadores de media",
+    "Cuota de pantalla del 66,1%",
+    "Emitido en 31 cadenas",
+    "1.173 palabras, un 23% menos que la media desde 2014"
+   ],
+   "izq": "elDiario.es y El País se fijan en las reacciones del PP y el PSOE y en que el discurso no mencionó la violencia machista ni la inmigración.",
+   "der": "El Mundo y ABC destacan el papel del Rey como garante institucional y los mensajes sobre el nuevo Gobierno.",
+   "co": "Todos coinciden en la cuota de pantalla del 66,1% y en la audiencia de 5,5 millones de espectadores.",
+   "o": [
+    "eldiario",
+    "elpais",
+    "lavanguardia",
+    "elmundo",
+    "theobjective",
+    "abc"
+   ],
+   "links": {
+    "eldiario": "https://www.eldiario.es/opinion/gusta_131_13759503.html",
+    "elmundo": "https://www.elmundo.es/espana/2026/12/26/6b2e975fe4d4d8f5718b4591.html",
+    "abc": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html",
+    "elpais": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
+    "lavanguardia": "https://www.lavanguardia.com/television/20261226/11717115/discurso-rey-alcanza-66-1-cuota-pantalla-mejor-dato-pandemia.html",
+    "theobjective": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/"
+   },
+   "ts": 1798281543
+  },
+  {
+   "id": "h26eaeb57dd",
    "c": "Internacional",
    "min": 2,
-   "t": "EEUU despliega un buque de guerra cerca de Cuba en medio de amenazas de ataque",
-   "l": "El Ejército de EEUU realiza ejercicios marítimos y anfibios en el Caribe, cerca de la base de Guantánamo, según el Mando Sur. Pasajeros de un crucero grabaron un buque de guerra a unos 12 kilómetros de la costa cubana en Nochebuena.",
-   "x": "Donald Trump no descarta una intervención militar en Cuba y, según The Wall Street Journal, ha considerado opciones como matar a los dirigentes del régimen o destruir sus armas. El Mando Sur habla de ejercicios de entrenamiento, mientras La Habana advierte de que un ataque sería un verdadero infierno. Los medios recuerdan que la amenaza se arrastra desde hace un año, con un cerco energético que agrava la situación de la población cubana. Reuters ha verificado las imágenes del crucero.",
+   "t": "Un buque de guerra de EEUU aparece cerca de Cuba en plena amenaza de ataque",
+   "l": "Pasajeros de un crucero grabaron un buque de guerra estadounidense a 12 kilómetros de la costa cubana. El hecho se produce mientras Trump no descarta una intervención militar en la isla.",
+   "x": "El Mando Sur de EEUU habla de ejercicios de entrenamiento marítimo y anfibio cerca de la base de Guantánamo, según recogen elDiario.es y El Español. Reuters verificó las imágenes, tomadas en Nochebuena por pasajeros del MS Volendam, según El Confidencial. La Habana advierte de que un ataque sería un verdadero infierno. El País recuerda que el año de amenazas de Trump incluye un cerco energético que agrava la miseria de la población cubana. Según The Wall Street Journal, citado por Libertad Digital, Trump contempla matar a los dirigentes del régimen.",
    "e": [
-    "Buque de guerra Hershel Woody Williams avistado el 24 de diciembre a 12 km de Cuba",
-    "El Mando Sur (SOUTHCOM) habla de ejercicios de entrenamiento marítimo y anfibio",
-    "Trump justifica una posible invasión para impedir que la isla fabrique armamento",
-    "La Habana advierte de que un ataque sería un verdadero infierno"
+    "Buque Hershel Woody Williams avistado a 12 km de Cuba",
+    "Grabado el 24 de diciembre por pasajeros de un crucero",
+    "Mando Sur habla de ejercicios de entrenamiento",
+    "La Habana advierte de un ataque con consecuencias graves"
    ],
-   "izq": "El País subraya que la retórica de Trump alimenta la posibilidad de una intervención y que el cerco energético agudiza la miseria de la población.",
-   "der": "El Confidencial, ABC y Libertad Digital centran la noticia en el vídeo del buque grabado desde el crucero y en el plan de matar a los dirigentes cubanos que recoge el Wall Street Journal.",
-   "co": "Todos informan de la presencia de un buque de guerra estadounidense cerca de Cuba y de la amenaza de ataque de Trump.",
+   "izq": "El País y elDiario.es destacan la amenaza de Trump y el impacto del cerco energético sobre la población cubana.",
+   "der": "El Español y Libertad Digital resaltan los ejercicios militares y la opción de matar a dirigentes del régimen.",
+   "co": "Todos cuentan que un buque de guerra estadounidense aparece cerca de Cuba y que Trump mantiene la amenaza de intervención.",
    "o": [
+    "eldiario",
     "elpais",
     "lavanguardia",
     "elconfidencial",
@@ -29,6 +64,7 @@
     "as"
    ],
    "links": {
+    "eldiario": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
     "libertaddigital": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-26/matar-a-los-dirigentes-del-regimen-una-de-las-opciones-de-trump-en-cuba-7509601/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
     "lavanguardia": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
     "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/crucero-graba-buque-guerra-eeuu-cuba-trump_4494158/",
@@ -41,21 +77,79 @@
    "ts": 1798277400
   },
   {
-   "id": "h03b46aaea4",
-   "c": "Internacional",
+   "id": "h77d36fc479",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Rusia ataca Kiev con misiles al terminar la primera tregua navideña",
-   "l": "Rusia bombardea Kiev y deja al menos un muerto y 13 heridos al expirar la tregua de Navidad. El ataque interrumpe el suministro de agua y electricidad en amplias zonas de la capital.",
-   "x": "El ataque se produce tras la primera de las tres treguas navideñas acordadas entre Rusia y Ucrania con mediación de Estados Unidos. Ucrania había acusado a Rusia de violar 7.383 veces la tregua. Según las autoridades rusas, el objetivo era destruir una central térmica. Las siguientes treguas serán del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+   "t": "Freire recurre el auto de prisión y pide su salida de la cárcel con medidas de control",
+   "l": "La defensa del exciclista Óscar Freire ha recurrido su ingreso en prisión provisional. Pide que salga en libertad con medidas de control, mientras la acusación se opone.",
+   "x": "Según El Español, el arraigo cántabro y la ausencia de antecedentes graves sustentan la petición, y otro abogado alegará riesgo de reincidencia y de huida. MARCA recoge que las acusaciones mantienen posiciones diferentes sobre su libertad. AS precisa que la condición sería no acercarse a su expareja ni al hombre que la acompañaba. 20minutos indica que el caso se tramitará por la vía del jurado popular, según El Español. Freire es tricampeón del mundo de ciclismo.",
    "e": [
-    "Al menos un muerto y 13 heridos según El Mundo y El Confidencial",
-    "Ucrania acusa a Rusia de 7.383 violaciones de la tregua",
-    "Próximas treguas: 31 de diciembre al 2 de enero y 6 al 8 de enero",
-    "Rusia confirma el bombardeo de una central térmica"
+    "Recurso de la defensa contra el auto de prisión",
+    "Posible salida con medidas de control",
+    "Condición de no acercarse a la expareja",
+    "Caso tramitado por jurado popular"
    ],
    "izq": "",
    "der": "",
-   "co": "Todos informan de que Rusia atacó Kiev al terminar la tregua de Navidad, con víctimas y heridos.",
+   "co": "Todos cuentan que la defensa recurre el auto de prisión y pide su salida de la cárcel con medidas de control.",
+   "o": [
+    "20minutos",
+    "elespanol",
+    "as",
+    "marca"
+   ],
+   "links": {
+    "20minutos": "https://www.20minutos.es/deportes/defensa-oscar-freire-recurre-auto-prision-pide-su-salida-carcel_7077865_0.html",
+    "as": "https://as.com/actualidad/sociedad/oscar-freire-recurre-el-auto-de-prision-f202612-n/",
+    "marca": "https://www.marca.com/ciclismo/2026/12/26/batalla-freire-salir-prision-dilema-expareja-debate-moral.html",
+    "elespanol": "https://www.elespanol.com/deportes/ciclismo/20261226/oscar-freire-recurre-auto-prision-defensa-pide-libertad-medidas-control-acusacion-opone/1003744507766_0.html"
+   },
+   "ts": 1798285891
+  },
+  {
+   "id": "hccfa0a5e29",
+   "c": "Política",
+   "min": 1,
+   "t": "El PP y Vox alargan las negociaciones de su pacto programático",
+   "l": "PP y Vox se han dado más margen para acordar un pacto programático. Abascal mantiene la incógnita de si entrará en el Gobierno de Feijóo.",
+   "x": "Según The Objective y Europa Press, los dos partidos reconocen fricciones y altibajos porque son partidos distintos, pero se ven capaces de superarlos. El acuerdo incluiría la aprobación anual de los Presupuestos Generales del Estado. El Español señala que el equipo de Tellado rechaza el término remigración y defiende la inmigración legal, mientras el plantel de Garriga tiene otra postura. Además, según El Español, la prioridad nacional de los pactos autonómicos exige cambiar leyes, y el Tribunal Constitucional suspendió la primera norma valenciana que la desarrolla.",
+   "e": [
+    "Plazo ampliado para el pacto programático",
+    "Incógnita sobre la entrada de Abascal en el Gobierno",
+    "Presupuestos anuales incluidos en el pacto",
+    "Desacuerdos sobre inmigración legal, UE y clima"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios cuentan que PP y Vox alargan el pacto programático y que Abascal no ha aclarado si entrará en el Gobierno.",
+   "o": [
+    "elespanol",
+    "theobjective",
+    "europapress"
+   ],
+   "links": {
+    "elespanol": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html",
+    "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/pp-vox-negociaciones-abascal-gobierno/"
+   },
+   "ts": 1798275907
+  },
+  {
+   "id": "h03b46aaea4",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Rusia ataca Kiev con misiles tras expirar la tregua navideña",
+   "l": "Rusia bombardeó Kiev con misiles nada más terminar la primera tregua navideña. El ataque dejó al menos un muerto y 13 heridos y apagó el suministro de agua y electricidad en amplias zonas.",
+   "x": "Según El Español, Rusia bombardeó una central eléctrica de Kiev y un barco en el mar Negro que transportaba suministros para Ucrania. La Razón recoge que Ucrania había acusado a Rusia de violar 7.383 veces la tregua negociada con mediación de Estados Unidos. El Mundo recuerda que las dos siguientes treguas serán del 31 de diciembre al 2 de enero y del 6 al 8 de enero. La Vanguardia indica que el objetivo era destruir una central térmica. The Objective informa de al menos 11 heridos.",
+   "e": [
+    "Al menos un muerto y 13 heridos según El Mundo",
+    "Ataque tras el fin de la primera tregua navideña",
+    "Siguientes treguas: 31 de diciembre al 2 de enero y 6 al 8 de enero",
+    "Ucrania acusa 7.383 violaciones de la tregua"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que Rusia atacó Kiev con misiles al terminar la tregua navideña, con víctimas y heridos.",
    "o": [
     "lavanguardia",
     "elconfidencial",
@@ -75,266 +169,21 @@
    "ts": 1798282361
   },
   {
-   "id": "h5932431d03",
-   "c": "Internacional",
-   "min": 1,
-   "t": "Finlandia investiga una presunta violación de su espacio aéreo por un avión ruso",
-   "l": "Finlandia sospecha que un avión militar ruso violó su espacio aéreo el 23 de diciembre. El incidente llega horas después de que el país derribara un posible misil de crucero ruso Kh-101.",
-   "x": "El presidente finlandés Stubb identificó como posible misil crucero ruso Kh-101 el objeto que el país derribó en su territorio. El Gobierno finlandés descarta por ahora que fuera un ataque deliberado, mientras la UE y la OTAN responden con más contundencia. El ministro de Defensa ha anunciado una investigación inmediata sobre la nueva presunta violación.",
-   "e": [
-    "Incursión del 23 de diciembre según la investigación finlandesa",
-    "Posible misil crucero ruso Kh-101 derribado en territorio finlandés",
-    "El Gobierno finlandés descarta por ahora un ataque deliberado",
-    "El ministro de Defensa ordena una investigación inmediata"
-   ],
-   "izq": "",
-   "der": "El Español destaca el dilema entre la cautela del Gobierno finlandés y la contundencia de la UE y la OTAN.",
-   "co": "Todos informan de la sospecha de violación del espacio aéreo finlandés por parte de Rusia tras el derribo del misil.",
-   "o": [
-    "20minutos",
-    "lavanguardia",
-    "elespanol",
-    "elmundo",
-    "libertaddigital"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html",
-    "elespanol": "https://www.elespanol.com/mundo/europa/20261226/ataque-no-deliberado-rumbo-gran-deposito-explosivos-dilema-misil-ruso-derribado-finlandia/1003744507567_0.html",
-    "libertaddigital": "https://www.libertaddigital.com/defensa/2026-12-26/finlandia-denuncia-otra-violacion-del-espacio-aereo-tras-el-excepcional-incidente-del-misil-ruso-7509802/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "20minutos": "https://www.20minutos.es/internacional/finlandia-investiga-una-presunta-violacion-su-espacio-aereo-por-una-aeronave-rusa_7077843_0.html",
-    "lavanguardia": "https://www.lavanguardia.com/internacional/20261226/11717110/finlandia-sospecha-avion-militar-ruso-espacio-aereo.html"
-   },
-   "ts": 1798279253
-  },
-  {
-   "id": "hccfa0a5e29",
-   "c": "Política",
-   "min": 1,
-   "t": "PP y Vox alargan las negociaciones de su pacto programático",
-   "l": "PP y Vox se dan más margen para acordar un pacto programático que incluya la aprobación anual de los Presupuestos. Abascal mantiene la incógnita de si entrará en el Gobierno.",
-   "x": "Los dos partidos reconocen fricciones y diferencias en algunas cuestiones, aunque se ven con capacidad para superarlas. El equipo de Tellado rechaza el término remigración y defiende la inmigración legal, frente al plantel encabezado por Garriga. La prioridad nacional de los pactos autonómicos exige cambiar leyes, mientras el Tribunal Constitucional suspendió la primera norma valenciana que la desarrolla.",
-   "e": [
-    "Los dos partidos alargan los plazos del pacto programático",
-    "Incluiría la aprobación anual de Presupuestos Generales",
-    "Abascal no aclara si entrará en el Gobierno",
-    "Discrepancias sobre inmigración legal, UE y clima"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios cuentan que PP y Vox prolongan la negociación sin cerrar la entrada de Vox en el Gobierno.",
-   "o": [
-    "elespanol",
-    "theobjective",
-    "europapress"
-   ],
-   "links": {
-    "elespanol": "https://www.elespanol.com/espana/politica/20261226/feijoo-abascal-vez-cerca-coinciden-arraigo-menas-burka-chocan-inmigracion-legal-ue-clima/1003744507339_0.html",
-    "europapress": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/pp-vox-negociaciones-abascal-gobierno/"
-   },
-   "ts": 1798275907
-  },
-  {
-   "id": "h0893c5acc2",
-   "c": "Política",
-   "min": 1,
-   "t": "Bildu se presenta como enemigo a batir de PP y Vox",
-   "l": "El portavoz de Bildu en el Congreso, Oskar Matute, afirma que su formación será el enemigo a batir para PP y Vox tras Sánchez. Bildu convocará a las fuerzas soberanistas el 10 de enero en Gernika.",
-   "x": "Matute insiste en convertir los ayuntamientos en refugios frente a las políticas y leyes que PP y Vox quieran imponer, y apela a convertir el miedo de mucha gente en rabia. La reunión de Gernika tendrá, según El País, más valor simbólico que operativo. Bildu presume de su éxito electoral reciente para liderar la oposición a PP y Vox.",
-   "e": [
-    "Oskar Matute, portavoz de Bildu en el Congreso",
-    "Reunión de fuerzas soberanistas el 10 de enero en Gernika",
-    "Bildu propone los ayuntamientos como refugios frente a PP y Vox"
-   ],
-   "izq": "El País se fija en el éxito electoral de Bildu y en la reunión soberanista de Gernika.",
-   "der": "La Razón y The Objective destacan la apelación de Bildu a convertir el miedo en rabia.",
-   "co": "Todos recogen que Bildu se sitúa como principal rival de PP y Vox.",
-   "o": [
-    "elpais",
-    "theobjective",
-    "larazon"
-   ],
-   "links": {
-    "elpais": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
-    "larazon": "https://www.larazon.es/espana/bildu-proclama-enemigo-batir-vox-apela-convertir-miedo-mucha-gente-rabia_202612266b2f9ea6187d0d4959bfc534.html",
-    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/matute-bildu-enemigo-pp-vox/"
-   },
-   "ts": 1798283378
-  },
-  {
-   "id": "h0072a9b27e",
-   "c": "Política",
-   "min": 1,
-   "t": "El mensaje de Navidad del Rey logra 5,5 millones de espectadores y un 66,1% de cuota",
-   "l": "El discurso de Felipe VI en Nochebuena fue seguido por 5,5 millones de espectadores de media, con un 66,1% de cuota de pantalla. Es su mejor dato desde la pandemia, aunque el mensaje fue el menos visto de su historia.",
-   "x": "El discurso se emitió en 31 cadenas y se produce en pleno traspaso de poderes tras las elecciones. Según ABC, el mensaje tuvo 1.173 palabras, un 23 por ciento menos que la media de sus trece discursos desde 2014, y puso la cuestión socioeconómica como eje principal. El PP celebró el mensaje y obvió la inmigración, mientras el PSOE lamentó que no hablara de violencia machista.",
-   "e": [
-    "5.539.000 espectadores de media",
-    "66,1% de cuota de pantalla, cuatro décimas más que el año anterior",
-    "Decimotercer mensaje navideño de Felipe VI",
-    "Emitido en 31 cadenas de televisión"
-   ],
-   "izq": "El País destaca que la audiencia es la menor de la historia aunque la cuota es la mejor desde la pandemia.",
-   "der": "",
-   "co": "Todos coinciden en que el mensaje alcanzó una cuota de 66,1% y unos 5,5 millones de espectadores.",
-   "o": [
-    "elpais",
-    "lavanguardia",
-    "theobjective",
-    "abc"
-   ],
-   "links": {
-    "abc": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html",
-    "elpais": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
-    "lavanguardia": "https://www.lavanguardia.com/television/20261226/11717115/discurso-rey-alcanza-66-1-cuota-pantalla-mejor-dato-pandemia.html",
-    "theobjective": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/"
-   },
-   "ts": 1798281543
-  },
-  {
-   "id": "h500dc4e089",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Incendio en una residencia de ancianos del sur de Brasil deja al menos 13 muertos",
-   "l": "Al menos 13 personas han muerto y ocho han resultado heridas en un incendio en una residencia de ancianos del sur de Brasil. La estructura permanece bajo vigilancia por riesgo de colapso.",
-   "x": "Los bomberos rescataron a siete personas, que fueron trasladadas a centros de salud. Los forenses trabajan en la identificación oficial de las víctimas. Las cifras de fallecidos varían según el medio, entre 13 y 14 muertos.",
-   "e": [
-    "Al menos 13 o 14 muertos según el medio",
-    "Ocho heridos y siete personas rescatadas",
-    "La estructura permanece bajo vigilancia por riesgo de colapso"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos informan del incendio en una residencia de ancianos del sur de Brasil con varios muertos y heridos.",
-   "o": [
-    "elconfidencial",
-    "elespanol"
-   ],
-   "links": {
-    "elconfidencial": "https://www.elconfidencial.com/mundo/2026-12-26/incendio-residencia-ancianos-porto-belo-1tps_4494154/",
-    "elespanol": "https://www.elespanol.com/mundo/america/20261226/incendio-residencia-mayores-brasil-deja-catorce-muertos-obliga-evacuar-decenas-personas/1003744507725_0.html"
-   },
-   "ts": 1798281582
-  },
-  {
-   "id": "h467da96f0d",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Un tribunal francés investiga el lanzamiento de dos bebés gemelas desde un tercer piso",
-   "l": "Un hombre de 48 años comparece ante el juez acusado de arrojar al vacío a dos gemelas de tres meses para vengarse de su expareja. Una de las niñas murió y la otra resultó herida.",
-   "x": "El acusado se enfrenta a cadena perpetua y ha negado los hechos pese a los testimonios que lo incriminan. El ataque se produjo el pasado miércoles desde un tercer piso. La defensa no ha sido citada en los textos recibidos.",
-   "e": [
-    "Acusado de 48 años que se enfrenta a cadena perpetua",
-    "Ataque desde un tercer piso el pasado miércoles",
-    "Una de las gemelas de tres meses falleció"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios informan de la comparecencia del acusado ante el juez por el ataque contra las gemelas.",
-   "o": [
-    "20minutos",
-    "theobjective"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/internacional/2026-12-26/prision-provisional-muerte-gemelas-paris/",
-    "20minutos": "https://www.20minutos.es/internacional/comparece-ante-juez-acusado-arrojar-vacio-dos-bebes-gemelas-para-vengarse-su-expareja_7077866_0.html"
-   },
-   "ts": 1798283290
-  },
-  {
-   "id": "h0dbb19a264",
-   "c": "Sociedad",
-   "min": 1,
-   "t": "Indignación en Israel por una foto de policías junto a una palestina inconsciente",
-   "l": "Dos policías israelíes se hacen un selfie junto a una mujer palestina inconsciente, según denuncia su hijo. La foto ha provocado indignación en Israel.",
-   "x": "El hijo cuenta que los agentes entraron en la vivienda, empujaron a su madre, enferma del corazón, y se fotografiaron con ella. Según su testimonio, la publicaron con orgullo y no avisaron a una ambulancia. Los agentes habían registrado la casa unas semanas antes sin encontrar nada.",
-   "e": [
-    "Dos policías israelíes fotografiados con la mujer",
-    "El hijo denuncia que la madre, enferma del corazón, acabó desmayada",
-    "Los agentes registraron la casa hace unas semanas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios recogen la indignación por el selfie de los policías junto a la mujer palestina inconsciente.",
-   "o": [
-    "20minutos",
-    "elmundo"
-   ],
-   "links": {
-    "elmundo": "https://www.elmundo.es/internacional/2026/12/26/6b2f86e4e4d4d82d7c8b4571.html",
-    "20minutos": "https://www.20minutos.es/internacional/indignacion-israel-por-un-selfie-dos-policias-junto-una-palestina-inconsciente_7077845_0.html"
-   },
-   "ts": 1798280709
-  },
-  {
-   "id": "h1fc40aea32",
-   "c": "Mundo online",
-   "min": 1,
-   "t": "Filtración de datos de periodistas franceses de la Comisión del Carné de Identidad",
-   "l": "La web FrenchBreaches anunció el 21 de diciembre una filtración de los datos personales recopilados desde 1945 por la Comisión del Carné de Identidad de Periodistas Profesionales. Las filtraciones recientes vuelven a poner el foco en la ciberseguridad.",
-   "x": "La profesión periodística francesa ha expresado su consternación ante la magnitud de la filtración. Los medios recuerdan que los ciberataques ya no afectan solo a grandes empresas y recomiendan medidas básicas de protección digital. Un informe citado por elDiario.es vincula la oleada de ataques con herramientas de inteligencia artificial.",
-   "e": [
-    "Anuncio de la filtración el 21 de diciembre por FrenchBreaches",
-    "Datos personales recopilados desde 1945",
-    "Comisión del Carné de Identidad de Periodistas Profesionales"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Ambos medios informan de la filtración de datos de periodistas franceses y del riesgo de ciberataques.",
-   "o": [
-    "infolibre",
-    "eldiario"
-   ],
-   "links": {
-    "infolibre": "https://www.infolibre.es/mediapart/filtracion-datos-periodistas-franceses-evidencia-fragilidad-ciberseguridad_1_2243218.html",
-    "eldiario": "https://www.eldiario.es/consumoclaro/reforzar-seguridad-frente-ciberataques_1_13755560.html"
-   },
-   "ts": 1798282823
-  },
-  {
-   "id": "h25ba422849",
-   "c": "Cultura",
-   "min": 1,
-   "t": "Muere Clint Eastwood a los 96 años",
-   "l": "El actor y director Clint Eastwood ha muerto a los 96 años. Su trayectoria como cineasta es recordada por los medios.",
-   "x": "Los medios recuerdan su dirección de Cartas desde Iwo Jima, que según AS no tuvo tanto público como merecía. Libertad Digital lo presenta como un libertario que defendió la soberanía individual frente a la corrección política. The Objective lo recuerda en un artículo sobre la intemperie del individuo en sus películas.",
-   "e": [
-    "Muere a los 96 años",
-    "Dirigió Cartas desde Iwo Jima",
-    "Su figura se asocia a la soberanía individual y el cine sin ataduras ideológicas"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos recogen la muerte de Clint Eastwood y reivindican su trayectoria en el cine.",
-   "o": [
-    "eldiario",
-    "theobjective",
-    "libertaddigital",
-    "as"
-   ],
-   "links": {
-    "theobjective": "https://theobjective.com/elsubjetivo/opinion/2026-12-26/eastwood-intemperie-individuo-articulo-pablo-de-lora/",
-    "libertaddigital": "https://www.libertaddigital.com/cultura/cine/2026-12-26/clint-eastwood-el-libertario-incontrolable-que-desespero-al-hollywood-bienpensante-7509689/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "eldiario": "https://www.eldiario.es/spin/andrew-garfield-lideres-inteligencia-artificial-resulta-importante-cuestionar-pm_1_13757601.html",
-    "as": "https://as.com/meristation/cine/clint-eastwood-dirigio-esta-gran-pelicula-de-la-segunda-guerra-mundial-ojala-la-hubiera-visto-mas-gente-f202612-n/"
-   },
-   "ts": 1798272000
-  },
-  {
    "id": "h227fb9f4bd",
    "c": "Cultura",
    "min": 1,
-   "t": "J. K. Rowling defiende a Paapa Essiedu como Severus Snape en la nueva serie de Harry Potter",
-   "l": "La escritora J. K. Rowling reivindica el talento de Paapa Essiedu y rechaza las comparaciones con Alan Rickman. La serie de HBO Max se estrenó el día de Navidad.",
-   "x": "Rowling responde a las críticas por la elección de un actor negro para el personaje. Según Libertad Digital, afirma que la cantidad de melanina en la piel es irrelevante. La Razón señala que muchos seguidores interpretaron sus palabras como una indirecta hacia las películas originales.",
+   "t": "Rowling defiende a Paapa Essiedu como Snape en la nueva serie de Harry Potter",
+   "l": "La escritora J. K. Rowling respalda al actor Paapa Essiedu como Severus Snape en la serie de HBO Max. Rechaza las comparaciones con Alan Rickman, que interpretó al personaje en las películas.",
+   "x": "Según 20minutos, Rowling reivindica el talento de Essiedu. Libertad Digital cuenta que responde a las críticas por la elección de un actor negro y dice que la cantidad de melanina en la piel es irrelevante. La Razón recoge que la escritora celebró el estreno con unas palabras que muchos seguidores interpretaron como una indirecta hacia las películas originales. La serie se estrenó el día de Navidad.",
    "e": [
     "Paapa Essiedu interpreta a Snape en la serie de HBO Max",
     "Estreno el día de Navidad",
-    "Rowling rechaza las comparaciones con Alan Rickman"
+    "Rowling rechaza comparaciones con Alan Rickman",
+    "La escritora responde a críticas por la elección del actor"
    ],
    "izq": "",
    "der": "",
-   "co": "Los medios coinciden en que Rowling defiende a Paapa Essiedu como Snape frente a las comparaciones con Alan Rickman.",
+   "co": "Todos cuentan que Rowling defiende a Essiedu como Snape frente a las críticas.",
    "o": [
     "20minutos",
     "larazon",
@@ -348,94 +197,185 @@
    "ts": 1798282852
   },
   {
-   "id": "ha177dca69d",
-   "c": "Cultura",
+   "id": "h51e24a6eea",
+   "c": "Sociedad",
    "min": 1,
-   "t": "Morante de la Puebla toreará seis tardes en la Maestranza de Sevilla en 2027",
-   "l": "El torero Morante de la Puebla se anunciará seis tardes en el abono de La Maestranza de Sevilla. El cartel del Domingo de Resurrección lo completan David de Miranda y Pablo Aguado.",
-   "x": "La corrida del Domingo de Resurrección tendrá toros de Álvaro Núñez, según El País. Libertad Digital precisa que el cartel cierra con tres toreros que salieron por la Puerta del Príncipe en 2026, en la misma fecha del 28 de marzo.",
+   "t": "Detenidas 19 personas por una organización que cultivaba marihuana en Toledo",
+   "l": "La Guardia Civil ha detenido a 19 personas en la operación Alcahuete Verde, contra una organización dedicada al cultivo y tráfico de marihuana en Toledo. Tres integrantes principales han ingresado en prisión.",
+   "x": "Según Europa Press, los agentes realizaron 13 registros domiciliarios y desarticularon la organización, que cultivaba marihuana en interiores. 20minutos cifra en más de 6.200 las plantas intervenidas. El Confidencial recoge 18 cultivos clandestinos desmantelados, armas incautadas y 30 arrestos en total. Libertad Digital indica que el juez decretó prisión provisional sin fianza para tres de los principales integrantes.",
    "e": [
-    "Seis tardes de Morante en el abono de La Maestranza",
-    "Domingo de Resurrección, 28 de marzo",
-    "Acompañan David de Miranda y Pablo Aguado",
-    "Toros de Álvaro Núñez"
+    "19 detenidos según Europa Press y 20minutos",
+    "Más de 6.200 plantas de marihuana intervenidas",
+    "18 cultivos clandestinos desmantelados",
+    "Tres integrantes en prisión provisional"
    ],
    "izq": "",
    "der": "",
-   "co": "Ambos medios cuentan que Morante de la Puebla toreará seis tardes en La Maestranza en 2027 con David de Miranda y Pablo Aguado.",
+   "co": "Todos cuentan la detención de 19 personas y el desmantelamiento de la organización de marihuana en Toledo.",
+   "o": [
+    "20minutos",
+    "elconfidencial",
+    "libertaddigital",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/castilla-lamancha/noticia-detenidas-19-personas-pertenecer-organizacion-criminal-cultivaba-marihuana-toledo-20261226101349.html",
+    "elconfidencial": "https://www.elconfidencial.com/espana/2026-12-26/guardia-civil-marihuana-toledo-1tna-1tps_4494187/",
+    "libertaddigital": "https://www.libertaddigital.com/sucesos/2026-12-26/fin-a-la-operacion-alcahuete-verde-30-detenidos-y-18-plantaciones-de-marihuana-desmanteladas-7509822/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "20minutos": "https://www.20minutos.es/castilla-la-mancha/toledo/detenidas-19-personas-por-pertenecer-una-organizacion-criminal-dedicada-cultivo-trafico-marihuana-toledo_7077850_0.html"
+   },
+   "ts": 1798280900
+  },
+  {
+   "id": "h0893c5acc2",
+   "c": "Política",
+   "min": 1,
+   "t": "EH Bildu se presenta como el enemigo a batir de PP y Vox",
+   "l": "El portavoz de EH Bildu en el Congreso, Oskar Matute, asegura que su formación será el enemigo a batir de PP y Vox. Propone convertir los ayuntamientos en refugios frente a sus políticas.",
+   "x": "Según Europa Press, Matute dice que lo considera un honor y que no afronta la etapa con miedo. La Razón recoge que apela a convertir el miedo de mucha gente en rabia. The Objective y El País informan de que las fuerzas soberanistas se reunirán el 10 de enero en Gernika, una cita que El País considera más simbólica que operativa.",
+   "e": [
+    "Oskar Matute es el portavoz de Bildu en el Congreso",
+    "Reunión soberanista prevista el 10 de enero en Gernika",
+    "Propuesta de ayuntamientos como refugios"
+   ],
+   "izq": "",
+   "der": "La Razón destaca el llamamiento a convertir el miedo en rabia.",
+   "co": "Todos cuentan que Bildu se declara el enemigo a batir de PP y Vox.",
    "o": [
     "elpais",
-    "libertaddigital"
+    "theobjective",
+    "larazon",
+    "europapress"
    ],
    "links": {
-    "libertaddigital": "https://www.libertaddigital.com/cultura/toros/2026-12-26/morante-de-la-puebla-toreara-seis-tardes-en-la-maestranza-de-sevilla-en-2027-7509813/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
-    "elpais": "https://elpais.com/cultura/2026-12-26/morante-de-la-puebla-se-anunciara-seis-tardes-en-el-abono-de-la-maestranza.html"
+    "elpais": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+    "europapress": "https://www.europapress.es/euskadi/noticia-eh-bildu-cree-enemigo-batir-pp-vox-encara-miedo-nueva-etapa-porque-muro-acabara-cayendo-20261226120202.html",
+    "larazon": "https://www.larazon.es/espana/bildu-proclama-enemigo-batir-vox-apela-convertir-miedo-mucha-gente-rabia_202612266b2f9ea6187d0d4959bfc534.html",
+    "theobjective": "https://theobjective.com/espana/politica/2026-12-26/matute-bildu-enemigo-pp-vox/"
    },
-   "ts": 1798277082
+   "ts": 1798283378
   },
   {
-   "id": "h52294e9192",
-   "c": "Ciencia",
+   "id": "h5932431d03",
+   "c": "Internacional",
    "min": 1,
-   "t": "Un estudio explica por qué los neandertales descuartizaban a sus muertos",
-   "l": "Un análisis de restos de hace 57.000 años en Francia halla diferencias entre el tratamiento de los cadáveres humanos y el despiece de animales. El estudio descarta que los neandertales descuartizaran a sus muertos para comérselos.",
-   "x": "La investigación compara las marcas en los restos humanos con las que dejan los animales despiezados. Libertad Digital resume que el objetivo no era alimentarse de los cadáveres.",
+   "t": "Rusia confirma nuevos ataques y Finlandia denuncia otra violación de su espacio aéreo",
+   "l": "Finlandia sospecha que un avión militar ruso violó su espacio aéreo el viernes, después de derribar un posible misil de crucero ruso. El ministro de Defensa ha abierto una investigación.",
+   "x": "Según El Mundo, el ministro de Defensa finlandés aseguró que la investigación se abrió de inmediato. El Español recoge que el Gobierno finlandés mantiene la cautela y descarta por ahora un ataque deliberado, mientras la UE y la OTAN responden con más contundencia. Libertad Digital informa de que Finlandia anuncia otro incidente tras el excepcional caso del misil.",
    "e": [
-    "Restos de hace 57.000 años en Francia",
-    "Diferencias entre el trato a cadáveres humanos y el despiece de animales",
-    "No fue para comérselos según el estudio"
+    "Avión militar ruso bajo sospecha de violar espacio aéreo",
+    "Misil de crucero ruso derribado en Finlandia",
+    "Investigación abierta por el ministro de Defensa"
    ],
    "izq": "",
    "der": "",
-   "co": "",
-   "o": [
-    "libertaddigital"
-   ],
-   "links": {
-    "libertaddigital": "https://www.libertaddigital.com/ciencia-tecnologia/ciencia/2026-12-26/los-neandertales-descuartizaban-a-sus-muertos-pero-no-para-comerselos-un-estudio-revela-el-motivo-7509251/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-   },
-   "ts": 1798282809
-  },
-  {
-   "id": "h0c439b7422",
-   "c": "Deportes",
-   "min": 1,
-   "t": "LeBron James se enfrenta a su hijo Bronny en la NBA en Navidad",
-   "l": "Por primera vez padre e hijo se miden como rivales en la NBA. Los Sixers ganan a los Lakers 104-126 con 24 puntos de LeBron, mientras Bronny James defiende a su padre.",
-   "x": "LeBron volvió a Los Ángeles, donde jugó en los Lakers, y recibió un vídeo homenaje de la franquicia, cuya reacción MARCA describe como fría. La Vanguardia recoge el partido con los dos equipos. MARCA destaca que la historia se rinde a LeBron tras ser defendido por su hijo.",
-   "e": [
-    "Sixers 104-126 Lakers",
-    "LeBron James anota 24 puntos",
-    "Es la primera vez que padre e hijo se enfrentan en la NBA"
-   ],
-   "izq": "",
-   "der": "",
-   "co": "Todos cuentan que LeBron James se enfrentó a su hijo Bronny en un partido de Navidad en Los Ángeles.",
+   "co": "Todos cuentan que Finlandia sospecha de una nueva violación de su espacio aéreo por un avión ruso.",
    "o": [
     "lavanguardia",
+    "elespanol",
+    "elmundo",
+    "libertaddigital"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html",
+    "elespanol": "https://www.elespanol.com/mundo/europa/20261226/ataque-no-deliberado-rumbo-gran-deposito-explosivos-dilema-misil-ruso-derribado-finlandia/1003744507567_0.html",
+    "libertaddigital": "https://www.libertaddigital.com/defensa/2026-12-26/finlandia-denuncia-otra-violacion-del-espacio-aereo-tras-el-excepcional-incidente-del-misil-ruso-7509802/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "lavanguardia": "https://www.lavanguardia.com/internacional/20261226/11717110/finlandia-sospecha-avion-militar-ruso-espacio-aereo.html"
+   },
+   "ts": 1798279253
+  },
+  {
+   "id": "hd8cebbc863",
+   "c": "Sociedad",
+   "min": 1,
+   "t": "Barcelona bate su récord de temperatura de diciembre en la noche de Navidad",
+   "l": "El Observatorio Fabra de Barcelona registró 22,6 grados en la noche de Navidad, un récord para un mes de diciembre desde que hay registros hace 113 años.",
+   "x": "Según El País, Cataluña cerrará el año 2026 con los registros nocturnos más altos desde que hay datos. 20minutos recoge que el Observatorio Fabra supera su récord máximo de diciembre. El País señala que la temperatura nocturna de verano se da en plena Navidad.",
+   "e": [
+    "22,6 grados en el Observatorio Fabra",
+    "Registros desde hace 113 años",
+    "Cataluña cierra 2026 con los registros nocturnos más altos"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan que Barcelona registra una temperatura récord para diciembre en la noche de Navidad.",
+   "o": [
+    "elpais",
+    "20minutos"
+   ],
+   "links": {
+    "elpais": "https://elpais.com/espana/catalunya/2026-12-26/barcelona-alcanza-en-navidad-temperaturas-de-nocturnas-de-verano-226-grados.html",
+    "20minutos": "https://www.20minutos.es/cataluna/barcelona/barcelona-bate-su-record-temperatura-diciembre-noche-navidad_7077853_0.html"
+   },
+   "ts": 1798281640
+  },
+  {
+   "id": "h0c8382de95",
+   "c": "Internacional",
+   "min": 1,
+   "t": "Petroleros en llamas tras chocar con minas marinas cerca de Ormuz",
+   "l": "Cuatro petroleros se han incendiado tras chocar con minas marinas en las proximidades del estrecho de Ormuz. La Armada iraní acusa al buque de desatender las advertencias previas.",
+   "x": "Según El Español, los petroleros provocaron un incendio al chocar contra minas en las inmediaciones del estrecho. Europa Press informa de que un tercer petrolero se incendió tras entrar en una zona restringida, según la Armada del Ejército de Irán. El Español vincula la noticia con el contexto de tensión entre Israel e Irán.",
+   "e": [
+    "Cuatro petroleros en llamas según El Español",
+    "Tercer petrolero según Europa Press",
+    "Acusación de la Armada iraní por desatender advertencias"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Ambos medios cuentan que petroleros se incendian tras impactar con minas cerca del estrecho de Ormuz.",
+   "o": [
+    "elespanol",
+    "europapress"
+   ],
+   "links": {
+    "europapress": "https://www.europapress.es/internacional/noticia-tercer-petrolero-incendia-impactar-contra-mina-maritima-estrecho-ormuz-20261226111307.html",
+    "elespanol": "https://www.elespanol.com/mundo/oriente-proximo/20261226/petroleros-internacionales-llamas-chocar-minas-marinas-cerca-estrecho-ormuz/1003744507750_0.html"
+   },
+   "ts": 1798285691
+  },
+  {
+   "id": "hab598cc944",
+   "c": "Deportes",
+   "min": 1,
+   "t": "LeBron James se enfrenta a su hijo Bronny en el primer duelo entre padre e hijo en la NBA",
+   "l": "LeBron James y su hijo Bronny se han enfrentado en la NBA, en el primer duelo entre padre e hijo como rivales. Los Sixers ganaron a los Lakers por 126-104.",
+   "x": "Según La Vanguardia, LeBron anotó 24 puntos con los Sixers en su regreso a Los Ángeles por Navidad. The Objective y MARCA destacan que es la primera vez que padre e hijo se miden como rivales en la pista. MARCA recoge la fría reacción de LeBron ante el vídeo homenaje de los Lakers.",
+   "e": [
+    "Sixers 126 - Lakers 104 según La Vanguardia",
+    "24 puntos de LeBron James",
+    "Primer duelo entre padre e hijo en la NBA"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "Todos cuentan el primer duelo entre LeBron y Bronny James en la NBA.",
+   "o": [
+    "lavanguardia",
+    "theobjective",
     "marca"
    ],
    "links": {
     "marca": "https://www.marca.com/baloncesto/nba/2026/12/26/historia-rinde-lebron-defendido-hijo-navidad.html",
-    "lavanguardia": "https://www.lavanguardia.com/deportes/baloncesto/nba/20261226/11717111/lebron-james-vuelve-angeles-navidad-jugar-hijo.html"
+    "lavanguardia": "https://www.lavanguardia.com/deportes/baloncesto/nba/20261226/11717111/lebron-james-vuelve-angeles-navidad-jugar-hijo.html",
+    "theobjective": "https://theobjective.com/deportes/2026-12-26/lebron-bronny-james-historia-nba/"
    },
-   "ts": 1798284376
+   "ts": 1798285476
   },
   {
    "id": "h5a1143923c",
    "c": "Deportes",
    "min": 1,
-   "t": "Vinicius Junior, en el punto de mira de los grandes ante un posible mercado de invierno",
-   "l": "Vinicius despierta el interés de grandes clubes por su situación en el Real Madrid. Sus agentes trabajan para que pueda elegir en el mercado de invierno.",
-   "x": "AS recoge que el Arsenal aprovecha la suplencia de Vinicius para abrir la ventana del jugador. MARCA señala que no hay vacaciones para el brasileño. AS publica además un entreno de Vinicius en Navidad como declaración de intenciones antes de volver a la normalidad.",
+   "t": "Vinicius, en el mercado: el Arsenal y otros clubes podrían llamar en enero",
+   "l": "Vinicius Jr. despierta interés de grandes equipos por su situación en el Madrid. Sus agentes trabajan para que pueda elegir en el mercado de invierno.",
+   "x": "Según AS, el Arsenal vuelve a abrir la ventana Vinicius aprovechando su suplencia en el Madrid, y el diario plantea una encuesta sobre si debería salir en enero. MARCA apunta que no hay vacaciones para el brasileño, que sigue entrenando en Navidad.",
    "e": [
-    "Interés de grandes clubes por Vinicius",
-    "El Arsenal abre la ventana del jugador",
-    "Sus agentes preparan posibles ofertas para el mercado de invierno"
+    "Interés del Arsenal según AS",
+    "Vinicius sigue entrenando en Navidad según MARCA",
+    "Mercado de invierno en enero"
    ],
    "izq": "",
    "der": "",
-   "co": "MARCA y AS coinciden en que Vinicius está en el foco de posibles ofertas para el mercado de invierno.",
+   "co": "AS y MARCA cuentan que Vinicius está en el foco del mercado de invierno.",
    "o": [
     "as",
     "marca"
@@ -445,6 +385,31 @@
     "marca": "https://www.marca.com/futbol/real-madrid/2026/12/26/vinicius-descansa-navidad-asi-machaca-volver-mejor-nivel-video.html"
    },
    "ts": 1798277040
+  },
+  {
+   "id": "h1dd2db71ef",
+   "c": "Deportes",
+   "min": 1,
+   "t": "El Boxing Day de Premier League con horarios polémicos y el Manchester United colista",
+   "l": "La jornada de Boxing Day en la Premier League ha generado polémica por sus horarios. El Manchester United, colista por primera vez en 90 años, juega en situación límite.",
+   "x": "Según El Mundo, el United de Pochettino, el Fulham y el Chelsea de Alonso llegan en situaciones límite a las jornadas navideñas. MARCA recoge que la edición de 2025 solo tuvo un partido y que la de este año vuelve a lo grande. MARCA también apunta que el United se asoma al abismo de los 900 millones de facturación.",
+   "e": [
+    "Manchester United colista por primera vez en 90 años",
+    "Chelsea de Alonso en situación límite",
+    "Edición de 2025 con un solo partido"
+   ],
+   "izq": "",
+   "der": "",
+   "co": "MARCA y El Mundo cuentan que el Boxing Day vuelve con partidos en un contexto complicado para United.",
+   "o": [
+    "elmundo",
+    "marca"
+   ],
+   "links": {
+    "elmundo": "https://www.elmundo.es/deportes/futbol/premier-league/2026/12/25/6b2a66a5e9cf4a4a568b45ab.html",
+    "marca": "https://www.marca.com/futbol/premier-league/2026/12/26/boxing-day-vuelve-grande.html"
+   },
+   "ts": 1798264721
   }
  ]
 }
