@@ -393,8 +393,16 @@ if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(
 setInterval(()=>{if(document.visibilityState==='visible')cargar()},2*60*1000);
 // En iPhone la app instalada se congela al salir y al volver no se recarga sola: se comprueba al volver.
 const alVolver=()=>{if(document.visibilityState==='visible'&&Date.now()-ULT>30000)cargar()};
+// Visitas (GoatCounter, sin cookies): al abrir cuenta count.js; aquí, la app congelada que vuelve tras 30 min o más.
+let OCULTA=0;
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='hidden'){OCULTA=Date.now();return}
+  if(OCULTA&&Date.now()-OCULTA>30*60*1000&&window.goatcounter&&goatcounter.count)goatcounter.count();
+  OCULTA=0;
+});
 document.addEventListener('visibilitychange',alVolver);addEventListener('focus',alVolver);addEventListener('pageshow',e=>{if(e.persisted)cargar()});
 }
 </script>
+<script data-goatcounter="https://fastfact.goatcounter.com/count" data-goatcounter-settings='{"path":"/fastfact/app/"}' async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
