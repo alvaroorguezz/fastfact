@@ -1,5 +1,5 @@
 {
- "ultima_lectura": 1798462826,
+ "ultima_lectura": 1798466417,
  "noticias_leidas": 356,
  "medios_con_noticias": [
   "20minutos",
@@ -23,7 +23,7 @@
   "https://www.publico.es/rss/portada": "HTTP Error 404: Not Found",
   "https://www.elperiodico.com/es/rss/rss_portada.xml": "HTTP Error 403: WAF Forbidden",
   "https://www.elperiodico.com": "HTTP Error 403: WAF Forbidden",
-  "https://efe.com/feed/": "HTTP Error 429: Too Many Requests"
+  "https://efe.com/feed/": "HTTP Error 500: Internal Server Error"
  },
  "ultima_ia": 1798332348,
  "ids": [
@@ -356,6 +356,6 @@
   "entrada": 42223,
   "salida": 11226
  },
- "ultimo_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUAaZXwguoJHbx2PjaqT, path: /v1/messages, type: invalid_request_error)",
- "ultimo_intento": 1798462826
+ "ultimo_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUF9GiYUsE9E5gw3ZtoS, path: /v1/messages, type: invalid_request_error)",
+ "ultimo_intento": 1798466417
 }
