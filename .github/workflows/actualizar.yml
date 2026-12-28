@@ -2,7 +2,8 @@ name: Actualizar noticias
 
 on:
   # GitHub lanza los cron cuando puede (a veces pasan horas), así que cada ejecución
-  # se queda unas 5 horas actualizando cada 15 minutos y al terminar lanza la siguiente.
+  # se queda unas 5 horas actualizando a cada hora en punto y al terminar lanza la siguiente.
+  # El horario (7:00 a 23:00 en Madrid) y el máximo de una llamada por hora los controla el script.
   # El cron solo sirve para volver a arrancar la cadena si algún día se corta.
   schedule:
     - cron: "23 * * * *"
@@ -27,12 +28,14 @@ jobs:
     timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # lo último, aunque esta tanda lleve horas en cola: ahí está apuntado el último intento
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Leer RSS y resumir con IA cada 15 minutos
+      - name: Leer RSS y resumir con IA cada hora
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
@@ -40,7 +43,7 @@ jobs:
           FASTFACT_ESFUERZO: ${{ vars.FASTFACT_ESFUERZO }}
           FASTFACT_MIN_NUEVAS: ${{ vars.FASTFACT_MIN_NUEVAS }}
           FORZAR_PRIMERA: ${{ inputs.forzar && '1' || '' }}
-          VUELTAS: 20
+          VUELTAS: 6
         run: |
           git config user.name "fastfact-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -48,19 +51,28 @@ jobs:
             inicio=$(date +%s)
             echo "::group::Vuelta $i ($(date -u +%H:%M) UTC)"
             if [ "$i" = 1 ]; then export FASTFACT_FORZAR="$FORZAR_PRIMERA"; else export FASTFACT_FORZAR=""; fi
+            # Partir siempre de lo último publicado (código, horario y último intento).
+            { git fetch -q origin main && git reset -q --hard origin/main; } || echo "No se pudo leer lo último de GitHub"
             python scripts/actualizar.py || echo "Fallo en esta vuelta: se reintenta en la siguiente"
-            # Solo se guarda cuando cambian las noticias, para no llenar el historial.
-            if ! git diff --quiet -- data/noticias.json; then
+            # data/ solo cambia cuando se ha llamado a la IA. Se sube aunque fallase, para recordar el intento.
+            if [ -n "$(git status --porcelain -- data/)" ]; then
+              mensaje="Noticias actualizadas"
+              git diff --quiet -- data/noticias.json && mensaje="Intento sin noticias nuevas"
               git add data/
-              git commit -q -m "Noticias actualizadas"
-              { git pull -q --rebase && git push -q; } || { git rebase --abort 2>/dev/null; git fetch -q origin main; git reset -q --hard origin/main; echo "No se pudo subir: se intenta en la siguiente vuelta"; }
+              git commit -q -m "$mensaje"
+              for intento in 1 2 3; do
+                git pull -q --rebase origin main && git push -q origin HEAD:main && break
+                git rebase --abort 2>/dev/null || true
+                echo "No se pudo subir (intento $intento)"
+                sleep 10
+              done
             else
-              git checkout -- data/ 2>/dev/null || true
               echo "Sin cambios en las noticias"
             fi
             echo "::endgroup::"
             [ "$i" = "$VUELTAS" ] && break
-            espera=$(( 900 - ($(date +%s) - inicio) ))
+            # Esperar a la siguiente hora en punto, contando desde el inicio de esta vuelta.
+            espera=$(( (inicio / 3600 + 1) * 3600 + 5 - $(date +%s) ))
             [ "$espera" -gt 0 ] && sleep "$espera"
           done
 

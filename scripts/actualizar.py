@@ -12,7 +12,7 @@ Variables de entorno:
   FASTFACT_MODELO     modelo de Claude (por defecto claude-haiku-5-5).
   FASTFACT_ESFUERZO   low | medium | high (por defecto low).
   FASTFACT_MIN_NUEVAS noticias nuevas necesarias para volver a llamar a la IA (por defecto 10).
-  FASTFACT_FORZAR     "1" para llamar a la IA aunque no haya novedades.
+  FASTFACT_FORZAR     "1" para llamar a la IA aunque no haya novedades, sea de noche o ya se haya llamado esta hora.
 """
 
 from __future__ import annotations
@@ -27,6 +27,7 @@ import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 RAIZ = Path(__file__).resolve().parent.parent
 CONFIG = RAIZ / "config" / "medios.json"
@@ -40,7 +41,10 @@ FORZAR = os.environ.get("FASTFACT_FORZAR") == "1"
 
 VENTANA_HORAS = 18          # solo noticias de las últimas 18 horas
 MAX_POR_MEDIO = 25          # para acotar el tamaño de la petición a la IA
-MAX_ESPERA_S = 2 * 3600     # aunque haya pocas novedades, refrescar cada 2 h
+MAX_ESPERA_S = 110 * 60     # aunque haya pocas novedades, refrescar cada 2 h (con margen para no saltar a 3)
+ZONA = ZoneInfo("Europe/Madrid")
+PRIMERA_HORA, ULTIMA_HORA = 7, 23   # la IA solo trabaja de 7:00 a 23:00 (hora de Madrid)
+MARGEN_ULTIMA_MIN = 15      # la actualización de las 23:00 puede retrasarse hasta las 23:15
 MAX_HISTORIAS = 15
 MAX_POR_CATEGORIA = 4
 # En estas basta un medio: si no, casi nunca salen porque las portadas van de política.
@@ -50,6 +54,17 @@ AGENTE = "FastFactBot/1.0 (+lector de RSS)"
 
 CATEGORIAS = ["Política", "Economía", "Internacional", "Sociedad", "Mundo online",
               "Ciencia", "Deportes", "Cultura"]
+
+
+def motivo_para_no_llamar(ahora: int, ultimo_intento: int) -> str | None:
+    """Como mucho una llamada a la IA por hora de reloj, y ninguna de noche."""
+    local = datetime.fromtimestamp(ahora, ZONA)
+    if not PRIMERA_HORA <= local.hour <= ULTIMA_HORA or (
+            local.hour == ULTIMA_HORA and local.minute >= MARGEN_ULTIMA_MIN):
+        return f"Son las {local:%H:%M} en Madrid: la IA descansa hasta las {PRIMERA_HORA}:00"
+    if ahora // 3600 == ultimo_intento // 3600:
+        return "Ya se ha llamado a la IA esta hora"
+    return None
 
 
 def cargar_json(ruta: Path, defecto):
@@ -288,6 +303,11 @@ def main() -> int:
     medios = {m["id"]: m for m in config["medios"]}
     estado = cargar_json(ESTADO, {})
 
+    motivo = motivo_para_no_llamar(int(time.time()), estado.get("ultimo_intento", 0))
+    if motivo and not FORZAR:
+        print(motivo)
+        return 0
+
     noticias, fallos = leer_rss(config["medios"])
     ids = [n["id"] for n in noticias]
     nuevas = len(set(ids) - set(estado.get("ids", [])))
@@ -308,18 +328,19 @@ def main() -> int:
     hace = ahora - estado.get("ultima_ia", 0)
     if not FORZAR and nuevas < MIN_NUEVAS and hace < MAX_ESPERA_S:
         print("Pocas novedades: no se llama a la IA esta vez")
-        guardar_json(ESTADO, estado)
         return 0
     if len({n["medio"] for n in noticias}) < 2:
         print("Menos de dos medios con noticias: se mantiene la versión anterior")
-        guardar_json(ESTADO, estado)
         return 0
 
     if not os.environ.get("ANTHROPIC_API_KEY"):
         print("Falta el secreto ANTHROPIC_API_KEY: se leen los RSS pero no se llama a la IA")
-        guardar_json(ESTADO, estado)
         return 0
 
+    # Se apunta antes de llamar: un intento fallido también cuenta, para no gastar dos veces en la misma hora.
+    # El estado solo se guarda cuando hay intento; el workflow lo sube aunque no cambien las noticias.
+    estado["ultimo_intento"] = ahora
+    guardar_json(ESTADO, estado)
     try:
         resultado = pedir_a_la_ia(noticias, medios)
     except Exception as error:  # se mantiene la versión anterior de las noticias

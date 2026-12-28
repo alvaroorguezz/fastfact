@@ -196,7 +196,7 @@ a{color:inherit}
       <li>Cada noticia indica qué medios la cubren y dónde se sitúan.</li>
       <li>En la pestaña Medios, una ficha neutral de cada periódico con sus fuentes.</li>
     </ul>
-    <p class="note">Las noticias se actualizan solas cada 15 minutos a partir de los RSS públicos de cada medio. Los resúmenes los escribe una IA a partir de titulares y entradillas, y cada noticia enlaza a los artículos originales.</p>
+    <p class="note">Las noticias se actualizan solas cada hora, de 7:00 a 23:00 (hora peninsular española), a partir de los RSS públicos de cada medio. Los resúmenes los escribe una IA a partir de titulares y entradillas, y cada noticia enlaza a los artículos originales.</p>
   </section>
 
   <div class="phone" id="phone">
@@ -399,7 +399,7 @@ async function cargar(aviso){
     M=(cm.medios||[]);MI=Object.fromEntries(M.map(m=>[m.id,m]));
     N=(cn.historias||[]).filter(h=>h&&h.id&&Array.isArray(h.o)).map(h=>({...h,c:CATS.includes(h.c)?h.c:'Sociedad',min:h.min>=2?2:1,e:Array.isArray(h.e)?h.e:[],o:h.o.filter(i=>MI[i])}));
     ACT=new Date(cn.actualizado||Date.now());FAIL=false;
-    if(aviso)toast(antes&&ACT.getTime()===antes?'Ya tienes lo último: el robot revisa los periódicos cada 15 minutos':'Noticias actualizadas');
+    if(aviso)toast(antes&&ACT.getTime()===antes?'Ya tienes lo último: el robot revisa los periódicos cada hora, de 7:00 a 23:00':'Noticias actualizadas');
   }catch(e){FAIL=!N.length}
   if(!$('#sheet').classList.contains('open'))render();
 }
